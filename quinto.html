@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="acceso.js"></script>
+<title>5.º grado · Planificación anual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fffaf2;color:#1f2330;font:18px/1.6 Nunito,system-ui,sans-serif}
+h1,h2{font-family:Fredoka,Nunito,sans-serif;line-height:1.15}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0);color:#fff;padding:44px 0 110px;position:relative;overflow:hidden}
+.hero .volver{color:#e7e3ff;text-decoration:none;font-weight:800;font-size:15px}
+.hero .chip{display:inline-block;background:#ffd43b;color:#25205e;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin-top:18px}
+.hero h1{font-size:clamp(38px,6.5vw,66px);margin:.3em 0 .1em}
+.hero p{font-size:20px;color:#f1efff;max-width:680px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-10px;font-size:120px;opacity:.35;letter-spacing:-18px}
+.materias{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin:-70px 0 40px;position:relative}
+.materia{display:flex;flex-direction:column;background:#fff;border-radius:28px;border-top:12px solid var(--c);padding:22px 24px 24px;text-decoration:none;color:inherit;box-shadow:0 2px 0 #eee3d0,0 14px 30px -18px rgba(40,30,90,.45);transition:.15s}
+a.materia:hover{transform:translateY(-5px) rotate(-.4deg)}
+.materia .ico{font-size:52px;line-height:1}
+.materia h2{font-size:30px;margin:12px 0 6px;color:var(--c)}
+.materia .desc{flex:1;margin:0 0 18px;font-size:16px}
+.materia .ir{align-self:flex-start;background:var(--c);color:#fff;font-weight:800;border-radius:99px;padding:10px 20px}
+.materia.pronto{opacity:.6;box-shadow:none;border:3px dashed #e6dccb;border-top:12px dashed #e6dccb}
+.materia.pronto h2{color:#868e96}.materia.pronto .ir{background:#dee2e6;color:#495057}
+.nota{background:#fff9db;border:2px solid #fcc419;border-radius:20px;padding:16px 22px;margin:0 0 50px}
+footer{text-align:center;color:#868e96;font-size:14px;padding:0 0 40px}
+footer a{color:#5f3dc4;font-weight:700}
+@media (max-width:700px){.wrap{padding:0 16px}.materias{grid-template-columns:1fr}.hero .deco{font-size:80px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="deco">🎒✏️⭐</div>
+  <div class="wrap">
+    <a class="volver" href="index.html">← Elegir otro grado</a><br>
+    <span class="chip">Primaria · Educación en casa</span>
+    <h1>5.º grado</h1>
+    <p>Elegí la materia. Cada una tiene 32 semanas con lecturas, actividades, videos, evaluaciones y la mirada bíblica.</p>
+  </div>
+</header>
+<main class="wrap">
+  <div class="materias">
+<a class="materia" href="Quinto_Lengua.html" style="--c:#ff6b6b;--cs:#ffe3e3"><div class="ico">📚</div><h2>Lengua</h2><p class="desc">Leer, escribir y hablar mejor, con un circuito anual de lectura de novelas y biografías de misioneros.</p><span class="ir">¡Entrar! →</span></a>
+<a class="materia" href="Quinto_Matematica.html" style="--c:#4dabf7;--cs:#e7f5ff"><div class="ico">🔢</div><h2>Matemática</h2><p class="desc">El millón, las operaciones, las fracciones y decimales, los triángulos, la proporcionalidad y las medidas.</p><span class="ir">¡Entrar! →</span></a>
+<a class="materia" href="Quinto_Sociales.html" style="--c:#9775fa;--cs:#f3f0ff"><div class="ico">🌎</div><h2>Ciencias Sociales</h2><p class="desc">La Revolución de Mayo, la independencia, la organización nacional, los recursos naturales y el mapa de América.</p><span class="ir">¡Entrar! →</span></a>
+<a class="materia" href="Quinto_Naturales.html" style="--c:#40c057;--cs:#ebfbee"><div class="ico">🔬</div><h2>Ciencias Naturales</h2><p class="desc">Los ambientes acuáticos, el agua y las mezclas, la nutrición, la Luna, la luz y el sonido.</p><span class="ir">¡Entrar! →</span></a>
+<a class="materia" href="Quinto_Ingles.html" style="--c:#ff922b;--cs:#fff4e6"><div class="ico">💬</div><h2>Inglés</h2><p class="desc">Vocabulario, canciones, diálogos y lecturas para animarse a hablar en inglés.</p><span class="ir">¡Entrar! →</span></a>
+  </div>
+  <div class="nota">🕊️ <strong>Para las familias:</strong> cada materia tiene un menú con todas las semanas (en el celular se abre con
+  el botón ☰). Al principio están la rutina sugerida y los libros para descargar; al final, las claves de corrección de las evaluaciones.</div>
+</main>
+<footer><a href="index.html">← Elegir otro grado</a> · <a href="login.html" onclick="cerrarSesion();return false;">🔒 Cerrar sesión</a></footer>
+</body>
+</html>

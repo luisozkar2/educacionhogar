@@ -1,0 +1,3066 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="acceso.js"></script>
+<title>Matemática 5 · 5.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#4dabf7; --u1s:#e7f5ff;
+  --u2:#ff6b6b; --u2s:#ffe3e3;
+  --u3:#40c057; --u3s:#ebfbee;
+  --u4:#9775fa; --u4s:#f3f0ff;
+  --u5:#ff922b; --u5s:#fff4e6;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">🔢 Matemática 5</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>🔢</span><div><b>Matemática</b><small>5.º grado · Primaria</small></div></div>
+  <a href="quinto.html">🎒 Materias de 5.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> El millón</a>
+<a class="nav-s" href="#s1"><i>1</i>Números grandes a nuestro alrededor</a>
+<a class="nav-s" href="#s2"><i>2</i>¡Llegamos al millón!</a>
+<a class="nav-s" href="#s3"><i>3</i>La recta numérica y el valor de las cifras</a>
+<a class="nav-s" href="#s4"><i>4</i>Armar y desarmar números</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-s" href="#s5"><i>5</i>Números de otros tiempos</a>
+<a class="nav-u" href="#u2"><b>U2</b> Operaciones</a>
+<a class="nav-s" href="#s6"><i>6</i>Problemas con las cuatro operaciones</a>
+<a class="nav-s" href="#s7"><i>7</i>Filas, columnas y combinaciones</a>
+<a class="nav-s" href="#s8"><i>8</i>Calcular con la cabeza</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-s" href="#s9"><i>9</i>Múltiplos y divisores</a>
+<a class="nav-s" href="#s10"><i>10</i>Pistas para dividir</a>
+<a class="nav-s" href="#s11"><i>11</i>Distintas maneras de dividir</a>
+<a class="nav-s" href="#s12"><i>12</i>Los secretos de la división</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-u" href="#u3"><b>U3</b> Geometría</a>
+<a class="nav-s" href="#s13"><i>13</i>Ángulos por todas partes</a>
+<a class="nav-s" href="#s14"><i>14</i>Triángulos de todo tipo</a>
+<a class="nav-s" href="#s15"><i>15</i>Construir triángulos</a>
+<a class="nav-s" href="#s16"><i>16</i>Paralelas, perpendiculares y circunferencias</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-s" href="#s17"><i>17</i>Cuadrados y rectángulos</a>
+<a class="nav-s" href="#s18"><i>18</i>Cuerpos geométricos</a>
+<a class="nav-u" href="#u4"><b>U4</b> Fracciones y decimales</a>
+<a class="nav-s" href="#s19"><i>19</i>Repartir y medir con fracciones</a>
+<a class="nav-s" href="#s20"><i>20</i>Fracciones equivalentes</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-s" href="#s21"><i>21</i>Sumar y restar fracciones</a>
+<a class="nav-s" href="#s22"><i>22</i>La fracción de una cantidad</a>
+<a class="nav-s" href="#s23"><i>23</i>Los números con coma</a>
+<a class="nav-s" href="#s24"><i>24</i>Sumar y restar con coma</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-s" href="#s25"><i>25</i>Multiplicar con coma</a>
+<a class="nav-s" href="#s26"><i>26</i>Divisiones que no terminan</a>
+<a class="nav-u" href="#u5"><b>U5</b> Proporciones y medidas</a>
+<a class="nav-s" href="#s27"><i>27</i>Proporcionalidad directa</a>
+<a class="nav-s" href="#s28"><i>28</i>¿Qué conviene comprar?</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-s" href="#s29"><i>29</i>Leer gráficos y tablas</a>
+<a class="nav-s" href="#s30"><i>30</i>Medir longitudes, pesos y capacidades</a>
+<a class="nav-s" href="#s31"><i>31</i>El tiempo, el perímetro y el área</a>
+<a class="nav-s" href="#s32"><i>32</i>La matemática de la creación</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">🔢📐➗</div>
+    <div class="wrap">
+      <span class="chip">5.º grado · Primaria</span>
+      <h1>Detectives de números y formas</h1>
+      <p>El millón, las operaciones, los triángulos, las fracciones, los decimales, la proporcionalidad y las medidas: un año para descubrir el orden que Dios puso en su creación y usarlo para resolver problemas de todos los días.</p>
+      <div class="stats">
+        <div><b>5</b>unidades</div><div><b>32</b>semanas</div><div><b>63</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Matemática!</h2>
+<p>Este año vamos a jugar con números muy grandes, hasta el millón, y a inventar estrategias para calcular. Vamos a construir triángulos y cuadriláteros, a repartir con fracciones, a usar los números con coma como cuando vamos a comprar, y a medir todo lo que nos rodea.</p><p>La matemática no es un invento caprichoso: describe el orden que Dios puso en el universo. «Dios no es Dios de confusión, sino de paz» (1 Corintios 14:33). Cuando contamos, medimos y razonamos, usamos la mente que Él nos dio para conocer mejor su obra.</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. En Matemática conviene trabajar <strong>un rato todos los días</strong> (30 a 45 minutos):</p>
+<ol>
+<li><strong>Lunes:</strong> leer «📖 Para leer» y el recuadro «💡 Para recordar», y mirar el video.</li>
+<li><strong>Martes y miércoles:</strong> resolver las páginas del libro que indica cada semana.</li>
+<li><strong>Jueves:</strong> hacer las «✏️ Actividades» (juegos, construcciones, problemas de la vida real).</li>
+<li><strong>Viernes:</strong> resolver «📝 Para escribir en la carpeta» y conversar la «🕊️ Mirada bíblica».</li>
+</ol>
+<p>Usá siempre lápiz, regla, escuadra, compás y transportador. Es mejor equivocarse y volver a probar que copiar el resultado.</p>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>El orden de los números, las formas de la naturaleza y la mente capaz de razonar</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>El engaño con los números: pesas falsas, precios mentirosos, el amor al dinero</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Dios, que es fiel y exacto en sus promesas, y nos enseña a ser justos y honestos</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Administrar bien el dinero y el tiempo, medir con justicia y servir con lo que sabemos</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>Números grandes a nuestro alrededor</td>
+<td>Leer, escribir y ordenar números hasta el 100.000</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>¡Llegamos al millón!</td>
+<td>Leer, escribir, ordenar y comparar números hasta 1.000.000</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>La recta numérica y el valor de las cifras</td>
+<td>Representar números en la recta numérica y analizar el valor de cada cifra</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>Armar y desarmar números</td>
+<td>Componer y descomponer números en sumas y multiplicaciones por 10, 100, 1.000…</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>Números de otros tiempos</td>
+<td>Los números romanos y otros sistemas de numeración; comparación con el sistema decimal</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>Problemas con las cuatro operaciones</td>
+<td>Resolver problemas con sumas, restas, multiplicaciones y divisiones; propiedades</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>Filas, columnas y combinaciones</td>
+<td>Organizar en filas y columnas o tablas para multiplicar; contar combinaciones posibles</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>Calcular con la cabeza</td>
+<td>Cálculo mental, estimación de resultados e información en los problemas</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>Múltiplos y divisores</td>
+<td>Descomponer números en multiplicaciones; múltiplos y divisores de un número</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>Pistas para dividir</td>
+<td>Criterios de divisibilidad; números primos y compuestos</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>Distintas maneras de dividir</td>
+<td>Pensar y analizar distintos modos de hacer divisiones; problemas de división</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>Los secretos de la división</td>
+<td>Relaciones entre dividendo, divisor, cociente y resto; problemas de varios pasos</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>Ángulos por todas partes</td>
+<td>Ángulos: clasificación y medida con el transportador</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>Triángulos de todo tipo</td>
+<td>Clasificar triángulos según sus lados y sus ángulos</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>Construir triángulos</td>
+<td>Propiedad triangular, suma de los ángulos interiores y construcción con instrumentos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>Paralelas, perpendiculares y circunferencias</td>
+<td>Rectas paralelas y perpendiculares; circunferencia y círculo</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>Cuadrados y rectángulos</td>
+<td>Clasificar cuadriláteros; construir cuadrados y rectángulos usando sus diagonales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>Cuerpos geométricos</td>
+<td>Reconocer cuerpos geométricos e identificar sus desarrollos planos</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>Repartir y medir con fracciones</td>
+<td>Construir y fraccionar un entero; relación entre la fracción y el entero</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>Fracciones equivalentes</td>
+<td>Expresiones equivalentes; comparar y ordenar fracciones; fracciones y medidas</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>Sumar y restar fracciones</td>
+<td>Suma y resta de fracciones; cálculos con mitades, cuartos y octavos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>La fracción de una cantidad</td>
+<td>Reconocer la fracción de una colección; multiplicar una fracción por un número natural</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>Los números con coma</td>
+<td>Usar los números con coma; fracciones decimales y expresiones decimales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>Sumar y restar con coma</td>
+<td>Operar con números decimales: suma y resta</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>Multiplicar con coma</td>
+<td>Multiplicar decimales por 10, 100 y 1.000; multiplicar un natural por un decimal</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>Divisiones que no terminan</td>
+<td>Calcular y resolver la división no exacta; relación entre fracciones y decimales</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>Proporcionalidad directa</td>
+<td>Identificar relaciones de proporcionalidad y resolver problemas de proporcionalidad directa</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>¿Qué conviene comprar?</td>
+<td>Proporcionalidad con fracciones; cálculos de la vida cotidiana y ofertas</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>Leer gráficos y tablas</td>
+<td>Interpretar y organizar información en tablas, gráficos de barras y pictogramas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>Medir longitudes, pesos y capacidades</td>
+<td>Medidas y unidades de longitud, peso y capacidad; equivalencias</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>El tiempo, el perímetro y el área</td>
+<td>Medidas de tiempo; perímetro y área de distintas figuras</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>La matemática de la creación</td>
+<td>Repaso integrador del año y planos del espacio</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>Yo amo aprender 5</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Libro principal, de distribución
+gratuita, alineado con el Diseño Curricular. Se citan las páginas del libro impreso; el enlace abre el PDF en esa página.</li>
+<li><strong>Yo amo enseñar 5</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Orientaciones para quien enseña.</li>
+<li><strong>Diseño Curricular · Nivel Primario · 5.º grado</strong> · Ministerio de Educación de la Ciudad de Buenos Aires.</li>
+<li><strong>NAP</strong> · Núcleos de Aprendizajes Prioritarios, segundo ciclo, Ministerio de Educación de la Nación. Los temas de esta
+planificación siguen los NAP de 5.º año y el Diseño Curricular.</li>
+<li><strong>Siempre Aprendo 5</strong> (Edibá), Manual y Carpeta de actividades, y <strong>Triárea 5</strong> (Kapelusz) · Complementos.</li>
+<li><strong>HM</strong> · <em>Historia mundial</em>, capítulos 1 a 4 (traducción de <em>History of the World in Christian Perspective</em>):
+<a href="bibliografia/comun/HM_Cap1_El_comienzo.pdf" target="_blank" rel="noopener">HM 1</a>,
+<a href="bibliografia/comun/HM_Cap2_De_Sumeria_a_Canaan.pdf" target="_blank" rel="noopener">HM 2</a>,
+<a href="bibliografia/comun/HM_Cap3_Descenso_a_Egipto.pdf" target="_blank" rel="noopener">HM 3</a> y
+<a href="bibliografia/comun/HM_Cap4_Israel_en_su_tierra.pdf" target="_blank" rel="noopener">HM 4</a>. Se citan por capítulo y página.</li>
+<li><strong>Biblia</strong> · Las citas siguen la versión Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube (Paka Paka, Canal Encuentro, Happy Learning y otros canales educativos).
+<strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons, un archivo de imágenes libres. Si alguna no carga, el recuadro ofrece
+buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros que usamos en Lengua, Matemática, Ciencias Sociales y Ciencias Naturales de 5.º grado. Podés bajarlos de a uno o todos juntos. Si el navegador pregunta si
+permitís <strong>descargar varios archivos</strong>, respondé que sí.</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf" download><b>Libro</b> · Yo amo aprender 5 (Ministerio de Educación de la Ciudad)<small>Libro principal de las cuatro áreas · PDF · 70,4 MB</small></a></li>
+<li><a href="bibliografia/quinto/Yo_amo_ensenar_5.pdf" download><b>Guía</b> · Yo amo enseñar 5<small>Orientaciones para el adulto que acompaña · PDF · 1,8 MB</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf" download><b>Libro</b> · Siempre Aprendo 5 · Manual (Edibá)<small>Complemento · PDF · 15,8 MB</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Carpeta.pdf" download><b>Carpeta</b> · Siempre Aprendo 5 · Carpeta de actividades (Edibá)<small>Complemento · PDF · 6,6 MB</small></a></li>
+<li><a href="bibliografia/quinto/Triarea_5.pdf" download><b>Libro</b> · Triárea 5 (Kapelusz)<small>Complemento · PDF · 8,9 MB</small></a></li>
+<li><a href="bibliografia/quinto/Diseno_curricular_5.pdf" download><b>Diseño</b> · Diseño Curricular · Nivel Primario · 5.º grado<small>Ministerio de Educación de la Ciudad · PDF · 24,1 MB</small></a></li>
+<li><a href="bibliografia/quinto/NAP_segundo_ciclo.pdf" download><b>NAP</b> · Núcleos de Aprendizajes Prioritarios · Segundo ciclo<small>Ministerio de Educación de la Nación · PDF · 1,6 MB</small></a></li>
+</ul>
+<button type="button" class="btn-descargas" id="btn-descargas">📥 Descargar todo (7 archivos · 129 MB)</button>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · El millón y los sistemas de numeración</h1>
+<blockquote>
+<p><em>Leer, escribir, ordenar y descomponer números hasta el millón; los números romanos y otros sistemas.</em> <strong>Semanas 1 a 5.</strong> <strong>Versículo de la unidad:</strong> “Él cuenta el número de las estrellas; A todas ellas llama por sus nombres” (Salmo 147:4).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · Números grandes a nuestro alrededor</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Leer, escribir y ordenar números hasta el 100.000</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 106-107 · Siempre Aprendo 5 (Manual), págs. 102-103</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 147:4 · Génesis 15:5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Abacus_actually_in_use_at_kimono_shop_in_Otaru.jpg?width=900" alt="Ábaco en uso en un comercio de Japón" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=%C3%81baco%20en%20uso%20en%20un%20comercio%20de%20Jap%C3%B3n" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un ábaco en uso en un comercio de Japón. Durante siglos fue la «calculadora» de muchos pueblos, y sus varillas muestran el valor posicional: unidades, decenas, centenas… <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los números grandes aparecen en todas partes: la cantidad de habitantes de una ciudad, la altura de una montaña, el precio de un auto o la distancia entre dos ciudades. Para leerlos, los separamos en grupos de tres cifras, empezando por la derecha. Por ejemplo, <strong>48.305</strong> se lee «cuarenta y ocho mil trescientos cinco».</p>
+<p>Nuestro sistema de numeración es <strong>decimal</strong> (agrupa de a 10) y <strong>posicional</strong>: el valor de una cifra depende del lugar que ocupa. No es lo mismo el 3 de 300 que el 3 de 30.000.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>10 unidades forman 1 decena; 10 decenas, 1 centena; 10 centenas, 1 unidad de mil.</li>
+<li>Para comparar dos números, primero mirá cuántas cifras tienen. Si tienen las mismas, compará cifra por cifra desde la izquierda.</li>
+<li>El punto separa los miles: 25.000 (veinticinco mil).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=109" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 106-107 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=104" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 102-103 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Cazadores de números:</strong> buscá en el diario, en folletos o en etiquetas cinco números de cinco cifras. Pegalos en la carpeta y escribí cómo se leen.</li>
+<li>Juego del <strong>dictado de números</strong>: un adulto dicta 10 números grandes y vos los escribís. Después cambian los roles.</li>
+<li>Ordená de menor a mayor la cantidad de habitantes de cinco ciudades argentinas (podés buscarlas con un adulto).</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí con letras: 12.050 · 70.408 · 99.999.</li>
+<li>Escribí con cifras: treinta mil cuatrocientos dos · ochenta y un mil quince.</li>
+<li>Ordená de menor a mayor: 45.098 · 45.890 · 4.598 · 54.089.</li>
+<li>¿Cuál es el número que sigue a 39.999? ¿Y el anterior a 70.000?</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=EhFa0wnKutU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/EhFa0wnKutU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=EhFa0wnKutU"><small>ElShowDelNerd</small>Números hasta un millón: leer, escribir y comparar | Primaria 4 | MateClaro</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=OwcbKpwJnyA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OwcbKpwJnyA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OwcbKpwJnyA"><small>Daniel Carreón</small>CÓMO LEER NÚMEROS MUY GRANDES Super facil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Un Dios que cuenta las estrellas</strong></p>
+<p>Hay números tan grandes que nos cuesta imaginarlos. Dios le dijo a Abraham: “Mira ahora los cielos, y cuenta las estrellas, si las puedes contar” (Génesis 15:5). Nadie podía contarlas, pero Dios sí: “Él cuenta el número de las estrellas; A todas ellas llama por sus nombres” (Salmo 147:4).</p>
+<p>Ese mismo Dios, tan grande, conoce tu nombre y te cuida.</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas son tan numerosas que no las podemos contar? ¿Qué nos enseña eso de Dios?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · ¡Llegamos al millón!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Leer, escribir, ordenar y comparar números hasta 1.000.000</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 108-110 · Siempre Aprendo 5 (Manual), págs. 105-107</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Apocalipsis 5:11 · Salmo 139:17-18</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<p>Después del 999.999 viene un número muy especial: el <strong>1.000.000</strong>, un millón. Tiene siete cifras: un 1 y seis ceros. Un millón es mil veces mil.</p>
+<p>Para tener una idea: si contaras un número por segundo, sin parar ni para comer ni para dormir, tardarías ¡más de 11 días! en llegar al millón.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Las clases: unidades simples (U, D, C), miles (UM, DM, CM) y millones (UMi).</li>
+<li>345.120 se lee «trescientos cuarenta y cinco mil ciento veinte».</li>
+<li>Entre dos números, es mayor el que tiene la cifra más grande en el primer lugar donde se diferencian.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=111" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 108-110 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=107" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 105-107 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cartel del millón</strong>: un afiche con la tabla de valores posicionales y ejemplos de números grandes.</li>
+<li>Investigá cuántos habitantes tiene tu provincia y tu ciudad. Escribí los números con cifras y con letras.</li>
+<li>Juego <strong>«Mayor gana»</strong>: con cartas del 0 al 9, cada jugador arma el número de seis cifras más grande posible. Gana el que forma el mayor.</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí con cifras: quinientos mil cuarenta · novecientos noventa mil novecientos.</li>
+<li>Escribí con letras: 608.070 y 1.000.000.</li>
+<li>Completá con &lt;, &gt; o =: 450.300 __ 405.300 · 99.999 __ 100.000.</li>
+<li>Escribí tres números entre 780.000 y 790.000.</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=0p-rFzb4dFA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0p-rFzb4dFA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0p-rFzb4dFA"><small>Números y más ...</small>Unidad, decena, centena, millar y millón</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=rplQVzV8NsQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/rplQVzV8NsQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=rplQVzV8NsQ"><small>Profa. Kempis</small>Valor posicional hasta millones</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Millones de millones</strong></p>
+<p>Juan vio en el cielo una multitud de ángeles: “su número era millones de millones” (Apocalipsis 5:11). La Biblia usa números enormes para mostrar la grandeza de Dios.</p>
+<p>David decía que los pensamientos de Dios para con nosotros son más que la arena: “Si los enumero, se multiplican más que la arena” (Salmo 139:17-18).</p>
+<p><strong>Para conversar:</strong> Si los pensamientos de Dios sobre vos son tantos, ¿cómo te hace sentir eso?</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · La recta numérica y el valor de las cifras</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Representar números en la recta numérica y analizar el valor de cada cifra</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 111-113 · Siempre Aprendo 5 (Manual), pág. 104 · Siempre Aprendo 5 (Manual), págs. 108-109</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 10:30-31</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>recta numérica</strong> es una línea donde ubicamos los números en orden. Lo más importante es elegir una <strong>escala</strong>: si entre una marca y la siguiente hay 10.000, todas las marcas tienen que ir de 10.000 en 10.000.</p>
+<p>En un número, cada cifra vale según su posición. En <strong>582.346</strong>, el 5 vale 500.000, el 8 vale 80.000 y el 2 vale 2.000. Por eso decimos que el sistema es posicional.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>En la recta, los números aumentan hacia la derecha.</li>
+<li>Las marcas tienen que estar a la misma distancia y con el mismo salto.</li>
+<li>Valor de la cifra = cifra × lugar (por ejemplo, 8 × 10.000 = 80.000).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=114" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 111-113 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=106" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 104 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=110" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 108-109 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con una tira de papel larga, armá una <strong>recta del 0 al 1.000.000</strong> con saltos de 100.000. Ubicá en ella cinco números que encuentres en noticias.</li>
+<li><strong>Calculadora detective:</strong> escribí 456.789 en la calculadora. ¿Qué cuenta tenés que hacer para que aparezca 406.789 con una sola operación? Inventá tres desafíos así.</li>
+<li>Explicale oralmente a un familiar qué valor tiene cada cifra en tu número favorito de seis cifras.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Dibujá una recta del 0 al 100.000 de 10.000 en 10.000 y ubicá: 30.000, 55.000 y 90.000.</li>
+<li>¿Cuánto vale el 7 en 173.000? ¿Y en 700.010?</li>
+<li>¿Qué número está a mitad de camino entre 200.000 y 300.000?</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=YISkga9WH3g" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/YISkga9WH3g/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=YISkga9WH3g"><small>Carmen Segovia</small>Cómo ubicar números en la recta numérica</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=ssL5HNfCnAM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ssL5HNfCnAM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ssL5HNfCnAM"><small>Aprendópolis</small>La recta numérica con números naturales</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Cada uno vale</strong></p>
+<p>En un número, cada cifra ocupa un lugar y tiene un valor. Jesús enseñó que cada persona es valiosa para Dios: “Pues aun vuestros cabellos están todos contados. Así que, no temáis; más valéis vosotros que muchos pajarillos” (Mateo 10:30-31).</p>
+<p>No importa si te sentís «chiquito»: para Dios tenés un lugar y un valor únicos.</p>
+<p><strong>Para conversar:</strong> ¿Qué lugar te dio Dios en tu familia? ¿Cómo podés servir desde ese lugar?</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · Armar y desarmar números</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Componer y descomponer números en sumas y multiplicaciones por 10, 100, 1.000…</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 114-116</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corintios 12:12 · 12:18</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<p>Un número se puede <strong>descomponer</strong> de muchas maneras. Por ejemplo: 245.300 = 200.000 + 40.000 + 5.000 + 300. También se puede escribir con multiplicaciones: 2 × 100.000 + 4 × 10.000 + 5 × 1.000 + 3 × 100.</p>
+<p>Descomponer sirve para calcular mentalmente y para entender cuánto vale cada cifra. Es como desarmar un juguete para ver cómo está hecho y volver a armarlo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Con billetes de 100.000, 10.000, 1.000, 100, 10 y 1 se puede armar cualquier número.</li>
+<li>Un mismo número admite muchas descomposiciones: 30.000 = 3 × 10.000 = 30 × 1.000.</li>
+<li>Cuando sobra un cero en un lugar, ese lugar «está vacío»: en 405.000 no hay decenas de mil.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=117" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 114-116 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá <strong>billetes de juguete</strong> de 100.000, 10.000, 1.000, 100, 10 y 1 y jugá al banco: ¿cuál es la menor cantidad de billetes para pagar 342.150?</li>
+<li>Escribí tu número favorito de seis cifras de tres maneras distintas.</li>
+<li>Desafío familiar: cada uno descompone un número y los demás tienen que adivinar cuál es.</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Descomponé en sumas: 708.450.</li>
+<li>Escribí el número: 6 × 100.000 + 3 × 1.000 + 9 × 10.</li>
+<li>¿Cuántos billetes de 1.000 necesitás para formar 85.000? ¿Y de 10.000 para formar 300.000?</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=RiKQNCL0lYE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/RiKQNCL0lYE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=RiKQNCL0lYE"><small>Math2me Kids</small>🔴Composición y descomposición de números | para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=1EgAcZP86do" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/1EgAcZP86do/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=1EgAcZP86do"><small>Carlitos te enseña</small>💡DESCOMPOSICIÓN DE LOS NÚMEROS | 🔢Descomponer en unidades, decenas y centenas</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Muchas partes, un solo cuerpo</strong></p>
+<p>Un número grande está hecho de partes que trabajan juntas. La Biblia dice que la iglesia es como un cuerpo: “Así como el cuerpo es uno, y tiene muchos miembros… así también Cristo” (1 Corintios 12:12).</p>
+<p>“Mas ahora Dios ha colocado los miembros cada uno de ellos en el cuerpo, como él quiso” (1 Corintios 12:18). Cada parte es necesaria.</p>
+<p><strong>Para conversar:</strong> ¿Qué «parte» cumplís en tu familia o en tu iglesia?</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Matemática · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Escribí con letras:</strong> 405.070 · 1.000.000.</li>
+<li><strong>Escribí con cifras:</strong> ochocientos mil doscientos nueve · noventa mil noventa.</li>
+<li><strong>Ordená de mayor a menor:</strong> 309.999 · 390.000 · 39.999 · 309.000.</li>
+<li><strong>¿Cuánto vale</strong> el 6 en 462.315? ¿Y el 2?</li>
+<li><strong>Descomponé</strong> 570.304 en sumas y en multiplicaciones por 10, 100, 1.000…</li>
+<li><strong>Recta numérica:</strong> dibujá una recta del 0 al 500.000 de 100.000 en 100.000 y ubicá 250.000.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice el Salmo 147:4 sobre las estrellas?</li>
+</ol>
+</section>
+<section id="s5" class="level2">
+<h2>Semana 5 · Números de otros tiempos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los números romanos y otros sistemas de numeración; comparación con el sistema decimal</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 117-119 · Siempre Aprendo 5 (Manual), págs. 110-111</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 19:19-20</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Roman_numerals_on_alarm_clock_%28Unsplash%29.jpg?width=900" alt="Reloj despertador con números romanos" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Reloj%20despertador%20con%20n%C3%BAmeros%20romanos" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un reloj con <strong>números romanos</strong>. Fijate que el 4 aparece como IIII: algunos relojes lo escriben así por tradición. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los romanos escribían los números con letras: <strong>I = 1, V = 5, X = 10, L = 50, C = 100, D = 500 y M = 1.000</strong>. No usaban el cero y su sistema no era posicional: sumaban y restaban los valores. Por ejemplo, XIV = 10 + (5 − 1) = 14.</p>
+<p>Los egipcios usaban dibujos (jeroglíficos) y los mayas, puntos y rayas. Nuestro sistema, que llegó desde la India a través de los árabes, es más práctico porque tiene el <strong>cero</strong> y es posicional: con solo diez cifras escribimos cualquier número.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Una letra a la derecha de otra mayor, suma: VI = 6. A la izquierda, resta: IV = 4.</li>
+<li>No se repite una letra más de tres veces seguidas: III = 3, pero 4 = IV.</li>
+<li>Hoy vemos números romanos en relojes, capítulos de libros y siglos (siglo XXI).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=120" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 117-119 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=112" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 110-111 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Fabricá un <strong>reloj con números romanos</strong> con un plato de cartón.</li>
+<li>Buscá en tu Biblia o en libros de casa capítulos o tomos numerados con romanos. Escribilos con nuestras cifras.</li>
+<li>Armá un <strong>cuadro comparativo</strong> de tres columnas: sistema romano, egipcio y decimal (símbolos, ¿tiene cero?, ¿es posicional?).</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí con números romanos: 19 · 48 · 2026.</li>
+<li>Escribí con nuestras cifras: XXIX · CLX · MCMXC.</li>
+<li>¿Por qué el sistema decimal es más práctico que el romano?</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=8KKaL63puKo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8KKaL63puKo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8KKaL63puKo"><small>Happy Learning Español</small>LAS REGLAS DE LOS NÚMEROS ROMANOS | Vídeos Educativos para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=ptnoVl3835I" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ptnoVl3835I/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ptnoVl3835I"><small>Rocio Carreon</small>SISTEMA DE NUMERACIÓN EGIPCIO</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Tres idiomas en la cruz</strong></p>
+<p>Sobre la cruz de Jesús, Pilato hizo poner un cartel: “JESÚS NAZARENO, REY DE LOS JUDÍOS… y el título estaba escrito en hebreo, en griego y en latín” (Juan 19:19-20). El latín era el idioma de los romanos, los mismos que usaban esos números.</p>
+<p>Dios quiso que todos los pueblos supieran quién era Jesús. Los sistemas de numeración cambian con las culturas; el mensaje del Evangelio es para todas.</p>
+<p><strong>Para conversar:</strong> ¿Por qué creés que el cartel estaba escrito en tres idiomas?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · Operaciones con números naturales</h1>
+<blockquote>
+<p><em>Problemas con las cuatro operaciones, combinaciones, cálculo mental, múltiplos, divisores y la división.</em> <strong>Semanas 6 a 12.</strong> <strong>Versículo de la unidad:</strong> “Enséñanos de tal modo a contar nuestros días, Que traigamos al corazón sabiduría” (Salmo 90:12).</p>
+</blockquote>
+<section id="s6" class="level2">
+<h2>Semana 6 · Problemas con las cuatro operaciones</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Resolver problemas con sumas, restas, multiplicaciones y divisiones; propiedades</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 120-121 · Siempre Aprendo 5 (Manual), págs. 112-114</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 6:9-13</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para resolver un problema primero hay que <strong>entenderlo</strong>: ¿qué datos tengo?, ¿qué me preguntan? Después elegimos la operación. Juntar o agregar suele ser suma; quitar o comparar, resta; repetir cantidades iguales, multiplicación; repartir en partes iguales, división.</p>
+<p>Las operaciones tienen <strong>propiedades</strong> que ayudan a calcular. En la suma y la multiplicación podemos cambiar el orden (<em>conmutativa</em>) y agrupar como nos convenga (<em>asociativa</em>): 25 + 38 + 75 = (25 + 75) + 38 = 138.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Leé el problema dos veces y subrayá los datos.</li>
+<li>Escribí la cuenta y una respuesta completa («Le quedan 340 pesos»).</li>
+<li>Revisá: ¿el resultado tiene sentido?</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=123" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 120-121 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=114" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 112-114 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Problemas de la casa:</strong> con un adulto, inventen tres problemas reales (el súper, un viaje, una receta) y resuélvanlos.</li>
+<li>Resolvé el mismo problema de dos formas diferentes y explicá cuál te resultó más fácil.</li>
+<li>Juego del <strong>número objetivo</strong>: con los números 2, 5, 10 y 25 y las cuatro operaciones, ¿podés llegar a 100?</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Un campo tiene 1.250 vacas. Se venden 380 y nacen 145 terneros. ¿Cuántos animales hay ahora?</li>
+<li>Un libro cuesta $4.500. ¿Cuánto cuestan 12 libros?</li>
+<li>Se reparten 960 figuritas en 8 sobres iguales. ¿Cuántas van en cada uno?</li>
+<li>Calculá de la forma más fácil: 45 + 128 + 55 · 4 × 37 × 25.</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=0v8tBZZyowk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0v8tBZZyowk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0v8tBZZyowk"><small>Smile and Learn - Español</small>PROPIEDADES DE LA SUMA 🚀 Conmutativa y asociativa 🧑‍🚀 Matemáticas divertidas para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=2hAMYWM5cUw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/2hAMYWM5cUw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=2hAMYWM5cUw"><small>Smile and Learn - Español</small>PROPIEDADES de la MULTIPLICACIÓN 🚀❌ Matemáticas para niños ✨</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Cinco panes y dos peces</strong></p>
+<p>Un muchacho tenía cinco panes y dos peces. Con eso, Jesús alimentó a cinco mil hombres, y “recogieron, pues, y llenaron doce cestas de pedazos” (Juan 6:13). ¡Ninguna cuenta humana podía explicar ese resultado!</p>
+<p>Jesús multiplicó lo poco que el chico entregó. Lo que ponemos en sus manos se vuelve bendición para muchos.</p>
+<p><strong>Para conversar:</strong> ¿Qué «panes y peces» tenés vos para ofrecerle a Jesús?</p>
+</div>
+</section>
+</section>
+<section id="s7" class="level2">
+<h2>Semana 7 · Filas, columnas y combinaciones</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Organizar en filas y columnas o tablas para multiplicar; contar combinaciones posibles</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 122-124 · Siempre Aprendo 5 (Manual), pág. 115 · Siempre Aprendo 5 (Manual), pág. 118</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:24-25 · Salmo 104:24</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Chinese_multiplication_table.jpg?width=900" alt="Antigua tabla de multiplicar china" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Antigua%20tabla%20de%20multiplicar%20china" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una tabla de multiplicar china antigua. La multiplicación sirve para contar rápido lo que está ordenado en filas y columnas. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Cuando algo está ordenado en <strong>filas y columnas</strong>, como los asientos de un auditorio o las baldosas de un patio, podemos contar multiplicando: 12 filas de 15 asientos son 12 × 15 = 180 asientos.</p>
+<p>La multiplicación también sirve para contar <strong>combinaciones</strong>. Si tenés 3 remeras y 4 pantalones, podés vestirte de 3 × 4 = 12 maneras distintas. Para verlo, podemos hacer una tabla o un diagrama de árbol.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Filas × columnas = total de elementos.</li>
+<li>Combinaciones: se multiplican las opciones de cada elección.</li>
+<li>Una tabla de doble entrada ayuda a no olvidar ninguna combinación.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=125" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 122-124 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=117" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 115 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=120" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 118 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Contá las baldosas de una habitación o los azulejos de una pared usando filas y columnas.</li>
+<li>Armá un <strong>menú</strong> con 3 entradas, 4 platos principales y 2 postres. ¿Cuántos menús distintos se pueden pedir? Dibujá el diagrama de árbol.</li>
+<li>Con figuritas recortadas de ropa, armá todas las combinaciones posibles para un muñeco de papel.</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Una huerta tiene 14 filas con 23 plantas de lechuga cada una. ¿Cuántas plantas hay?</li>
+<li>Con 5 sabores de helado y 3 tipos de cucurucho, ¿cuántos helados distintos se pueden armar?</li>
+<li>Un candado tiene 2 ruedas con los números del 0 al 9. ¿Cuántas claves posibles hay?</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=k6H8f6oZm7M" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/k6H8f6oZm7M/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=k6H8f6oZm7M"><small>Matemóvil</small>Propiedades de la Multiplicación | Conmutativa, asociativa, distributiva, del 1 y del 0</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=6MQcABdjdu0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6MQcABdjdu0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6MQcABdjdu0"><small>Profe Haidy Medina</small>Combinaciones - Método del árbol o  diagrama de árbol - Tabla de doble entrada</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La variedad de la creación</strong></p>
+<p>Dios creó cada animal “según su especie” (Génesis 1:24-25): ¡una variedad enorme de formas, colores y tamaños! Si combinamos tantos detalles, las posibilidades parecen infinitas.</p>
+<p>“¡Cuán innumerables son tus obras, oh Jehová! Hiciste todas ellas con sabiduría” (Salmo 104:24).</p>
+<p><strong>Para conversar:</strong> Pensá en tres animales muy distintos. ¿Qué muestran de la creatividad de Dios?</p>
+</div>
+</section>
+</section>
+<section id="s8" class="level2">
+<h2>Semana 8 · Calcular con la cabeza</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cálculo mental, estimación de resultados e información en los problemas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 125-127</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 14:28-30</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<p>El <strong>cálculo mental</strong> no es hacer la cuenta «de memoria», sino usar estrategias: redondear, descomponer, usar dobles y mitades. Por ejemplo, 49 × 4 = 50 × 4 − 4 = 196.</p>
+<p><strong>Estimar</strong> es calcular un resultado aproximado para saber si una cuenta está bien o para decidir rápido. Si tenés $10.000 y querés comprar tres cosas de $2.980, $3.150 y $3.990, estimás 3.000 + 3.000 + 4.000 = 10.000: ¡justo!</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Para multiplicar por 10, 100 o 1.000, agregá uno, dos o tres ceros.</li>
+<li>Redondear: 3.480 está más cerca de 3.000 que de 4.000.</li>
+<li>En un problema, algunos datos sobran y otros faltan: hay que leer con atención.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=128" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 125-127 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Supermercado mental:</strong> con un folleto de ofertas, estimá cuánto gastarías en cinco productos y después comprobalo con la calculadora.</li>
+<li>Juego <strong>«Ping-pong de cálculos»</strong>: un familiar dice una cuenta y vos respondés lo más rápido posible (dobles, mitades, × 10, × 100).</li>
+<li>Leé un problema y decí oralmente qué datos sobran.</li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Resolvé mentalmente y explicá cómo lo pensaste: 99 + 56 · 25 × 8 · 3.000 − 1.999.</li>
+<li>Estimá y después calculá: 4.890 + 3.120 + 1.950.</li>
+<li>Un micro tiene 48 asientos. ¿Alcanzan 6 micros para 300 personas? Respondé sin hacer la cuenta exacta.</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=TvV-mTlvoV8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/TvV-mTlvoV8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=TvV-mTlvoV8"><small>Daniel Carreón</small>CÁLCULO MENTAL PARA SUMAS- Superfacil y rapido</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=cxBe4hfYvAY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/cxBe4hfYvAY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=cxBe4hfYvAY"><small>La BiBlioTHeKa</small>Aproximar a la DECENA, CENTENA y MILLAR ✔👩‍🏫 PRIMARIA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Calcular antes de construir</strong></p>
+<p>Jesús dijo: “¿quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los gastos, a ver si tiene lo que necesita para acabarla?” (Lucas 14:28).</p>
+<p>Estimar y calcular antes de actuar es sabio. Jesús usó este ejemplo para enseñar que seguirlo es una decisión seria, que vale la pena pensar.</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas conviene «calcular» antes de empezarlas?</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Matemática · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Romanos:</strong> escribí con nuestras cifras XLIV y MMXXVI; escribí 39 con números romanos.</li>
+<li><strong>Problema:</strong> una escuela de fútbol tiene 18 equipos de 11 jugadores. ¿Cuántos jugadores hay?</li>
+<li><strong>Combinaciones:</strong> con 4 tipos de pan y 3 rellenos, ¿cuántos sándwiches distintos se pueden armar?</li>
+<li><strong>Cálculo mental:</strong> resolvé y explicá: 99 × 5 · 250 × 4 · 1.000 − 1.</li>
+<li><strong>Estimá:</strong> ¿alcanzan $20.000 para comprar productos de $6.950, $7.100 y $5.980?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseñó Jesús con el ejemplo de la torre (Lucas 14:28)?</li>
+</ol>
+</section>
+<section id="s9" class="level2">
+<h2>Semana 9 · Múltiplos y divisores</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Descomponer números en multiplicaciones; múltiplos y divisores de un número</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 128-129 · Siempre Aprendo 5 (Manual), págs. 119-123</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:22 · Juan 15:5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>múltiplos</strong> de un número se obtienen multiplicándolo por 1, 2, 3, 4… Los múltiplos de 6 son 6, 12, 18, 24, 30… ¡Son infinitos!</p>
+<p>Los <strong>divisores</strong> de un número son los que lo dividen exactamente, sin resto. Los divisores de 12 son 1, 2, 3, 4, 6 y 12. Si 3 es divisor de 12, entonces 12 es múltiplo de 3.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Todo número es múltiplo y divisor de sí mismo.</li>
+<li>El 1 es divisor de todos los números.</li>
+<li>Para encontrar divisores, buscá multiplicaciones: 12 = 1 × 12 = 2 × 6 = 3 × 4.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=131" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 128-129 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=121" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 119-123 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con 24 tapitas, armá todos los rectángulos posibles (filas iguales). ¿Qué tienen que ver con los divisores de 24?</li>
+<li>Pintá en una tabla del 1 al 100 los múltiplos de 2 de un color, los de 3 de otro y los de 5 de otro. ¿Qué números quedaron con los tres colores?</li>
+<li>Problema real: ¿de cuántas maneras se pueden repartir 36 galletitas en bolsitas iguales sin que sobre ninguna?</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí los primeros ocho múltiplos de 7.</li>
+<li>Escribí todos los divisores de 18 y de 30.</li>
+<li>¿Es 45 múltiplo de 9? ¿Por qué?</li>
+<li>Dos campanas suenan cada 4 y cada 6 minutos. Si sonaron juntas a las 9, ¿cuándo vuelven a sonar juntas?</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=YW_04Esg4QQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/YW_04Esg4QQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=YW_04Esg4QQ"><small>FlexFlix Kids en Español</small>Múltiplos y Divisores | Videos Educativos Aula365</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Z8Qd9Yx2fdc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Z8Qd9Yx2fdc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Z8Qd9Yx2fdc"><small>silvina czapski</small>Múltiplos y divisores. Desde el principio, para alumnos de primaria.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Multiplicarse y dar fruto</strong></p>
+<p>Al crear a los seres vivos, Dios los bendijo y les dijo: “Fructificad y multiplicaos” (Génesis 1:22). La vida se multiplica según el plan de Dios.</p>
+<p>Jesús enseñó: “Yo soy la vid, vosotros los pámpanos; el que permanece en mí, y yo en él, éste lleva mucho fruto” (Juan 15:5).</p>
+<p><strong>Para conversar:</strong> ¿Qué «frutos» puede dar una persona que está unida a Jesús?</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · Pistas para dividir</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Criterios de divisibilidad; números primos y compuestos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, pág. 130 · Siempre Aprendo 5 (Manual), págs. 124-127</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Deuteronomio 6:4 · Juan 14:6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sieve_of_Eratosthenes_animation.gif?width=900" alt="Animación de la criba de Eratóstenes" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Animaci%C3%B3n%20de%20la%20criba%20de%20Erat%C3%B3stenes" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La <strong>criba de Eratóstenes</strong>: se tachan los múltiplos de 2, 3, 5 y 7, y quedan los números primos. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Hay «pistas» para saber si un número se puede dividir por otro sin hacer la cuenta: son los <strong>criterios de divisibilidad</strong>. Un número es divisible por <strong>2</strong> si termina en cifra par; por <strong>5</strong>, si termina en 0 o 5; por <strong>10</strong>, si termina en 0; y por <strong>3</strong>, si la suma de sus cifras es múltiplo de 3.</p>
+<p>Un número es <strong>primo</strong> si tiene solo dos divisores: el 1 y él mismo (2, 3, 5, 7, 11, 13…). Si tiene más, es <strong>compuesto</strong>. El 1 no es primo ni compuesto.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Divisible por 3: 471 → 4 + 7 + 1 = 12 → sí.</li>
+<li>Divisible por 4: si las dos últimas cifras forman un múltiplo de 4.</li>
+<li>El único número primo par es el 2.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=133" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>pág. 130 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=126" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 124-127 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>La criba de Eratóstenes:</strong> en una tabla del 1 al 100, tachá los múltiplos de 2, 3, 5 y 7 (menos ellos mismos). Los que quedan son primos.</li>
+<li>Juego de detective: un familiar dice un número y vos respondés en voz alta si es divisible por 2, 3, 5 y 10, usando las pistas.</li>
+<li>Investigá quién fue Eratóstenes y contalo en una lección oral de dos minutos.</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cuáles son divisibles por 3? 123 · 250 · 471 · 802.</li>
+<li>Escribí los números primos menores que 30.</li>
+<li>¿Es 91 un número primo? Justificá.</li>
+<li>Completá la cifra que falta para que 4_5 sea divisible por 3 (hay varias respuestas).</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=9OAzUJD8Yr0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9OAzUJD8Yr0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9OAzUJD8Yr0"><small>Daniel Carreón</small>CRITERIOS DE DIVISIBILIDAD Super facil - Para principiantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=0rM2i0Qd300" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0rM2i0Qd300/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0rM2i0Qd300"><small>Smile and Learn - Español</small>NÚMEROS PRIMOS Y COMPUESTOS para niños 🚀 ¿Qué son los números primos? 🪐 MATEMÁTICAS para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Uno y único</strong></p>
+<p>Un número primo es «especial»: solo lo dividen el 1 y él mismo. La Biblia enseña que hay un solo Dios: “Oye, Israel: Jehová nuestro Dios, Jehová uno es” (Deuteronomio 6:4).</p>
+<p>Y hay un solo camino hacia Él: Jesús dijo “Yo soy el camino, y la verdad, y la vida; nadie viene al Padre, sino por mí” (Juan 14:6).</p>
+<p><strong>Para conversar:</strong> ¿Por qué es una buena noticia que haya un camino claro para llegar a Dios?</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · Distintas maneras de dividir</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Pensar y analizar distintos modos de hacer divisiones; problemas de división</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 131-133 · Siempre Aprendo 5 (Manual), pág. 116</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 2:44-45 · 2 Corintios 9:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<p>Hay muchas maneras de dividir. Una es ir <strong>restando</strong> grupos grandes: para 852 ÷ 6, pienso cuántas veces entra el 6. Si saco 100 grupos de 6 (600), me quedan 252; 40 grupos más (240) y me quedan 12; 2 grupos más y no queda nada. En total, 100 + 40 + 2 = 142.</p>
+<p>Otra forma es la cuenta tradicional, con divisor de una o dos cifras. Lo importante es entender qué hacemos en cada paso, no solo «bajar» números.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Dividir es repartir en partes iguales o ver cuántas veces entra un número en otro.</li>
+<li>Usar multiplicaciones por 10 y por 100 acelera la cuenta.</li>
+<li>Comprobá: cociente × divisor + resto = dividendo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=134" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 131-133 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=118" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 116 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé 1.248 ÷ 12 de dos maneras: restando grupos y con la cuenta tradicional. Compará.</li>
+<li><strong>Problema de viaje:</strong> la familia va a recorrer 1.350 km en 3 días iguales. ¿Cuántos km por día? Buscá el recorrido en un mapa.</li>
+<li>Explicale a un familiar, paso a paso y en voz alta, cómo hiciste una división.</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Resolvé: 936 ÷ 4 · 1.575 ÷ 15 · 2.048 ÷ 32.</li>
+<li>En una caja entran 24 alfajores. ¿Cuántas cajas se llenan con 1.000 alfajores? ¿Sobran?</li>
+<li>Comprobá con una multiplicación el resultado de una de tus cuentas.</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=g1zna75Ph-c" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/g1zna75Ph-c/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=g1zna75Ph-c"><small>Smile and Learn - Español</small>DIVIDIR entre DOS CIFRAS ➗ División con caja 👨🏻‍🚀 Divisiones de dos cifras</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=DbHI7aENo7Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/DbHI7aENo7Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=DbHI7aENo7Y"><small>Respuestasenvideo</small>Cómo dividir por 2 cifras paso a paso - Ejercicios de divisiones</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Repartir con alegría</strong></p>
+<p>Los primeros cristianos compartían lo que tenían: “vendían sus propiedades y sus bienes, y lo repartían a todos según la necesidad de cada uno” (Hechos 2:45).</p>
+<p>Repartir no es perder: “Dios ama al dador alegre” (2 Corintios 9:7).</p>
+<p><strong>Para conversar:</strong> ¿Con quién podrías compartir algo esta semana?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · Los secretos de la división</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Relaciones entre dividendo, divisor, cociente y resto; problemas de varios pasos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 134-137 · Siempre Aprendo 5 (Manual), pág. 117</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Rut 2:15-16</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<p>En toda división hay cuatro números: el <strong>dividendo</strong> (lo que se reparte), el <strong>divisor</strong> (entre cuántos), el <strong>cociente</strong> (cuánto le toca a cada uno) y el <strong>resto</strong> (lo que sobra). Se cumple siempre: <strong>dividendo = divisor × cociente + resto</strong>, y el resto tiene que ser menor que el divisor.</p>
+<p>En los problemas de <strong>varios pasos</strong> hay que hacer más de una operación. Conviene anotar cada paso y qué significa cada resultado.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Si el resto es 0, la división es exacta.</li>
+<li>El resto nunca puede ser igual o mayor que el divisor.</li>
+<li>En problemas reales, a veces el resto obliga a «uno más»: 50 personas en autos de 4 lugares necesitan 13 autos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=137" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 134-137 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=119" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 117 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Inventá una división cuyo resto sea 5 y su divisor 7. ¿Hay una sola posible?</li>
+<li><strong>Organizá un picnic:</strong> 38 personas, sándwiches en paquetes de 6, botellas de 2 litros para 8 personas cada una. Calculá cuánto comprar.</li>
+<li>Repasá con un familiar los temas de las semanas 6 a 12 para la evaluación integradora.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Completá: 125 = 9 × __ + 8.</li>
+<li>¿Qué número dividido por 6 da 23 de cociente y 4 de resto?</li>
+<li>Un panadero hizo 450 facturas. Vendió 3 docenas y media por la mañana y el resto en bolsas de 8. ¿Cuántas bolsas armó? ¿Sobraron?</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=u8Ggh4t44c8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/u8Ggh4t44c8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=u8Ggh4t44c8"><small>Lorena Morales</small>dividendo, divisor,cociente y resto</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=iA0fP4tL67s" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/iA0fP4tL67s/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=iA0fP4tL67s"><small>Happy Learning Español</small>APRENDIENDO A DIVIDIR. LA DIVISIÓN | Videos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Lo que sobra puede ser bendición</strong></p>
+<p>Rut juntaba las espigas que quedaban en el campo de Booz. Booz ordenó a sus trabajadores: “Dejaréis también caer para ella algo de los manojos, y lo dejaréis para que lo recoja” (Rut 2:16).</p>
+<p>La ley de Dios pedía dejar lo que sobraba para los pobres. El «resto» puede ser una bendición para otros.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos usar lo que nos sobra para ayudar a alguien?</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Matemática · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Escribí con cifras y descomponé:</strong> setecientos ocho mil cincuenta.</li>
+<li><strong>Múltiplos y divisores:</strong> escribí los divisores de 24 y los cinco primeros múltiplos de 8.</li>
+<li><strong>Divisibilidad:</strong> ¿cuáles son divisibles por 3? 222 · 415 · 1.011. Justificá.</li>
+<li><strong>Primos:</strong> escribí los números primos entre 20 y 40.</li>
+<li><strong>Dividí</strong> y comprobá: 1.368 ÷ 12.</li>
+<li><strong>Problema de varios pasos:</strong> una familia junta $185.000 para unas vacaciones. Gasta $96.500 en pasajes y reparte el resto en 5 días iguales. ¿Cuánto puede gastar por día?</li>
+<li><strong>Completá:</strong> 100 = 7 × __ + __.</li>
+<li><strong>Mirada bíblica:</strong> contá qué hizo Jesús con los cinco panes y dos peces.</li>
+</ol>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · Geometría: ángulos, figuras y cuerpos</h1>
+<blockquote>
+<p><em>Ángulos, triángulos, paralelas y perpendiculares, la circunferencia, los cuadriláteros y los cuerpos geométricos.</em> <strong>Semanas 13 a 18.</strong> <strong>Versículo de la unidad:</strong> “Cuando establecía los cielos, allí estaba yo; Cuando trazaba el círculo sobre la faz del abismo” (Proverbios 8:27).</p>
+</blockquote>
+<section id="s13" class="level2">
+<h2>Semana 13 · Ángulos por todas partes</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Ángulos: clasificación y medida con el transportador</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 144-145 · Siempre Aprendo 5 (Manual), pág. 151</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 4:26-27</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Plastic_Protractor_Polarized_05375.jpg?width=900" alt="Transportador de plástico fotografiado con luz polarizada" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Transportador%20de%20pl%C3%A1stico%20fotografiado%20con%20luz%20polarizada" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un <strong>transportador</strong> de plástico fotografiado con luz polarizada. Con él medimos los ángulos en grados. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Un <strong>ángulo</strong> es la abertura entre dos semirrectas que salen del mismo punto (el vértice). Se mide en <strong>grados</strong> (°) con el <strong>transportador</strong>.</p>
+<p>Según su medida, los ángulos son <strong>agudos</strong> (menos de 90°), <strong>rectos</strong> (90°, como la esquina de una hoja), <strong>obtusos</strong> (entre 90° y 180°) y <strong>llanos</strong> (180°).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Para medir: poné el centro del transportador en el vértice y el 0 sobre un lado.</li>
+<li>Un giro completo mide 360°.</li>
+<li>Las agujas del reloj forman ángulos: a las 3 en punto, un ángulo recto.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=146" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 144-145 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=153" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 151 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Cacería de ángulos:</strong> buscá en tu casa cinco ángulos agudos, rectos y obtusos. Sacales foto o dibujalos.</li>
+<li>Con dos palitos y un broche, armá un «ángulo móvil» y mostrá los cuatro tipos.</li>
+<li>Medí con el transportador los ángulos de las agujas del reloj a las 2, a las 3 y a las 5.</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Dibujá con transportador ángulos de 30°, 90°, 120° y 180°.</li>
+<li>¿Qué tipo de ángulo forman las agujas a las 4 en punto? ¿Y a las 6?</li>
+<li>Si un ángulo recto se divide en dos ángulos iguales, ¿cuánto mide cada uno?</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=6wscEyBlPLA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6wscEyBlPLA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6wscEyBlPLA"><small>Smile and Learn - Español</small>Los ángulos para niños - Tipos de ángulos - Matemáticas para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=hF4gTrdrBlo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/hF4gTrdrBlo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=hF4gTrdrBlo"><small>Profa. Kempis</small>El transportador y los tipos de ángulos (¿Cómo medir un ángulo?)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Caminos rectos</strong></p>
+<p>Un pequeño cambio de ángulo al empezar un camino termina llevándonos muy lejos del lugar al que queríamos ir. La Biblia aconseja: “Examina la senda de tus pies, Y todos tus caminos sean rectos. No te desvíes a la derecha ni a la izquierda” (Proverbios 4:26-27).</p>
+<p>Las decisiones pequeñas importan.</p>
+<p><strong>Para conversar:</strong> ¿Qué «pequeños desvíos» pueden alejarnos de lo que Dios quiere?</p>
+</div>
+</section>
+</section>
+<section id="s14" class="level2">
+<h2>Semana 14 · Triángulos de todo tipo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Clasificar triángulos según sus lados y sus ángulos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 138-140 · Siempre Aprendo 5 (Manual), págs. 152-153</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Eclesiastés 4:12</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Spelterini_Pyramids.jpg?width=900" alt="Fotografía aérea antigua de las pirámides de Guiza" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Fotograf%C3%ADa%20a%C3%A9rea%20antigua%20de%20las%20pir%C3%A1mides%20de%20Guiza" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Las pirámides de Guiza, en Egipto, fotografiadas desde un globo hacia 1904. Sus caras son <strong>triángulos</strong>. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Según sus <strong>lados</strong>, los triángulos son <strong>equiláteros</strong> (tres lados iguales), <strong>isósceles</strong> (dos lados iguales) o <strong>escalenos</strong> (todos distintos).</p>
+<p>Según sus <strong>ángulos</strong>, son <strong>acutángulos</strong> (tres ángulos agudos), <strong>rectángulos</strong> (un ángulo recto) u <strong>obtusángulos</strong> (un ángulo obtuso). Un triángulo puede ser, por ejemplo, isósceles y rectángulo a la vez.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Un triángulo tiene 3 lados, 3 vértices y 3 ángulos.</li>
+<li>Un triángulo equilátero también tiene sus tres ángulos iguales.</li>
+<li>El triángulo es la figura más firme: por eso se usa en puentes y techos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=141" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 138-140 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=154" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 152-153 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con sorbetes o palitos de brochette y plastilina, armá triángulos de cada tipo.</li>
+<li>Buscá triángulos en construcciones (techos, puentes, torres) y armá un <strong>collage</strong> con fotos o recortes, clasificándolos.</li>
+<li>Armá un <strong>cuadro de doble entrada</strong>: lados (equilátero, isósceles, escaleno) y ángulos (acutángulo, rectángulo, obtusángulo). ¿Qué casilleros son imposibles?</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Definí con tus palabras: triángulo isósceles y triángulo obtusángulo.</li>
+<li>¿Puede un triángulo equilátero ser rectángulo? ¿Por qué?</li>
+<li>Dibujá un triángulo escaleno rectángulo usando la escuadra.</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=MextPb4-wsA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/MextPb4-wsA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=MextPb4-wsA"><small>Smile and Learn - Español</small>Los triángulos para niños - Equilátero, isósceles, escaleno, acutángulo, rectángulo y obtusángulo</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=RGeOmrvRmFc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/RGeOmrvRmFc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=RGeOmrvRmFc"><small>Happy Learning Español</small>Los Triangulos | Videos Educativos para Niños ☁</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El cordón de tres dobleces</strong></p>
+<p>El triángulo es la figura más firme. La Biblia usa una imagen parecida: “cordón de tres dobleces no se rompe pronto” (Eclesiastés 4:12).</p>
+<p>Cuando Dios está en el centro de una amistad o de una familia, esa unión se vuelve fuerte.</p>
+<p><strong>Para conversar:</strong> ¿Qué hace fuerte a una familia? ¿Qué lugar ocupa Dios en eso?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · Construir triángulos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Propiedad triangular, suma de los ángulos interiores y construcción con instrumentos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 141-147</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 7:24-25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<p>No con tres segmentos cualesquiera se puede armar un triángulo. La <strong>propiedad triangular</strong> dice que cada lado tiene que ser <strong>menor que la suma de los otros dos</strong>. Con 3 cm, 4 cm y 10 cm no se puede: 3 + 4 = 7, que es menor que 10.</p>
+<p>En todo triángulo, los tres ángulos interiores suman <strong>180°</strong>. Para construir un triángulo usamos regla, compás, escuadra y transportador, según los datos que tengamos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Con el compás trasladamos medidas de lados exactas.</li>
+<li>Si conocemos dos ángulos, el tercero es 180° menos la suma de los dos.</li>
+<li>GeoGebra es un programa gratuito para construir figuras en la computadora.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=144" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 141-147 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Recortá las tres puntas de un triángulo de papel y juntalas: ¡forman un ángulo llano (180°)!</li>
+<li>Con tiras de cartón de 3, 5, 6 y 9 cm, probá qué tríos forman triángulo y cuáles no. Anotá los resultados en una tabla.</li>
+<li>Con un adulto, explorá triángulos en GeoGebra (geogebra.org) moviendo sus vértices.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Se puede construir un triángulo con lados de 5 cm, 7 cm y 13 cm? ¿Por qué?</li>
+<li>Un triángulo tiene ángulos de 50° y 70°. ¿Cuánto mide el tercero?</li>
+<li>Construí con compás un triángulo de lados 6 cm, 5 cm y 4 cm. Escribí los pasos.</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=0cbqoEysowU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0cbqoEysowU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0cbqoEysowU"><small>Seño Andy</small>Propiedad triangular</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=mim05Nfu5KM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/mim05Nfu5KM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=mim05Nfu5KM"><small>Daniel Carreón</small>ÁNGULOS INTERNOS DE UN TRIANGULO Super Facil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Construir sobre la roca</strong></p>
+<p>Para construir bien hay que respetar las reglas. Jesús contó que el hombre prudente “edificó su casa sobre la roca. Descendió lluvia, y vinieron ríos, y soplaron vientos… y no cayó, porque estaba fundada sobre la roca” (Mateo 7:24-25).</p>
+<p>Escuchar y obedecer la Palabra de Jesús es construir la vida sobre una base firme.</p>
+<p><strong>Para conversar:</strong> ¿Qué palabras de Jesús te ayudan a construir tu vida?</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · Paralelas, perpendiculares y circunferencias</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Rectas paralelas y perpendiculares; circunferencia y círculo</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 170-171 · Siempre Aprendo 5 (Manual), pág. 150 · Siempre Aprendo 5 (Manual), págs. 154-155</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 8:27 · Isaías 40:22</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Railroad_tracks_in_Ijamsville%2C_MD.JPG?width=900" alt="Vías de tren paralelas" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=V%C3%ADas%20de%20tren%20paralelas" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Los rieles del tren son <strong>paralelos</strong>: nunca se cruzan. Los durmientes que los sostienen son perpendiculares a ellos. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Dos rectas son <strong>paralelas</strong> si nunca se cruzan, como las vías del tren. Son <strong>perpendiculares</strong> si se cortan formando cuatro ángulos rectos, como las esquinas de una cuadra. Se trazan con regla y escuadra.</p>
+<p>La <strong>circunferencia</strong> es la línea curva cuyos puntos están todos a la misma distancia del <strong>centro</strong>. Esa distancia es el <strong>radio</strong>. El <strong>diámetro</strong> pasa por el centro y mide dos radios. El <strong>círculo</strong> es la superficie que la circunferencia encierra.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Paralelas: misma dirección, nunca se cortan.</li>
+<li>Perpendiculares: se cortan en ángulo recto.</li>
+<li>Diámetro = 2 × radio. El compás «guarda» la medida del radio.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=173" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 170-171 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=152" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 150 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=156" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 154-155 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé un <strong>plano de tu barrio</strong> marcando calles paralelas y perpendiculares.</li>
+<li>Diseñá un <strong>rosetón</strong> con el compás, combinando circunferencias del mismo radio, y pintalo.</li>
+<li>Buscá en casa objetos circulares y medí su diámetro y su radio.</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Trazá dos rectas paralelas a 3 cm de distancia y una perpendicular a ambas.</li>
+<li>Si el radio de una circunferencia es 4,5 cm, ¿cuánto mide el diámetro?</li>
+<li>Explicá la diferencia entre circunferencia y círculo.</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=xZmIgZ3Aaow" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/xZmIgZ3Aaow/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=xZmIgZ3Aaow"><small>Clases Particulares en Ávila</small>📏 LÍNEAS PARALELAS y PERPENDICULARES para NIÑOS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Mco4xC2_BZQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Mco4xC2_BZQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Mco4xC2_BZQ"><small>Happy Learning Español</small>Círculo y Circunferencia | Videos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El círculo de la tierra</strong></p>
+<p>La sabiduría de Dios estaba presente en la creación: “Cuando trazaba el círculo sobre la faz del abismo” (Proverbios 8:27). Isaías dice que Dios “está sentado sobre el círculo de la tierra” (Isaías 40:22).</p>
+<p>Dios es el gran diseñador: el orden y la belleza de las formas vienen de Él.</p>
+<p><strong>Para conversar:</strong> ¿Dónde ves círculos en la creación (flores, frutas, ondas en el agua…)?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Matemática · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Clasificá</strong> estos ángulos: 45°, 90°, 135°, 180°.</li>
+<li><strong>Dibujá</strong> con transportador un ángulo de 70°.</li>
+<li><strong>Triángulos:</strong> dibujá un triángulo isósceles rectángulo y explicá su nombre.</li>
+<li><strong>Propiedad triangular:</strong> ¿se puede construir un triángulo de 4 cm, 4 cm y 9 cm? ¿Por qué?</li>
+<li><strong>Ángulos interiores:</strong> un triángulo tiene ángulos de 90° y 35°. ¿Cuánto mide el tercero?</li>
+<li><strong>Circunferencia:</strong> trazá una de 3 cm de radio y marcá un diámetro. ¿Cuánto mide?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña Eclesiastés 4:12?</li>
+</ol>
+</section>
+<section id="s17" class="level2">
+<h2>Semana 17 · Cuadrados y rectángulos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Clasificar cuadriláteros; construir cuadrados y rectángulos usando sus diagonales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 172-176</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Apocalipsis 21:16</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>cuadriláteros</strong> tienen cuatro lados. El <strong>cuadrado</strong> tiene cuatro lados iguales y cuatro ángulos rectos; el <strong>rectángulo</strong>, cuatro ángulos rectos y lados opuestos iguales. También hay rombos, romboides y trapecios.</p>
+<p>Las <strong>diagonales</strong> unen vértices opuestos. En el rectángulo son iguales y se cortan por la mitad. En el cuadrado, además, son perpendiculares. Con esas propiedades podemos construirlos usando el compás.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Todo cuadrado es un rectángulo, pero no todo rectángulo es un cuadrado.</li>
+<li>Un paralelogramo tiene dos pares de lados paralelos.</li>
+<li>Un trapecio tiene solo un par de lados paralelos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=175" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 172-176 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con una hoja doblada, verificá que las diagonales de un rectángulo son iguales.</li>
+<li>Construí un cuadrado de 5 cm de lado y otro a partir de sus diagonales de 6 cm. Escribí los pasos.</li>
+<li>Armá un <strong>mosaico</strong> o guarda con cuadrados y rectángulos de colores.</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué tienen en común el cuadrado y el rectángulo? ¿En qué se diferencian?</li>
+<li>Dibujá un rectángulo de 7 cm × 4 cm y trazá sus diagonales. ¿Cuánto miden?</li>
+<li>¿Es verdad que un rombo puede tener cuatro ángulos rectos? ¿Cómo se llama en ese caso?</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=GBl62iBnQzg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/GBl62iBnQzg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=GBl62iBnQzg"><small>Daniel Carreón</small>CLASIFICACIÓN DE LOS CUADRILÁTEROS - Tipos de cuadriláteros Super facil - Para principiantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=DSgvxKRzz_s" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/DSgvxKRzz_s/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=DSgvxKRzz_s"><small>Peques Aprenden Jugando</small>Cuadriláteros para niños. Video de Peques Aprenden Jugando</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Una ciudad perfecta</strong></p>
+<p>Juan describe la nueva Jerusalén con medidas perfectas: “La ciudad se halla establecida en cuadro, y su longitud es igual a su anchura” (Apocalipsis 21:16).</p>
+<p>Es una imagen del lugar perfecto y seguro que Dios prepara para los que lo aman, donde no habrá más dolor.</p>
+<p><strong>Para conversar:</strong> ¿Cómo imaginás el hogar que Dios prepara para sus hijos?</p>
+</div>
+</section>
+</section>
+<section id="s18" class="level2">
+<h2>Semana 18 · Cuerpos geométricos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Reconocer cuerpos geométricos e identificar sus desarrollos planos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 177-179 · Siempre Aprendo 5 (Manual), págs. 156-157</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Éxodo 25:9-10 · 1 Reyes 6:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Geometric_solids_16th_century.jpg?width=900" alt="Grabado de cuerpos geométricos del siglo XVI" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Grabado%20de%20cuerpos%20geom%C3%A9tricos%20del%20siglo%20XVI" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un grabado del siglo XVI con <strong>cuerpos geométricos</strong>. Desde hace siglos los artistas y matemáticos estudian sus formas. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los <strong>cuerpos geométricos</strong> ocupan un lugar en el espacio. Los <strong>poliedros</strong> tienen todas sus caras planas: prismas (como una caja) y pirámides. Los <strong>cuerpos redondos</strong> tienen superficies curvas: cilindro, cono y esfera.</p>
+<p>Las partes de un poliedro son las <strong>caras</strong>, las <strong>aristas</strong> (donde se juntan dos caras) y los <strong>vértices</strong>. Si «desarmamos» una caja de cartón y la aplanamos, obtenemos su <strong>desarrollo plano</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Un cubo tiene 6 caras, 12 aristas y 8 vértices.</li>
+<li>Las pirámides terminan en un vértice llamado ápice.</li>
+<li>No todos los dibujos de seis cuadrados se pueden plegar para formar un cubo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=180" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 177-179 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=158" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 156-157 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Desarmá cajas de remedios o de alimentos y observá sus desarrollos planos.</li>
+<li>Construí con desarrollos planos un cubo, un prisma y una pirámide, y armá con ellos una <strong>maqueta de una ciudad</strong>.</li>
+<li>Hacé una tabla: cuerpo, cantidad de caras, aristas y vértices.</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cuántas caras, aristas y vértices tiene una pirámide de base cuadrada?</li>
+<li>Dibujá dos desarrollos planos distintos de un cubo.</li>
+<li>¿Qué diferencia hay entre un prisma y una pirámide?</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=5GLduNQ5kA4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/5GLduNQ5kA4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=5GLduNQ5kA4"><small>Smile and Learn - Español</small>Los cuerpos geométricos para niños - Vocabulario para primaria</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=ep31rCheGTg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ep31rCheGTg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ep31rCheGTg"><small>EnFoco</small>Cuerpos geométricos (DESARROLLO PLANO) | GEOMETRÍA para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Construir según el modelo</strong></p>
+<p>Dios le dio a Moisés medidas exactas para el arca del pacto: “de dos codos y medio será su longitud, de codo y medio su anchura, y su altura de codo y medio” (Éxodo 25:10). Era una especie de prisma.</p>
+<p>Dios le dijo que lo hiciera todo “conforme a todo lo que yo te muestre” (Éxodo 25:9). Obedecer los detalles también es una forma de honrarlo.</p>
+<p><strong>Para conversar:</strong> ¿En qué detalles de todos los días podemos obedecer a Dios?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · Fracciones y números decimales</h1>
+<blockquote>
+<p><em>Repartir y medir con fracciones, compararlas y operarlas; los números con coma y sus cálculos.</em> <strong>Semanas 19 a 26.</strong> <strong>Versículo de la unidad:</strong> “El que es fiel en lo muy poco, también en lo más es fiel” (Lucas 16:10).</p>
+</blockquote>
+<section id="s19" class="level2">
+<h2>Semana 19 · Repartir y medir con fracciones</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Construir y fraccionar un entero; relación entre la fracción y el entero</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 180-183 · Siempre Aprendo 5 (Manual), págs. 128-130</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Malaquías 3:10 · Génesis 14:20</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/White_slice_and_supreme_slice.jpg?width=900" alt="Dos porciones de pizza" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Dos%20porciones%20de%20pizza" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Dos porciones de pizza. Si la pizza se corta en 8 partes iguales, cada una es <strong>1/8</strong> del entero. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Cuando repartimos algo en <strong>partes iguales</strong>, cada parte es una <strong>fracción</strong> del entero. Si una pizza se corta en 8 porciones iguales y comés 3, comiste <strong>3/8</strong> (tres octavos).</p>
+<p>El número de abajo, el <strong>denominador</strong>, dice en cuántas partes iguales se dividió el entero. El de arriba, el <strong>numerador</strong>, cuántas partes tomamos. Si el numerador es mayor que el denominador, la fracción es <strong>mayor que 1</strong>: 5/4 es un entero y un cuarto.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Las partes tienen que ser iguales para hablar de fracciones.</li>
+<li>2/2, 4/4 y 8/8 forman un entero.</li>
+<li>Si sabemos cuánto es 1/4, podemos reconstruir el entero: lo repetimos 4 veces.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=183" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 180-183 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=130" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 128-130 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Taller de cocina:</strong> prepará una receta (por ejemplo, una torta) y anotá todas las fracciones que aparecen (1/2 taza, 3/4 kg…).</li>
+<li>Doblá tiras de papel iguales en medios, cuartos y octavos, y pintalas. Guardalas: te van a servir todo el bloque.</li>
+<li>Si esta tira es 1/3 del entero, dibujá el entero. Inventá dos desafíos así para un familiar.</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Se reparten 3 chocolates entre 4 chicos en partes iguales. ¿Cuánto recibe cada uno?</li>
+<li>Escribí la fracción: tres quintos, siete cuartos.</li>
+<li>¿Cuántos cuartos hay en 2 enteros y medio?</li>
+<li>Dibujá un rectángulo y pintá 5/6.</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=c9cTIjBqFTw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/c9cTIjBqFTw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=c9cTIjBqFTw"><small>Smile and Learn - Español</small>Fracciones para niños - Aprende las fracciones con pizza - Introducción</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=KDV0ew78vdU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/KDV0ew78vdU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=KDV0ew78vdU"><small>Aprende y Comprende</small>⭐ 1. Problemas de REPARTOS MEDIOS y CUARTOS ⭐ #fracción #fracciones #reparto #matematicas</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La décima parte</strong></p>
+<p>En la Biblia aparece muchas veces una fracción: el <strong>diezmo</strong>, la décima parte (1/10). Abraham le dio a Melquisedec “los diezmos de todo” (Génesis 14:20), en agradecimiento a Dios.</p>
+<p>Dios dijo: “Traed todos los diezmos al alfolí… y probadme ahora en esto… si no os abriré las ventanas de los cielos” (Malaquías 3:10). Todo lo que tenemos viene de Él.</p>
+<p><strong>Para conversar:</strong> Si recibís $10.000, ¿cuánto es 1/10? ¿Por qué damos a Dios con gratitud?</p>
+</div>
+</section>
+</section>
+<section id="s20" class="level2">
+<h2>Semana 20 · Fracciones equivalentes</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Expresiones equivalentes; comparar y ordenar fracciones; fracciones y medidas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 184-185 · Siempre Aprendo 5 (Manual), págs. 131-132</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 11:1 · Levítico 19:35-36</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Measuring_Cup.jpg?width=900" alt="Jarra medidora de cocina" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Jarra%20medidora%20de%20cocina" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una jarra medidora: en la cocina usamos fracciones todo el tiempo (1/2 taza, 1/4 litro…). <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Dos fracciones son <strong>equivalentes</strong> si representan la misma cantidad: 1/2 = 2/4 = 4/8. Para obtener una equivalente, multiplicamos (o dividimos) el numerador y el denominador por el mismo número.</p>
+<p>Para <strong>comparar</strong> fracciones: si tienen el mismo denominador, es mayor la de numerador mayor (5/8 &gt; 3/8). Si tienen distinto denominador, buscamos equivalentes con el mismo denominador o las comparamos con 1/2 y con 1.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1/2 = 2/4 = 3/6 = 4/8 = 5/10.</li>
+<li>Con el mismo numerador, es mayor la de denominador menor: 1/3 &gt; 1/5.</li>
+<li>En la cocina: 1/2 kg = 500 g; 1/4 kg = 250 g.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=187" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 184-185 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=133" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 131-132 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Usá tus tiras de fracciones para encontrar todas las fracciones equivalentes a 1/2 y a 3/4.</li>
+<li><strong>Juego de memoria</strong> con tarjetas de fracciones equivalentes (dibujo y número).</li>
+<li>En la cocina, medí 1/2 taza de agua usando solo una taza de 1/4. ¿Cuántas veces la llenaste?</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí tres fracciones equivalentes a 2/3.</li>
+<li>Ordená de menor a mayor: 3/4 · 1/2 · 5/8 · 1/4.</li>
+<li>¿Cuántos gramos son 3/4 kg?</li>
+<li>¿Es lo mismo comer 2/6 de una pizza que 1/3? Explicá.</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=4NHEhe7jz0o" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4NHEhe7jz0o/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4NHEhe7jz0o"><small>Aprende y Comprende</small>⭐¿Qué son las FRACCIONES EQUIVALENTES? ⭐</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=9UsapfZZc3w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9UsapfZZc3w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9UsapfZZc3w"><small>La BiBlioTHeKa</small>Comparar FRACCIONES para niños ✔👩‍🏫 PRIMARIA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Medidas justas</strong></p>
+<p>En los mercados antiguos se usaban balanzas y pesas. Algunos comerciantes hacían trampa con pesas falsas. La Biblia dice: “El peso falso es abominación a Jehová; Mas la pesa cabal le agrada” (Proverbios 11:1).</p>
+<p>Dios ama la justicia: dar lo que corresponde, sin engañar.</p>
+<p><strong>Para conversar:</strong> ¿Por qué a Dios le importa que seamos honestos al medir y al vender?</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Matemática · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Cuadriláteros:</strong> ¿qué propiedades tienen las diagonales de un cuadrado?</li>
+<li><strong>Cuerpos:</strong> completá la tabla de caras, aristas y vértices del cubo y de la pirámide de base cuadrada.</li>
+<li><strong>Fracciones:</strong> se reparten 5 tortas entre 4 personas. ¿Cuánto le toca a cada una?</li>
+<li><strong>Equivalentes:</strong> escribí dos fracciones equivalentes a 3/4.</li>
+<li><strong>Ordená</strong> de menor a mayor: 2/3 · 1/2 · 5/6 · 1/3.</li>
+<li><strong>Medidas:</strong> ¿cuántos gramos son 3/4 kg?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué significa «diezmo»? ¿Qué fracción es?</li>
+</ol>
+</section>
+<section id="s21" class="level2">
+<h2>Semana 21 · Sumar y restar fracciones</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Suma y resta de fracciones; cálculos con mitades, cuartos y octavos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 190-193 · Siempre Aprendo 5 (Manual), pág. 133</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 15:4-6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para <strong>sumar o restar</strong> fracciones con el mismo denominador, sumamos o restamos los numeradores y dejamos el denominador: 3/8 + 2/8 = 5/8.</p>
+<p>Si los denominadores son distintos, buscamos fracciones equivalentes con un denominador común: 1/2 + 1/4 = 2/4 + 1/4 = 3/4. Con mitades, cuartos y octavos podemos calcular mentalmente.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1/2 + 1/2 = 1 · 1/4 + 1/4 = 1/2 · 1/8 + 1/8 = 1/4.</li>
+<li>Para restar de un entero: 1 − 3/8 = 8/8 − 3/8 = 5/8.</li>
+<li>Un resultado mayor que 1 se puede escribir como número mixto: 9/8 = 1 1/8.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=193" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 190-193 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=135" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 133 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con un litro de agua y vasos medidores, comprobá: 1/2 + 1/4 + 1/4 = 1.</li>
+<li><strong>Dominó de fracciones:</strong> armá fichas donde un extremo tenga una suma y el otro un resultado.</li>
+<li>Problema real: en casa compraron 1 kg de pan; se comieron 1/4 en el desayuno y 3/8 en el almuerzo. ¿Cuánto queda?</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Resolvé: 2/5 + 1/5 · 7/8 − 3/8 · 1/2 + 3/8 · 1 − 1/4.</li>
+<li>Juan caminó 3/4 km a la mañana y 1/2 km a la tarde. ¿Cuánto caminó en total?</li>
+<li>¿Cuánto le falta a 5/8 para llegar a 1?</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=RkRI22TED88" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/RkRI22TED88/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=RkRI22TED88"><small>Smile and Learn - Español</small>Sumas y restas de fracciones con mismo denominador - Matemáticas para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=qJtoI1ipxs8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/qJtoI1ipxs8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=qJtoI1ipxs8"><small>Daniel Carreón</small>SUMA Y RESTA DE FRACCIONES CON DIFERENTE DENOMINADOR Super facil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Ninguno puede faltar</strong></p>
+<p>Para completar un entero no puede faltar ninguna parte. Jesús contó la parábola de un pastor que tenía cien ovejas: perdió una y dejó las noventa y nueve para ir a buscarla. Cuando la encontró, dijo: “Gozaos conmigo, porque he encontrado mi oveja que se había perdido” (Lucas 15:6).</p>
+<p>Para Dios, cada persona importa. Nadie «sobra».</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos ayudar a alguien que se siente «afuera» o solo?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · La fracción de una cantidad</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Reconocer la fracción de una colección; multiplicar una fracción por un número natural</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 194-197 · Siempre Aprendo 5 (Manual), pág. 134</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 19:8-9</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para calcular la <strong>fracción de una cantidad</strong>, dividimos por el denominador y multiplicamos por el numerador. Por ejemplo, 3/4 de 20 figuritas: 20 ÷ 4 = 5, y 5 × 3 = 15 figuritas.</p>
+<p><strong>Multiplicar una fracción por un número natural</strong> es sumarla varias veces: 3 × 2/5 = 2/5 + 2/5 + 2/5 = 6/5.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1/2 de algo es la mitad; 1/4, la cuarta parte.</li>
+<li>Fracción de un número: ÷ denominador, × numerador.</li>
+<li>Número × fracción: se multiplica el numerador y se deja el denominador.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=197" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 194-197 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=136" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 134 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con 24 porotos o botones, mostrá 1/2, 1/3, 1/4, 2/3 y 3/4 de la colección.</li>
+<li><strong>Encuesta familiar:</strong> preguntá a 12 personas su fruta favorita y expresá los resultados con fracciones («1/3 eligió manzana»).</li>
+<li>Receta para el doble y el triple: si una receta lleva 3/4 de taza de azúcar, ¿cuánto necesitás para tres recetas?</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Calculá: 2/3 de 30 · 3/5 de 100 · 1/8 de 64.</li>
+<li>En una caja hay 36 lápices; 3/4 son de colores. ¿Cuántos son de colores?</li>
+<li>Resolvé: 4 × 3/8 · 5 × 1/2.</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=oiZ9sOUqZU8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/oiZ9sOUqZU8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=oiZ9sOUqZU8"><small>Clases Particulares en Ávila</small>🤓 FRACCION de un NUMERO para NIÑOS de PRIMARIA [TRUCO MUY FACIL]</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=YoVxVy3-u0A" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/YoVxVy3-u0A/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=YoVxVy3-u0A"><small>Aula chachi</small>Fracción de un Número | Aula chachi - Vídeos educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La mitad de los bienes</strong></p>
+<p>Zaqueo era un cobrador de impuestos que engañaba a la gente. Cuando conoció a Jesús, su vida cambió y dijo: “He aquí, Señor, la mitad de mis bienes doy a los pobres; y si en algo he defraudado a alguno, se lo devuelvo cuadruplicado” (Lucas 19:8).</p>
+<p>Jesús respondió: “Hoy ha venido la salvación a esta casa” (Lucas 19:9). El encuentro con Jesús transforma también nuestra forma de usar el dinero.</p>
+<p><strong>Para conversar:</strong> Si Zaqueo tenía 1.000 monedas, ¿cuántas dio a los pobres? ¿Qué muestra eso de su corazón?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · Los números con coma</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Usar los números con coma; fracciones decimales y expresiones decimales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 186-189 · Siempre Aprendo 5 (Manual), págs. 135-136</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Marcos 12:41-44</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>números decimales</strong> o «con coma» aparecen en los precios ($1.250,50), en las medidas (1,45 m) y en los resultados deportivos. La parte de la izquierda de la coma son los enteros; la de la derecha, las partes del entero: <strong>décimos, centésimos y milésimos</strong>.</p>
+<p>Toda <strong>fracción decimal</strong> (con denominador 10, 100, 1.000) se puede escribir con coma: 3/10 = 0,3; 25/100 = 0,25; 7/1.000 = 0,007.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>0,5 = 1/2 · 0,25 = 1/4 · 0,75 = 3/4.</li>
+<li>En los precios, los centavos son centésimos: $0,50 = 50 centavos.</li>
+<li>Para comparar, igualá la cantidad de cifras decimales: 0,5 = 0,50 &gt; 0,45.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=189" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 186-189 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=137" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 135-136 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Buscá en tickets, etiquetas y folletos diez números con coma y escribí cómo se leen.</li>
+<li>Medí la altura de todos los de tu familia en metros (por ejemplo, 1,38 m) y ordenalas.</li>
+<li>Con monedas o billetes de juguete, mostrá $2,75 de tres maneras distintas.</li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí como decimal: 7/10 · 45/100 · 3/1.000 · 1/2.</li>
+<li>Escribí como fracción decimal: 0,6 · 0,08 · 1,25.</li>
+<li>Ordená de menor a mayor: 0,7 · 0,07 · 0,75 · 0,705.</li>
+<li>¿Qué es más: 0,5 kg o 450 g?</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=K5gBz7WflAM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/K5gBz7WflAM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=K5gBz7WflAM"><small>Smile and Learn - Español</small>NÚMEROS DECIMALES para niños 🚀 Qué son, cómo se leen, relación con fracciones y recta numérica ✨</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=zBAOT2vUFPI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/zBAOT2vUFPI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=zBAOT2vUFPI"><small>Daniel Carreón</small>FRACCIONES DECIMALES Super facil - Para principiantes.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La ofrenda de la viuda</strong></p>
+<p>Jesús vio a una viuda pobre que echó en el arca de la ofrenda “dos blancas, o sea un cuadrante” (Marcos 12:42): las monedas de menor valor. Jesús dijo: “esta viuda pobre echó más que todos… porque… de su pobreza echó todo lo que tenía” (Marcos 12:43-44).</p>
+<p>Para Dios no cuenta solo la cantidad, sino el corazón con que damos.</p>
+<p><strong>Para conversar:</strong> ¿Por qué Jesús dijo que la viuda dio «más» que todos?</p>
+</div>
+</section>
+</section>
+<section id="s24" class="level2">
+<h2>Semana 24 · Sumar y restar con coma</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Operar con números decimales: suma y resta</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 198-199 · Siempre Aprendo 5 (Manual), pág. 136</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 21:5 · Lucas 16:10</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para <strong>sumar o restar</strong> números decimales, encolumnamos <strong>coma debajo de coma</strong>, así sumamos décimos con décimos y centésimos con centésimos. Si falta alguna cifra, completamos con ceros: 3,5 + 1,25 = 3,50 + 1,25 = 4,75.</p>
+<p>Los decimales se usan muchísimo con el dinero: si pagás $5.000 una compra de $3.749,50, el vuelto es $1.250,50.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Coma debajo de coma.</li>
+<li>Completar con ceros no cambia el valor: 2,5 = 2,50.</li>
+<li>Estimar antes de calcular ayuda a detectar errores.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=201" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 198-199 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=138" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 136 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Almacén en casa:</strong> armá un negocio con productos y precios con coma. Un familiar compra y vos le das el vuelto.</li>
+<li>Registrá durante una semana los gastos de una compra familiar y calculá el total.</li>
+<li>Repasá con un familiar los temas de las semanas 13 a 24 para la integradora.</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Resolvé: 12,5 + 3,75 · 10 − 4,35 · 0,8 + 0,25 + 1,05.</li>
+<li>Sofía compró un cuaderno de $2.450,75 y lápices de $1.380,50. Pagó con $5.000. ¿Cuánto le dieron de vuelto?</li>
+<li>Un atleta saltó 3,45 m y luego 3,6 m. ¿Por cuánto mejoró su marca?</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=zRyZ_XPo_SE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/zRyZ_XPo_SE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=zRyZ_XPo_SE"><small>Smile and Learn - Español</small>SUMA y RESTA con NÚMEROS DECIMALES 🚀 Operaciones con decimales para niños ✨</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=nz8MZQWrHI0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/nz8MZQWrHI0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=nz8MZQWrHI0"><small>Clases Particulares en Ávila</small>😋 SUMA y RESTA de Números DECIMALES ► para NIÑOS de PRIMARIA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Fieles en lo poco</strong></p>
+<p>Los centavos parecen poca cosa, pero suman. Jesús enseñó: “El que es fiel en lo muy poco, también en lo más es fiel; y el que en lo muy poco es injusto, también en lo más es injusto” (Lucas 16:10).</p>
+<p>“Los pensamientos del diligente ciertamente tienden a la abundancia” (Proverbios 21:5). Llevar bien las cuentas también es ser fieles.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés ser fiel en las cosas pequeñas de cada día?</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Matemática · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Geometría:</strong> construí un rectángulo de 6 cm × 4 cm, trazá sus diagonales y medí una.</li>
+<li><strong>Triángulos:</strong> clasificá según lados y ángulos un triángulo de lados 5, 5 y 5 cm.</li>
+<li><strong>Operá:</strong> 3/8 + 1/4 · 1 − 2/5 · 3/4 de 40.</li>
+<li><strong>Problema:</strong> Ana tenía 24 figuritas y regaló 3/8. ¿Cuántas regaló y cuántas le quedan?</li>
+<li><strong>Decimales:</strong> ordená de menor a mayor 0,5 · 0,45 · 0,505 · 0,05.</li>
+<li><strong>Calculá:</strong> 15,75 + 4,3 · 20 − 7,85.</li>
+<li><strong>Problema de compra:</strong> Martín compró un libro de $8.750,50 y un cuaderno de $3.499,90. Pagó con $15.000. ¿Cuánto le dieron de vuelto?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dijo Jesús de la ofrenda de la viuda pobre?</li>
+</ol>
+</section>
+<section id="s25" class="level2">
+<h2>Semana 25 · Multiplicar con coma</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Multiplicar decimales por 10, 100 y 1.000; multiplicar un natural por un decimal</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 200-201 · Siempre Aprendo 5 (Manual), pág. 137</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 25:20-21</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<p>Al <strong>multiplicar por 10, 100 o 1.000</strong>, la coma se corre uno, dos o tres lugares hacia la derecha: 3,45 × 10 = 34,5; 3,45 × 100 = 345.</p>
+<p>Para <strong>multiplicar un número natural por un decimal</strong>, multiplicamos como si no hubiera coma y después ponemos en el resultado tantas cifras decimales como tenía el decimal: 4 × 2,35 → 4 × 235 = 940 → 9,40.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>× 10 → la coma se corre 1 lugar; × 100 → 2 lugares; × 1.000 → 3 lugares.</li>
+<li>Si faltan cifras, agregamos ceros: 0,7 × 100 = 70.</li>
+<li>Estimá: 4 × 2,35 es un poco más que 4 × 2 = 8.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=203" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 200-201 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=139" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 137 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Calculá cuánto cuestan 10, 100 y 1.000 caramelos de $45,50.</li>
+<li><strong>Presupuesto de un cumpleaños:</strong> elegí productos con precios con coma y calculá cuánto cuesta comprar varios de cada uno.</li>
+<li>Investigá cuántos metros recorrés si das 100 pasos de 0,6 m.</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Resolvé: 2,8 × 10 · 0,45 × 100 · 1,2 × 1.000.</li>
+<li>Un metro de cinta cuesta $350,75. ¿Cuánto cuestan 6 metros?</li>
+<li>¿Por cuánto hay que multiplicar 0,038 para obtener 38?</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=scM4ZnteGG8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/scM4ZnteGG8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=scM4ZnteGG8"><small>Aprendiendo Matemática</small>📌 Multiplicar un decimal por 10 100 y 1000 | Super fácil 😎</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=OpPygrepXJM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OpPygrepXJM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OpPygrepXJM"><small>Smile and Learn - Español</small>Multiplicar por 10, 100 y 1000 🤔 CÁLCULO MENTAL para niños 🚀 Episodio 1</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Los talentos multiplicados</strong></p>
+<p>En la parábola de los talentos, el siervo que recibió cinco talentos negoció con ellos y ganó otros cinco. Su señor le dijo: “Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré” (Mateo 25:21).</p>
+<p>Dios nos da dones y capacidades para que los hagamos crecer y los usemos para servir.</p>
+<p><strong>Para conversar:</strong> ¿Qué talento te dio Dios? ¿Cómo lo podés «multiplicar»?</p>
+</div>
+</section>
+</section>
+<section id="s26" class="level2">
+<h2>Semana 26 · Divisiones que no terminan</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Calcular y resolver la división no exacta; relación entre fracciones y decimales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 202-203 · Siempre Aprendo 5 (Manual), págs. 138-139</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 103:11-12 · Jeremías 31:3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<p>Cuando una división no es exacta, podemos seguir dividiendo el resto en <strong>décimos y centésimos</strong>. Por ejemplo, 7 ÷ 2 = 3 y sobra 1; ese 1 son 10 décimos, que divididos por 2 dan 5 décimos: 7 ÷ 2 = 3,5.</p>
+<p>Toda fracción es una división: 3/4 = 3 ÷ 4 = 0,75. Así pasamos de fracción a decimal. Algunas divisiones nunca terminan: 1 ÷ 3 = 0,333… (el 3 se repite).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Fracción = numerador ÷ denominador.</li>
+<li>1/2 = 0,5 · 1/4 = 0,25 · 1/5 = 0,2 · 1/10 = 0,1.</li>
+<li>Al repartir dinero, se puede seguir dividiendo los centavos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=205" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 202-203 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=140" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 138-139 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Repartí $1.000 entre 8 personas de forma exacta, con centavos.</li>
+<li>Con la calculadora, pasá a decimal 1/2, 1/3, 1/4, 1/5, 1/6 y 1/8. ¿Cuáles «terminan» y cuáles no?</li>
+<li>Armá un <strong>cuadro comparativo</strong> de fracciones, decimales y dibujos para los casos más usados.</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Resolvé con decimales: 9 ÷ 4 · 15 ÷ 6 · 25 ÷ 8.</li>
+<li>Escribí como decimal: 3/5 · 7/4 · 1/8.</li>
+<li>Tres amigos compraron una pizza de $9.000 y pagaron en partes iguales. ¿Cuánto pagó cada uno?</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=pOm1azhMuYM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/pOm1azhMuYM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=pOm1azhMuYM"><small>Daniel Carreón</small>CONVERTIR FRACCION A DECIMAL Super facil - Para principiantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=07pUl0QBN0Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/07pUl0QBN0Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=07pUl0QBN0Y"><small>Aula chachi</small>¿Qué son los números decimales? | Aula chachi - Vídeos educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Un amor que no se termina</strong></p>
+<p>Algunas divisiones nunca terminan: 0,333… sigue para siempre. La Biblia habla de un amor que no tiene fin: “Con amor eterno te he amado” (Jeremías 31:3).</p>
+<p>“Cuanto está lejos el oriente del occidente, Hizo alejar de nosotros nuestras rebeliones” (Salmo 103:12).</p>
+<p><strong>Para conversar:</strong> ¿Qué significa para vos que Dios te ame con amor eterno?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u5" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Unidad 5 · Proporcionalidad, datos y medidas</h1>
+<blockquote>
+<p><em>Problemas de proporcionalidad directa, tablas y gráficos, medidas de longitud, peso, capacidad y tiempo, perímetro y área.</em> <strong>Semanas 27 a 32.</strong> <strong>Versículo de la unidad:</strong> “Peso cabal y justo tendrás; efa cabal y justo tendrás” (Deuteronomio 25:15).</p>
+</blockquote>
+<section id="s27" class="level2">
+<h2>Semana 27 · Proporcionalidad directa</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Identificar relaciones de proporcionalidad y resolver problemas de proporcionalidad directa</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 148-152 · Siempre Aprendo 5 (Manual), págs. 148-149</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Gálatas 6:7 · 2 Corintios 9:6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<p>Dos cantidades son <strong>directamente proporcionales</strong> cuando, si una se duplica, la otra también; si una se reduce a la mitad, la otra también. Por ejemplo: si 1 kg de manzanas cuesta $1.800, 2 kg cuestan $3.600 y 3 kg, $5.400.</p>
+<p>En una <strong>tabla de proporcionalidad</strong>, el número por el que se multiplica para pasar de una columna a la otra es siempre el mismo: la <strong>constante</strong>. Pero cuidado: no todo es proporcional. La edad y la altura de una persona, por ejemplo, no lo son.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Si conocemos el valor de 1 (la unidad), multiplicamos.</li>
+<li>Se pueden sumar columnas: lo que vale 2 + lo que vale 3 = lo que vale 5.</li>
+<li>Si no sabemos el valor de la unidad, usamos dobles, mitades y sumas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=151" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 148-152 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=150" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 148-149 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Duplicá y triplicá una receta familiar. Hacé la tabla de ingredientes.</li>
+<li>Medí cuántos pasos das en 10 metros y calculá cuántos darías en 50 y en 100 m.</li>
+<li>Pensá ejemplos de cosas proporcionales y no proporcionales y discutilos con tu familia.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Completá la tabla: 1 cuaderno $2.500 · 2 · 5 · 10 · 12.</li>
+<li>Si 4 entradas cuestan $12.000, ¿cuánto cuestan 6? (sin calcular el valor de 1).</li>
+<li>¿Es proporcional la edad de una persona y su peso? ¿Por qué?</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=nP9SwAqhVTI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/nP9SwAqhVTI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=nP9SwAqhVTI"><small>Daniel Carreón</small>PROPORCIONALIDAD DIRECTA Super facil</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=TyLl03BXNps" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/TyLl03BXNps/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=TyLl03BXNps"><small>Clases Particulares en Ávila</small>🟥 TABLAS de PROPORCIONALIDAD para NIÑOS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Lo que se siembra, se cosecha</strong></p>
+<p>La Biblia enseña una especie de «proporcionalidad» espiritual: “El que siembra escasamente, también segará escasamente; y el que siembra generosamente, generosamente también segará” (2 Corintios 9:6).</p>
+<p>“Todo lo que el hombre sembrare, eso también segará” (Gálatas 6:7).</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas buenas podemos «sembrar» en nuestra familia?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · ¿Qué conviene comprar?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Proporcionalidad con fracciones; cálculos de la vida cotidiana y ofertas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 153-157</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Timoteo 6:6-8 · Hebreos 13:5</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<p>La proporcionalidad también funciona con fracciones: si 1 kg de queso cuesta $12.000, 1/2 kg cuesta $6.000 y 1/4 kg, $3.000.</p>
+<p>En el supermercado aparecen ofertas como «llevá 3 y pagá 2» o «segunda unidad al 50 %». Para saber cuál conviene, calculamos cuánto cuesta <strong>una unidad</strong> en cada caso y comparamos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1/2 = la mitad; 1/4 = la cuarta parte; 3/4 = tres cuartos del precio.</li>
+<li>«2 × 1» significa que pagás 1 y te llevás 2.</li>
+<li>Comparar el precio por unidad (o por kilo) es la mejor forma de decidir.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=156" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 153-157 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Detective de ofertas:</strong> con folletos reales, compará tres ofertas y decidí cuál conviene. Presentá tu conclusión oralmente.</li>
+<li>Armá una lista de compras para una semana y calculá cuánto gastarías en cantidades de 1/2 kg y 1/4 kg.</li>
+<li>Discutí con tu familia: ¿siempre conviene comprar más porque es «oferta»?</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Si 1 kg de pan cuesta $3.200, ¿cuánto cuestan 1/4 kg, 1/2 kg y 3/4 kg?</li>
+<li>¿Qué conviene: 3 jugos a $4.500 en total o un jugo a $1.600?</li>
+<li>Un paquete de 500 g cuesta $2.000 y uno de 1 kg, $3.700. ¿Cuál conviene?</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=8srvGOluSvk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8srvGOluSvk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8srvGOluSvk"><small>Math2me Kids</small>🔴Tablas de Proporcionalidad Directa | desde Cero</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=kwlMJA1I_go" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/kwlMJA1I_go/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=kwlMJA1I_go"><small>silvina czapski</small>Proporcionalidad directa para alumnos de primaria re fácil.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Contentos con lo que tenemos</strong></p>
+<p>La publicidad nos quiere convencer de que necesitamos comprar siempre más. La Biblia dice: “gran ganancia es la piedad acompañada de contentamiento” (1 Timoteo 6:6).</p>
+<p>“Sean vuestras costumbres sin avaricia, contentos con lo que tenéis ahora; porque él dijo: No te desampararé, ni te dejaré” (Hebreos 13:5).</p>
+<p><strong>Para conversar:</strong> ¿Qué diferencia hay entre necesitar algo y quererlo?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Matemática · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Calculá:</strong> 3,25 × 10 · 0,7 × 100 · 5 × 1,45.</li>
+<li><strong>Dividí</strong> con decimales: 13 ÷ 4.</li>
+<li><strong>Fracción a decimal:</strong> 1/4 · 3/5 · 7/10.</li>
+<li><strong>Tabla de proporcionalidad:</strong> 2 kg de papas cuestan $2.400. Completá para 1, 3, 5 y 10 kg.</li>
+<li><strong>¿Es proporcional?</strong> La cantidad de entradas y lo que se paga (sin descuentos). ¿Y la edad y la altura?</li>
+<li><strong>Oferta:</strong> ¿qué conviene, 3 yogures por $3.300 o uno a $1.200?</li>
+<li><strong>Mirada bíblica:</strong> explicá 2 Corintios 9:6 con tus palabras.</li>
+</ol>
+</section>
+<section id="s29" class="level2">
+<h2>Semana 29 · Leer gráficos y tablas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Interpretar y organizar información en tablas, gráficos de barras y pictogramas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 158-169</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Números 1:2-3 · Lucas 2:1-3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>gráficos</strong> muestran información de forma rápida. En un <strong>gráfico de barras</strong>, la altura de cada barra indica una cantidad. En un <strong>pictograma</strong>, se usan dibujos: por ejemplo, cada 🍎 vale 10 manzanas.</p>
+<p>Para hacer un gráfico primero organizamos los datos en una <strong>tabla</strong>. Siempre hay que poner un título y aclarar qué significa cada eje o cada dibujo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Mirá el título, los ejes y la escala antes de leer un gráfico.</li>
+<li>Una tabla de frecuencias cuenta cuántas veces aparece cada dato.</li>
+<li>Los gráficos pueden engañar si la escala no empieza en 0.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=161" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 158-169 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Encuesta:</strong> preguntá a 20 familiares o vecinos su comida favorita. Organizá los datos en una tabla y hacé un gráfico de barras.</li>
+<li>Registrá la temperatura máxima de cada día durante dos semanas y hacé un gráfico.</li>
+<li>Buscá un gráfico en un diario o en internet y explicá oralmente qué información muestra.</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Inventá una tabla con las horas que dormís cada día de la semana y hacé el gráfico de barras.</li>
+<li>En un pictograma, cada 📚 vale 5 libros. ¿Cuántos libros son 📚📚📚📚 y medio?</li>
+<li>¿Qué ventajas tiene un gráfico frente a una lista de números?</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=dGsln9kdR8g" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/dGsln9kdR8g/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=dGsln9kdR8g"><small>La BiBlioTHeKa</small>El DIAGRAMA de BARRAS para niños ✔👩‍🏫 PRIMARIA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=4zGN3sKV8T0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4zGN3sKV8T0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4zGN3sKV8T0"><small>Daniel Carreón</small>¿QUE ES UN PICTOGRAMA? Explicado super fácil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Los censos de la Biblia</strong></p>
+<p>Dios mandó a Moisés contar al pueblo de Israel: “Tomad el censo de toda la congregación de los hijos de Israel por sus familias” (Números 1:2). El libro se llama «Números» por esos censos.</p>
+<p>Por otro censo, ordenado por César Augusto, José y María viajaron a Belén, donde nació Jesús (Lucas 2:1-7). ¡Dios usa incluso un censo para cumplir sus promesas!</p>
+<p><strong>Para conversar:</strong> ¿Qué profecía se cumplió gracias al censo de Augusto? (Miqueas 5:2)</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · Medir longitudes, pesos y capacidades</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Medidas y unidades de longitud, peso y capacidad; equivalencias</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 204-207 · Siempre Aprendo 5 (Manual), págs. 140-142</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 6:15 · Deuteronomio 25:15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Blue_tape_measure.jpg?width=900" alt="Cinta métrica" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Cinta%20m%C3%A9trica" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una <strong>cinta métrica</strong>, con marcas en centímetros y milímetros. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Para medir usamos unidades. La <strong>longitud</strong> se mide en metros (m), centímetros (cm), milímetros (mm) y kilómetros (km). El <strong>peso</strong>, en kilogramos (kg) y gramos (g). La <strong>capacidad</strong>, en litros (l) y mililitros (ml).</p>
+<p>Todas estas unidades forman parte del <strong>Sistema Métrico Decimal</strong>: cada unidad es 10, 100 o 1.000 veces otra. Por eso pasar de una a otra es como multiplicar o dividir por 10, 100 o 1.000.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1 km = 1.000 m · 1 m = 100 cm · 1 cm = 10 mm.</li>
+<li>1 kg = 1.000 g · 1/2 kg = 500 g.</li>
+<li>1 l = 1.000 ml · 1/4 l = 250 ml.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=207" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 204-207 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=142" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 140-142 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Laboratorio de medidas:</strong> medí con cinta métrica, balanza y jarra medidora diez objetos de tu casa. Registralos en una tabla.</li>
+<li>Estimá antes de medir: ¿cuánto pesa tu mochila?, ¿cuánta agua entra en una botella? Compará con la medida real.</li>
+<li>Leé las etiquetas de los alimentos y anotá en qué unidades vienen.</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Completá: 2,5 km = ___ m · 350 cm = ___ m · 1.500 g = ___ kg · 3/4 l = ___ ml.</li>
+<li>Una botella tiene 1,5 l. ¿Cuántos vasos de 250 ml se pueden llenar?</li>
+<li>¿Qué unidad usarías para medir: el largo de un río, el peso de una carta, el agua de una pileta?</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=kzrplJ1jvko" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/kzrplJ1jvko/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=kzrplJ1jvko"><small>Happy Learning Español</small>La longitud y su unidad de medida. El metro | Vídeos Educativos para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=zfhQUYzDkvY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/zfhQUYzDkvY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=zfhQUYzDkvY"><small>FlexFlix Kids en Español</small>Medidas de Peso y Capacidad: Kilogramo y Litro | Videos Educativos Aula365</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Medidas exactas</strong></p>
+<p>Dios le dio a Noé medidas precisas para el arca: “la longitud del arca será de trescientos codos, su anchura de cincuenta codos, y su altura de treinta codos” (Génesis 6:15). Un codo medía aproximadamente 45 cm.</p>
+<p>Dios pide también que nuestras medidas sean justas: “Peso cabal y justo tendrás” (Deuteronomio 25:15).</p>
+<p><strong>Para conversar:</strong> Si un codo mide 45 cm, ¿cuántos metros medía el arca de largo?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · El tiempo, el perímetro y el área</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Medidas de tiempo; perímetro y área de distintas figuras</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 208-211 · Siempre Aprendo 5 (Manual), pág. 143 · Siempre Aprendo 5 (Manual), págs. 146-147</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 90:12 · Efesios 5:15-16</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Wooden_hourglass_3.jpg?width=900" alt="Reloj de arena de madera" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Reloj%20de%20arena%20de%20madera" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un reloj de arena: una de las formas más antiguas de medir el <strong>tiempo</strong>. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>tiempo</strong> se mide en segundos, minutos, horas, días, semanas, meses, años y siglos. Una hora tiene 60 minutos y un minuto, 60 segundos.</p>
+<p>El <strong>perímetro</strong> de una figura es la medida de su borde: se suman todos los lados. El <strong>área</strong> es la medida de la superficie que ocupa: cuántos cuadraditos de 1 cm² entran en ella. Un rectángulo de 5 cm × 3 cm tiene perímetro 16 cm y área 15 cm².</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1 h = 60 min · 1/2 h = 30 min · 1/4 h = 15 min.</li>
+<li>Perímetro = suma de los lados.</li>
+<li>Área del rectángulo = base × altura (en cm², m²…).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=211" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 208-211 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=145" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 143 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=148" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 146-147 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Medí el perímetro y el área de tu habitación (en metros). ¿Cuántas baldosas de 50 cm × 50 cm harían falta?</li>
+<li><strong>Cronómetro:</strong> medí cuánto tardás en hacer distintas tareas y pasá los tiempos a minutos y segundos.</li>
+<li>En papel cuadriculado, dibujá figuras distintas con la misma área y compará sus perímetros.</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cuántos minutos hay en 2 horas y cuarto?</li>
+<li>Calculá el perímetro y el área de un rectángulo de 8 m × 5 m.</li>
+<li>Un cuadrado tiene 36 cm de perímetro. ¿Cuánto mide cada lado? ¿Cuál es su área?</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=d3rI0ONOMMY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/d3rI0ONOMMY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=d3rI0ONOMMY"><small>Smile and Learn - Español</small>¿Qué es el perímetro? - Geometría para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=U4sUAKqReoY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/U4sUAKqReoY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=U4sUAKqReoY"><small>El Búho Curioso</small>El área para niños: cómo medir el espacio con cuadritos | Aprende Jugando</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Contar bien nuestros días</strong></p>
+<p>El tiempo es un regalo que no vuelve. Moisés oraba: “Enséñanos de tal modo a contar nuestros días, Que traigamos al corazón sabiduría” (Salmo 90:12).</p>
+<p>Pablo aconseja: “Mirad, pues, con diligencia cómo andéis… aprovechando bien el tiempo” (Efesios 5:15-16).</p>
+<p><strong>Para conversar:</strong> ¿En qué usás la mayor parte de tu tiempo? ¿Cómo lo podrías aprovechar mejor?</p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · La matemática de la creación</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Repaso integrador del año y planos del espacio</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 158-159</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romanos 1:20 · Salmo 19:1</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pflanze-Sonnenblume1-Asio_%28cropped%29.JPG?width=900" alt="Centro de un girasol con sus semillas en espiral" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Centro%20de%20un%20girasol%20con%20sus%20semillas%20en%20espiral" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El centro de un girasol: sus semillas forman espirales que siguen los números de <strong>Fibonacci</strong>. ¡Hay matemática en la creación! <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Durante este año trabajamos con números enormes, operaciones, figuras, fracciones, decimales, proporciones y medidas. Todo eso sirve para entender el mundo y resolver problemas reales.</p>
+<p>Muchos científicos cristianos, como Johannes Kepler, decían que al estudiar matemática «pensaban los pensamientos de Dios después de Él». En las flores, los caracoles, los panales de abejas y las órbitas de los planetas hay números, formas y proporciones que muestran a un Creador sabio.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Repasá los recuadros «Para recordar» de todo el año.</li>
+<li>Volvé a hacer los problemas que te costaron.</li>
+<li>Explicar en voz alta cómo resolviste algo es la mejor manera de estudiar.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=160" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 158-159 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Feria de matemática en casa:</strong> elegí tres temas del año y prepará un afiche o una maqueta para explicárselos a tu familia.</li>
+<li>Investigá la <strong>sucesión de Fibonacci</strong> (1, 1, 2, 3, 5, 8, 13…) y buscala en piñas, girasoles o caracoles.</li>
+<li>Dibujá el <strong>plano de tu casa</strong> visto desde arriba, con sus medidas aproximadas.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí los tres temas que más te gustaron este año y por qué.</li>
+<li>Inventá un problema que use fracciones, decimales y medidas, y resolvelo.</li>
+<li>¿Qué aprendiste de Dios al estudiar matemática?</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=4G4aOfXFwoc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4G4aOfXFwoc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4G4aOfXFwoc"><small>Daniel Carreón</small>PARTES DE UN PRISMA Super fácil - Cara, vértice, arista, base</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El orden habla de Dios</strong></p>
+<p>“Porque las cosas invisibles de él, su eterno poder y deidad, se hacen claramente visibles desde la creación del mundo, siendo entendidas por medio de las cosas hechas” (Romanos 1:20).</p>
+<p>El orden matemático del universo es como un cartel que dice: «hay un Diseñador». “Los cielos cuentan la gloria de Dios” (Salmo 19:1).</p>
+<p><strong>Para conversar:</strong> ¿Dónde viste este año el orden de Dios en la matemática?</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Matemática · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Números:</strong> escribí con cifras «seiscientos mil sesenta» y descomponelo.</li>
+<li><strong>Operaciones:</strong> un camión lleva 1.248 cajas en 16 viajes iguales. ¿Cuántas cajas por viaje?</li>
+<li><strong>Divisores:</strong> ¿cuáles son los divisores de 36? ¿Es primo?</li>
+<li><strong>Geometría:</strong> dibujá un triángulo rectángulo escaleno y una recta paralela a uno de sus lados.</li>
+<li><strong>Fracciones:</strong> resolvé 1/2 + 3/8 y calculá 2/5 de 150.</li>
+<li><strong>Decimales:</strong> Lucía compró 3 kg de manzanas a $1.850,50 el kilo. ¿Cuánto pagó?</li>
+<li><strong>Gráfico:</strong> en una encuesta, 8 personas eligieron fútbol, 5 natación y 3 tenis. Hacé un gráfico de barras.</li>
+<li><strong>Medidas:</strong> pasá 2,5 km a metros y 750 ml a litros. Calculá perímetro y área de un rectángulo de 9 m × 4 m.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Romanos 1:20 sobre lo que podemos conocer de Dios mirando la creación?</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>Cuatrocientos cinco mil setenta · un millón.</li>
+<li>800.209 · 90.090.</li>
+<li>390.000 · 309.999 · 309.000 · 39.999.</li>
+<li>6 vale 60.000; 2 vale 2.000.</li>
+<li>500.000 + 70.000 + 300 + 4 = 5 × 100.000 + 7 × 10.000 + 3 × 100 + 4.</li>
+<li>Marcas iguales cada 100.000; 250.000 queda en el medio entre 200.000 y 300.000.</li>
+<li>Que Dios cuenta las estrellas y las llama por su nombre.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>44 · 2026 · XXXIX.</li>
+<li>18 × 11 = 198 jugadores.</li>
+<li>4 × 3 = 12 sándwiches.</li>
+<li>495 (100 × 5 − 5) · 1.000 · 999.</li>
+<li>Estimación: 7.000 + 7.000 + 6.000 = 20.000; justo, pero el total real es 20.030, así que no alcanza por $30.</li>
+<li>Que hay que pensar y calcular antes de empezar algo; seguir a Jesús es una decisión seria.</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>708.050 = 700.000 + 8.000 + 50.</li>
+<li>Divisores de 24: 1, 2, 3, 4, 6, 8, 12, 24 · múltiplos de 8: 8, 16, 24, 32, 40.</li>
+<li>222 (2+2+2 = 6) y 1.011 (1+0+1+1 = 3) sí; 415 (4+1+5 = 10) no.</li>
+<li>23, 29, 31, 37.</li>
+<li>114; comprobación: 114 × 12 = 1.368.</li>
+<li>185.000 − 96.500 = 88.500; 88.500 ÷ 5 = 17.700 por día.</li>
+<li>7 × 14 + 2.</li>
+<li>Alimentó a cinco mil hombres y sobraron doce cestas (Juan 6).</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>Agudo, recto, obtuso, llano.</li>
+<li>Verificar con transportador.</li>
+<li>Dos lados iguales (isósceles) y un ángulo recto (rectángulo).</li>
+<li>No: 4 + 4 = 8, que es menor que 9.</li>
+<li>180° − 125° = 55°.</li>
+<li>Diámetro = 6 cm.</li>
+<li>Que un cordón de tres dobleces no se rompe pronto: la unión con Dios da fortaleza.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>Son iguales, se cortan en su punto medio y son perpendiculares.</li>
+<li>Cubo: 6 caras, 12 aristas, 8 vértices · pirámide cuadrada: 5 caras, 8 aristas, 5 vértices.</li>
+<li>5/4 = 1 torta y 1/4.</li>
+<li>6/8 y 9/12 (entre otras).</li>
+<li>1/3 · 1/2 · 2/3 · 5/6.</li>
+<li>750 g.</li>
+<li>La décima parte: 1/10.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>Diagonal de aproximadamente 7,2 cm.</li>
+<li>Equilátero y acutángulo.</li>
+<li>5/8 · 3/5 · 30.</li>
+<li>Regaló 9; le quedan 15.</li>
+<li>0,05 · 0,45 · 0,5 · 0,505.</li>
+<li>20,05 · 12,15.</li>
+<li>8.750,50 + 3.499,90 = 12.250,40; vuelto: $2.749,60.</li>
+<li>Que dio más que todos, porque dio todo lo que tenía para vivir.</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>32,5 · 70 · 7,25.</li>
+<li>3,25.</li>
+<li>0,25 · 0,6 · 0,7.</li>
+<li>1 kg $1.200 · 3 kg $3.600 · 5 kg $6.000 · 10 kg $12.000.</li>
+<li>Las entradas sí; la edad y la altura no.</li>
+<li>3 por $3.300 sale $1.100 cada uno: conviene la oferta.</li>
+<li>El que siembra poco cosecha poco y el que siembra con generosidad cosecha mucho.</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>600.060 = 600.000 + 60.</li>
+<li>78 cajas.</li>
+<li>1, 2, 3, 4, 6, 9, 12, 18, 36; no es primo (es compuesto).</li>
+<li>Verificar ángulo recto con escuadra, lados distintos y paralela con regla y escuadra.</li>
+<li>7/8 · 60.</li>
+<li>$5.551,50.</li>
+<li>Barras de altura 8, 5 y 3 con título y ejes.</li>
+<li>2.500 m · 0,75 l · perímetro 26 m, área 36 m².</li>
+<li>Que su poder eterno y su deidad se ven claramente en las cosas hechas.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>

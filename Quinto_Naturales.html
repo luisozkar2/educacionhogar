@@ -1,0 +1,3042 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="acceso.js"></script>
+<title>Ciencias Naturales 5 · 5.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#22b8cf; --u1s:#e3fafc;
+  --u2:#fab005; --u2s:#fff9db;
+  --u3:#ff6b6b; --u3s:#ffe3e3;
+  --u4:#5c7cfa; --u4s:#edf2ff;
+  --u5:#40c057; --u5s:#ebfbee;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">🔬 Ciencias Naturales 5</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>🔬</span><div><b>Ciencias Naturales</b><small>5.º grado · Primaria</small></div></div>
+  <a href="quinto.html">🎒 Materias de 5.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> Ambientes acuáticos</a>
+<a class="nav-s" href="#s1"><i>1</i>El planeta azul</a>
+<a class="nav-s" href="#s2"><i>2</i>El viaje del agua</a>
+<a class="nav-s" href="#s3"><i>3</i>La vida en el mar</a>
+<a class="nav-s" href="#s4"><i>4</i>Ríos, lagos y humedales</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-s" href="#s5"><i>5</i>Diseñados para el agua</a>
+<a class="nav-s" href="#s6"><i>6</i>La vida en una gota de agua</a>
+<a class="nav-s" href="#s7"><i>7</i>Cuidar el agua</a>
+<a class="nav-u" href="#u2"><b>U2</b> El agua y las mezclas</a>
+<a class="nav-s" href="#s8"><i>8</i>¿Qué es una mezcla?</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-s" href="#s9"><i>9</i>Solutos y solventes</a>
+<a class="nav-s" href="#s10"><i>10</i>¿Qué apura la disolución?</a>
+<a class="nav-s" href="#s11"><i>11</i>Separar lo que se mezcló</a>
+<a class="nav-s" href="#s12"><i>12</i>Los materiales y el calor</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-u" href="#u3"><b>U3</b> La nutrición humana</a>
+<a class="nav-s" href="#s13"><i>13</i>¿Qué entra y qué sale del cuerpo?</a>
+<a class="nav-s" href="#s14"><i>14</i>Comer bien</a>
+<a class="nav-s" href="#s15"><i>15</i>El viaje de los alimentos I</a>
+<a class="nav-s" href="#s16"><i>16</i>El viaje de los alimentos II</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-s" href="#s17"><i>17</i>Respirar</a>
+<a class="nav-s" href="#s18"><i>18</i>El corazón y la sangre</a>
+<a class="nav-s" href="#s19"><i>19</i>Eliminar los desechos</a>
+<a class="nav-s" href="#s20"><i>20</i>Un equipo perfecto</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-u" href="#u4"><b>U4</b> La Luna y el cielo</a>
+<a class="nav-s" href="#s21"><i>21</i>Mirar el cielo</a>
+<a class="nav-s" href="#s22"><i>22</i>La Luna se corre</a>
+<a class="nav-s" href="#s23"><i>23</i>Las caras de la Luna</a>
+<a class="nav-s" href="#s24"><i>24</i>Eclipses</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-s" href="#s25"><i>25</i>Nuestro vecindario en el espacio</a>
+<a class="nav-s" href="#s26"><i>26</i>La Tierra gira y viaja</a>
+<a class="nav-u" href="#u5"><b>U5</b> Luz y sonido</a>
+<a class="nav-s" href="#s27"><i>27</i>La luz y los materiales</a>
+<a class="nav-s" href="#s28"><i>28</i>La luz viaja en línea recta</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-s" href="#s29"><i>29</i>Sombras</a>
+<a class="nav-s" href="#s30"><i>30</i>Espejos</a>
+<a class="nav-s" href="#s31"><i>31</i>¿Cómo viaja el sonido?</a>
+<a class="nav-s" href="#s32"><i>32</i>Fuerte, agudo y con timbre propio</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">🔬🌊🌙</div>
+    <div class="wrap">
+      <span class="chip">5.º grado · Primaria</span>
+      <h1>Exploradores de la creación</h1>
+      <p>El agua y los seres que viven en ella, las mezclas, el cuerpo humano, la Luna, la luz y el sonido: un año de experimentos para maravillarnos con la obra de Dios y aprender a cuidarla.</p>
+      <div class="stats">
+        <div><b>5</b>unidades</div><div><b>32</b>semanas</div><div><b>61</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Ciencias Naturales!</h2>
+<p>Este año vamos a ser científicos: vamos a observar, preguntar, anticipar, experimentar y registrar. Vamos a sumergirnos en ríos y mares, a preparar mezclas, a recorrer por dentro el cuerpo humano, a seguir la Luna en el cielo y a jugar con la luz y el sonido.</p><p>La ciencia estudia cómo funciona lo que Dios creó. «Los cielos cuentan la gloria de Dios, Y el firmamento anuncia la obra de sus manos» (Salmo 19:1). Por eso cada experimento es también una oportunidad para admirar al Creador.</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. Una buena rutina es trabajar la materia <strong>tres veces por semana</strong>:</p>
+<ol>
+<li><strong>Primer día:</strong> leer «📖 Para leer», las páginas del libro y mirar el video.</li>
+<li><strong>Segundo día:</strong> hacer el experimento o la actividad de «✏️ Actividades». Anotá todo en tu <strong>cuaderno de científico</strong>: pregunta, hipótesis (lo que creés que va a pasar), materiales, pasos, resultados y conclusión.</li>
+<li><strong>Tercer día:</strong> responder «📝 Para escribir en la carpeta» y conversar en familia sobre la «🕊️ Mirada bíblica».</li>
+</ol>
+<p><strong>Seguridad:</strong> todos los experimentos se hacen con un adulto. Nunca mires el Sol directamente, ni siquiera durante un eclipse.</p>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>El agua, la diversidad de los seres vivos, el cuerpo humano y el orden del cielo</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>La contaminación, el derroche y el descuido de la creación y de nuestro propio cuerpo</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Dios que sostiene la creación y en Cristo hace nuevas todas las cosas</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Cuidar el agua, los ambientes y nuestra salud como mayordomos de Dios</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>El planeta azul</td>
+<td>El agua en la Tierra: estados sólido, líquido y gaseoso</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>El viaje del agua</td>
+<td>El ciclo del agua y las transformaciones del agua en el ciclo hidrológico</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>La vida en el mar</td>
+<td>Los ambientes marinos: los seres vivos en el mar abierto y en las zonas de oscuridad</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>Ríos, lagos y humedales</td>
+<td>Los ambientes de aguas continentales</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>Diseñados para el agua</td>
+<td>Las diferencias entre los ambientes acuáticos y las adaptaciones de los seres vivos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>La vida en una gota de agua</td>
+<td>Los microorganismos y el uso del microscopio</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>Cuidar el agua</td>
+<td>Las alteraciones de los ambientes acuáticos: derretimiento de glaciares y contaminación del agua</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>¿Qué es una mezcla?</td>
+<td>Distintos tipos de mezclas: heterogéneas y homogéneas</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>Solutos y solventes</td>
+<td>Diferencias entre el proceso de disolución y la solución; ¿todos los solventes disuelven todos los solutos?</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>¿Qué apura la disolución?</td>
+<td>Los factores que influyen en el proceso de disolución</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>Separar lo que se mezcló</td>
+<td>Distintos tipos de «aguas» y métodos de separación de mezclas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>Los materiales y el calor</td>
+<td>Los estados de agregación de los materiales y sus cambios con el calor</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>¿Qué entra y qué sale del cuerpo?</td>
+<td>Las funciones de nutrición: el organismo como un sistema que intercambia materiales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>Comer bien</td>
+<td>La alimentación en los humanos: la gráfica de la alimentación diaria y el etiquetado frontal</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>El viaje de los alimentos I</td>
+<td>El sistema digestivo: de la boca al estómago</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>El viaje de los alimentos II</td>
+<td>El intestino: transformación y absorción de nutrientes</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>Respirar</td>
+<td>El sistema respiratorio: el camino del aire y el intercambio de gases</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>El corazón y la sangre</td>
+<td>El sistema circulatorio: el circuito que recorre la sangre</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>Eliminar los desechos</td>
+<td>La excreción de los desechos y la formación de la orina</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>Un equipo perfecto</td>
+<td>Cómo se relacionan los sistemas de la nutrición; conservación de alimentos y prevención</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>Mirar el cielo</td>
+<td>El movimiento diario de la Luna y de los astros en el cielo</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>La Luna se corre</td>
+<td>El movimiento propio de la Luna en el cielo de un día a otro</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>Las caras de la Luna</td>
+<td>Cambios en el aspecto visible de la Luna: las fases lunares</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>Eclipses</td>
+<td>Los eclipses y el sistema Sol-Tierra-Luna</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>Nuestro vecindario en el espacio</td>
+<td>El Universo y el Sistema Solar</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>La Tierra gira y viaja</td>
+<td>Movimientos reales de la Tierra: rotación, traslación, el día, la noche y las estaciones</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>La luz y los materiales</td>
+<td>La luz en la vida cotidiana: materiales opacos, transparentes y translúcidos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>La luz viaja en línea recta</td>
+<td>El movimiento y la intensidad de la luz: el experimento de las rendijas</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>Sombras</td>
+<td>La luz y las sombras: cómo se forman y de qué depende su tamaño</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>Espejos</td>
+<td>El reflejo de la luz y los tipos de reflexión</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>¿Cómo viaja el sonido?</td>
+<td>Los sonidos en la vida cotidiana y la transmisión del sonido por distintos medios</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>Fuerte, agudo y con timbre propio</td>
+<td>Las características del sonido: volumen, altura y timbre; el eco</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>Yo amo aprender 5</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Libro principal, de distribución
+gratuita, alineado con el Diseño Curricular. Se citan las páginas del libro impreso; el enlace abre el PDF en esa página.</li>
+<li><strong>Yo amo enseñar 5</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Orientaciones para quien enseña.</li>
+<li><strong>Diseño Curricular · Nivel Primario · 5.º grado</strong> · Ministerio de Educación de la Ciudad de Buenos Aires.</li>
+<li><strong>NAP</strong> · Núcleos de Aprendizajes Prioritarios, segundo ciclo, Ministerio de Educación de la Nación. Los temas de esta
+planificación siguen los NAP de 5.º año y el Diseño Curricular.</li>
+<li><strong>Siempre Aprendo 5</strong> (Edibá), Manual y Carpeta de actividades, y <strong>Triárea 5</strong> (Kapelusz) · Complementos.</li>
+<li><strong>HM</strong> · <em>Historia mundial</em>, capítulos 1 a 4 (traducción de <em>History of the World in Christian Perspective</em>):
+<a href="bibliografia/comun/HM_Cap1_El_comienzo.pdf" target="_blank" rel="noopener">HM 1</a>,
+<a href="bibliografia/comun/HM_Cap2_De_Sumeria_a_Canaan.pdf" target="_blank" rel="noopener">HM 2</a>,
+<a href="bibliografia/comun/HM_Cap3_Descenso_a_Egipto.pdf" target="_blank" rel="noopener">HM 3</a> y
+<a href="bibliografia/comun/HM_Cap4_Israel_en_su_tierra.pdf" target="_blank" rel="noopener">HM 4</a>. Se citan por capítulo y página.</li>
+<li><strong>Biblia</strong> · Las citas siguen la versión Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube (Paka Paka, Canal Encuentro, Happy Learning y otros canales educativos).
+<strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons, un archivo de imágenes libres. Si alguna no carga, el recuadro ofrece
+buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros que usamos en Lengua, Matemática, Ciencias Sociales y Ciencias Naturales de 5.º grado. Podés bajarlos de a uno o todos juntos. Si el navegador pregunta si
+permitís <strong>descargar varios archivos</strong>, respondé que sí.</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf" download><b>Libro</b> · Yo amo aprender 5 (Ministerio de Educación de la Ciudad)<small>Libro principal de las cuatro áreas · PDF · 70,4 MB</small></a></li>
+<li><a href="bibliografia/quinto/Yo_amo_ensenar_5.pdf" download><b>Guía</b> · Yo amo enseñar 5<small>Orientaciones para el adulto que acompaña · PDF · 1,8 MB</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf" download><b>Libro</b> · Siempre Aprendo 5 · Manual (Edibá)<small>Complemento · PDF · 15,8 MB</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Carpeta.pdf" download><b>Carpeta</b> · Siempre Aprendo 5 · Carpeta de actividades (Edibá)<small>Complemento · PDF · 6,6 MB</small></a></li>
+<li><a href="bibliografia/quinto/Triarea_5.pdf" download><b>Libro</b> · Triárea 5 (Kapelusz)<small>Complemento · PDF · 8,9 MB</small></a></li>
+<li><a href="bibliografia/quinto/Diseno_curricular_5.pdf" download><b>Diseño</b> · Diseño Curricular · Nivel Primario · 5.º grado<small>Ministerio de Educación de la Ciudad · PDF · 24,1 MB</small></a></li>
+<li><a href="bibliografia/quinto/NAP_segundo_ciclo.pdf" download><b>NAP</b> · Núcleos de Aprendizajes Prioritarios · Segundo ciclo<small>Ministerio de Educación de la Nación · PDF · 1,6 MB</small></a></li>
+</ul>
+<button type="button" class="btn-descargas" id="btn-descargas">📥 Descargar todo (7 archivos · 129 MB)</button>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · Los ambientes acuáticos</h1>
+<blockquote>
+<p><em>El agua en la Tierra y su ciclo; los ambientes marinos y de agua dulce, los seres vivos que los habitan y su cuidado.</em> <strong>Semanas 1 a 7.</strong> <strong>Versículo de la unidad:</strong> “Y dijo Dios: Produzcan las aguas seres vivientes” (Génesis 1:20).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · El planeta azul</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El agua en la Tierra: estados sólido, líquido y gaseoso</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 286-289 · Siempre Aprendo 5 (Manual), págs. 222-223</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:6-10</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Earth_seen_from_Apollo_17.jpg?width=900" alt="La Tierra vista desde el espacio por la misión Apolo 17" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=La%20Tierra%20vista%20desde%20el%20espacio%20por%20la%20misi%C3%B3n%20Apolo%2017" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La Tierra fotografiada por los astronautas del Apolo 17 en 1972. Se ven los océanos, las nubes y el hielo de la Antártida: ¡el planeta azul! <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Vista desde el espacio, la Tierra parece una gran esfera azul: casi tres cuartas partes de su superficie están cubiertas de agua. Pero la mayor parte es <strong>agua salada</strong> de mares y océanos. El agua dulce es muy poca, y gran parte está congelada en los glaciares y en los polos.</p>
+<p>El agua aparece en tres <strong>estados</strong>: <strong>sólido</strong> (hielo, nieve, granizo), <strong>líquido</strong> (ríos, lagos, lluvia) y <strong>gaseoso</strong> (vapor de agua, que no se ve). Cuando se calienta o se enfría, cambia de estado.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Agua salada: alrededor del 97 % del agua de la Tierra.</li>
+<li>Agua dulce: solo un 3 %, y la mayor parte está congelada.</li>
+<li>El vapor de agua es invisible; lo que vemos salir de la pava son gotitas que ya se enfriaron.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=289" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 286-289 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=224" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 222-223 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> poné un cubito de hielo en un plato al sol y otro a la sombra. Registrá cada 10 minutos qué pasa. ¿Dónde se derritió primero?</li>
+<li>Con un adulto, mirá el vapor que sale de una pava y acercá un plato frío: ¿qué aparece en el plato?</li>
+<li>Hacé un <strong>cuadro comparativo</strong> de los tres estados del agua: forma, ejemplos en la naturaleza y cómo los usamos.</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué decimos que la Tierra es el «planeta azul»?</li>
+<li>Nombrá dos ejemplos de agua en cada estado.</li>
+<li>¿Qué parte del agua de la Tierra podemos beber? ¿Por qué hay que cuidarla?</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=_CQnuTHdv3I" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/_CQnuTHdv3I/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=_CQnuTHdv3I"><small>Peques Aprenden Jugando</small>Estados del agua para niños  Líquido, sólido, gaseoso  Video de Peques Aprenden Jugando</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=JXv643OKCB4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/JXv643OKCB4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=JXv643OKCB4"><small>CNTV Infantil</small>Estados del agua | Camaleón</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dios separó las aguas</strong></p>
+<p>En la creación, Dios ordenó las aguas: “Júntense las aguas que están debajo de los cielos en un lugar, y descúbrase lo seco. Y fue así. Y llamó Dios a lo seco Tierra, y a la reunión de las aguas llamó Mares. Y vio Dios que era bueno” (Génesis 1:9-10).</p>
+<p>El agua es un regalo de Dios para la vida.</p>
+<p><strong>Para conversar:</strong> ¿Para qué usamos el agua en casa? ¿Cómo podemos agradecer a Dios por ella?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · El viaje del agua</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El ciclo del agua y las transformaciones del agua en el ciclo hidrológico</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 290-291 · Siempre Aprendo 5 (Manual), pág. 224</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Eclesiastés 1:7 · Job 36:27-28</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Hydrologic_cycle.png?width=900" alt="Esquema del ciclo del agua" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Esquema%20del%20ciclo%20del%20agua" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Esquema del <strong>ciclo del agua</strong>: evaporación, condensación, precipitación y escurrimiento. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El agua está siempre en movimiento. El Sol calienta mares, ríos y lagos, y parte del agua se <strong>evapora</strong>. Al subir, el vapor se enfría y se <strong>condensa</strong> en pequeñas gotitas que forman las nubes. Cuando las gotas se juntan y pesan, caen como lluvia, nieve o granizo: es la <strong>precipitación</strong>.</p>
+<p>El agua que cae corre por la superficie hacia ríos y mares, o se <strong>infiltra</strong> en el suelo y forma napas subterráneas. Las plantas también devuelven vapor al aire (transpiración). Así el ciclo vuelve a empezar, una y otra vez.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Evaporación: líquido → gas.</li>
+<li>Condensación: gas → líquido (nubes, rocío).</li>
+<li>Precipitación, escurrimiento e infiltración completan el ciclo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=293" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 290-291 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=226" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 224 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Ciclo del agua en una bolsa:</strong> poné un poco de agua con colorante azul en una bolsa con cierre, pegala en una ventana soleada y observala varios días.</li>
+<li>Dibujá un <strong>afiche del ciclo del agua</strong> con flechas y los nombres de cada cambio.</li>
+<li>Explicale el ciclo del agua a un familiar en una <strong>lección oral</strong> de dos minutos, usando tu afiche.</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Explicá con tus palabras qué es la evaporación y qué es la condensación.</li>
+<li>¿Por qué se forman gotitas en la tapa de una olla?</li>
+<li>¿Qué pasaría si el agua dejara de evaporarse?</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=3QVj99UGk3Q" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3QVj99UGk3Q/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3QVj99UGk3Q"><small>Smile and Learn - Español</small>El ciclo del agua para niños - ¿Qué es el ciclo del agua? -  ¿Por qué llueve? - Ciencias para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=76dw3ZRFGNQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/76dw3ZRFGNQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=76dw3ZRFGNQ"><small>CNTV Infantil</small>El ciclo del agua | Camaleón</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El ciclo que Dios diseñó</strong></p>
+<p>Hace miles de años la Biblia ya describía el ciclo del agua: “Los ríos todos van al mar, y el mar no se llena; al lugar de donde los ríos vinieron, allí vuelven para correr de nuevo” (Eclesiastés 1:7).</p>
+<p>Job dice que Dios “atrae las gotas de las aguas, Al transformarse el vapor en lluvia, La cual destilan las nubes” (Job 36:27-28).</p>
+<p><strong>Para conversar:</strong> ¿Qué te sorprende de que la Biblia describa el ciclo del agua?</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · La vida en el mar</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los ambientes marinos: los seres vivos en el mar abierto y en las zonas de oscuridad</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 292-295</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 104:24-25 · Jonás 1:17</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Magellanic_Penguins_swimming_%285540924175%29.jpg?width=900" alt="Pingüinos de Magallanes nadando" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Ping%C3%BCinos%20de%20Magallanes%20nadando" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Pingüinos de Magallanes nadando. Viven en las costas del mar Argentino y son excelentes buceadores. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los <strong>ambientes marinos</strong> tienen agua salada. Cerca de la costa hay mucha luz y alimento: viven algas, cangrejos, estrellas de mar, lobos marinos y pingüinos. En el <strong>mar abierto</strong> nadan peces, ballenas, delfines y medusas, y flota el <strong>plancton</strong>, seres diminutos que son alimento de muchos otros.</p>
+<p>A medida que bajamos, la luz desaparece. En las <strong>zonas de oscuridad</strong>, a cientos o miles de metros, hace frío y hay mucha presión. Allí viven animales asombrosos, como peces que producen su propia luz (bioluminiscencia).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Mar abierto: zona iluminada arriba y zonas oscuras abajo.</li>
+<li>Sin luz no hay algas, por eso en lo profundo los animales comen lo que cae de arriba o cazan.</li>
+<li>El plancton es la base de la cadena alimentaria del mar.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=295" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 292-295 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá una <strong>maqueta del mar en capas</strong> dentro de una botella o en una caja: zona iluminada, penumbra y oscuridad, con los animales de cada una.</li>
+<li>Investigá un animal del mar Argentino (ballena franca austral, pingüino de Magallanes, lobo marino) y prepará una <strong>ficha</strong>.</li>
+<li>Hacé un <strong>collage</strong> con imágenes de seres vivos marinos ordenados según la profundidad.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es el plancton y por qué es importante?</li>
+<li>¿Cómo es la vida en las zonas de oscuridad?</li>
+<li>Nombrá tres animales que viven en el mar Argentino.</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=IaBvQrL_kGM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/IaBvQrL_kGM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=IaBvQrL_kGM"><small>Smile and Learn - Español</small>Descubre los hábitats acuáticos - Tipos de hábitats para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=fHxW325ggWY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fHxW325ggWY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fHxW325ggWY"><small>UTOTE TV</small>¡Aventura bajo el mar! 🟡 Las zonas del océano para niños: hasta 11,000 m</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Grandes y pequeños</strong></p>
+<p>“¡Cuán innumerables son tus obras, oh Jehová!… He allí el grande y anchuroso mar, en donde se mueven seres innumerables, seres pequeños y grandes” (Salmo 104:24-25).</p>
+<p>Dios gobierna incluso las profundidades del mar: preparó un gran pez para tragar a Jonás y salvarle la vida (Jonás 1:17).</p>
+<p><strong>Para conversar:</strong> ¿Qué animal del mar te parece más asombroso? ¿Qué muestra de Dios?</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · Ríos, lagos y humedales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los ambientes de aguas continentales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 296-299</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 1:3 · Ezequiel 47:9</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Esteros_del_Ibera_Marshes.JPG?width=900" alt="Esteros del Iberá en Corrientes" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Esteros%20del%20Iber%C3%A1%20en%20Corrientes" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Los <strong>Esteros del Iberá</strong>, en Corrientes: uno de los humedales más grandes de América del Sur. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Las <strong>aguas continentales</strong> están dentro de los continentes y casi siempre son dulces. Hay aguas que corren, como los <strong>ríos</strong> y arroyos, y aguas quietas, como los <strong>lagos</strong>, lagunas y esteros.</p>
+<p>Los <strong>humedales</strong>, como los Esteros del Iberá en Corrientes, son zonas que pasan parte del año inundadas. Allí viven yacarés, carpinchos, ciervos de los pantanos y cientos de aves. Además, los humedales absorben el agua de las lluvias y evitan inundaciones.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Aguas corrientes: ríos y arroyos. Aguas quietas: lagos, lagunas, esteros.</li>
+<li>El río Paraná es uno de los más largos de América del Sur.</li>
+<li>Los humedales son como «esponjas» naturales.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=299" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 296-299 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>En un mapa de la Argentina, marcá cinco ríos y tres lagos importantes.</li>
+<li>Si tenés cerca un río, laguna o arroyo, visitalo con tu familia: observá y dibujá plantas y animales (sin tocar ni sacar nada).</li>
+<li>Armá una <strong>ficha comparativa</strong> entre un ambiente marino y uno de agua dulce.</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre aguas corrientes y aguas quietas?</li>
+<li>¿Qué es un humedal? Nombrá uno de la Argentina.</li>
+<li>¿Por qué son importantes los humedales para las personas?</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Oa3V4w_NDW8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Oa3V4w_NDW8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Oa3V4w_NDW8"><small>Rito Educa</small>¿Cuál es la diferencia entre ríos, lagos, lagunas, golfos y mares? 🌊 Explicación fácil para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=OC4V4nhyt8Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OC4V4nhyt8Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OC4V4nhyt8Y"><small>EcologíaVerde</small>ECOSISTEMAS ACUÁTICOS 🏝️🐠 (Características, TIPOS y Ejemplos)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Junto a corrientes de aguas</strong></p>
+<p>La persona que ama la Palabra de Dios “será como árbol plantado junto a corrientes de aguas, Que da su fruto en su tiempo, Y su hoja no cae” (Salmo 1:3).</p>
+<p>Ezequiel vio un río que salía del templo de Dios y daba vida: “toda alma viviente que nadare por dondequiera que entraren estos dos ríos, vivirá” (Ezequiel 47:9).</p>
+<p><strong>Para conversar:</strong> ¿Por qué un árbol junto al río es una buena imagen de alguien que ama a Dios?</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Ciencias Naturales · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Completá:</strong> el agua puede estar en estado ______, ______ o ______.</li>
+<li><strong>Ordená</strong> las etapas del ciclo del agua: precipitación, evaporación, condensación, escurrimiento.</li>
+<li><strong>Verdadero o falso:</strong> a) La mayor parte del agua de la Tierra es dulce. b) En las zonas profundas del mar no llega la luz. c) El plancton es la base del alimento en el mar.</li>
+<li><strong>Explicá</strong> qué es un humedal y nombrá uno de la Argentina.</li>
+<li><strong>Cuadro comparativo:</strong> ambiente marino y ambiente de agua dulce (tipo de agua, dos seres vivos de cada uno).</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Eclesiastés 1:7 sobre los ríos?</li>
+</ol>
+</section>
+<section id="s5" class="level2">
+<h2>Semana 5 · Diseñados para el agua</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las diferencias entre los ambientes acuáticos y las adaptaciones de los seres vivos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, pág. 300 · Siempre Aprendo 5 (Manual), págs. 198-201</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Job 12:7-10</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Coral_reef_fish_swim_above_the_coral_slope.jpg?width=900" alt="Peces nadando sobre un arrecife de coral" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Peces%20nadando%20sobre%20un%20arrecife%20de%20coral" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Peces sobre un arrecife de coral. Sus aletas, su forma alargada y sus branquias son <strong>adaptaciones</strong> a la vida en el agua. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Cada ser vivo tiene características que le permiten vivir en su ambiente: las llamamos <strong>adaptaciones</strong>. Los peces tienen <strong>branquias</strong> para tomar el oxígeno disuelto en el agua, aletas para nadar y un cuerpo con forma de huso que corta el agua.</p>
+<p>Las ballenas y los delfines respiran aire con pulmones y suben a la superficie. Los patos tienen membranas entre los dedos y plumas impermeables. Algunas plantas acuáticas, como el camalote, tienen tallos con aire para flotar.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Adaptación: característica que ayuda a vivir en un ambiente.</li>
+<li>Branquias: toman el oxígeno del agua. Pulmones: toman el oxígeno del aire.</li>
+<li>Forma hidrodinámica: cuerpo alargado que se mueve fácilmente en el agua.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=303" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>pág. 300 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=200" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 198-201 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> moldeá plastilina en forma de bola y en forma de pez, dejalas caer en una botella con agua y compará cuál baja más rápido.</li>
+<li><strong>Experimento:</strong> echá agua sobre una pluma y sobre un papel. ¿Qué pasa? ¿Para qué le sirve al pato?</li>
+<li>Inventá un animal acuático imaginario y explicá oralmente sus adaptaciones.</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es una adaptación? Dá dos ejemplos de animales acuáticos.</li>
+<li>¿Por qué una ballena tiene que subir a la superficie?</li>
+<li>¿Cómo flota el camalote?</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=xKGIuSdpOc0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/xKGIuSdpOc0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=xKGIuSdpOc0"><small>Mariano Moyano</small>CIENCIAS NATURALES  Adaptaciones al medio acuático</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=efPZ1VYSO2E" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/efPZ1VYSO2E/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=efPZ1VYSO2E"><small>Sofia Fiore</small>ADAPTACIONES DE LOS ANIMALES ACUÁTICOS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Pregunta a los peces</strong></p>
+<p>“Y en efecto, pregunta ahora a las bestias, y ellas te enseñarán… los peces del mar te lo declararán también. ¿Qué cosa de todas estas no entiende Que la mano de Jehová la hizo? En su mano está el alma de todo viviente” (Job 12:7-10).</p>
+<p>Cada detalle de los seres vivos muestra un diseño sabio.</p>
+<p><strong>Para conversar:</strong> ¿Qué te «enseña» sobre Dios la forma de un pez o de un pato?</p>
+</div>
+</section>
+</section>
+<section id="s6" class="level2">
+<h2>Semana 6 · La vida en una gota de agua</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los microorganismos y el uso del microscopio</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 164-165 · Siempre Aprendo 5 (Manual), págs. 172-177</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Colosenses 1:16-17</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Paramecium.jpg?width=900" alt="Paramecio visto al microscopio" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Paramecio%20visto%20al%20microscopio" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un paramecio visto al microscopio: un ser vivo formado por una sola célula que vive en charcos y lagunas. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En una sola gota de agua de un charco o de una laguna puede haber cientos de seres vivos tan pequeños que no los vemos a simple vista: son los <strong>microorganismos</strong>. Para observarlos usamos el <strong>microscopio</strong>, que agranda muchísimo las imágenes.</p>
+<p>Hay microorganismos muy útiles: algunos fabrican el yogur y el pan, otros descomponen los restos de plantas y animales, y muchos forman parte del plancton. Otros pueden causar enfermedades; por eso es importante tomar agua potable y lavarse las manos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Micro = muy pequeño.</li>
+<li>Bacterias, algunas algas, protozoos y levaduras son microorganismos.</li>
+<li>El microscopio se usa con cuidado: se mira por el ocular y se enfoca de a poco.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=166" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 164-165 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=174" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 172-177 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Si podés, observá con lupa o microscopio una gota de agua de un florero viejo o de un charco. Dibujá lo que ves.</li>
+<li><strong>Experimento con levaduras:</strong> mezclá levadura, azúcar y agua tibia en una botella y poné un globo en la boca. ¿Qué pasa después de un rato?</li>
+<li>Hacé una lista de alimentos que se preparan con ayuda de microorganismos.</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué son los microorganismos? ¿Dónde viven?</li>
+<li>Nombrá dos microorganismos útiles y uno perjudicial.</li>
+<li>¿Qué pasó con el globo en el experimento de la levadura? ¿Por qué?</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=cAHtTbVP45A" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/cAHtTbVP45A/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=cAHtTbVP45A"><small>Buscandoelazul</small>La vida en una gota de agua</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=sjXegsXg7V8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/sjXegsXg7V8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=sjXegsXg7V8"><small>Smile and Learn - Español</small>¿Qué son los Microorganismos? - Las bacterias, los virus y los hongos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Lo visible y lo invisible</strong></p>
+<p>“Porque en él fueron creadas todas las cosas, las que hay en los cielos y las que hay en la tierra, visibles e invisibles… y todas las cosas en él subsisten” (Colosenses 1:16-17).</p>
+<p>Jesús creó y sostiene tanto las ballenas gigantes como los seres que solo se ven con un microscopio.</p>
+<p><strong>Para conversar:</strong> Si Dios cuida hasta lo más pequeño, ¿qué nos dice eso de cómo nos cuida a nosotros?</p>
+</div>
+</section>
+</section>
+<section id="s7" class="level2">
+<h2>Semana 7 · Cuidar el agua</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las alteraciones de los ambientes acuáticos: derretimiento de glaciares y contaminación del agua</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 301-303 · Siempre Aprendo 5 (Manual), pág. 225</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 2:15 · Apocalipsis 22:1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Perito_Moreno_Glacier_Patagonia_Argentina_Luca_Galuzzi_2005.JPG?width=900" alt="Glaciar Perito Moreno" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Glaciar%20Perito%20Moreno" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El glaciar Perito Moreno, en Santa Cruz. Los glaciares son grandes reservas de <strong>agua dulce</strong>. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los ambientes acuáticos se pueden alterar. Los <strong>glaciares</strong>, grandes reservas de agua dulce, se están achicando en muchos lugares. Y el agua se <strong>contamina</strong> cuando le llegan basura, plásticos, desechos de fábricas o de las ciudades, o productos químicos del campo.</p>
+<p>La contaminación afecta a peces, aves y plantas, y también a las personas que usan esa agua. El agua es un <strong>bien común</strong>: es de todos y todos tenemos que cuidarla.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>No tirar basura en ríos, playas ni desagües.</li>
+<li>Cerrar la canilla mientras nos lavamos los dientes ahorra muchos litros.</li>
+<li>Los plásticos tardan cientos de años en degradarse.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=304" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 301-303 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=227" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 225 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Detective del agua:</strong> durante una semana, registrá cuánta agua se usa en tu casa y proponé tres maneras de ahorrarla.</li>
+<li><strong>Experimento:</strong> en un frasco con agua, poné un poco de aceite, tierra y papelitos. Probá «limpiarla» con un colador y un filtro de café. ¿Queda igual que al principio?</li>
+<li>Diseñá un <strong>afiche</strong> para tu barrio sobre el cuidado del agua.</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la contaminación del agua? Nombrá tres causas.</li>
+<li>¿Por qué los glaciares son importantes?</li>
+<li>Escribí tres compromisos de tu familia para cuidar el agua.</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=uaiKXeM2KaA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/uaiKXeM2KaA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=uaiKXeM2KaA"><small>ExactasUBAoficial</small>Stranger Fish. Atrapados en la contaminación</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=8qGAyDKdfFI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8qGAyDKdfFI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8qGAyDKdfFI"><small>CNTV Infantil</small>Disminución de Glaciares | Planeta Darwin | Ciencias naturales</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Mayordomos de la creación</strong></p>
+<p>Dios puso al hombre en el huerto “para que lo labrara y lo guardase” (Génesis 2:15). Somos mayordomos: administradores de lo que es de Dios.</p>
+<p>La Biblia termina con un río limpio: “Después me mostró un río limpio de agua de vida, resplandeciente como cristal, que salía del trono de Dios y del Cordero” (Apocalipsis 22:1).</p>
+<p><strong>Para conversar:</strong> ¿Qué significa ser mayordomos de la creación?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · El agua y las mezclas</h1>
+<blockquote>
+<p><em>Mezclas homogéneas y heterogéneas, soluciones, factores de la disolución, separación de mezclas y los materiales frente al calor.</em> <strong>Semanas 8 a 12.</strong> <strong>Versículo de la unidad:</strong> “Mas el que bebiere del agua que yo le daré, no tendrá sed jamás” (Juan 4:14).</p>
+</blockquote>
+<section id="s8" class="level2">
+<h2>Semana 8 · ¿Qué es una mezcla?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Distintos tipos de mezclas: heterogéneas y homogéneas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 304-305</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 5:13 · Mateo 13:33</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<p>Una <strong>mezcla</strong> se forma al juntar dos o más materiales. Si podemos distinguir sus componentes a simple vista, como en el agua con arena o en una ensalada, es una <strong>mezcla heterogénea</strong>.</p>
+<p>Si no podemos distinguirlos, como en el agua con azúcar disuelta o en el aire, es una <strong>mezcla homogénea</strong>, también llamada <strong>solución</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Heterogénea: se ven las partes (agua y aceite).</li>
+<li>Homogénea: se ve una sola fase (agua y sal disuelta).</li>
+<li>Muchas cosas de la cocina son mezclas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=307" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 304-305 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Laboratorio en la cocina:</strong> mezclá agua con sal, con arena, con aceite, con azúcar y con harina. Clasificá cada mezcla en una tabla.</li>
+<li>Buscá en tu casa cinco mezclas heterogéneas y cinco homogéneas.</li>
+<li>Fotografiá o dibujá tus mezclas y armá un <strong>collage</strong> con sus nombres.</li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre una mezcla homogénea y una heterogénea?</li>
+<li>Clasificá: leche chocolatada, ensalada de frutas, agua de mar, granito.</li>
+<li>¿El aire es una mezcla? ¿De qué tipo?</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=gtgZPr3QhvA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/gtgZPr3QhvA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=gtgZPr3QhvA"><small>Escuela de Aprendices</small>Mezclas homogéneas y heterogéneas | Educación Primaria</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=tpYlt7TeqZA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/tpYlt7TeqZA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=tpYlt7TeqZA"><small>Smile and Learn - Español</small>Sustancias puras y mezclas | Ciencias para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Sal y levadura</strong></p>
+<p>Jesús usó mezclas para enseñar. Dijo: “Vosotros sois la sal de la tierra” (Mateo 5:13): la sal se mezcla con la comida y le da sabor.</p>
+<p>También comparó el reino de Dios con la levadura que una mujer “escondió en tres medidas de harina, hasta que todo fue leudado” (Mateo 13:33).</p>
+<p><strong>Para conversar:</strong> ¿Cómo puede un cristiano ser «sal» en su familia y su barrio?</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Ciencias Naturales · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Explicá</strong> qué es una adaptación y dá dos ejemplos de animales acuáticos.</li>
+<li><strong>¿Por qué</strong> los peces pueden respirar bajo el agua y las ballenas no?</li>
+<li><strong>Microorganismos:</strong> nombrá uno útil y uno perjudicial. ¿Con qué instrumento se observan?</li>
+<li><strong>Contaminación:</strong> escribí dos causas y dos maneras de cuidar el agua.</li>
+<li><strong>Mezclas:</strong> clasificá en homogéneas o heterogéneas: agua con arena, agua con sal, ensalada, aire.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué significa ser mayordomos de la creación (Génesis 2:15)?</li>
+</ol>
+</section>
+<section id="s9" class="level2">
+<h2>Semana 9 · Solutos y solventes</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Diferencias entre el proceso de disolución y la solución; ¿todos los solventes disuelven todos los solutos?</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 306-307</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 4:13-14</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<p>En una solución hay un <strong>solvente</strong>, el material que está en mayor cantidad y disuelve (por ejemplo, el agua), y un <strong>soluto</strong>, el que se disuelve (por ejemplo, el azúcar). La <strong>disolución</strong> es el proceso; la <strong>solución</strong> es el resultado.</p>
+<p>No todos los solventes disuelven todos los solutos. El agua disuelve la sal y el azúcar, pero no el aceite. Por eso al agua se la llama «solvente universal», aunque no lo disuelve todo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Solvente + soluto = solución.</li>
+<li>El agua disuelve muchas sustancias, pero no todas.</li>
+<li>Una sustancia que se disuelve es soluble; si no se disuelve, es insoluble.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=309" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 306-307 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> probá disolver sal, azúcar, arena, aceite, café y harina en agua. Registrá en una tabla cuáles son solubles.</li>
+<li>Probá si el aceite disuelve una pastilla de colores o un poco de manteca. Compará con el agua.</li>
+<li>Explicale a un familiar qué es un soluto y qué es un solvente con un ejemplo de la cocina.</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>En el té con azúcar, ¿cuál es el solvente y cuál el soluto?</li>
+<li>Escribí tres sustancias solubles y tres insolubles en agua.</li>
+<li>¿Qué diferencia hay entre disolución y solución?</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=XtqzGh-VTt4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/XtqzGh-VTt4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=XtqzGh-VTt4"><small>A Cierta Ciencia</small>🚰¿Qué es una SOLUCIÓN, SOLUTO Y SOLVENTE? ⚗️ [Fácil y Rápido] | QUÍMICA |</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=jJ9YPM_iaN8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/jJ9YPM_iaN8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=jJ9YPM_iaN8"><small>Conocimiento en un click</small>¿Qué es una SOLUCIÓN, SOLUTO y SOLVENTE?</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Agua viva</strong></p>
+<p>Jesús se encontró con una mujer junto a un pozo y le dijo: “Cualquiera que bebiere de esta agua, volverá a tener sed; mas el que bebiere del agua que yo le daré, no tendrá sed jamás” (Juan 4:13-14).</p>
+<p>El agua del pozo calmaba la sed por un rato; Jesús ofrece vida eterna.</p>
+<p><strong>Para conversar:</strong> ¿Qué quiso decir Jesús con «agua viva»?</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · ¿Qué apura la disolución?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los factores que influyen en el proceso de disolución</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 308-309</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 25:2 · 1 Tesalonicenses 5:21</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<p>Algunos factores hacen que un soluto se disuelva más rápido: la <strong>temperatura</strong> (en agua caliente el azúcar se disuelve antes que en agua fría), la <strong>agitación</strong> (revolver ayuda) y el <strong>tamaño de las partículas</strong> (el azúcar molida se disuelve antes que un terrón).</p>
+<p>Para saber cuál factor influye, los científicos hacen <strong>experimentos controlados</strong>: cambian una sola cosa por vez y dejan todo lo demás igual.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Más temperatura, más agitación y partículas más chicas = disolución más rápida.</li>
+<li>En un experimento justo se cambia una sola variable.</li>
+<li>Hay un límite: si agregamos mucho azúcar, llega un momento en que ya no se disuelve más.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=311" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 308-309 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento controlado:</strong> en tres vasos con la misma cantidad de agua (fría, natural y tibia) poné una cucharadita de azúcar. Medí con un reloj cuánto tarda en disolverse. Registrá en una tabla.</li>
+<li>Repetí con un terrón entero y uno molido, y después revolviendo y sin revolver.</li>
+<li>Escribí un <strong>informe de laboratorio</strong> con pregunta, hipótesis, materiales, pasos, resultados y conclusión.</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué tres factores aceleran la disolución?</li>
+<li>¿Por qué en un experimento hay que cambiar una sola cosa por vez?</li>
+<li>¿Qué pasa si seguimos agregando azúcar a un vaso con agua?</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=diq76Iyh1z4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/diq76Iyh1z4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=diq76Iyh1z4"><small>Fenomenautas</small>Solubilidad y temperatura</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Investigar con cuidado</strong></p>
+<p>“Gloria de Dios es encubrir un asunto; Pero honra del rey es escudriñarlo” (Proverbios 25:2). Dios nos invita a investigar su creación.</p>
+<p>La Biblia también enseña a comprobar las cosas antes de creerlas: “Examinadlo todo; retened lo bueno” (1 Tesalonicenses 5:21).</p>
+<p><strong>Para conversar:</strong> ¿Por qué es importante comprobar algo antes de darlo por cierto?</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · Separar lo que se mezcló</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Distintos tipos de «aguas» y métodos de separación de mezclas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 310-311</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Malaquías 3:3 · Salmo 51:10</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Salinas_Grandes_%28Jujuy_and_Salta%29_01.jpg?width=900" alt="Salinas Grandes de Jujuy y Salta" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Salinas%20Grandes%20de%20Jujuy%20y%20Salta" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Las Salinas Grandes, entre Jujuy y Salta. El sol evaporó el agua de un antiguo lago y quedó la sal: una separación por <strong>evaporación</strong>. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>No toda el agua es igual: el agua de mar tiene sales; el agua mineral, minerales disueltos; el agua de la canilla es <strong>potable</strong>, porque se purificó para que se pueda beber; el agua destilada no tiene sales.</p>
+<p>Para separar mezclas hay distintos métodos: <strong>tamizado</strong> (con un colador, separa sólidos de distinto tamaño), <strong>filtración</strong> (separa un sólido de un líquido con un filtro), <strong>decantación</strong> (se deja reposar y lo más pesado va al fondo), <strong>imantación</strong> (con un imán) y <strong>evaporación</strong> (se calienta el agua y queda el sólido disuelto, como la sal).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Mezclas heterogéneas: tamizado, filtración, decantación, imantación.</li>
+<li>Mezclas homogéneas: evaporación o destilación.</li>
+<li>Así se obtiene la sal de las salinas: el sol evapora el agua.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=313" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 310-311 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Taller de separación:</strong> prepará agua con arena, porotos con harina, clips con arena y agua con sal. Separá cada mezcla con el método adecuado.</li>
+<li><strong>Filtro casero:</strong> con una botella cortada, algodón, arena y piedritas, armá un filtro y pasá agua con tierra. (¡Esa agua no se bebe!)</li>
+<li>Dejá un plato con agua salada al sol varios días y observá qué queda.</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué método usarías para separar: arena y agua, limaduras de hierro y arena, sal y agua?</li>
+<li>¿Qué es el agua potable?</li>
+<li>¿Cómo se obtiene la sal en las Salinas Grandes?</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=OMpBhukRHHI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OMpBhukRHHI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OMpBhukRHHI"><small>Clases Particulares en Ávila</small>💥 MÉTODOS de SEPARACIÓN de MEZCLAS Homogéneas y Heterogéneas con EJEMPLOS 💥 para NIÑOS de PRIMARIA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=PRA9lQ3Vmfw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/PRA9lQ3Vmfw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=PRA9lQ3Vmfw"><small>EnFoco</small>Mezclas y separaciones</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Purificados</strong></p>
+<p>Así como se separa lo útil de lo que ensucia, Dios purifica a los suyos. Malaquías compara a Dios con un refinador que “se sentará para afinar y limpiar la plata” (Malaquías 3:3).</p>
+<p>David oraba: “Crea en mí, oh Dios, un corazón limpio, Y renueva un espíritu recto dentro de mí” (Salmo 51:10).</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas le pedimos a Dios que limpie en nuestro corazón?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · Los materiales y el calor</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los estados de agregación de los materiales y sus cambios con el calor</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 202-211</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaías 64:8 · Zacarías 13:9</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Glacial_iceberg_in_Argentina.jpg?width=900" alt="Témpano de hielo en un lago de la Patagonia" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=T%C3%A9mpano%20de%20hielo%20en%20un%20lago%20de%20la%20Patagonia" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un témpano flotando en un lago patagónico: agua en estado <strong>sólido</strong> que, al recibir calor, se va derritiendo. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Todos los materiales pueden estar en estado <strong>sólido</strong>, <strong>líquido</strong> o <strong>gaseoso</strong>. Al darles o quitarles calor, cambian de estado: la <strong>fusión</strong> (sólido → líquido), la <strong>solidificación</strong> (líquido → sólido), la <strong>vaporización</strong> (líquido → gas) y la <strong>condensación</strong> (gas → líquido).</p>
+<p>El calor pasa siempre de los cuerpos más calientes a los más fríos. Algunos materiales, como los metales, conducen bien el calor (son <strong>conductores</strong>); otros, como la madera, el plástico o la lana, lo conducen mal (son <strong>aislantes</strong>). Para medir la temperatura usamos el <strong>termómetro</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>El agua hierve a 100 °C y se congela a 0 °C.</li>
+<li>Conductores: metales. Aislantes: madera, telgopor, lana.</li>
+<li>Por eso las ollas tienen mangos de madera o plástico.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=204" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 202-211 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> poné en una taza con agua caliente una cuchara de metal, una de madera y una de plástico. Después de un minuto, tocá con cuidado sus extremos. ¿Cuál se calentó más?</li>
+<li>Fabricá helado o gelatina y registrá los cambios de estado.</li>
+<li>Repasá con un familiar los temas de las semanas 1 a 12 para la integradora.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá los cambios de estado y un ejemplo de cada uno.</li>
+<li>¿Qué es un material conductor? ¿Y uno aislante?</li>
+<li>¿Por qué los mangos de las ollas no son de metal?</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=huVPSc9X61E" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/huVPSc9X61E/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=huVPSc9X61E"><small>Happy Learning Español</small>LOS ESTADOS DE LA MATERIA Y SUS CAMBIOS. Sólido, líquido y gaseoso | Vídeos Educativos para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=x2nKoFYolj8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/x2nKoFYolj8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=x2nKoFYolj8"><small>Smile and Learn - Español</small>Los cambios en los estados de la materia - Fusión, Vaporización, Condensación y Solidificación</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>En manos del alfarero</strong></p>
+<p>El barro blando, al cocinarse en el horno, se vuelve firme. La Biblia dice: “Ahora pues, Jehová, tú eres nuestro padre; nosotros barro, y tú el que nos formaste; así que obra de tus manos somos todos nosotros” (Isaías 64:8).</p>
+<p>A veces las dificultades son como el fuego: Dios las usa para hacernos más firmes (Zacarías 13:9).</p>
+<p><strong>Para conversar:</strong> ¿Alguna vez una dificultad te ayudó a crecer?</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Ciencias Naturales · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Ciclo del agua:</strong> dibujalo y explicá dos cambios de estado que ocurren en él.</li>
+<li><strong>Ambientes:</strong> describí la vida en el mar abierto y en las zonas oscuras.</li>
+<li><strong>Solución:</strong> en el mate cocido con azúcar, ¿cuál es el solvente y cuál el soluto?</li>
+<li><strong>Experimento:</strong> querés saber si la temperatura acelera la disolución. ¿Cómo lo harías? ¿Qué dejarías igual?</li>
+<li><strong>Separación:</strong> ¿qué método usarías para separar arena y agua? ¿Y sal y agua?</li>
+<li><strong>Calor:</strong> ¿por qué una cuchara de metal se calienta más que una de madera?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué ofreció Jesús a la mujer samaritana (Juan 4:14)?</li>
+</ol>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · La nutrición en los seres humanos</h1>
+<blockquote>
+<p><em>La alimentación saludable y los sistemas digestivo, respiratorio, circulatorio y excretor trabajando en equipo.</em> <strong>Semanas 13 a 20.</strong> <strong>Versículo de la unidad:</strong> “Te alabaré; porque formidables, maravillosas son tus obras” (Salmo 139:14).</p>
+</blockquote>
+<section id="s13" class="level2">
+<h2>Semana 13 · ¿Qué entra y qué sale del cuerpo?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las funciones de nutrición: el organismo como un sistema que intercambia materiales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 312-313 · Siempre Aprendo 5 (Manual), págs. 182-183</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 139:13-14</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<p>Nuestro cuerpo funciona como un sistema que intercambia materiales con el ambiente. <strong>Entran</strong> alimentos, agua y aire (con oxígeno). <strong>Salen</strong> materia fecal, orina, sudor y aire con dióxido de carbono.</p>
+<p>La <strong>nutrición</strong> es el conjunto de procesos que permite obtener de los alimentos y del aire lo que el cuerpo necesita para crecer, reparar sus partes y tener energía. En ella trabajan juntos cuatro sistemas: <strong>digestivo, respiratorio, circulatorio y excretor</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Nutrición ≠ alimentación: la alimentación es elegir y comer; la nutrición, todo lo que hace el cuerpo con eso.</li>
+<li>Los nutrientes son las sustancias útiles de los alimentos.</li>
+<li>El oxígeno es necesario para obtener energía de los nutrientes.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=315" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 312-313 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=184" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 182-183 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Dibujá la silueta de tu cuerpo en un papel grande y marcá con flechas de colores lo que entra y lo que sale.</li>
+<li>Armá un <strong>cuadro</strong> con cuatro columnas (digestivo, respiratorio, circulatorio, excretor) y anotá lo que ya sabés de cada uno. Completalo durante el bloque.</li>
+<li>Medí cuántas veces respirás y cuántas late tu corazón en un minuto, en reposo y después de saltar.</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué entra y qué sale de nuestro cuerpo?</li>
+<li>¿Qué diferencia hay entre alimentación y nutrición?</li>
+<li>¿Qué sistemas participan en la nutrición?</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=VuTis6DmIME" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/VuTis6DmIME/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=VuTis6DmIME"><small>Happy Learning Español</small>LA NUTRICIÓN | Videos Educativos para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=8nbtDtwE3L4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8nbtDtwE3L4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8nbtDtwE3L4"><small>Canal Encuentro</small>Seguimos educando: ¿Qué sistemas del cuerpo posibilitan la nutrición? (6° y 7°/1°) - Canal Encuentro</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Formidables y maravillosas</strong></p>
+<p>“Porque tú formaste mis entrañas; Tú me hiciste en el vientre de mi madre. Te alabaré; porque formidables, maravillosas son tus obras” (Salmo 139:13-14).</p>
+<p>Cada vez que estudiamos el cuerpo humano, descubrimos un diseño asombroso.</p>
+<p><strong>Para conversar:</strong> ¿Qué parte de tu cuerpo te parece más asombrosa? ¿Por qué?</p>
+</div>
+</section>
+</section>
+<section id="s14" class="level2">
+<h2>Semana 14 · Comer bien</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La alimentación en los humanos: la gráfica de la alimentación diaria y el etiquetado frontal</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 314-317 · Siempre Aprendo 5 (Manual), págs. 191-193</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corintios 10:31 · Daniel 1:12-15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/In_Taichung_Fruits_%26_Vegetables_Wholesale_Market_01.jpg?width=900" alt="Mercado de frutas y verduras" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Mercado%20de%20frutas%20y%20verduras" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un mercado de frutas y verduras. Este grupo de alimentos es el que más lugar ocupa en una alimentación saludable. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>Gráfica de la Alimentación Diaria</strong> de la Argentina muestra los grupos de alimentos y en qué proporción conviene comerlos: verduras y frutas (la mayor parte), legumbres, cereales y papa, leche y quesos, carnes y huevos, aceites y semillas. Los dulces y grasas se comen poco. Y lo más importante para beber es el <strong>agua</strong>.</p>
+<p>Los alimentos envasados tienen <strong>sellos negros</strong> que avisan si tienen exceso de azúcares, sodio o grasas. Comer variado y hacer actividad física todos los días ayuda a crecer sanos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Comer variado y en porciones adecuadas.</li>
+<li>Tomar agua en lugar de bebidas azucaradas.</li>
+<li>Leer los sellos de advertencia de los envases.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=317" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 314-317 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=193" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 191-193 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Registrá durante una semana lo que comés en un <strong>diario de alimentación</strong> y compará con la gráfica.</li>
+<li>Revisá los envases de la alacena: ¿cuáles tienen sellos negros? Hacé una tabla.</li>
+<li>Planificá con tu familia un <strong>menú saludable</strong> para un día y cocinen juntos una de las comidas.</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué grupo de alimentos ocupa más lugar en la gráfica? ¿Por qué?</li>
+<li>¿Qué avisan los sellos negros de los envases?</li>
+<li>Escribí un desayuno, un almuerzo y una cena saludables.</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ycJnVcbwMBM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ycJnVcbwMBM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ycJnVcbwMBM"><small>Fundación Educacional</small>Gráfica de la Alimentación Diaria para la Población Argentina</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=i9WV6oRGgoA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/i9WV6oRGgoA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=i9WV6oRGgoA"><small>Happy Learning Español</small>LOS NUTRIENTES | Videos Educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Comer para la gloria de Dios</strong></p>
+<p>Daniel y sus amigos pidieron comer legumbres y beber agua en vez de la comida del rey. Después de diez días “pareció el rostro de ellos mejor y más robusto” (Daniel 1:15).</p>
+<p>“Si, pues, coméis o bebéis, o hacéis otra cosa, hacedlo todo para la gloria de Dios” (1 Corintios 10:31). Cuidar el cuerpo también es honrar a Dios.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos honrar a Dios con nuestra forma de comer?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · El viaje de los alimentos I</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El sistema digestivo: de la boca al estómago</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 318-319 · Siempre Aprendo 5 (Manual), págs. 194-195</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 14:17</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Digestive_system_diagram_es.svg?width=900" alt="Esquema del sistema digestivo con sus partes en español" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Esquema%20del%20sistema%20digestivo%20con%20sus%20partes%20en%20espa%C3%B1ol" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>sistema digestivo</strong>: el tubo digestivo y las glándulas que lo ayudan. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>sistema digestivo</strong> está formado por el <strong>tubo digestivo</strong> (boca, faringe, esófago, estómago, intestino delgado, intestino grueso y ano) y las <strong>glándulas</strong> que lo ayudan (salivales, hígado y páncreas).</p>
+<p>En la <strong>boca</strong>, los dientes trituran el alimento y la saliva lo humedece: se forma el <strong>bolo alimenticio</strong>. Al tragar, pasa por la faringe y el esófago, que lo empuja con movimientos llamados <strong>peristálticos</strong>, hasta el <strong>estómago</strong>, donde se mezcla con jugos y se sigue transformando.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Digestión: transformación de los alimentos en nutrientes.</li>
+<li>Los movimientos peristálticos son involuntarios.</li>
+<li>Masticar bien ayuda a la digestión.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=321" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 318-319 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=196" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 194-195 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> masticá un pedacito de pan sin tragar durante un minuto. ¿Cambia su sabor? (La saliva transforma el almidón en azúcar).</li>
+<li>Con una media, empujá una pelotita de un extremo al otro para entender los movimientos peristálticos.</li>
+<li>Dibujá el sistema digestivo y nombrá sus partes.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué partes forman el tubo digestivo?</li>
+<li>¿Qué es el bolo alimenticio?</li>
+<li>¿Cómo llega el alimento de la boca al estómago?</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=_jbw0FxnaQE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/_jbw0FxnaQE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=_jbw0FxnaQE"><small>Smile and Learn - Español</small>El sistema digestivo del cuerpo humano para niños - Smile and Learn</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=0KxRStoU0AE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0KxRStoU0AE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0KxRStoU0AE"><small>Sé Curioso — TED-Ed</small>Cómo funciona su sistema digestivo - Emma Bryce</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Nos llena de sustento</strong></p>
+<p>Pablo les dijo a los habitantes de Listra que Dios “no se dejó a sí mismo sin testimonio, haciendo bien, dándonos lluvias del cielo y tiempos fructíferos, llenando de sustento y de alegría nuestros corazones” (Hechos 14:17).</p>
+<p>Cada comida es un regalo de Dios. Por eso es bueno agradecerle antes de comer.</p>
+<p><strong>Para conversar:</strong> ¿Por qué agradecemos a Dios antes de comer?</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · El viaje de los alimentos II</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El intestino: transformación y absorción de nutrientes</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, pág. 320</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 4:4</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<p>Del estómago, el alimento pasa al <strong>intestino delgado</strong>, un tubo de 6 a 7 metros que está plegado dentro del abdomen. Allí el hígado y el páncreas vuelcan sus jugos y los alimentos terminan de transformarse en nutrientes.</p>
+<p>Las paredes del intestino delgado tienen pliegues y pequeñas vellosidades por donde los nutrientes pasan a la sangre: es la <strong>absorción</strong>. Lo que no se absorbe pasa al <strong>intestino grueso</strong>, donde se absorbe agua, y forma la materia fecal, que sale por el ano.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Intestino delgado: termina la digestión y absorbe los nutrientes.</li>
+<li>Intestino grueso: absorbe agua y forma la materia fecal.</li>
+<li>Las fibras de frutas, verduras y legumbres ayudan al intestino.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=323" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>pág. 320 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con un hilo o una soga, medí 7 metros para imaginar el largo del intestino delgado. ¿Cómo entra en el cuerpo?</li>
+<li><strong>Experimento de absorción:</strong> compará cuánta agua absorbe una toalla lisa y una con muchos pliegues. ¿Por qué el intestino tiene vellosidades?</li>
+<li>Completá en tu cuadro de la semana 13 la columna del sistema digestivo.</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué pasa en el intestino delgado?</li>
+<li>¿Qué es la absorción?</li>
+<li>¿Por qué es importante comer fibras?</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=CIhwGRIBEQ8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/CIhwGRIBEQ8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=CIhwGRIBEQ8"><small>Happy Learning Español</small>El Aparato Digestivo y la Digestión | Videos para Niños de Primaria | Happy Learning</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=6zV8KGy6zGw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6zV8KGy6zGw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6zV8KGy6zGw"><small>Sé Curioso — TED-Ed</small>Cómo la comida que comes afecta a tu intestino - Shilpa Ravella</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>No solo de pan</strong></p>
+<p>Así como el cuerpo necesita nutrientes, nuestro espíritu necesita alimento. Jesús dijo: “No sólo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios” (Mateo 4:4).</p>
+<p>Leer la Biblia es alimentar el alma.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos «alimentarnos» cada día de la Palabra de Dios?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Ciencias Naturales · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Completá:</strong> en la nutrición participan los sistemas ______, ______, ______ y ______.</li>
+<li><strong>Diferenciá</strong> alimentación y nutrición.</li>
+<li><strong>Gráfica alimentaria:</strong> nombrá tres grupos de alimentos y qué bebida se recomienda.</li>
+<li><strong>Recorrido:</strong> ordená: estómago, boca, intestino delgado, esófago, intestino grueso, faringe.</li>
+<li><strong>Explicá</strong> qué es la absorción y dónde ocurre.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué comió Daniel y qué resultado tuvo?</li>
+</ol>
+</section>
+<section id="s17" class="level2">
+<h2>Semana 17 · Respirar</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El sistema respiratorio: el camino del aire y el intercambio de gases</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 321-323 · Siempre Aprendo 5 (Manual), pág. 184</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 2:7 · Salmo 150:6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Respiratory_system-es.svg?width=900" alt="Esquema del sistema respiratorio en español" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Esquema%20del%20sistema%20respiratorio%20en%20espa%C3%B1ol" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>sistema respiratorio</strong>: el aire viaja por la nariz, la faringe, la laringe, la tráquea y los bronquios hasta los pulmones. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El aire entra por la <strong>nariz</strong>, donde se calienta, se humedece y se filtra. Sigue por la <strong>faringe</strong>, la <strong>laringe</strong>, la <strong>tráquea</strong> y los <strong>bronquios</strong>, hasta llegar a los <strong>pulmones</strong>. Allí hay millones de bolsitas llamadas <strong>alvéolos</strong>.</p>
+<p>En los alvéolos, el oxígeno pasa a la sangre y el dióxido de carbono pasa de la sangre al aire, que luego sale al exhalar. El <strong>diafragma</strong>, un músculo debajo de los pulmones, ayuda a que el aire entre y salga.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Inspiración: entra aire. Espiración: sale aire.</li>
+<li>En los alvéolos ocurre el intercambio de gases.</li>
+<li>Respirar por la nariz es más saludable que por la boca.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=324" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 321-323 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=186" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 184 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Construí un <strong>modelo de pulmón</strong> con una botella cortada, un globo adentro y otro globo como diafragma.</li>
+<li>Medí tu respiración en reposo y después de correr. ¿Por qué cambia?</li>
+<li>Investigá por qué el humo del cigarrillo daña los pulmones y prepará una breve lección oral.</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí el recorrido del aire desde la nariz hasta los alvéolos.</li>
+<li>¿Qué pasa en los alvéolos?</li>
+<li>¿Para qué sirve el diafragma?</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Wq_bPoRTn7I" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Wq_bPoRTn7I/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Wq_bPoRTn7I"><small>Smile and Learn - Español</small>El sistema respiratorio del cuerpo humano para niños - Smile and Learn</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=rv4oGXi6qnA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/rv4oGXi6qnA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=rv4oGXi6qnA"><small>Mundo Zamba</small>Aprendemos sobre los Pulmones 🫁 Excursión al cuerpo humano | Zamba</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El aliento de vida</strong></p>
+<p>“Entonces Jehová Dios formó al hombre del polvo de la tierra, y sopló en su nariz aliento de vida, y fue el hombre un ser viviente” (Génesis 2:7).</p>
+<p>Cada respiración es un regalo de Dios. Por eso el último salmo dice: “Todo lo que respira alabe a JAH” (Salmo 150:6).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos alabar a Dios con nuestra vida?</p>
+</div>
+</section>
+</section>
+<section id="s18" class="level2">
+<h2>Semana 18 · El corazón y la sangre</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El sistema circulatorio: el circuito que recorre la sangre</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 324-325 · Siempre Aprendo 5 (Manual), pág. 185</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Levítico 17:11 · 1 Juan 1:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Circulatory_System_es.svg?width=900" alt="Esquema del sistema circulatorio en español" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Esquema%20del%20sistema%20circulatorio%20en%20espa%C3%B1ol" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>sistema circulatorio</strong>: en rojo, la sangre con oxígeno; en azul, la que vuelve al corazón. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>sistema circulatorio</strong> está formado por el <strong>corazón</strong>, los <strong>vasos sanguíneos</strong> (arterias, venas y capilares) y la <strong>sangre</strong>. El corazón es un músculo que funciona como una bomba: late unas 70 a 100 veces por minuto en un chico de tu edad.</p>
+<p>La sangre lleva los nutrientes y el oxígeno a todas las células del cuerpo y recoge los desechos y el dióxido de carbono. Hace dos recorridos: uno hacia los pulmones, donde se carga de oxígeno, y otro hacia todo el cuerpo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Arterias: llevan sangre desde el corazón. Venas: la traen al corazón.</li>
+<li>Capilares: vasos finísimos donde se intercambian sustancias.</li>
+<li>El ejercicio fortalece el corazón.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=327" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 324-325 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=187" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 185 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Tomate el <strong>pulso</strong> en la muñeca en reposo y después de saltar un minuto. Registrá los datos en una tabla y hacé un gráfico.</li>
+<li>Armá un <strong>estetoscopio casero</strong> con un embudo y una manguera, y escuchá el corazón de un familiar.</li>
+<li>Dibujá el circuito de la sangre con rojo (con oxígeno) y azul (con dióxido de carbono).</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué partes forman el sistema circulatorio?</li>
+<li>¿Qué transporta la sangre?</li>
+<li>¿Por qué el corazón late más rápido cuando corremos?</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=nsSg4Eq3LEo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/nsSg4Eq3LEo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=nsSg4Eq3LEo"><small>Happy Learning Español</small>EL SISTEMA CIRCULATORIO | Vídeos Educativos para Niños de Primaria | Happy Learning</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=zO0gj6cCtE8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/zO0gj6cCtE8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=zO0gj6cCtE8"><small>Mundo Zamba</small>¡Aprende todo sobre tu Corazón! 💓👨🏻‍⚕️  - Excursión al cuerpo humano 🩻</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La vida está en la sangre</strong></p>
+<p>Hace más de tres mil años la Biblia dijo: “la vida de la carne en la sangre está” (Levítico 17:11). Hoy sabemos que la sangre lleva a cada célula lo que necesita para vivir.</p>
+<p>La Biblia también enseña que la sangre de Jesús, derramada en la cruz, “nos limpia de todo pecado” (1 Juan 1:7).</p>
+<p><strong>Para conversar:</strong> ¿Por qué la sangre es una buena imagen de lo que Jesús hizo por nosotros?</p>
+</div>
+</section>
+</section>
+<section id="s19" class="level2">
+<h2>Semana 19 · Eliminar los desechos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La excreción de los desechos y la formación de la orina</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 326-327 · Siempre Aprendo 5 (Manual), pág. 186</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 51:2 · Isaías 1:18</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Urinary_system.jpg?width=900" alt="Modelo del sistema urinario" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Modelo%20del%20sistema%20urinario" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un modelo del sistema urinario: los riñones, los uréteres y la vejiga. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Las células producen <strong>desechos</strong> que hay que eliminar. El <strong>sistema excretor</strong> se encarga de eso. Los <strong>riñones</strong> filtran la sangre y forman la <strong>orina</strong>, que baja por los uréteres hasta la <strong>vejiga</strong> y sale por la uretra.</p>
+<p>También eliminamos desechos con el sudor, por la piel, y con el aire que exhalamos, por los pulmones. Tomar suficiente agua ayuda a los riñones a trabajar bien.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Riñones: filtran la sangre.</li>
+<li>Vejiga: guarda la orina.</li>
+<li>Excretar = eliminar desechos de las células.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=329" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 326-327 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=188" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 186 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Modelo de riñón:</strong> pasá agua con arena y colorante por un filtro de café. ¿Qué queda en el filtro y qué pasa?</li>
+<li>Registrá cuántos vasos de agua tomás por día durante una semana.</li>
+<li>Completá en tu cuadro las columnas de los sistemas respiratorio, circulatorio y excretor.</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué órganos forman el sistema excretor?</li>
+<li>¿Cómo se forma la orina?</li>
+<li>Nombrá tres formas en que el cuerpo elimina desechos.</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=oxJ6DsTwA5E" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/oxJ6DsTwA5E/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=oxJ6DsTwA5E"><small>Smile and Learn - Español</small>SISTEMA EXCRETOR 🧍🏻‍♂️ El aparato urinario y las glándulas sudoríparas 🧬 Ciencia para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=VhF3mreqUQc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/VhF3mreqUQc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=VhF3mreqUQc"><small>Happy Learning Español</small>EL APARATO EXCRETOR | Videos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Lavados por dentro</strong></p>
+<p>El cuerpo tiene un sistema para limpiarse. El corazón también necesita limpieza, pero eso solo lo puede hacer Dios: “Lávame más y más de mi maldad, Y límpiame de mi pecado” (Salmo 51:2).</p>
+<p>“Si vuestros pecados fueren como la grana, como la nieve serán emblanquecidos” (Isaías 1:18).</p>
+<p><strong>Para conversar:</strong> ¿Qué hacemos cuando sabemos que hicimos algo mal?</p>
+</div>
+</section>
+</section>
+<section id="s20" class="level2">
+<h2>Semana 20 · Un equipo perfecto</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cómo se relacionan los sistemas de la nutrición; conservación de alimentos y prevención</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 328-329 · Siempre Aprendo 5 (Manual), págs. 178-181 · Siempre Aprendo 5 (Manual), pág. 196</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corintios 12:21-26</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los cuatro sistemas trabajan en equipo: el <strong>digestivo</strong> obtiene los nutrientes, el <strong>respiratorio</strong> incorpora el oxígeno, el <strong>circulatorio</strong> los lleva a todas las células y retira los desechos, y el <strong>excretor</strong> los elimina. Si uno falla, todo el cuerpo lo siente.</p>
+<p>Para mantenernos sanos también importa cómo guardamos los alimentos. Algunos microorganismos los arruinan o causan enfermedades. Por eso usamos <strong>métodos de conservación</strong>: heladera, freezer, envasado, salado, secado o pasteurización. Y siempre, lavarse las manos antes de comer.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Ningún sistema trabaja solo.</li>
+<li>Frío, calor, secado, sal y envasado frenan a los microorganismos.</li>
+<li>Mirar la fecha de vencimiento de los alimentos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=331" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 328-329 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=180" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 178-181 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=198" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 196 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Presentá tu <strong>cuadro de los cuatro sistemas</strong> en una lección oral a tu familia.</li>
+<li><strong>Experimento:</strong> dejá una rodaja de pan en la heladera y otra fuera, en una bolsa. Observalas durante una semana (sin abrir la bolsa).</li>
+<li>Armá un <strong>mapa conceptual</strong> que muestre cómo se relacionan los cuatro sistemas.</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo trabajan juntos los cuatro sistemas de la nutrición?</li>
+<li>Nombrá tres métodos de conservación de alimentos.</li>
+<li>¿Qué pasó con el pan del experimento? ¿Por qué?</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=nj168qvxJzg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/nj168qvxJzg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=nj168qvxJzg"><small>La Eduteca</small>La Eduteca - La función de nutrición</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=OaoMlTpsrn0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OaoMlTpsrn0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OaoMlTpsrn0"><small>Instituto Canadiense</small>Conservación de los Alimentos - Ciencias Naturales 4° Primaria - Pág 90</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Todos los miembros se necesitan</strong></p>
+<p>Pablo usa el cuerpo para enseñar sobre la iglesia: “Ni el ojo puede decir a la mano: No te necesito… si un miembro padece, todos los miembros se duelen con él” (1 Corintios 12:21, 26).</p>
+<p>Como los sistemas del cuerpo, los hijos de Dios se necesitan unos a otros.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés ayudar a alguien de tu familia o de tu iglesia esta semana?</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Ciencias Naturales · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Recorrido del aire:</strong> escribilo desde la nariz hasta los alvéolos.</li>
+<li><strong>Alvéolos:</strong> ¿qué gases se intercambian allí?</li>
+<li><strong>Circulatorio:</strong> ¿qué diferencia hay entre arterias y venas?</li>
+<li><strong>Excretor:</strong> ¿qué hacen los riñones?</li>
+<li><strong>Mapa conceptual:</strong> mostrá cómo se relacionan los cuatro sistemas de la nutrición.</li>
+<li><strong>Conservación:</strong> nombrá dos métodos para conservar alimentos.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña 1 Corintios 12 con el ejemplo del cuerpo?</li>
+</ol>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · La Tierra, la Luna y el cielo</h1>
+<blockquote>
+<p><em>El movimiento de la Luna y los astros en el cielo, las fases lunares, los eclipses, el Sistema Solar y los movimientos de la Tierra.</em> <strong>Semanas 21 a 26.</strong> <strong>Versículo de la unidad:</strong> “Hizo la luna para los tiempos; El sol conoce su ocaso” (Salmo 104:19).</p>
+</blockquote>
+<section id="s21" class="level2">
+<h2>Semana 21 · Mirar el cielo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El movimiento diario de la Luna y de los astros en el cielo</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 330-334</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 19:1-6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Full_Moon_Luc_Viatour.jpg?width=900" alt="La Luna llena" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=La%20Luna%20llena" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La Luna llena. No tiene luz propia: brilla porque refleja la luz del Sol. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Si observamos el cielo a lo largo del día y de la noche, vemos que el Sol, la Luna y las estrellas parecen moverse: salen por el <strong>este</strong> y se ponen por el <strong>oeste</strong>. Ese es el <strong>movimiento diario</strong> de los astros.</p>
+<p>En realidad, quien se mueve es la Tierra, que gira sobre sí misma. Para observar el cielo necesitamos un lugar con buena vista del horizonte, una brújula para orientarnos, un reloj y un cuaderno para registrar.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Los astros salen por el este y se ponen por el oeste.</li>
+<li>El movimiento diario se debe a la rotación de la Tierra.</li>
+<li>Nunca hay que mirar el Sol directamente.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=333" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 330-334 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Diario del cielo:</strong> durante una noche, observá la Luna cada hora desde el mismo lugar y dibujá su posición respecto de un árbol o una casa.</li>
+<li>Con una brújula, ubicá los puntos cardinales desde tu ventana o tu patio.</li>
+<li>Usá con un adulto el programa gratuito Stellarium para ver el cielo de hoy.</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por dónde sale y por dónde se pone la Luna?</li>
+<li>¿Por qué parece que los astros se mueven?</li>
+<li>¿Qué necesitamos para observar el cielo?</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=EbfW0YEca-Q" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/EbfW0YEca-Q/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=EbfW0YEca-Q"><small>Ciencias Naturales - Wix</small>Simulación de cambios en la posición y aspecto con el que vemos a la luna desde Mataderos en 40 dias</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=pWrE7jSyV7g" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/pWrE7jSyV7g/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=pWrE7jSyV7g"><small>Isra</small>Movimiento aparente de la Luna</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Los cielos cuentan</strong></p>
+<p>“Los cielos cuentan la gloria de Dios, Y el firmamento anuncia la obra de sus manos. Un día emite palabra a otro día, Y una noche a otra noche declara sabiduría” (Salmo 19:1-2).</p>
+<p>El salmo describe al sol que sale “de un extremo de los cielos… y su curso hasta el término de ellos” (Salmo 19:6).</p>
+<p><strong>Para conversar:</strong> Si los cielos «hablan», ¿qué dicen de Dios?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · La Luna se corre</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El movimiento propio de la Luna en el cielo de un día a otro</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 335-336</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:16-18 · Jeremías 31:35-36</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<p>Además del movimiento diario, la Luna tiene un <strong>movimiento propio</strong>: cada día sale aproximadamente <strong>50 minutos más tarde</strong> que el día anterior y aparece un poco más hacia el este entre las estrellas.</p>
+<p>Esto pasa porque la Luna gira alrededor de la Tierra: tarda unos <strong>27 días</strong> en dar una vuelta completa. Por eso, si la observamos a la misma hora varios días seguidos, la vemos en distintos lugares del cielo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>La Luna gira alrededor de la Tierra en unos 27 días.</li>
+<li>Cada día sale unos 50 minutos más tarde.</li>
+<li>La Luna no tiene luz propia: refleja la luz del Sol.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=338" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 335-336 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Observación de una semana:</strong> todos los días a la misma hora, dibujá dónde está la Luna (si se ve) respecto de un punto fijo del horizonte.</li>
+<li>Buscá en el calendario o en internet a qué hora sale la Luna cada día de esta semana y hacé una tabla.</li>
+<li>Representá con una pelota (Tierra) y una naranja (Luna) cómo gira la Luna alrededor de la Tierra.</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es el movimiento propio de la Luna?</li>
+<li>¿Cuánto tarda la Luna en dar una vuelta alrededor de la Tierra?</li>
+<li>¿Por qué la Luna brilla si no tiene luz propia?</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=njGbNjwhbk0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/njGbNjwhbk0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=njGbNjwhbk0"><small>Astronomiaweb</small>¿La Luna gira sobre su propio eje y vemos la misma cara?</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Fiel como la Luna</strong></p>
+<p>Dios hizo “la lumbrera menor para que señorease en la noche” (Génesis 1:16). La Luna sigue su recorrido con una exactitud asombrosa.</p>
+<p>Dios usó ese orden para mostrar su fidelidad: “Si faltaren estas leyes delante de mí, dice Jehová, también la descendencia de Israel faltará” (Jeremías 31:36). ¡Dios cumple sus promesas!</p>
+<p><strong>Para conversar:</strong> ¿Qué promesas de Dios te dan seguridad?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · Las caras de la Luna</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cambios en el aspecto visible de la Luna: las fases lunares</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 337-340 · Siempre Aprendo 5 (Manual), pág. 230</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 104:19 · Génesis 1:14</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Galileo_moon_phases.jpg?width=900" alt="Dibujos de las fases de la Luna hechos por Galileo" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Dibujos%20de%20las%20fases%20de%20la%20Luna%20hechos%20por%20Galileo" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Dibujos de la Luna hechos por Galileo Galilei en 1609, de los primeros observados con un telescopio. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La Luna siempre es una esfera, pero la vemos con formas distintas: son las <strong>fases lunares</strong>. Como no tiene luz propia, vemos la parte iluminada por el Sol que queda de frente a la Tierra.</p>
+<p>Las cuatro fases principales son <strong>luna nueva</strong> (no se ve), <strong>cuarto creciente</strong>, <strong>luna llena</strong> y <strong>cuarto menguante</strong>. El ciclo completo dura unos <strong>29 días y medio</strong>. En el hemisferio sur, el cuarto creciente se ve como una «C».</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Luna nueva → cuarto creciente → luna llena → cuarto menguante.</li>
+<li>El ciclo de fases dura unos 29,5 días.</li>
+<li>En el hemisferio sur la Luna creciente tiene forma de C.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=340" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 337-340 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=232" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 230 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Modelo de fases:</strong> en una habitación oscura, con una linterna (Sol) y una pelota blanca (Luna), girá alrededor de tu cabeza (Tierra) y observá las fases.</li>
+<li><strong>Calendario lunar:</strong> dibujá la Luna cada noche durante un mes.</li>
+<li>Hacé las fases con galletitas rellenas raspando el relleno y pegalas en orden en un afiche.</li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué la Luna parece cambiar de forma?</li>
+<li>Dibujá y nombrá las cuatro fases principales.</li>
+<li>¿Cuánto dura el ciclo de las fases?</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=GBr9wij6-zg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/GBr9wij6-zg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=GBr9wij6-zg"><small>Smile and Learn - Español</small>FASES DE LA LUNA para niños 🌕🌗🌘🌓 Luna nueva, creciente, llena y menguante</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=BmmwlZpUp8k" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/BmmwlZpUp8k/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=BmmwlZpUp8k"><small>Happy Learning Español</small>LA LUNA Y SUS FASES | LA TIERRA Y EL ESPACIO PARA NIÑOS | Happy Learning 🌏🌘🔁</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La Luna marca los tiempos</strong></p>
+<p>“Hizo la luna para los tiempos; El sol conoce su ocaso” (Salmo 104:19). En la Biblia, el calendario de Israel se organizaba según la Luna: cada mes empezaba con la luna nueva.</p>
+<p>Dios puso las lumbreras en el cielo “para señales para las estaciones, para días y años” (Génesis 1:14).</p>
+<p><strong>Para conversar:</strong> ¿Por qué es útil que la Luna tenga un ciclo tan regular?</p>
+</div>
+</section>
+</section>
+<section id="s24" class="level2">
+<h2>Semana 24 · Eclipses</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los eclipses y el sistema Sol-Tierra-Luna</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 341-343 · Siempre Aprendo 5 (Manual), pág. 228 · Siempre Aprendo 5 (Manual), pág. 231</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 23:44-45 · Isaías 40:26</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Eclipse_Solar_Total_del_02.07.2019_-_RN_N%C2%B02_-_Km._140_-_Prov._Buenos_Aires_%28Argentina%29.jpg?width=900" alt="Eclipse total de Sol de 2019 en la provincia de Buenos Aires" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Eclipse%20total%20de%20Sol%20de%202019%20en%20la%20provincia%20de%20Buenos%20Aires" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El eclipse total de Sol del 2 de julio de 2019, visto desde la provincia de Buenos Aires. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Un <strong>eclipse</strong> ocurre cuando el Sol, la Tierra y la Luna se alinean. En un <strong>eclipse de Sol</strong>, la Luna se pone entre el Sol y la Tierra y tapa el Sol: ¡de día se hace casi de noche! En un <strong>eclipse de Luna</strong>, la Tierra se pone entre el Sol y la Luna, y la sombra de la Tierra cubre la Luna, que se ve rojiza.</p>
+<p>Los eclipses se pueden calcular con muchos años de anticipación, porque los movimientos de la Tierra y la Luna son muy ordenados.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Eclipse de Sol: Sol – Luna – Tierra. Solo en luna nueva.</li>
+<li>Eclipse de Luna: Sol – Tierra – Luna. Solo en luna llena.</li>
+<li>Un eclipse de Sol nunca se mira sin anteojos especiales certificados.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=344" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 341-343 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=230" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 228 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=233" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 231 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con una linterna, una pelota grande y una chica, representá un eclipse de Sol y uno de Luna. Sacá fotos o dibujalo.</li>
+<li>Investigá cuándo será el próximo eclipse visible desde la Argentina.</li>
+<li>Repasá con un familiar los temas de las semanas 13 a 24 para la integradora.</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un eclipse de Sol? ¿Y uno de Luna?</li>
+<li>¿En qué fase lunar puede haber un eclipse de Luna?</li>
+<li>¿Por qué no hay que mirar el Sol durante un eclipse?</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=LORLGccN93Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/LORLGccN93Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=LORLGccN93Y"><small>Smile and Learn - Español</small>Los Eclipses para niños - Eclipse Solar y Eclipse Lunar - ¿Qué es un eclipse?</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=_zMk0NhycJQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/_zMk0NhycJQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=_zMk0NhycJQ"><small>Happy Learning Español</small>Los Eclipses | Vídeos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El que ordena los astros</strong></p>
+<p>Cuando Jesús murió en la cruz, “hubo tinieblas sobre toda la tierra hasta la hora novena. Y el sol se oscureció” (Lucas 23:44-45). No fue un eclipse común (era tiempo de luna llena, en la Pascua): fue una señal de Dios.</p>
+<p>“Levantad en alto vuestros ojos, y mirad quién creó estas cosas; él saca y cuenta su ejército” (Isaías 40:26).</p>
+<p><strong>Para conversar:</strong> ¿Por qué creés que el cielo se oscureció cuando murió Jesús?</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Ciencias Naturales · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Nutrición:</strong> explicá cómo llega un nutriente desde un alimento hasta una célula del pie.</li>
+<li><strong>Salud:</strong> escribí tres hábitos saludables relacionados con los sistemas que estudiaste.</li>
+<li><strong>Cielo:</strong> ¿por dónde sale la Luna? ¿Por qué parece moverse durante la noche?</li>
+<li><strong>Movimiento propio:</strong> ¿cuánto más tarde sale la Luna cada día?</li>
+<li><strong>Fases:</strong> dibujá y nombrá las cuatro fases principales. ¿Cuánto dura el ciclo?</li>
+<li><strong>Eclipses:</strong> dibujá cómo se ubican el Sol, la Tierra y la Luna en un eclipse de Luna.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice el Salmo 104:19 sobre la Luna?</li>
+</ol>
+</section>
+<section id="s25" class="level2">
+<h2>Semana 25 · Nuestro vecindario en el espacio</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El Universo y el Sistema Solar</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 226-227</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 8:3-4 · Isaías 40:22</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<p>La Tierra forma parte del <strong>Sistema Solar</strong>: el Sol, una estrella, y los ocho planetas que giran a su alrededor (Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno), con sus lunas, asteroides y cometas.</p>
+<p>El Sistema Solar es parte de una <strong>galaxia</strong>, la Vía Láctea, que tiene miles de millones de estrellas. Y el <strong>Universo</strong> tiene miles de millones de galaxias. ¡Es inmensamente grande!</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Los planetas interiores son rocosos; los exteriores, gigantes gaseosos o helados.</li>
+<li>La Tierra es el tercer planeta desde el Sol.</li>
+<li>La Vía Láctea se ve como una franja blanca en el cielo oscuro.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=228" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 226-227 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé una <strong>maqueta del Sistema Solar</strong> con pelotitas de distintos tamaños.</li>
+<li>Armá una <strong>ficha</strong> de un planeta con su tamaño, distancia al Sol y una curiosidad.</li>
+<li>Si podés, salí al campo una noche sin luna y buscá la Vía Láctea y la Cruz del Sur.</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá los ocho planetas en orden desde el Sol.</li>
+<li>¿Qué es una galaxia? ¿Cómo se llama la nuestra?</li>
+<li>¿Qué tiene de especial la Tierra para que haya vida?</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ZykXgSqet6A" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ZykXgSqet6A/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ZykXgSqet6A"><small>Happy Learning Español</small>El Sistema Solar | Videos Educativos para Niños  | Happy Learning</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>¿Qué es el hombre?</strong></p>
+<p>David, mirando el cielo, se preguntaba: “Cuando veo tus cielos, obra de tus dedos, La luna y las estrellas que tú formaste, Digo: ¿Qué es el hombre, para que tengas de él memoria?” (Salmo 8:3-4).</p>
+<p>El Universo es enorme, pero el Dios que lo creó se acuerda de cada uno de nosotros.</p>
+<p><strong>Para conversar:</strong> ¿Cómo te sentís al pensar que el Creador del Universo te conoce?</p>
+</div>
+</section>
+</section>
+<section id="s26" class="level2">
+<h2>Semana 26 · La Tierra gira y viaja</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Movimientos reales de la Tierra: rotación, traslación, el día, la noche y las estaciones</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 220-221 · Siempre Aprendo 5 (Manual), pág. 229</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 8:22</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?width=900" alt="La Tierra vista desde un satélite" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=La%20Tierra%20vista%20desde%20un%20sat%C3%A9lite" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La Tierra vista desde un satélite. Gira sobre sí misma (rotación) y alrededor del Sol (traslación). <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La Tierra hace dos movimientos principales. La <strong>rotación</strong>: gira sobre sí misma en unas 24 horas, y eso produce el <strong>día y la noche</strong>. La <strong>traslación</strong>: da una vuelta alrededor del Sol en 365 días y unas horas, es decir, un año.</p>
+<p>Como el eje de la Tierra está inclinado, durante el año los rayos del Sol llegan de distinta manera a cada hemisferio: así se producen las <strong>estaciones</strong>. Cuando en la Argentina es verano, en Europa es invierno.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Rotación: 24 horas → día y noche.</li>
+<li>Traslación: 365 días → un año y las estaciones.</li>
+<li>Cada cuatro años hay un año bisiesto de 366 días.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=222" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 220-221 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=231" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 229 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con una linterna y una pelota (o un globo terráqueo), mostrá cómo se producen el día y la noche.</li>
+<li>Pinchá una naranja con un palito inclinado y hacela girar alrededor de una lámpara para entender las estaciones.</li>
+<li><strong>Entrevista</strong> a un familiar sobre cómo cambia la vida en el campo o en la ciudad en cada estación.</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la rotación? ¿Qué produce?</li>
+<li>¿Qué es la traslación? ¿Cuánto dura?</li>
+<li>¿Por qué cuando acá es verano en España es invierno?</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=6kBlgCozIQc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6kBlgCozIQc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6kBlgCozIQc"><small>Smile and Learn - Español</small>Rotación y Traslación de la Tierra - Los movimientos del planeta Tierra</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=QJ97O6xDXKY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/QJ97O6xDXKY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=QJ97O6xDXKY"><small>Smile and Learn - Español</small>Las Estaciones del Año para niños - Primavera, Verano, Otoño e Invierno - ¿Qué son las estaciones?</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Una promesa para siempre</strong></p>
+<p>Después del Diluvio, Dios prometió: “Mientras la tierra permanezca, no cesarán la sementera y la siega, el frío y el calor, el verano y el invierno, y el día y la noche” (Génesis 8:22).</p>
+<p>Cada amanecer y cada cambio de estación nos recuerdan que Dios cumple sus promesas.</p>
+<p><strong>Para conversar:</strong> ¿Qué estación te gusta más? ¿Qué regalos de Dios disfrutás en ella?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u5" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Unidad 5 · Los materiales, la luz y el sonido</h1>
+<blockquote>
+<p><em>Materiales opacos, transparentes y translúcidos, las sombras, la reflexión de la luz, la transmisión del sonido y sus características.</em> <strong>Semanas 27 a 32.</strong> <strong>Versículo de la unidad:</strong> “Y dijo Dios: Sea la luz; y fue la luz” (Génesis 1:3).</p>
+</blockquote>
+<section id="s27" class="level2">
+<h2>Semana 27 · La luz y los materiales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La luz en la vida cotidiana: materiales opacos, transparentes y translúcidos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 344-345</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:3 · Juan 8:12</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Stained_glass_window_in_the_Saint_Antony_church_in_St._Ulrich_in_Gr%C3%B6den.jpg?width=900" alt="Vitral de colores de una iglesia" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Vitral%20de%20colores%20de%20una%20iglesia" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un vitral: el vidrio de colores es <strong>translúcido</strong> o transparente y deja pasar la luz. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los objetos se comportan de distinta manera con la luz. Los materiales <strong>transparentes</strong>, como el vidrio o el agua limpia, dejan pasar la luz y podemos ver a través de ellos. Los <strong>translúcidos</strong>, como el papel manteca o un vidrio esmerilado, dejan pasar parte de la luz, pero no vemos con claridad.</p>
+<p>Los <strong>opacos</strong>, como la madera, el cartón o el metal, no dejan pasar la luz. Las <strong>fuentes de luz</strong> pueden ser naturales (el Sol, las estrellas, el fuego, las luciérnagas) o artificiales (lámparas, linternas).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Transparente: deja pasar la luz y se ve a través.</li>
+<li>Translúcido: deja pasar parte de la luz.</li>
+<li>Opaco: no deja pasar la luz.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=347" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 344-345 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Clasificación con linterna:</strong> probá con 15 materiales de tu casa y hacé una tabla de transparentes, translúcidos y opacos.</li>
+<li>Fabricá un <strong>vitral</strong> con papel celofán de colores y cartulina negra y pegalo en una ventana.</li>
+<li>Hacé una lista de fuentes de luz naturales y artificiales.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Definí transparente, translúcido y opaco con un ejemplo de cada uno.</li>
+<li>¿Por qué las ventanas son de vidrio y las puertas de madera?</li>
+<li>Nombrá tres fuentes de luz naturales.</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ibvhJX2f2y8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ibvhJX2f2y8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ibvhJX2f2y8"><small>Astraway</small>OBJETOS TRANSPARENTES, TRANSLÚCIDOS Y OPACOS (Características y Ejemplos)👩‍🏫🌞</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=FL0taZbSqj0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/FL0taZbSqj0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=FL0taZbSqj0"><small>Happy Learning Español</small>¿Qué es la luz? La luz y los materiales | Aprende con Dani</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La luz del mundo</strong></p>
+<p>Lo primero que Dios creó fue la luz: “Y dijo Dios: Sea la luz; y fue la luz” (Génesis 1:3).</p>
+<p>Jesús dijo: “Yo soy la luz del mundo; el que me sigue, no andará en tinieblas, sino que tendrá la luz de la vida” (Juan 8:12).</p>
+<p><strong>Para conversar:</strong> ¿En qué se parece Jesús a la luz?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · La luz viaja en línea recta</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El movimiento y la intensidad de la luz: el experimento de las rendijas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 346-347</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 119:105 · Proverbios 4:18</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<p>La luz viaja en <strong>línea recta</strong>, a una velocidad enorme: unos 300.000 kilómetros por segundo. Por eso no podemos ver lo que hay detrás de una esquina, y por eso los rayos de sol que entran por una rendija se ven como líneas rectas.</p>
+<p>La <strong>intensidad</strong> de la luz disminuye a medida que nos alejamos de la fuente: una linterna ilumina mucho de cerca y poco de lejos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>La luz se propaga en línea recta.</li>
+<li>Es lo más rápido que existe: tarda unos 8 minutos en llegar del Sol a la Tierra.</li>
+<li>Cuanto más lejos de la fuente, menos intensa es la luz.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=349" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 346-347 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento de las rendijas:</strong> hacé un agujero en el mismo lugar de tres cartulinas paradas en fila. Mirá una vela o una linterna a través de ellas. ¿Qué pasa si movés una?</li>
+<li>Fabricá una <strong>cámara oscura</strong> con una caja de zapatos, un agujerito y papel manteca. ¿Cómo se ve la imagen?</li>
+<li>Con una linterna, iluminá una pared desde cerca y desde lejos. Registrá lo que observás.</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo viaja la luz? Contá el experimento de las rendijas.</li>
+<li>¿Qué pasa con la intensidad de la luz al alejarse de la fuente?</li>
+<li>¿Cómo se veía la imagen en la cámara oscura?</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=74H_6AfYSDc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/74H_6AfYSDc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=74H_6AfYSDc"><small>EnFoco</small>La propagación de la luz</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=hukIxkPqfM4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/hukIxkPqfM4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=hukIxkPqfM4"><small>Smile and Learn - Español</small>LA LUZ 💡 Ciencias para niños ⚡ Parte 1</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Una lámpara en el camino</strong></p>
+<p>“Lámpara es a mis pies tu palabra, Y lumbrera a mi camino” (Salmo 119:105). La Palabra de Dios ilumina nuestras decisiones.</p>
+<p>“Mas la senda de los justos es como la luz de la aurora, Que va en aumento hasta que el día es perfecto” (Proverbios 4:18).</p>
+<p><strong>Para conversar:</strong> ¿Qué versículo te ayudó a tomar una buena decisión?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Ciencias Naturales · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Sistema Solar:</strong> nombrá los planetas en orden.</li>
+<li><strong>Movimientos:</strong> explicá qué producen la rotación y la traslación.</li>
+<li><strong>Estaciones:</strong> ¿por qué hay estaciones?</li>
+<li><strong>Materiales:</strong> clasificá: vidrio de ventana, papel manteca, cartón, agua limpia, madera.</li>
+<li><strong>Luz:</strong> ¿cómo comprobaste que la luz viaja en línea recta?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dijo Jesús en Juan 8:12?</li>
+</ol>
+</section>
+<section id="s29" class="level2">
+<h2>Semana 29 · Sombras</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La luz y las sombras: cómo se forman y de qué depende su tamaño</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 348-349</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 91:1 · Santiago 1:17</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<p>Cuando un objeto opaco se interpone en el camino de la luz, detrás de él se forma una <strong>sombra</strong>: una zona a la que la luz no llega. Como la luz viaja en línea recta, la sombra tiene la forma del contorno del objeto.</p>
+<p>El <strong>tamaño</strong> de la sombra depende de la distancia entre la fuente de luz y el objeto: cuanto más cerca está la linterna del objeto, más grande es la sombra. Al aire libre, las sombras son largas a la mañana y a la tarde, y cortas al mediodía.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Para que haya sombra hace falta una fuente de luz, un objeto opaco y una superficie.</li>
+<li>Fuente cerca del objeto: sombra grande.</li>
+<li>Al mediodía las sombras son más cortas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=351" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 348-349 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Teatro de sombras:</strong> con una sábana, una lámpara y siluetas de cartón, prepará una obra corta (por ejemplo, una historia bíblica) para tu familia.</li>
+<li>Medí tu sombra en el patio a las 9, a las 12 y a las 16. Registrá los datos y hacé un gráfico.</li>
+<li>Fabricá un <strong>reloj de sol</strong> con un palito y piedras.</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué se necesita para que se forme una sombra?</li>
+<li>¿Cómo podés hacer que una sombra sea más grande?</li>
+<li>¿Por qué las sombras son más cortas al mediodía?</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=1QuuqzXnvwE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/1QuuqzXnvwE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=1QuuqzXnvwE"><small>EnFoco</small>Características de las sombras</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=-HlIfIZdGuM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-HlIfIZdGuM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-HlIfIZdGuM"><small>Universitat de Barcelona</small>Ciencia Animada. Episodio 2. Sombras</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>A la sombra del Omnipotente</strong></p>
+<p>En el desierto, una sombra es un refugio del calor. “El que habita al abrigo del Altísimo Morará bajo la sombra del Omnipotente” (Salmo 91:1).</p>
+<p>Las sombras cambian durante el día, pero Dios no cambia: en Él “no hay mudanza, ni sombra de variación” (Santiago 1:17).</p>
+<p><strong>Para conversar:</strong> ¿En qué momentos buscás refugio en Dios?</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · Espejos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El reflejo de la luz y los tipos de reflexión</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 350-351</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>2 Corintios 3:18 · Mateo 5:16</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Hood_reflected_in_Mirror_Lake%2C_Oregon.jpg?width=900" alt="Montaña reflejada en un lago" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Monta%C3%B1a%20reflejada%20en%20un%20lago" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una montaña reflejada en el agua quieta de un lago: un ejemplo de <strong>reflexión especular</strong>. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Cuando la luz choca contra una superficie, rebota: es la <strong>reflexión</strong>. Si la superficie es lisa y pulida, como un espejo o el agua quieta, la luz rebota ordenada y vemos una imagen: es la <strong>reflexión especular</strong>.</p>
+<p>Si la superficie es rugosa, como una pared o un papel, la luz rebota en todas direcciones y no vemos imagen: es la <strong>reflexión difusa</strong>. ¡Gracias a ella podemos ver los objetos que no tienen luz propia!</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Reflexión especular: superficies lisas, se forma imagen.</li>
+<li>Reflexión difusa: superficies rugosas, no hay imagen.</li>
+<li>En el espejo la imagen se ve invertida de izquierda a derecha.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=353" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 350-351 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Fabricá un <strong>periscopio</strong> con una caja de leche y dos espejitos.</li>
+<li>Escribí tu nombre de modo que se pueda leer correctamente en un espejo.</li>
+<li>Con un espejito, desviá un rayo de sol o de linterna para «iluminar» un objetivo.</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la reflexión de la luz?</li>
+<li>¿Qué diferencia hay entre reflexión especular y difusa?</li>
+<li>¿Cómo funciona el periscopio que armaste?</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=6hhm552J_yI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6hhm552J_yI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6hhm552J_yI"><small>Smile and Learn - Español</small>La luz: REFLEXIÓN Y REFRACIÓN 💡 Ciencias para niños ⚡ Parte 2 🌈</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=NJjbBRQZGyw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NJjbBRQZGyw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NJjbBRQZGyw"><small>Educación para Compartir</small>CÓMO FUNCIONAN LOS ESPEJOS - (explicación científica)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Reflejar a Jesús</strong></p>
+<p>La Luna no tiene luz propia, refleja la del Sol. Así también los cristianos reflejan a Jesús: “mirando a cara descubierta como en un espejo la gloria del Señor, somos transformados de gloria en gloria en la misma imagen” (2 Corintios 3:18).</p>
+<p>“Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre” (Mateo 5:16).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos «reflejar» a Jesús en casa?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · ¿Cómo viaja el sonido?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los sonidos en la vida cotidiana y la transmisión del sonido por distintos medios</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 352-355 · Siempre Aprendo 5 (Manual), págs. 214-215</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romanos 10:17 · 1 Reyes 19:11-12</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tuning_Fork_288_HZ.jpg?width=900" alt="Diapasón" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Diapas%C3%B3n" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un diapasón: al golpearlo, <strong>vibra</strong> y produce siempre la misma nota. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El sonido se produce cuando algo <strong>vibra</strong>: las cuerdas de una guitarra, el parche de un tambor o nuestras cuerdas vocales. Esa vibración se transmite por un <strong>medio</strong> hasta llegar a nuestros oídos.</p>
+<p>El sonido viaja por el <strong>aire</strong>, por el <strong>agua</strong> y por los <strong>sólidos</strong> (incluso mejor que por el aire). Pero no puede viajar en el <strong>vacío</strong>: en el espacio, donde no hay aire, no se escuchan sonidos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Sin vibración no hay sonido.</li>
+<li>El sonido necesita un medio: sólido, líquido o gas.</li>
+<li>En el aire viaja a unos 340 metros por segundo, mucho más lento que la luz.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=355" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 352-355 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=216" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 214-215 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Construí un <strong>teléfono de vasos</strong> con dos vasos y un hilo largo. ¿Qué pasa si el hilo está flojo?</li>
+<li>Apoyá la oreja en una mesa mientras alguien golpea suavemente el otro extremo. ¿Se escucha mejor o peor que por el aire?</li>
+<li><strong>Experimento del libro:</strong> con un adulto, comprobá si se escucha una campanita bajo el agua.</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo se produce el sonido?</li>
+<li>¿Por qué medios se transmite el sonido?</li>
+<li>¿Por qué en el espacio no se escuchan sonidos?</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=W7Z5S3wPKEQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/W7Z5S3wPKEQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=W7Z5S3wPKEQ"><small>FlexFlix Kids en Español</small>¿Cómo viaja el Sonido? | Videos Educativos para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=-zWDkzggPUk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-zWDkzggPUk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-zWDkzggPUk"><small>Happy Learning Español</small>EL SONIDO | Videos Educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Escuchar la voz de Dios</strong></p>
+<p>Elías esperaba oír a Dios en el viento fuerte, en el terremoto y en el fuego, pero Dios le habló en “un silbo apacible y delicado” (1 Reyes 19:12).</p>
+<p>“Así que la fe es por el oír, y el oír, por la palabra de Dios” (Romanos 10:17). Para escuchar a Dios necesitamos hacer silencio.</p>
+<p><strong>Para conversar:</strong> ¿Cuándo tenés un momento de silencio para escuchar a Dios?</p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · Fuerte, agudo y con timbre propio</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las características del sonido: volumen, altura y timbre; el eco</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 356-360 · Siempre Aprendo 5 (Manual), págs. 216-219</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 150:3-6</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Violin_%26_bow.jpg?width=900" alt="Violín y arco" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Viol%C3%ADn%20y%20arco" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un violín. Cada instrumento tiene su <strong>timbre</strong>: por eso un violín no suena igual que una flauta. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los sonidos se diferencian por su <strong>volumen</strong> o intensidad (fuerte o débil), su <strong>altura</strong> (agudo o grave) y su <strong>timbre</strong>, que nos permite saber qué instrumento o qué persona lo produce. Una cuerda corta y tensa suena más aguda; una larga y floja, más grave.</p>
+<p>Cuando el sonido choca contra una superficie grande y lejana, como una montaña, rebota y vuelve: es el <strong>eco</strong>. Los murciélagos y los delfines usan el eco para orientarse.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Volumen: fuerte o débil. Altura: agudo o grave. Timbre: el «sello» de cada sonido.</li>
+<li>El eco es un sonido reflejado.</li>
+<li>Los sonidos muy fuertes pueden dañar el oído.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=359" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 356-360 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=218" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 216-219 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Fabricá un <strong>instrumento</strong> con materiales reciclados (botellas con agua, bandas elásticas en una caja) y mostrá sonidos agudos y graves.</li>
+<li><strong>Juego del timbre:</strong> con los ojos cerrados, adiviná qué familiar está hablando.</li>
+<li>Prepará una <strong>exposición oral</strong> de cierre del año: elegí tu experimento favorito y presentalo a tu familia.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Explicá qué es el volumen, la altura y el timbre.</li>
+<li>¿Qué es el eco? ¿Qué animales lo usan?</li>
+<li>¿Cuál fue tu experimento favorito del año? ¿Qué aprendiste?</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=xQBeSWXFVd8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/xQBeSWXFVd8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=xQBeSWXFVd8"><small>Smile and Learn - Español</small>EL SONIDO para niños 🔊📣 Intensidad, tono y timbre 🎵🎧 Ciencias para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=3PtHvQgNYwA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3PtHvQgNYwA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3PtHvQgNYwA"><small>Smile and Learn - Español</small>¿Qué es el ECO? 🗣 Smile and Learn 🔊</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Todo lo que respira</strong></p>
+<p>El último salmo invita a alabar a Dios con todos los sonidos: “Alabadle a son de bocina; Alabadle con salterio y arpa… Alabadle con címbalos resonantes” (Salmo 150:3, 5).</p>
+<p>Termina así: “Todo lo que respira alabe a JAH. Aleluya” (Salmo 150:6). Cada sonido y cada voz pueden ser alabanza.</p>
+<p><strong>Para conversar:</strong> ¿Con qué canción te gusta alabar a Dios?</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Ciencias Naturales · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Agua:</strong> explicá el ciclo del agua y una forma de cuidarla.</li>
+<li><strong>Seres vivos:</strong> describí dos adaptaciones de animales acuáticos.</li>
+<li><strong>Mezclas:</strong> inventá una mezcla heterogénea y explicá cómo separarías sus componentes.</li>
+<li><strong>Cuerpo humano:</strong> armá un cuadro con los cuatro sistemas de la nutrición: órganos principales y función.</li>
+<li><strong>Luna:</strong> ¿por qué vemos fases?</li>
+<li><strong>Sombras:</strong> ¿cómo harías para que la sombra de un muñeco sea más grande?</li>
+<li><strong>Sonido:</strong> ¿por qué medios viaja? ¿Qué diferencia hay entre un sonido agudo y uno grave?</li>
+<li><strong>Mirada bíblica:</strong> elegí un tema del año y explicá qué te enseñó sobre Dios, con un versículo.</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>Sólido, líquido, gaseoso.</li>
+<li>Evaporación, condensación, precipitación, escurrimiento.</li>
+<li>a) F: es salada. b) V. c) V.</li>
+<li>Zona que pasa parte del año inundada; los Esteros del Iberá.</li>
+<li>Marino: salada (ballena, pingüino) · agua dulce: dulce (yacaré, carpincho).</li>
+<li>Que los ríos van al mar y vuelven a su lugar para correr de nuevo: el ciclo del agua.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>Característica que ayuda a vivir en un ambiente: branquias del pez, patas palmeadas del pato, forma de huso.</li>
+<li>Los peces tienen branquias que toman el oxígeno del agua; las ballenas tienen pulmones y respiran aire.</li>
+<li>Útil: levadura o bacterias del yogur · perjudicial: bacterias que causan enfermedades · microscopio.</li>
+<li>Basura, plásticos, desechos de fábricas · no tirar basura, ahorrar agua.</li>
+<li>Heterogénea, homogénea, heterogénea, homogénea.</li>
+<li>Cuidar y administrar la creación que es de Dios.</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>Evaporación (líquido → gas) y condensación (gas → líquido), con dibujo de nubes, lluvia, ríos y mar.</li>
+<li>Arriba: luz, plancton, peces y ballenas · abajo: oscuridad, frío, animales con luz propia.</li>
+<li>Solvente: el mate cocido (agua) · soluto: el azúcar.</li>
+<li>Tres vasos con agua a distinta temperatura y la misma cantidad de azúcar; igual cantidad de agua, de azúcar y sin revolver.</li>
+<li>Filtración o decantación · evaporación.</li>
+<li>Porque el metal es buen conductor del calor y la madera es aislante.</li>
+<li>Agua viva: el que la beba no tendrá sed jamás; vida eterna.</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>Digestivo, respiratorio, circulatorio, excretor.</li>
+<li>Alimentación: elegir y comer · nutrición: lo que hace el cuerpo con los alimentos y el aire.</li>
+<li>Verduras y frutas, cereales y legumbres, lácteos (entre otros) · agua.</li>
+<li>Boca, faringe, esófago, estómago, intestino delgado, intestino grueso.</li>
+<li>El paso de los nutrientes a la sangre, en el intestino delgado.</li>
+<li>Legumbres y agua; tuvo un rostro mejor y más robusto.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>Nariz, faringe, laringe, tráquea, bronquios, pulmones, alvéolos.</li>
+<li>Entra oxígeno a la sangre y sale dióxido de carbono.</li>
+<li>Arterias: llevan sangre desde el corazón · venas: la traen al corazón.</li>
+<li>Filtran la sangre y forman la orina.</li>
+<li>Digestivo (nutrientes) y respiratorio (oxígeno) → circulatorio (los reparte y recoge desechos) → excretor (los elimina).</li>
+<li>Heladera, freezer, secado, salado, envasado.</li>
+<li>Que todos los miembros se necesitan, como en la iglesia.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>Se digiere en el sistema digestivo, se absorbe en el intestino delgado y pasa a la sangre, que lo lleva por las arterias y capilares hasta la célula.</li>
+<li>Comer variado, tomar agua, hacer ejercicio, no fumar, lavarse las manos.</li>
+<li>Por el este; porque la Tierra gira (rotación).</li>
+<li>Unos 50 minutos.</li>
+<li>Nueva, cuarto creciente, llena, cuarto menguante; unos 29 días y medio.</li>
+<li>Sol – Tierra – Luna en línea.</li>
+<li>Que Dios hizo la Luna para marcar los tiempos.</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano, Neptuno.</li>
+<li>Rotación: día y noche · traslación: el año.</li>
+<li>Por la inclinación del eje de la Tierra mientras gira alrededor del Sol.</li>
+<li>Transparente, translúcido, opaco, transparente, opaco.</li>
+<li>Con el experimento de las rendijas: solo se ve la luz si los agujeros están alineados.</li>
+<li>«Yo soy la luz del mundo; el que me sigue, no andará en tinieblas».</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>Evaporación, condensación, precipitación y escurrimiento o infiltración; cerrar la canilla, no contaminar.</li>
+<li>Branquias, aletas, forma de huso, patas palmeadas, plumas impermeables.</li>
+<li>Por ejemplo, arena y piedras: tamizado; arena y agua: filtración.</li>
+<li>Digestivo (boca, estómago, intestinos: obtiene nutrientes) · respiratorio (pulmones: oxígeno) · circulatorio (corazón, vasos: transporta) · excretor (riñones: elimina desechos).</li>
+<li>Porque vemos distinta porción de su cara iluminada por el Sol mientras gira alrededor de la Tierra.</li>
+<li>Acercar la linterna al muñeco.</li>
+<li>Sólidos, líquidos y gases; el agudo es «finito», de cuerda corta o tensa; el grave, «grueso».</li>
+<li>Respuesta personal con un versículo pertinente.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>

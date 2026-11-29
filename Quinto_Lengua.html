@@ -1,0 +1,3209 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="acceso.js"></script>
+<title>Lengua 5 · 5.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#ff6b6b; --u1s:#ffe3e3;
+  --u2:#9775fa; --u2s:#f3f0ff;
+  --u3:#40c057; --u3s:#ebfbee;
+  --u4:#4dabf7; --u4s:#e7f5ff;
+  --u5:#ff922b; --u5s:#fff4e6;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">📚 Lengua 5</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>📚</span><div><b>Lengua</b><small>5.º grado · Primaria</small></div></div>
+  <a href="quinto.html">🎒 Materias de 5.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> Estar en poesía</a>
+<a class="nav-s" href="#s1"><i>1</i>Palabras que dibujan</a>
+<a class="nav-s" href="#s2"><i>2</i>¡Veo poesía!</a>
+<a class="nav-s" href="#s3"><i>3</i>¿Qué es la poesía?</a>
+<a class="nav-s" href="#s4"><i>4</i>Un muro de poesías</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-s" href="#s5"><i>5</i>Las palabras bajo la lupa I</a>
+<a class="nav-s" href="#s6"><i>6</i>Las palabras bajo la lupa II</a>
+<a class="nav-u" href="#u2"><b>U2</b> De un mundo a otro</a>
+<a class="nav-s" href="#s7"><i>7</i>Entre libros y películas</a>
+<a class="nav-s" href="#s8"><i>8</i>Un mamut en casa</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-s" href="#s9"><i>9</i>En búsqueda del propio relato</a>
+<a class="nav-s" href="#s10"><i>10</i>Una aventura en el tiempo</a>
+<a class="nav-s" href="#s11"><i>11</i>Puntos y comas</a>
+<a class="nav-s" href="#s12"><i>12</i>La tilde en su lugar</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-u" href="#u3"><b>U3</b> Relatos de la selva</a>
+<a class="nav-s" href="#s13"><i>13</i>Los verbos cuentan</a>
+<a class="nav-s" href="#s14"><i>14</i>Rikki-Tikki-Tavi I</a>
+<a class="nav-s" href="#s15"><i>15</i>Rikki-Tikki-Tavi II</a>
+<a class="nav-s" href="#s16"><i>16</i>Kipling y Quiroga</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-s" href="#s17"><i>17</i>La naturaleza hecha cuento</a>
+<a class="nav-s" href="#s18"><i>18</i>Leyendas y cuentos populares</a>
+<a class="nav-s" href="#s19"><i>19</i>Historietas</a>
+<a class="nav-s" href="#s20"><i>20</i>¡Arriba el telón!</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-u" href="#u4"><b>U4</b> Textos del mundo</a>
+<a class="nav-s" href="#s21"><i>21</i>Adverbios y preposiciones</a>
+<a class="nav-s" href="#s22"><i>22</i>La oración</a>
+<a class="nav-s" href="#s23"><i>23</i>Palabras que suenan igual</a>
+<a class="nav-s" href="#s24"><i>24</i>Textos que informan</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-s" href="#s25"><i>25</i>La noticia</a>
+<a class="nav-s" href="#s26"><i>26</i>La entrevista</a>
+<a class="nav-s" href="#s27"><i>27</i>Cartas y correos</a>
+<a class="nav-s" href="#s28"><i>28</i>Publicidad y propaganda</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-u" href="#u5"><b>U5</b> Para estudiar</a>
+<a class="nav-s" href="#s29"><i>29</i>Aprender a estudiar</a>
+<a class="nav-s" href="#s30"><i>30</i>Resumir y organizar</a>
+<a class="nav-s" href="#s31"><i>31</i>Comparar y relacionar</a>
+<a class="nav-s" href="#s32"><i>32</i>Hablar en público</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#lectura">📖 Circuito de lectura</a>
+<a class="nav-s nav-x" href="#circuito">Un libro para cada mes</a>
+<a class="nav-s nav-x" href="#ficha-lectura">Ficha de lectura</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">📚✏️🦁</div>
+    <div class="wrap">
+      <span class="chip">5.º grado · Primaria</span>
+      <h1>Lectores y escritores con propósito</h1>
+      <p>Poesías, cuentos de la selva, novelas, historietas, teatro, noticias, entrevistas y cartas: un año para leer mucho, escribir mejor y hablar con claridad, porque Dios es el Dios que habla.</p>
+      <div class="stats">
+        <div><b>5</b>unidades</div><div><b>32</b>semanas</div><div><b>58</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Lengua!</h2>
+<p>Este año vamos a leer poemas, cuentos, novelas, leyendas, historietas y obras de teatro; vamos a escribir nuestros propios relatos, cartas y noticias; y vamos a aprender a estudiar con resúmenes, cuadros y mapas conceptuales. También vamos a mirar de cerca cómo funcionan las palabras: los sustantivos, los verbos, la oración, la tilde y la puntuación.</p><p>Dios es un Dios que habla: creó el mundo con su Palabra y se dio a conocer en un libro, la Biblia. Jesús mismo es llamado «el Verbo», la Palabra (Juan 1:1). Por eso leer y escribir bien es un regalo para conocerlo y para servir a los demás. Al final encontrás el <a href="#lectura">📖 Circuito de lectura anual</a>, con una novela o una biografía para cada mes.</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. En Lengua conviene trabajar <strong>un rato todos los días</strong>:</p>
+<ol>
+<li><strong>Todos los días:</strong> 20 minutos de <strong>lectura libre</strong> del libro del <a href="#lectura">circuito de lectura</a> del mes.</li>
+<li><strong>Lunes y martes:</strong> leer «📖 Para leer», las páginas del libro y mirar el video.</li>
+<li><strong>Miércoles y jueves:</strong> hacer las «✏️ Actividades»: escribir, revisar y pasar en limpio, o preparar una lectura en voz alta.</li>
+<li><strong>Viernes:</strong> responder «📝 Para escribir en la carpeta» y conversar la «🕊️ Mirada bíblica».</li>
+</ol>
+<p>Al escribir, seguí siempre tres pasos: <strong>planificar</strong> (pensar qué y para quién), <strong>escribir un borrador</strong> y <strong>revisar</strong> (ortografía, puntuación y claridad) antes de pasarlo en limpio.</p>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>El lenguaje, la imaginación, la belleza de la poesía y el don de contar historias</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>La mentira, el chisme, las palabras que hieren y la publicidad engañosa</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Jesús, la Palabra hecha carne, que redime también nuestra manera de hablar</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Usar las palabras para edificar, consolar, enseñar y anunciar el Evangelio</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>Palabras que dibujan</td>
+<td>Los caligramas: la poesía hecha forma</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>¡Veo poesía!</td>
+<td>Poemas de Fabián Sevilla: humor, fantasía y personificación; la biografía y la entrevista del autor</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>¿Qué es la poesía?</td>
+<td>Otros poemas, otros mundos: recursos poéticos (comparación, metáfora, imágenes sensoriales)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>Un muro de poesías</td>
+<td>Seleccionar, ensayar y leer poemas en voz alta para otros</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>Las palabras bajo la lupa I</td>
+<td>Adjetivos en los poemas; sustantivos concretos y abstractos; concordancia; artículos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>Las palabras bajo la lupa II</td>
+<td>Formación de palabras: prefijos y sufijos; la acentuación; los pronombres interrogativos</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>Entre libros y películas</td>
+<td>La novela: personajes, capítulos y escenarios; adaptaciones al cine</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>Un mamut en casa</td>
+<td>El cuento fantástico: «Un mamut a secas», de Gilda Manso; lo real y lo imposible</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>En búsqueda del propio relato</td>
+<td>Planificar un relato: escenarios, punto de vista y estructura narrativa</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>Una aventura en el tiempo</td>
+<td>«Playa Remota», de Carla Dulfano; escribir un cuento propio con viaje y transformación</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>Puntos y comas</td>
+<td>El punto y seguido, el punto y aparte, el punto final; algunos usos de la coma</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>La tilde en su lugar</td>
+<td>La acentuación: agudas, graves y esdrújulas; diptongo y hiato</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>Los verbos cuentan</td>
+<td>Los verbos en la narración; verbos para cada ocasión; los tiempos verbales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>Rikki-Tikki-Tavi I</td>
+<td>Lectura del cuento de Rudyard Kipling: personajes, escenario y conflicto</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>Rikki-Tikki-Tavi II</td>
+<td>El desenlace; describir a la heroína; renarrar desde otro punto de vista</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>Kipling y Quiroga</td>
+<td>La biografía de los autores; dos escritores fanáticos de los animales y la selva</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>La naturaleza hecha cuento</td>
+<td>Cuentos de la selva: «Las medias de los flamencos»; la reseña literaria; la India como escenario</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>Leyendas y cuentos populares</td>
+<td>La leyenda y su función social; el cuento popular y quién cuenta las historias</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>Historietas</td>
+<td>La historieta y sus recursos: viñetas, globos, onomatopeyas y líneas de movimiento</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>¡Arriba el telón!</td>
+<td>El texto teatral: diálogos, acotaciones y la puesta en escena</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>Adverbios y preposiciones</td>
+<td>Un texto bien armado: uso de los verbos, los adverbios y las preposiciones</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>La oración</td>
+<td>La oración: sujeto y predicado; núcleos y circunstanciales</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>Palabras que suenan igual</td>
+<td>Homófonos; sinónimos, hiperónimos y campo semántico</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>Textos que informan</td>
+<td>Textos ficcionales y no ficcionales; textos informativos y artículos de divulgación científica</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>La noticia</td>
+<td>La noticia y sus partes; la noticia con opinión</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>La entrevista</td>
+<td>La entrevista: preparación, preguntas, presentación y transcripción</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>Cartas y correos</td>
+<td>La carta, la carta de lectores, el correo electrónico y el mensaje de texto</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>Publicidad y propaganda</td>
+<td>La publicidad y la propaganda; textos normativos; lectura crítica</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>Aprender a estudiar</td>
+<td>Técnicas de estudio: palabras clave, subrayado de ideas principales, glosario y fichas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>Resumir y organizar</td>
+<td>El resumen textual y el cuadro sinóptico</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>Comparar y relacionar</td>
+<td>El cuadro comparativo y el mapa conceptual</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>Hablar en público</td>
+<td>La exposición oral; feria del libro en casa (cierre del circuito de lectura)</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>Yo amo aprender 5</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Libro principal, de distribución gratuita, alineado con el Diseño Curricular. Se citan las páginas del libro impreso; el enlace abre el PDF en esa página.</li>
+<li><strong>Siempre Aprendo 5</strong> (Edibá), Manual, ámbitos de la literatura, de la formación ciudadana, de la reflexión sobre el lenguaje y del estudiante.</li>
+<li><strong>Diseño Curricular · 5.º grado</strong> y <strong>NAP</strong> de Lengua para el segundo ciclo: los temas de esta planificación siguen los dos documentos.</li>
+<li><strong>Circuito de lectura</strong> · Los textos de dominio público se enlazan en <a href="https://es.wikisource.org" target="_blank" rel="noopener">Wikisource</a>, una biblioteca libre que permite descargarlos en PDF o EPUB. <em>Las Crónicas de Narnia</em> y las biografías de misioneros tienen derechos de autor vigentes: se consiguen en librerías cristianas, bibliotecas o prestados.</li>
+<li><strong>Biblia</strong> · Las citas siguen la versión Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube. <strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons. Si alguna no carga, el recuadro ofrece buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros que usamos en Lengua, Matemática, Ciencias Sociales y Ciencias Naturales de 5.º grado. Podés bajarlos de a uno o todos juntos. Si el navegador pregunta si
+permitís <strong>descargar varios archivos</strong>, respondé que sí.</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf" download><b>Libro</b> · Yo amo aprender 5 (Ministerio de Educación de la Ciudad)<small>Libro principal de las cuatro áreas · PDF · 70,4 MB</small></a></li>
+<li><a href="bibliografia/quinto/Yo_amo_ensenar_5.pdf" download><b>Guía</b> · Yo amo enseñar 5<small>Orientaciones para el adulto que acompaña · PDF · 1,8 MB</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf" download><b>Libro</b> · Siempre Aprendo 5 · Manual (Edibá)<small>Complemento · PDF · 15,8 MB</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Carpeta.pdf" download><b>Carpeta</b> · Siempre Aprendo 5 · Carpeta de actividades (Edibá)<small>Complemento · PDF · 6,6 MB</small></a></li>
+<li><a href="bibliografia/quinto/Triarea_5.pdf" download><b>Libro</b> · Triárea 5 (Kapelusz)<small>Complemento · PDF · 8,9 MB</small></a></li>
+<li><a href="bibliografia/quinto/Diseno_curricular_5.pdf" download><b>Diseño</b> · Diseño Curricular · Nivel Primario · 5.º grado<small>Ministerio de Educación de la Ciudad · PDF · 24,1 MB</small></a></li>
+<li><a href="bibliografia/quinto/NAP_segundo_ciclo.pdf" download><b>NAP</b> · Núcleos de Aprendizajes Prioritarios · Segundo ciclo<small>Ministerio de Educación de la Nación · PDF · 1,6 MB</small></a></li>
+</ul>
+<button type="button" class="btn-descargas" id="btn-descargas">📥 Descargar todo (7 archivos · 129 MB)</button>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · Estar en poesía</h1>
+<blockquote>
+<p><em>Caligramas, poemas de Fabián Sevilla y otros autores, recursos poéticos, y las palabras bajo la lupa: sustantivos, adjetivos y acentuación.</em> <strong>Semanas 1 a 6.</strong> <strong>Versículo de la unidad:</strong> “Panal de miel son los dichos suaves; Suavidad al alma y medicina para los huesos” (Proverbios 16:24).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · Palabras que dibujan</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los caligramas: la poesía hecha forma</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 8-9 · Siempre Aprendo 5 (Manual), pág. 26</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:3 · Juan 1:1-3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Calligram_LCCN2015648052.jpg?width=900" alt="Caligrama antiguo" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Caligrama%20antiguo" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un caligrama: las palabras forman un dibujo relacionado con lo que dicen. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Un <strong>caligrama</strong> es un poema en el que las palabras se ordenan para formar un dibujo relacionado con lo que dicen. Un poema sobre la lluvia puede caer en líneas como gotas; uno sobre el sol, formar rayos alrededor de un círculo.</p>
+<p>El poeta francés Guillaume Apollinaire hizo famosos los caligramas hace más de cien años, pero la idea es muy antigua. En un caligrama, la forma y las palabras se ayudan para transmitir una emoción o una imagen.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Caligrama = poema + dibujo hecho con las palabras.</li>
+<li>Primero se escribe el poema; después se elige la forma.</li>
+<li>Se puede trazar la silueta con lápiz y luego escribir sobre ella.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=11" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 8-9 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=28" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 26 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí un poema corto sobre algo de la creación que te guste (el mar, un árbol, una estrella) y convertilo en <strong>caligrama</strong>.</li>
+<li>Copiá en forma de caligrama un versículo, por ejemplo el Salmo 23:1, con la figura de una oveja.</li>
+<li>Armá una pequeña <strong>exposición</strong> en casa con tus caligramas y explicá a tu familia por qué elegiste cada forma.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-1"><em>Fábulas</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un caligrama?</li>
+<li>¿Por qué la forma ayuda a entender el poema?</li>
+<li>Escribí tres ideas para nuevos caligramas (tema y forma).</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=8jgjl4jANhQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8jgjl4jANhQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8jgjl4jANhQ"><small>Clases Particulares en Ávila</small>✏ CALIGRAMAS para NIÑOS de PRIMARIA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=htBWZ2x8FPw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/htBWZ2x8FPw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=htBWZ2x8FPw"><small>Nicole Piñones</small>EL CALIGRAMA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El Dios que crea con palabras</strong></p>
+<p>Dios creó el mundo hablando: “Y dijo Dios: Sea la luz; y fue la luz” (Génesis 1:3). Sus palabras no solo describen: ¡crean!</p>
+<p>Juan llama a Jesús «el Verbo», la Palabra: “En el principio era el Verbo… Todas las cosas por él fueron hechas” (Juan 1:1, 3). Cuando jugamos con las palabras, imitamos un poquito a nuestro Creador.</p>
+<p><strong>Para conversar:</strong> ¿Qué palabras lindas podés decirle hoy a alguien de tu familia?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · ¡Veo poesía!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Poemas de Fabián Sevilla: humor, fantasía y personificación; la biografía y la entrevista del autor</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 10-17</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 98:7-8 · Isaías 55:12</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<p>Fabián Sevilla es un escritor argentino que escribe para chicos con mucho humor. En «Cuando te miro», un personaje enamorado se siente distinto en cada hora del día; en «Doña la Mar salió a pasear en coche», el mar hace cosas de persona.</p>
+<p>Cuando un poema le da características humanas a algo que no lo es, usa la <strong>personificación</strong>. También usa la <strong>rima</strong> (palabras que suenan igual al final del verso) y el <strong>ritmo</strong>, que hacen que el poema «suene» lindo al leerlo en voz alta.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Verso: cada línea del poema. Estrofa: un grupo de versos.</li>
+<li>Rima: repetición de sonidos al final de los versos (una / laguna).</li>
+<li>Personificación: dar acciones humanas a animales, cosas o ideas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=13" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 10-17 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en voz alta los tres poemas del libro, cuidando el ritmo. Grabate y escuchate.</li>
+<li>Inventá una estrofa nueva para «Doña la Mar»: ¿qué otra cosa haría si fuera una persona?</li>
+<li><strong>Entrevista:</strong> preparale cinco preguntas a un familiar sobre su poema o canción favorita y anotá sus respuestas.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-1"><em>Fábulas</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la personificación? Copiá un ejemplo del libro.</li>
+<li>Buscá tres pares de palabras que riman en «Cuando te miro».</li>
+<li>¿Qué te gustaría preguntarle a Fabián Sevilla?</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=dZPGpokTLew" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/dZPGpokTLew/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=dZPGpokTLew"><small>Cada cual con su librito</small>NO SOY UNA MARIPOSA.  FABIÁN SEVILLA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=I_iTtRUR31E" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/I_iTtRUR31E/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=I_iTtRUR31E"><small>Ciudad de Mendoza</small>Maratón de Escritores - Fabian Sevilla</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Los ríos aplauden</strong></p>
+<p>La Biblia también usa la personificación: “Brame el mar y su plenitud… Los ríos batan las manos, Los montes todos hagan regocijo delante de Jehová” (Salmo 98:7-8).</p>
+<p>Isaías dice que “los montes y los collados levantarán canción delante de vosotros, y todos los árboles del campo darán palmadas de aplauso” (Isaías 55:12). Toda la creación alaba a Dios.</p>
+<p><strong>Para conversar:</strong> Si los árboles pudieran cantar, ¿qué le cantarían a Dios?</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · ¿Qué es la poesía?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Otros poemas, otros mundos: recursos poéticos (comparación, metáfora, imágenes sensoriales)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 18-20 · Siempre Aprendo 5 (Manual), págs. 26-29</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 23:1 · Juan 10:11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<p>La poesía usa el lenguaje de un modo especial: busca la belleza, la musicalidad y las imágenes. No siempre rima: hay poemas con <strong>verso libre</strong>, como el de Sara Bosoer sobre las libélulas, que tienen musicalidad sin rima.</p>
+<p>Algunos recursos poéticos son la <strong>comparación</strong> (usa «como»: «sus ojos brillan como estrellas»), la <strong>metáfora</strong> (dice que una cosa es otra: «sus ojos son estrellas») y las <strong>imágenes sensoriales</strong>, que nos hacen ver, oír, oler o tocar lo que se describe.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Comparación: «como», «parece», «igual que».</li>
+<li>Metáfora: se nombra una cosa con el nombre de otra.</li>
+<li>Un poema puede tener rima o ser de verso libre.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=21" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 18-20 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=28" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 26-29 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el Salmo 23 y marcá las metáforas («Jehová es mi pastor»). Explicá qué quiere decir cada una.</li>
+<li>Escribí cinco comparaciones y cinco metáforas sobre tu casa, tu mascota o tu familia.</li>
+<li>Inventá un poema de verso libre sobre un lugar de la naturaleza que te guste.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-1"><em>Fábulas</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre comparación y metáfora?</li>
+<li>¿Puede un poema no tener rima? Explicá.</li>
+<li>Copiá tu metáfora favorita y explicala.</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=vunzhUk5hsg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/vunzhUk5hsg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=vunzhUk5hsg"><small>Smile and Learn - Español</small>FIGURAS LITERARIAS para niños 🧾​ Símil, metáfora e hipérbole ✏️​ Literatura para niños ✍️ Episodio 1</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=h29tgI_zDOY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/h29tgI_zDOY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=h29tgI_zDOY"><small>Clases Particulares en Ávila</small>📚 Los RECURSOS LITERARIOS 📚 PERSONIFICACIÓN, COMPARACIÓN y METÁFORA para NIÑOS de PRIMARIA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Jehová es mi pastor</strong></p>
+<p>Los Salmos son poemas. David escribió: “Jehová es mi pastor; nada me faltará” (Salmo 23:1). Es una metáfora: Dios no es un pastor de ovejas, pero cuida a los suyos como un pastor.</p>
+<p>Jesús retomó la imagen: “Yo soy el buen pastor; el buen pastor su vida da por las ovejas” (Juan 10:11).</p>
+<p><strong>Para conversar:</strong> ¿En qué se parece Dios a un buen pastor?</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · Un muro de poesías</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Seleccionar, ensayar y leer poemas en voz alta para otros</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 21-23</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Colosenses 3:16 · Efesios 5:19</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<p>Leer poesía en voz alta es un arte: hay que respetar las pausas al final de los versos y las estrofas, cuidar el volumen y la velocidad, y transmitir la emoción del poema.</p>
+<p>Esta semana vas a armar tu propio <strong>muro de poesías</strong>: una selección de poemas grabados con tu voz para compartir con familiares o amigos. Podés buscar poemas en libros de casa, en la biblioteca del barrio o en el libro de lectura.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Antes de grabar, leé el poema varias veces.</li>
+<li>Marcá con lápiz dónde hacer pausas y qué palabras destacar.</li>
+<li>Presentá cada poema con su título y su autor.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=24" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 21-23 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Elegí tres poemas (uno puede ser un salmo), ensayalos y <strong>grabalos</strong> con un celular.</li>
+<li>Armá un <strong>muro de poesías</strong> en un afiche o en una carpeta digital con los poemas, ilustraciones y los audios.</li>
+<li>Organizá una <strong>tarde de poesía</strong> en familia: cada uno lee un poema.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-1"><em>Fábulas</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué consejos tendrías en cuenta para leer un poema en voz alta?</li>
+<li>¿Por qué elegiste esos poemas?</li>
+<li>Copiá la estrofa que más te gustó de las que leíste.</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=20MKOy4numU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/20MKOy4numU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=20MKOy4numU"><small>Natalia López EducaDif</small>Figuras Literarias: Personificación, Comparación, Metáfora e Hipérbole Explicadas con Ejemplos</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Salmos, himnos y cánticos</strong></p>
+<p>“La palabra de Cristo more en abundancia en vosotros, enseñándoos y exhortándoos unos a otros en toda sabiduría, cantando con gracia en vuestros corazones al Señor con salmos e himnos y cánticos espirituales” (Colosenses 3:16).</p>
+<p>La poesía y la música son formas de enseñarnos unos a otros y de alabar a Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué himno o canción cristiana te gusta? ¿Qué dice su letra?</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Lengua · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Definí</strong> con tus palabras: caligrama, verso, estrofa y rima.</li>
+<li><strong>Leé</strong> estos versos y marcá la rima: «Te miro a la una / y me siento un patito en una laguna».</li>
+<li><strong>Identificá</strong> si es comparación o metáfora: a) «Tus ojos son dos luceros». b) «Corre como el viento». c) «Jehová es mi pastor».</li>
+<li><strong>Escribí</strong> una personificación sobre la lluvia.</li>
+<li><strong>Creá</strong> un caligrama breve sobre tu animal favorito.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué metáfora usa el Salmo 23:1? ¿Qué significa?</li>
+</ol>
+</section>
+<section id="s5" class="level2">
+<h2>Semana 5 · Las palabras bajo la lupa I</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Adjetivos en los poemas; sustantivos concretos y abstractos; concordancia; artículos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 24-28</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Gálatas 5:22-23</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>sustantivos</strong> nombran. Los <strong>concretos</strong> nombran lo que percibimos con los sentidos (mesa, perro, mar); los <strong>abstractos</strong>, ideas o sentimientos (alegría, paz, amor). Los <strong>adjetivos</strong> dicen cómo son los sustantivos: mar <em>azul</em>, paz <em>profunda</em>.</p>
+<p>El sustantivo y el adjetivo <strong>concuerdan</strong> en género (masculino o femenino) y número (singular o plural): «las olas tranquilas». Los <strong>artículos</strong> acompañan al sustantivo: definidos (el, la, los, las) e indefinidos (un, una, unos, unas).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Concreto: se ve o se toca. Abstracto: se piensa o se siente.</li>
+<li>Concordancia: «los pájaros cantores», no «los pájaro cantor».</li>
+<li>El artículo indefinido presenta algo nuevo: «Había una vez un rey…».</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=27" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 24-28 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Buscá en Gálatas 5:22-23 el «fruto del Espíritu» y clasificá esas palabras: ¿son sustantivos concretos o abstractos?</li>
+<li>Describí una foto familiar usando diez adjetivos. Revisá la concordancia.</li>
+<li><strong>Juego:</strong> un familiar dice un sustantivo y vos agregás tres adjetivos que concuerden.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-2"><em>El león, la bruja y el ropero</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí cinco sustantivos concretos y cinco abstractos.</li>
+<li>Corregí: «Las flor amarillo crecía en los jardín grandes».</li>
+<li>¿Para qué sirven los artículos indefinidos al comenzar un cuento?</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=D32RO43W9VQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/D32RO43W9VQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=D32RO43W9VQ"><small>Profe Chévere</small>Sustantivo Concreto y Abstracto</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=fwR-fABQCws" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fwR-fABQCws/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fwR-fABQCws"><small>Clases Particulares en Ávila</small>📚 Los ADJETIVOS para NIÑOS de PRIMARIA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Palabras que no se ven</strong></p>
+<p>Hay cosas que no se pueden tocar, pero son muy reales: “el fruto del Espíritu es amor, gozo, paz, paciencia, benignidad, bondad, fe, mansedumbre, templanza” (Gálatas 5:22-23).</p>
+<p>Son sustantivos abstractos, pero se notan en la forma de vivir de quien sigue a Jesús.</p>
+<p><strong>Para conversar:</strong> ¿Cuál de esas palabras te gustaría que se viera más en tu vida?</p>
+</div>
+</section>
+</section>
+<section id="s6" class="level2">
+<h2>Semana 6 · Las palabras bajo la lupa II</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Formación de palabras: prefijos y sufijos; la acentuación; los pronombres interrogativos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 29-33 · Siempre Aprendo 5 (Manual), págs. 81-82</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>2 Corintios 5:17</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<p>Muchas palabras se forman agregando partes a una raíz. Los <strong>prefijos</strong> van adelante: <em>des</em>hacer, <em>re</em>leer, <em>in</em>útil. Los <strong>sufijos</strong> van al final: libr<em>ería</em>, perr<em>ito</em>, panad<em>ero</em>.</p>
+<p>Los <strong>pronombres interrogativos y exclamativos</strong> (qué, quién, cómo, cuándo, dónde, cuánto, cuál) llevan <strong>tilde</strong> cuando preguntan o exclaman: «¿<strong>Qué</strong> pasó?», «¡<strong>Cómo</strong> llueve!». Pero no la llevan cuando no preguntan: «Dijo que vendría».</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>re- = otra vez; des- = lo contrario; in- / im- = no.</li>
+<li>-ito / -ita: pequeño; -ero / -era: oficio u objeto.</li>
+<li>¿Qué? ¿Quién? ¿Cómo? ¿Dónde? ¿Cuándo? ¿Cuánto? ¿Cuál? llevan tilde.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=32" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 29-33 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=83" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 81-82 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá una <strong>familia de palabras</strong> a partir de «pan», «flor» y «mar» usando prefijos y sufijos.</li>
+<li>Prepará una <strong>entrevista</strong> de seis preguntas a un abuelo o adulto mayor, usando pronombres interrogativos con tilde.</li>
+<li>Repasá con un familiar los temas de las semanas 1 a 6.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-2"><em>El león, la bruja y el ropero</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Separá prefijo o sufijo: reescribir, florería, imposible, zapatero.</li>
+<li>Poné tilde donde corresponda: «¿Que hora es?» · «Creo que llueve» · «¿Donde vivís?».</li>
+<li>Inventá tres palabras con el prefijo «re-» y explicá su significado.</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=CFOB_zJ1_DQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/CFOB_zJ1_DQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=CFOB_zJ1_DQ"><small>Profe Marilin</small>Prefijos y Sufijos</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=brHAhetjQb8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/brHAhetjQb8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=brHAhetjQb8"><small>Aprende con Tía Viviana</small>Pronombres: interrogativos y exclamativos | Video educativo para niñ@s.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Hechos nuevos</strong></p>
+<p>Con un prefijo, una palabra cambia de sentido: «hacer» y «rehacer». La Biblia dice que Jesús nos «rehace»: “si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron; he aquí todas son hechas nuevas” (2 Corintios 5:17).</p>
+<p>Dios no solo nos mejora un poquito: nos hace nuevos.</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas viejas querés dejar atrás con la ayuda de Dios?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · De un mundo a otro</h1>
+<blockquote>
+<p><em>La novela y el cuento fantástico, escribir el propio relato, la puntuación y las reglas de acentuación.</em> <strong>Semanas 7 a 12.</strong> <strong>Versículo de la unidad:</strong> “Y vi un cielo nuevo y una tierra nueva” (Apocalipsis 21:1).</p>
+</blockquote>
+<section id="s7" class="level2">
+<h2>Semana 7 · Entre libros y películas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La novela: personajes, capítulos y escenarios; adaptaciones al cine</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 34-35 · Siempre Aprendo 5 (Manual), págs. 36-41</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 24:27 · Juan 20:31</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/C_S_Lewis_Square_and_sculpture_trail%2C_Belfast_16.jpg?width=900" alt="Escultura de Aslan en la plaza C. S. Lewis de Belfast" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Escultura%20de%20Aslan%20en%20la%20plaza%20C.%20S.%20Lewis%20de%20Belfast" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Escultura de Aslan, el león de Narnia, en la plaza C. S. Lewis de Belfast, la ciudad donde nació el autor. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>novela</strong> es una narración más larga que el cuento, dividida en <strong>capítulos</strong>, con más personajes, más escenarios y una trama más compleja. Muchas novelas se adaptaron al cine, como <em>Alicia en el país de las maravillas</em> o <em>Las Crónicas de Narnia</em>.</p>
+<p>Cuando una novela se lleva al cine, hay cambios: se quitan escenas, se agregan otras, se muestran con imágenes cosas que el libro describía con palabras. Comparar el libro y la película es un ejercicio muy interesante.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Novela: narración extensa, en capítulos.</li>
+<li>Personajes principales y secundarios.</li>
+<li>Libro y película pueden contar la misma historia de forma distinta.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=37" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 34-35 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=38" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 36-41 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Empezá a leer <em>El león, la bruja y el ropero</em> (ver el <a href="#lectura">circuito de lectura</a>) y armá una <strong>ficha de personajes</strong>.</li>
+<li>Leé el fragmento de <em>Alicia en el país de las maravillas</em> del libro Siempre Aprendo y dibujá el escenario.</li>
+<li>Mirá con tu familia el tráiler de Narnia y conversen: ¿qué esperan encontrar en el libro?</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-2"><em>El león, la bruja y el ropero</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre un cuento y una novela?</li>
+<li>Nombrá una novela que se haya llevado al cine.</li>
+<li>¿Qué preferís: leer el libro o ver la película? ¿Por qué?</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=EyQBDISVCDo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/EyQBDISVCDo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=EyQBDISVCDo"><small>Clases Particulares en Ávila</small>📚 La NOVELA para NIÑOS de PRIMARIA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=PKEimNXpuQo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/PKEimNXpuQo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=PKEimNXpuQo"><small>Tráilers con Doblaje Español Latino by Soldier Boy</small>Las Crónicas de Narnia: El León, la Bruja y el Ropero Tráiler Latino (2005)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La gran historia</strong></p>
+<p>La Biblia es como una gran historia con muchos capítulos, que va desde la creación hasta la nueva creación. Jesús, caminando con dos discípulos, “comenzando desde Moisés, y siguiendo por todos los profetas, les declaraba en todas las Escrituras lo que de él decían” (Lucas 24:27).</p>
+<p>Todo el relato apunta a Jesús: “éstas se han escrito para que creáis que Jesús es el Cristo” (Juan 20:31).</p>
+<p><strong>Para conversar:</strong> ¿Cuál es tu historia favorita de la Biblia? ¿Cómo se relaciona con Jesús?</p>
+</div>
+</section>
+</section>
+<section id="s8" class="level2">
+<h2>Semana 8 · Un mamut en casa</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El cuento fantástico: «Un mamut a secas», de Gilda Manso; lo real y lo imposible</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 36-40</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:24-25 · Job 40:15-19</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Woolly_mammoth_%28Mammuthus_primigenius%29_-_Mauricio_Ant%C3%B3n.jpg?width=900" alt="Reconstrucción de mamuts lanudos en la nieve" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Reconstrucci%C3%B3n%20de%20mamuts%20lanudos%20en%20la%20nieve" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Así imaginan los científicos a los <strong>mamuts lanudos</strong>, enormes animales cubiertos de pelo. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En «Un mamut a secas», de Gilda Manso, la protagonista entra al cuarto de los cachivaches de su casa y descubre algo imposible: un túnel que lleva a una cueva donde vive… ¡un mamut!</p>
+<p>En los relatos <strong>fantásticos</strong>, algo extraordinario aparece en medio de la vida cotidiana. El lector se pregunta, junto con los personajes, cómo es posible. Las <strong>expresiones poco usuales</strong> y las descripciones ayudan a crear ese clima de sorpresa.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Fantástico: lo imposible irrumpe en lo cotidiano.</li>
+<li>Las descripciones del lugar ayudan a imaginar el escenario.</li>
+<li>Glosario: lista de palabras difíciles con su significado.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=39" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 36-40 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el cuento y armá un <strong>glosario</strong> con las palabras que no conocías.</li>
+<li>Investigá cómo eran los mamuts y prepará una <strong>ficha informativa</strong> con una imagen.</li>
+<li>Contale el cuento oralmente a un familiar, con tus palabras y en orden.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-2"><em>El león, la bruja y el ropero</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué encontró la protagonista en el cuarto de los cachivaches?</li>
+<li>¿Qué hace que este cuento sea fantástico?</li>
+<li>Si encontraras un pasaje secreto en tu casa, ¿adónde te gustaría que llevara?</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=svYk1swWAxE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/svYk1swWAxE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=svYk1swWAxE"><small>Clases Particulares en Ávila</small>📚 TEXTOS NARRATIVOS para NIÑOS 📚 ELEMENTOS, CARACTERÍSTICAS Y TIPOS DE TEXTOS NARRATIVOS 👍</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Las bestias que Dios hizo</strong></p>
+<p>Los mamuts fueron animales enormes que Dios creó. Job habla de un animal gigante, «behemot»: “He aquí ahora behemot, el cual hice como a ti… Su fuerza está en sus lomos… Él es el principio de los caminos de Dios” (Job 40:15-16, 19).</p>
+<p>Las criaturas más grandes muestran el poder de Dios, que “hizo Dios animales de la tierra según su género” (Génesis 1:25).</p>
+<p><strong>Para conversar:</strong> ¿Qué animal gigante te gustaría haber visto? ¿Qué muestra de Dios?</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Lengua · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Clasificá</strong> en concretos y abstractos: mesa, alegría, perro, paz, libro, esperanza.</li>
+<li><strong>Corregí</strong> la concordancia: «Los niña alegre jugaban con las pelota rojo».</li>
+<li><strong>Separá</strong> prefijo o sufijo: deshacer, librería, imposible, gatito.</li>
+<li><strong>Poné tilde</strong> donde corresponda: «¿Cuando llegás?» · «Dijo que vendría» · «¡Que lindo día!».</li>
+<li><strong>Novela:</strong> ¿qué diferencia hay entre un cuento y una novela?</li>
+<li><strong>Cuento fantástico:</strong> ¿qué hace que «Un mamut a secas» sea fantástico?</li>
+<li><strong>Mirada bíblica:</strong> escribí tres sustantivos abstractos del fruto del Espíritu (Gálatas 5:22-23).</li>
+</ol>
+</section>
+<section id="s9" class="level2">
+<h2>Semana 9 · En búsqueda del propio relato</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Planificar un relato: escenarios, punto de vista y estructura narrativa</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 41-43 · Siempre Aprendo 5 (Manual), págs. 12-13</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 37–50</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<p>Todo relato tiene una <strong>estructura</strong>: una <strong>situación inicial</strong> (presenta personajes, lugar y tiempo), un <strong>conflicto</strong> (algo cambia o sale mal) y un <strong>desenlace</strong> (cómo se resuelve).</p>
+<p>El <strong>narrador</strong> es quien cuenta la historia. Puede ser un personaje que cuenta en primera persona («yo entré al túnel…») o alguien de afuera que cuenta en tercera persona. Cambiar el punto de vista cambia toda la historia: ¿cómo la contaría el perro de la protagonista?</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Situación inicial → conflicto → desenlace.</li>
+<li>Narrador en 1.ª persona: yo, nosotros. En 3.ª: él, ella, ellos.</li>
+<li>Planificar antes de escribir: personajes, lugar, problema y final.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=44" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 41-43 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=14" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 12-13 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé un <strong>cuadro comparativo</strong> de los dos escenarios del cuento: el cuarto de los cachivaches y la cueva del mamut.</li>
+<li>Volvé a contar el hallazgo del mamut <strong>desde el punto de vista del perro</strong>. Primero planificá en un esquema.</li>
+<li>Revisá tu borrador con la ayuda de un adulto y pasalo en limpio.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-3"><em>Hudson Taylor, misionero en China</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí las tres partes de la estructura narrativa de «Un mamut a secas».</li>
+<li>¿Qué cambia si la historia la cuenta el perro?</li>
+<li>¿Qué es un narrador en primera persona? Dá un ejemplo.</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=aA-O5WW6dRQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/aA-O5WW6dRQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=aA-O5WW6dRQ"><small>Profe Chévere</small>LA NARRACIÓN I Inicio + Nudo + Desenlace</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=uLnBJMqcXOI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/uLnBJMqcXOI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=uLnBJMqcXOI"><small>Aula chachi</small>El Cuento y sus partes | Aula chachi - Vídeos educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La historia de José</strong></p>
+<p>La historia de José tiene una estructura perfecta. Situación inicial: José es el hijo preferido de Jacob. Conflicto: sus hermanos lo venden como esclavo y termina en la cárcel. Desenlace: Dios lo pone como gobernador de Egipto y salva a su familia del hambre.</p>
+<p>Al final, José les dice a sus hermanos: “Vosotros pensasteis mal contra mí, mas Dios lo encaminó a bien” (Génesis 50:20).</p>
+<p><strong>Para conversar:</strong> ¿Cómo puede Dios usar algo difícil para bien?</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · Una aventura en el tiempo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>«Playa Remota», de Carla Dulfano; escribir un cuento propio con viaje y transformación</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 44-49</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 18:3 · Lucas 2:52</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<p>En «Playa Remota», de Carla Dulfano, el señor Sistem es un hombre muy serio al que solo le importan los números. Un fin de año decide irse de vacaciones muy, muy lejos… y allí le pasa algo sorprendente.</p>
+<p>El cuento usa palabras de la <strong>jerga profesional</strong> de los contadores («debe», «haber»). Esta semana vas a escribir tu propio cuento: te vas de viaje y, al llegar, te convertís en adulto. ¿Qué harías? ¿Qué aprenderías?</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Organizá las escenas en párrafos.</li>
+<li>Usá los verbos en pasado y conectores de tiempo (primero, después, de pronto, finalmente).</li>
+<li>Reemplazá palabras repetidas por sinónimos o pronombres.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=47" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 44-49 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Planificá tu cuento con la guía del libro (página 48): personaje, lugar, transformación, conflicto y final.</li>
+<li>Escribí el borrador, revisalo con la lista de control del libro y pasalo en limpio con una ilustración.</li>
+<li>Leé tu cuento en voz alta a tu familia.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-3"><em>Hudson Taylor, misionero en China</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo es el señor Sistem al principio del cuento? ¿Cambia al final?</li>
+<li>¿Qué es la jerga profesional? Escribí tres palabras de la jerga de un médico o de un cocinero.</li>
+<li>Escribí el título de tu cuento y una oración que lo resuma.</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=0bA0qQgbHBg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0bA0qQgbHBg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0bA0qQgbHBg"><small>Educación Libre </small>¿Qué es la Secuencia Narrativa? 📚 Explicación Fácil y con Ejemplo</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Crecer sin dejar de ser niño</strong></p>
+<p>Jesús dijo: “De cierto os digo, que si no os volvéis y os hacéis como niños, no entraréis en el reino de los cielos” (Mateo 18:3). Los niños confían, preguntan y se asombran.</p>
+<p>Jesús también creció: “crecía en sabiduría y en estatura, y en gracia para con Dios y los hombres” (Lucas 2:52).</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas de los niños le gustan a Dios? ¿En qué querés crecer este año?</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · Puntos y comas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El punto y seguido, el punto y aparte, el punto final; algunos usos de la coma</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 50-52 · Siempre Aprendo 5 (Manual), pág. 68</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 15:23 · Santiago 1:19</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los signos de puntuación son como las señales de tránsito del texto: indican pausas y ordenan las ideas. El <strong>punto y seguido</strong> separa oraciones dentro de un párrafo; el <strong>punto y aparte</strong> cierra un párrafo; el <strong>punto final</strong> termina el texto.</p>
+<p>La <strong>coma</strong> marca una pausa breve. Se usa para separar los elementos de una enumeración («compré pan, leche y huevos»), para separar el vocativo («Juan, vení») y para encerrar aclaraciones («Quiroga, el escritor uruguayo, vivió en Misiones»).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Después de punto, siempre mayúscula.</li>
+<li>En la enumeración, antes de «y» no va coma.</li>
+<li>Una coma mal puesta puede cambiar el sentido: «No, quiero» / «No quiero».</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=53" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 50-52 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=70" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 68 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Copiá un texto sin puntuación que te dicte un familiar y después agregale puntos y comas. Comparalo con el original.</li>
+<li><strong>Juego:</strong> escribí oraciones que cambien de sentido según la coma.</li>
+<li>Revisá la puntuación de tu cuento de la semana pasada.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-3"><em>Hudson Taylor, misionero en China</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Explicá la diferencia entre punto y seguido y punto y aparte.</li>
+<li>Agregá las comas: «En la huerta hay tomates lechugas zanahorias y zapallos».</li>
+<li>Escribí una oración con una aclaración entre comas.</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=MoifgXNaUD4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/MoifgXNaUD4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=MoifgXNaUD4"><small>Happy Learning Español</small>Los signos de puntuación. La coma. Cómo y cuándo usar la coma | Vídeos Educativos para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=i_Khe6k8kj4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/i_Khe6k8kj4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=i_Khe6k8kj4"><small>Smile and Learn - Español</small>LA COMA - Signos de puntuación - Gramática y ortografía para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Pausas que hablan</strong></p>
+<p>Las pausas también son parte de una buena conversación. “Todo hombre sea pronto para oír, tardo para hablar, tardo para airarse” (Santiago 1:19).</p>
+<p>“La palabra a su tiempo, ¡cuán buena es!” (Proverbios 15:23). Saber callar a tiempo es tan importante como saber hablar.</p>
+<p><strong>Para conversar:</strong> ¿Por qué es bueno escuchar antes de responder?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · La tilde en su lugar</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La acentuación: agudas, graves y esdrújulas; diptongo y hiato</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 53-55 · Siempre Aprendo 5 (Manual), págs. 84-89</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 4:23 · Lucas 6:45</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<p>Todas las palabras tienen una sílaba que se pronuncia con más fuerza: la <strong>sílaba tónica</strong>. Según dónde esté, las palabras son <strong>agudas</strong> (última sílaba: can-<strong>ción</strong>), <strong>graves</strong> (penúltima: <strong>ár</strong>-bol) o <strong>esdrújulas</strong> (antepenúltima: <strong>pá</strong>-ja-ro).</p>
+<p>El <strong>diptongo</strong> es la unión de dos vocales en la misma sílaba (<em>cie</em>-lo). El <strong>hiato</strong> separa dos vocales en sílabas distintas (pa-<em>ís</em>, rí-o): a veces la tilde marca ese hiato.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Agudas: tilde si terminan en n, s o vocal (camión, compás, café).</li>
+<li>Graves: tilde si NO terminan en n, s o vocal (árbol, lápiz).</li>
+<li>Esdrújulas: llevan tilde siempre (música, sábado).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=56" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 53-55 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=86" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 84-89 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Cacería de tildes:</strong> en un capítulo de tu libro de lectura, buscá cinco agudas, cinco graves y cinco esdrújulas con tilde.</li>
+<li>Escuchá y cantá con tu familia «La canción de las reglas de acentuación» del video.</li>
+<li>Repasá con un familiar los temas de las semanas 1 a 12 para la integradora.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-3"><em>Hudson Taylor, misionero en China</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Clasificá: corazón, Biblia, cántico, Jesús, lápiz, oración, música, mesa.</li>
+<li>Separá en sílabas y decí si hay diptongo o hiato: cuento, día, poeta, ciudad.</li>
+<li>Escribí la regla de las palabras graves con tus palabras.</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=pIz97AZ2OE0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/pIz97AZ2OE0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=pIz97AZ2OE0"><small>Instituto Canadiense</small>Palabras Agudas, Graves y Esdrújulas - 4° Primaria</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=OWqP3NEKlgA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OWqP3NEKlgA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OWqP3NEKlgA"><small>lunacreciente</small>La Canción de las Reglas de Acentuación - El Mono Sílabo - Videos Infantiles Educativos</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El acento del corazón</strong></p>
+<p>Así como cada palabra tiene una sílaba más fuerte, nuestra vida tiene un «acento»: lo que más nos importa. “Sobre toda cosa guardada, guarda tu corazón; Porque de él mana la vida” (Proverbios 4:23).</p>
+<p>Jesús enseñó: “de la abundancia del corazón habla la boca” (Lucas 6:45).</p>
+<p><strong>Para conversar:</strong> ¿Qué es lo más importante para vos? ¿Se nota en lo que decís?</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Lengua · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Poesía:</strong> escribí una estrofa de cuatro versos con rima y una metáfora.</li>
+<li><strong>Estructura narrativa:</strong> nombrá sus tres partes y explicalas con la historia de José.</li>
+<li><strong>Narrador:</strong> reescribí en primera persona: «El perro entró al túnel y vio un mamut».</li>
+<li><strong>Puntuación:</strong> agregá puntos, comas y mayúsculas: «el sábado fuimos al campo llevamos mate pan queso y frutas mi abuelo nos contó historias».</li>
+<li><strong>Acentuación:</strong> clasificá y poné tilde si corresponde: arbol, cancion, musica, mesa, Jesus, sabado.</li>
+<li><strong>Diptongo o hiato:</strong> cielo, día, poeta, ciudad.</li>
+<li><strong>Producción:</strong> escribí un párrafo de un cuento fantástico que empiece en tu casa.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dijo José a sus hermanos en Génesis 50:20?</li>
+</ol>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · Relatos de la selva y otros mundos</h1>
+<blockquote>
+<p><em>Los verbos en la narración, Rikki-Tikki-Tavi de Kipling, los Cuentos de la selva de Quiroga, leyendas, historietas y teatro.</em> <strong>Semanas 13 a 20.</strong> <strong>Versículo de la unidad:</strong> “Y llamó Adán a toda bestia y ave de los cielos y a todo ganado del campo” (Génesis 2:20).</p>
+</blockquote>
+<section id="s13" class="level2">
+<h2>Semana 13 · Los verbos cuentan</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los verbos en la narración; verbos para cada ocasión; los tiempos verbales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 56-61 · Siempre Aprendo 5 (Manual), págs. 69-71</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Éxodo 3:14 · Hebreos 13:8</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>verbos</strong> expresan acciones, estados o procesos y cambian según la persona y el tiempo. En las narraciones se usan sobre todo los tiempos del <strong>pasado</strong>: el <strong>pretérito perfecto simple</strong> para las acciones principales («entró», «gritó») y el <strong>pretérito imperfecto</strong> para describir y para acciones que duraban («era», «llovía»).</p>
+<p>Elegir el verbo justo mejora un texto: en vez de «dijo», podemos usar «susurró», «gritó», «preguntó», «exclamó» o «respondió».</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Pasado: canté / cantaba. Presente: canto. Futuro: cantaré.</li>
+<li>Perfecto simple: acciones terminadas. Imperfecto: descripciones y costumbres.</li>
+<li>Verbos de decir: susurrar, exclamar, responder, murmurar, contar.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=59" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 56-61 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=71" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 69-71 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Subrayá los verbos de una historia bíblica (por ejemplo, Marcos 4:35-41) y clasificalos por tiempo.</li>
+<li>Reescribí un párrafo cambiando todos los «dijo» por verbos más precisos.</li>
+<li>Contá oralmente qué hiciste ayer usando verbos en pretérito.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-4"><em>Cuentos de la selva</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Conjugá «caminar» en presente, pretérito perfecto simple, pretérito imperfecto y futuro (yo).</li>
+<li>¿Qué tiempo verbal se usa para describir en un cuento?</li>
+<li>Escribí cinco verbos para reemplazar «dijo».</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ritbJ01knnM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ritbJ01knnM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ritbJ01knnM"><small>Clases Particulares en Ávila</small>📚 Los TIEMPOS VERBALES 📚 en ESPAÑOL para NIÑOS de PRIMARIA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=KjBCfJZKo_w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/KjBCfJZKo_w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=KjBCfJZKo_w"><small>Escuela de Aprendices</small>Verbos en pretérito | Educación Primaria</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>«Yo soy»</strong></p>
+<p>Cuando Moisés le preguntó a Dios su nombre, Dios respondió con un verbo: “YO SOY EL QUE SOY” (Éxodo 3:14). Dios no «fue» ni «será» solamente: siempre es.</p>
+<p>“Jesucristo es el mismo ayer, y hoy, y por los siglos” (Hebreos 13:8): pasado, presente y futuro.</p>
+<p><strong>Para conversar:</strong> ¿Por qué nos da seguridad que Dios no cambie?</p>
+</div>
+</section>
+</section>
+<section id="s14" class="level2">
+<h2>Semana 14 · Rikki-Tikki-Tavi I</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Lectura del cuento de Rudyard Kipling: personajes, escenario y conflicto</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 62-70</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Samuel 17:45-47</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Indian_grey_mongoose_in_Rabindra_Sarobar_June_2024_by_Tisha_Mukherjee_04.jpg?width=900" alt="Mangosta gris de la India" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Mangosta%20gris%20de%20la%20India" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una mangosta gris de la India, como Rikki-Tikki-Tavi: pequeña, ágil y valiente. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>«Rikki-Tikki-Tavi» es un cuento de <em>El libro de la selva</em>, de Rudyard Kipling. Rikki es una <strong>mangosta</strong>, un pequeño animal de la India, valiente y curiosa. Después de una inundación, una familia inglesa la rescata y la cuida en su casa con jardín.</p>
+<p>Pero en ese jardín viven dos cobras peligrosas, Nag y Nagaina. Rikki tendrá que enfrentarlas para proteger a la familia que la adoptó. ¿Cómo hará un animal tan pequeño para vencer a enemigos tan temibles?</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Protagonista: Rikki-Tikki-Tavi. Antagonistas: Nag y Nagaina.</li>
+<li>Escenario: un bungalow con jardín en la India.</li>
+<li>Las mangostas son conocidas por enfrentar serpientes.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=65" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 62-70 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé la primera parte del cuento y armá un <strong>cuadro de personajes</strong>: nombre, cómo es, qué quiere.</li>
+<li>Investigá cómo es una mangosta y hacé una <strong>ficha</strong> con dibujo.</li>
+<li>Leé en voz alta, con distintas voces, un diálogo del cuento.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-4"><em>Cuentos de la selva</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo llegó Rikki a la casa de la familia?</li>
+<li>¿Quiénes son Nag y Nagaina? ¿Por qué son peligrosos?</li>
+<li>¿Qué crees que va a pasar en la segunda parte?</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=6MFZxsBPpeI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6MFZxsBPpeI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6MFZxsBPpeI"><small>REVISTA OXÍMORON</small>CUENTACUENTOS. &quot;RIKKI-TIKKI-TAVI&quot; .De Rudyard Kipling.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Pequeño pero valiente</strong></p>
+<p>Rikki es pequeña, pero enfrenta a enemigos mucho más grandes. David también era un muchacho cuando enfrentó al gigante Goliat. Le dijo: “Tú vienes a mí con espada y lanza y jabalina; mas yo vengo a ti en el nombre de Jehová de los ejércitos” (1 Samuel 17:45).</p>
+<p>La valentía de David venía de su confianza en Dios: “de Jehová es la batalla” (1 Samuel 17:47).</p>
+<p><strong>Para conversar:</strong> ¿En qué situación necesitás valentía? ¿Cómo te ayuda confiar en Dios?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · Rikki-Tikki-Tavi II</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El desenlace; describir a la heroína; renarrar desde otro punto de vista</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 71-81</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 15:13 · Génesis 3:15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<p>En la segunda parte, Rikki enfrenta a Nag y luego a Nagaina, que quiere vengarse. Con astucia y valentía, la mangosta protege al niño Teddy y a su familia.</p>
+<p>Para <strong>describir a un personaje</strong> contamos cómo es por fuera (aspecto) y por dentro (carácter), y qué hace. Para <strong>renarrar</strong> una escena desde otro punto de vista, nos ponemos en el lugar de otro personaje y contamos lo que vio y sintió.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Descripción: aspecto físico + forma de ser + acciones que lo muestran.</li>
+<li>Renarrar: contar de nuevo, con otro narrador.</li>
+<li>Ordenar los hechos ayuda a entender la historia.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=74" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 71-81 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí una <strong>descripción de Rikki</strong> en tres párrafos, como propone el libro.</li>
+<li>Renarrá la escena de la pelea final <strong>como si la contara Teddy</strong>.</li>
+<li>Mirá con tu familia la versión animada del cuento y comparala con el texto: ¿qué cambia?</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-4"><em>Cuentos de la selva</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Ordená los hechos principales del cuento (al menos cinco).</li>
+<li>¿Qué cualidades tiene Rikki? Dá un ejemplo de cada una.</li>
+<li>¿Te pareció bien todo lo que hizo Rikki? ¿Por qué?</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=6MFZxsBPpeI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6MFZxsBPpeI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6MFZxsBPpeI"><small>REVISTA OXÍMORON</small>CUENTACUENTOS. &quot;RIKKI-TIKKI-TAVI&quot; .De Rudyard Kipling.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El que vence a la serpiente</strong></p>
+<p>En la Biblia, la serpiente es símbolo del mal. Después de la caída, Dios prometió que un descendiente de la mujer le aplastaría la cabeza a la serpiente (Génesis 3:15). Esa promesa se cumplió en Jesús, que venció al pecado y a la muerte en la cruz.</p>
+<p>Rikki arriesga su vida por la familia. Jesús dio la suya por nosotros: “Nadie tiene mayor amor que este, que uno ponga su vida por sus amigos” (Juan 15:13).</p>
+<p><strong>Para conversar:</strong> ¿En qué se parece y en qué es distinto Jesús de un héroe de cuento?</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · Kipling y Quiroga</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La biografía de los autores; dos escritores fanáticos de los animales y la selva</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 82-87</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 139:16 · Hebreos 12:1</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Horacio_Quiroga_1905.jpg?width=900" alt="Retrato de Horacio Quiroga" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Retrato%20de%20Horacio%20Quiroga" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Horacio Quiroga hacia 1905. Vivió muchos años en la selva de Misiones. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p><strong>Rudyard Kipling</strong> nació en Bombay, India, en 1865. Fue periodista, poeta y novelista, y escribió <em>El libro de la selva</em> inspirado en los paisajes de la India. Recibió el Premio Nobel de Literatura en 1907.</p>
+<p><strong>Horacio Quiroga</strong> nació en Salto, Uruguay, en 1878, y vivió muchos años en la selva de Misiones, en la Argentina. Allí escribió los <em>Cuentos de la selva</em>, para sus hijos, con animales que hablan. La <strong>biografía</strong> cuenta la vida de una persona en orden cronológico.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Biografía: la vida de alguien contada por otro. Autobiografía: contada por uno mismo.</li>
+<li>Se organiza en orden cronológico.</li>
+<li>Datos clave: nacimiento, infancia, obras, hechos importantes.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=85" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 82-87 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro comparativo</strong> entre Kipling y Quiroga: dónde nacieron, dónde vivieron, qué escribieron, qué animales aparecen en sus obras.</li>
+<li>Hacé una <strong>línea de tiempo</strong> de la vida de uno de los dos autores.</li>
+<li>Escribí tu propia <strong>autobiografía</strong> breve en tres párrafos.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-4"><em>Cuentos de la selva</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué tienen en común Kipling y Quiroga?</li>
+<li>¿Qué diferencia hay entre biografía y autobiografía?</li>
+<li>¿Por qué la vida de un autor puede ayudarnos a entender sus obras?</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=umBx25Czlfk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/umBx25Czlfk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=umBx25Czlfk"><small>Corvooks</small>Minibiografía Rudyard Kipling - Corvooks</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=dKil3bTdQ_c" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/dKil3bTdQ_c/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=dKil3bTdQ_c"><small>La Galera en casa</small>&quot;Las medias de los flamencos&quot; de Horacio Quiroga | CUENTO ANIMADO</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Tu biografía está en el libro de Dios</strong></p>
+<p>Antes de que nacieras, Dios ya conocía tu historia: “Mi embrión vieron tus ojos, Y en tu libro estaban escritas todas aquellas cosas Que fueron luego formadas” (Salmo 139:16).</p>
+<p>La Biblia está llena de biografías de personas de fe que nos animan: “tenemos en derredor nuestro tan grande nube de testigos” (Hebreos 12:1).</p>
+<p><strong>Para conversar:</strong> ¿Qué te gustaría que se dijera de tu vida en tu biografía?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Lengua · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Verbos:</strong> conjugá «correr» en pretérito perfecto simple y pretérito imperfecto (yo, él, nosotros).</li>
+<li><strong>Reemplazá</strong> «dijo» por verbos más precisos en: «—¡Cuidado! —dijo Teddy». «—¿Quién anda ahí? —dijo Nag».</li>
+<li><strong>Rikki-Tikki-Tavi:</strong> nombrá el protagonista, los antagonistas y el escenario.</li>
+<li><strong>Describí</strong> a Rikki en cinco líneas (aspecto y carácter).</li>
+<li><strong>Biografía:</strong> escribí dos datos de Kipling y dos de Quiroga.</li>
+<li><strong>Mirada bíblica:</strong> ¿en qué se parecen Rikki y David?</li>
+</ol>
+</section>
+<section id="s17" class="level2">
+<h2>Semana 17 · La naturaleza hecha cuento</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cuentos de la selva: «Las medias de los flamencos»; la reseña literaria; la India como escenario</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 88-91 · Siempre Aprendo 5 (Manual), págs. 14-17</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 16:18 · 1 Pedro 3:3-4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/00_1838_Iguazu_Falls_from_the_Brazilian_side.jpg?width=900" alt="Cataratas del Iguazú" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Cataratas%20del%20Iguaz%C3%BA" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Las Cataratas del Iguazú, en la selva misionera que inspiró los <em>Cuentos de la selva</em>. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En «Las medias de los flamencos», de Horacio Quiroga, los flamencos quieren ir a un baile y, por vanidosos, se ponen como medias… ¡cueros de víboras de coral! El cuento explica, con humor, por qué los flamencos tienen las patas rojas y se paran en el agua.</p>
+<p>Una <strong>reseña</strong> es un texto breve que presenta un libro: cuenta de qué trata sin revelar el final, da datos del autor y la editorial, y da una opinión para animar (o no) a leerlo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Reseña: datos del libro + breve argumento + opinión.</li>
+<li>No se cuenta el final.</li>
+<li>Los <em>Cuentos de la selva</em> están en Wikisource, libres y gratuitos (ver el circuito).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=91" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 88-91 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=16" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 14-17 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé «Las medias de los flamencos» (en Siempre Aprendo o en Wikisource) y escuchá la versión animada.</li>
+<li>Escribí una <strong>reseña</strong> de un cuento de la selva para recomendárselo a un primo o amigo.</li>
+<li>Hacé un <strong>collage</strong> de la selva misionera con los animales de los cuentos.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-5"><em>El príncipe Caspian</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué los flamencos tienen las patas rojas, según el cuento?</li>
+<li>¿Qué partes tiene una reseña?</li>
+<li>¿Qué enseñanza deja el cuento sobre la vanidad?</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=dKil3bTdQ_c" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/dKil3bTdQ_c/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=dKil3bTdQ_c"><small>La Galera en casa</small>&quot;Las medias de los flamencos&quot; de Horacio Quiroga | CUENTO ANIMADO</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Dmr5daTJF8w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Dmr5daTJF8w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Dmr5daTJF8w"><small>Odira</small>La tortuga gigante - Horacio Quiroga</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La vanidad</strong></p>
+<p>Los flamencos quisieron lucirse y terminaron mal. La Biblia advierte: “Antes del quebrantamiento es la soberbia, Y antes de la caída la altivez de espíritu” (Proverbios 16:18).</p>
+<p>Dios mira el corazón: “Vuestro atavío no sea el externo… sino el interno, el del corazón… de un espíritu afable y apacible, que es de grande estima delante de Dios” (1 Pedro 3:3-4).</p>
+<p><strong>Para conversar:</strong> ¿Por qué a veces queremos aparentar? ¿Qué valora Dios?</p>
+</div>
+</section>
+</section>
+<section id="s18" class="level2">
+<h2>Semana 18 · Leyendas y cuentos populares</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La leyenda y su función social; el cuento popular y quién cuenta las historias</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 22-25 · Siempre Aprendo 5 (Manual), págs. 42-47</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>2 Pedro 1:16 · Lucas 1:1-4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las <strong>leyendas</strong> son relatos tradicionales que se transmiten de boca en boca y que intentan explicar el origen de algo: un animal, una planta, un lugar. Por ejemplo, la leyenda guaraní del urutaú, el «pájaro fantasma». Mezclan hechos reales con elementos fantásticos.</p>
+<p>Los <strong>cuentos populares</strong> también vienen de la tradición oral, no tienen un autor conocido y existen muchas versiones de un mismo cuento. Suelen tener personajes típicos (el pícaro, el rey, el adivino) y fórmulas como «Había una vez…».</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Leyenda: explica un origen; tiene un lugar concreto.</li>
+<li>Cuento popular: anónimo, con muchas versiones.</li>
+<li>Las leyendas no son verdades: son parte de la cultura de un pueblo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=24" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 22-25 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=44" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 42-47 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé la leyenda del urutaú en Siempre Aprendo y averiguá cómo es ese pájaro real.</li>
+<li><strong>Entrevista</strong> a un abuelo o adulto mayor: pedile que te cuente una leyenda o historia de su lugar de origen. Escribila.</li>
+<li>Hacé un <strong>cuadro comparativo</strong>: leyenda, cuento popular y relato bíblico (¿quién lo cuenta?, ¿es verdad?, ¿para qué se cuenta?).</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-5"><em>El príncipe Caspian</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es una leyenda? ¿Qué intenta explicar?</li>
+<li>¿Por qué hay muchas versiones de un cuento popular?</li>
+<li>¿En qué se diferencia una leyenda de un relato histórico de la Biblia?</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Nz5DLemX_ZI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Nz5DLemX_ZI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Nz5DLemX_ZI"><small>Clases Particulares en Ávila</small>🔥 La LEYENDA 🔥 para NIÑOS de PRIMARIA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=EhdDQeNXZt8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/EhdDQeNXZt8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=EhdDQeNXZt8"><small>AlfabetizArte</small>¿Qué son las leyendas? 👩‍🏫💜 características y elementos de las leyendas 📜✒️</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>No son fábulas</strong></p>
+<p>Las leyendas mezclan imaginación con la realidad. Los apóstoles aclaran que el Evangelio no es así: “no os hemos dado a conocer el poder y la venida de nuestro Señor Jesucristo siguiendo fábulas artificiosas, sino como habiendo visto con nuestros propios ojos su majestad” (2 Pedro 1:16).</p>
+<p>Lucas investigó todo “con diligencia desde su origen” para escribir su evangelio (Lucas 1:3).</p>
+<p><strong>Para conversar:</strong> ¿Por qué es importante saber que lo que cuenta la Biblia es verdad?</p>
+</div>
+</section>
+</section>
+<section id="s19" class="level2">
+<h2>Semana 19 · Historietas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La historieta y sus recursos: viñetas, globos, onomatopeyas y líneas de movimiento</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 18-21</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Daniel 6:10, 22</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Smith_Family_Daily_Comic_Strip_01.png?width=900" alt="Tira de historieta antigua" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Tira%20de%20historieta%20antigua" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una tira de historieta antigua: viñetas, globos de diálogo y personajes. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>historieta</strong> cuenta una historia con dibujos y palabras. Se organiza en <strong>viñetas</strong> (cuadros), que se leen de izquierda a derecha y de arriba abajo. Lo que dicen los personajes va en <strong>globos</strong>; lo que cuenta el narrador, en <strong>cartuchos</strong> o recuadros.</p>
+<p>Tiene recursos propios: la forma del globo indica si el personaje habla, piensa o grita; las <strong>onomatopeyas</strong> imitan sonidos («¡CRASH!», «¡ZZZ!») y las <strong>líneas de movimiento</strong> muestran la acción.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Viñeta: cada cuadro. Globo: diálogo o pensamiento.</li>
+<li>Onomatopeya: palabra que imita un sonido.</li>
+<li>Mafalda, de Quino, es una historieta argentina famosa.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=20" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 18-21 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Transformá una historia bíblica corta (por ejemplo, Daniel en el foso de los leones) en una <strong>historieta</strong> de seis viñetas.</li>
+<li>Inventá diez onomatopeyas y dibujá la situación de cada una.</li>
+<li>Leé una historieta y contala oralmente como si fuera un cuento.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-5"><em>El príncipe Caspian</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá cuatro recursos de la historieta y explicá para qué sirve cada uno.</li>
+<li>¿Qué diferencia hay entre un globo de diálogo y uno de pensamiento?</li>
+<li>¿Qué historia de la Biblia elegiste para tu historieta y por qué?</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=eKnQOsfHeDU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/eKnQOsfHeDU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=eKnQOsfHeDU"><small>FlexFlix Kids en Español</small>¿Qué son las Historietas? ¿Cómo se leen? | Videos Educativos Aula365</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=4OPL-omz8bY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4OPL-omz8bY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4OPL-omz8bY"><small>Clases Particulares en Ávila</small>🗨 El CÓMIC y sus ELEMENTOS para NIÑOS de primaria</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Daniel en el foso</strong></p>
+<p>Daniel siguió orando a Dios aunque el rey lo había prohibido (Daniel 6:10). Lo echaron al foso de los leones, pero a la mañana siguiente dijo: “Mi Dios envió su ángel, el cual cerró la boca de los leones, para que no me hiciesen daño” (Daniel 6:22).</p>
+<p>¡Es una historia llena de acción, perfecta para una historieta!</p>
+<p><strong>Para conversar:</strong> ¿Qué te enseña Daniel sobre la oración y la fidelidad?</p>
+</div>
+</section>
+</section>
+<section id="s20" class="level2">
+<h2>Semana 20 · ¡Arriba el telón!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El texto teatral: diálogos, acotaciones y la puesta en escena</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 30-35</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 15:20-24</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Puppet_Theatre%2C_Baku%2C_2008.jpg?width=900" alt="Edificio de un teatro de títeres" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Edificio%20de%20un%20teatro%20de%20t%C3%ADteres" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un teatro de títeres. El teatro se escribe para ser representado. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>texto teatral</strong> está escrito para ser representado. Tiene <strong>diálogos</strong>, con el nombre del personaje que habla, y <strong>acotaciones</strong>, entre paréntesis, que indican cómo se mueven, dónde están y cómo hablan. Se divide en <strong>actos</strong> y <strong>escenas</strong>.</p>
+<p>La <strong>puesta en escena</strong> incluye actores, escenografía, vestuario, iluminación, sonido y la dirección de una persona que coordina todo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Diálogo: «JUAN: —¡Hola!».</li>
+<li>Acotación: (Entra corriendo, con un paraguas).</li>
+<li>Acto: parte grande de la obra. Escena: cambia cuando entra o sale un personaje.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=32" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 30-35 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí una <strong>obra de teatro breve</strong> (dos escenas) basada en la parábola del hijo pródigo (Lucas 15:11-32).</li>
+<li>Representala con tu familia o con títeres. Prepará la escenografía y el vestuario con materiales de casa.</li>
+<li>Filmá la obra y mírenla juntos.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-5"><em>El príncipe Caspian</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué son las acotaciones? Escribí dos ejemplos.</li>
+<li>¿Qué elementos forman la puesta en escena?</li>
+<li>¿Qué fue lo más difícil de representar tu obra?</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Pf2u-yWv4rU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Pf2u-yWv4rU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Pf2u-yWv4rU"><small>Smile and Learn - Español</small>OBRAS DE TEATRO para niños 🎭​​ Características y elementos 🧾​​ Lengua para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=OdzNr0pzoC0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OdzNr0pzoC0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OdzNr0pzoC0"><small>Astraway</small>¿Qué es el TEATRO y cuáles son sus elementos? Características y tipos🎭</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El padre que corre</strong></p>
+<p>En la parábola del hijo pródigo, el hijo vuelve a casa avergonzado. “Y cuando aún estaba lejos, lo vio su padre, y fue movido a misericordia, y corrió, y se echó sobre su cuello, y le besó” (Lucas 15:20).</p>
+<p>Jesús contó esta historia para mostrar cómo nos recibe Dios cuando volvemos a Él.</p>
+<p><strong>Para conversar:</strong> ¿Qué acotación le pondrías a la escena del padre que corre?</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Lengua · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Reseña:</strong> ¿qué partes tiene? ¿Por qué no se cuenta el final?</li>
+<li><strong>Leyenda y cuento popular:</strong> escribí una semejanza y una diferencia.</li>
+<li><strong>Historieta:</strong> dibujá dos viñetas con un globo de diálogo, uno de pensamiento y una onomatopeya.</li>
+<li><strong>Teatro:</strong> escribí un diálogo de cuatro líneas con dos acotaciones.</li>
+<li><strong>«Las medias de los flamencos»:</strong> ¿qué enseñanza deja?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué hizo el padre del hijo pródigo cuando lo vio volver?</li>
+</ol>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · Textos bajo la lupa y textos del mundo</h1>
+<blockquote>
+<p><em>Adverbios, preposiciones, la oración, los homófonos; textos informativos, la noticia, la entrevista, la carta y la publicidad.</em> <strong>Semanas 21 a 28.</strong> <strong>Versículo de la unidad:</strong> “La palabra de Dios es viva y eficaz, y más cortante que toda espada de dos filos” (Hebreos 4:12).</p>
+</blockquote>
+<section id="s21" class="level2">
+<h2>Semana 21 · Adverbios y preposiciones</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Un texto bien armado: uso de los verbos, los adverbios y las preposiciones</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 92-99</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romanos 8:31, 38-39</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>adverbios</strong> modifican al verbo y dicen cómo, cuándo, dónde o cuánto ocurre algo: <em>rápidamente</em>, <em>ayer</em>, <em>aquí</em>, <em>mucho</em>. Muchos se forman con el sufijo -mente: suave → suavemente.</p>
+<p>Las <strong>preposiciones</strong> son palabras que unen y relacionan: a, ante, bajo, con, contra, de, desde, en, entre, hacia, hasta, para, por, según, sin, sobre, tras. Son pequeñas, pero cambian el sentido: «voy <em>a</em> casa» no es lo mismo que «vengo <em>de</em> casa».</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Adverbios de modo, tiempo, lugar y cantidad.</li>
+<li>-mente: alegremente, tranquilamente.</li>
+<li>Las preposiciones no cambian: siempre se escriben igual.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=95" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 92-99 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Aprendé la lista de preposiciones con un ritmo o canción.</li>
+<li>Escribí un texto instructivo para llegar desde tu casa a un lugar del barrio usando adverbios y preposiciones de lugar.</li>
+<li>Agregá adverbios a un párrafo de un cuento para hacerlo más expresivo.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-6"><em>Allen Gardiner, misionero en la Patagonia</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí dos adverbios de cada clase: modo, tiempo, lugar y cantidad.</li>
+<li>Completá con preposiciones: «Salí ___ casa ___ las ocho y caminé ___ la plaza».</li>
+<li>Formá adverbios terminados en -mente: fácil, alegre, lento.</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=5bpnW-WKqzY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/5bpnW-WKqzY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=5bpnW-WKqzY"><small>Clases Particulares en Ávila</small>📚 Los ADVERBIOS y sus CLASES para niños de primaria</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=wHXESWCzCV0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/wHXESWCzCV0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=wHXESWCzCV0"><small>Clases Particulares en Ávila</small>📚 Las PREPOSICIONES en ESPAÑOL para NIÑOS de PRIMARIA con TRUCO</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Pequeñas palabras, gran promesa</strong></p>
+<p>Pablo escribe una frase llena de preposiciones: “Si Dios es <em>por</em> nosotros, ¿quién <em>contra</em> nosotros?” (Romanos 8:31).</p>
+<p>Y asegura que nada “nos podrá separar <em>del</em> amor <em>de</em> Dios, que es <em>en</em> Cristo Jesús Señor nuestro” (Romanos 8:39).</p>
+<p><strong>Para conversar:</strong> ¿Qué significa que Dios esté «por» nosotros?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · La oración</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La oración: sujeto y predicado; núcleos y circunstanciales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 100-103 · Siempre Aprendo 5 (Manual), pág. 66 · Siempre Aprendo 5 (Manual), págs. 72-74</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:1 · Filipenses 4:6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<p>Una <strong>oración</strong> es una unidad con sentido completo que empieza con mayúscula y termina con punto. Generalmente tiene dos partes: el <strong>sujeto</strong> (de quién se habla) y el <strong>predicado</strong> (lo que se dice del sujeto). El <strong>núcleo del sujeto</strong> es un sustantivo y el <strong>núcleo del predicado</strong>, un verbo.</p>
+<p>Dentro del predicado aparecen los <strong>circunstanciales</strong>, que indican lugar, tiempo, modo o compañía: «Los chicos <em>juegan</em> <u>en el parque</u> <u>por la tarde</u>».</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Para encontrar el sujeto, preguntá «¿quién?» al verbo.</li>
+<li>El sujeto y el verbo concuerdan en número y persona.</li>
+<li>Circunstanciales: ¿dónde?, ¿cuándo?, ¿cómo?, ¿con quién?</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=103" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 100-103 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=68" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 66 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=74" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 72-74 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Analizá cinco oraciones de un salmo: marcá sujeto, predicado y sus núcleos.</li>
+<li><strong>Juego de tarjetas:</strong> escribí sujetos en tarjetas de un color y predicados en otro, y combinalas para formar oraciones divertidas.</li>
+<li>Expandí la oración «El perro ladró» agregando circunstanciales de lugar, tiempo y modo.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-6"><em>Allen Gardiner, misionero en la Patagonia</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Separá sujeto y predicado: «La familia de Ana viajó al sur en vacaciones».</li>
+<li>Marcá los núcleos en esa oración.</li>
+<li>Escribí una oración con circunstancial de tiempo y otra con circunstancial de lugar.</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=W9vn4PU7e9Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/W9vn4PU7e9Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=W9vn4PU7e9Y"><small>Happy Learning Español</small>La oración, el sujeto y el predicado | Vídeos Educativos para Niños de Primaria | Happy Learning</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=vSd85wovq3I" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/vSd85wovq3I/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=vSd85wovq3I"><small>Clases Particulares en Ávila</small>📚 El SUJETO y el PREDICADO y cómo IDENTIFICARLOS para NIÑOS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Oraciones y oración</strong></p>
+<p>La primera oración de la Biblia es: “En el principio creó Dios los cielos y la tierra” (Génesis 1:1). El sujeto es «Dios»; el núcleo del predicado, «creó».</p>
+<p>La palabra «oración» también tiene otro sentido: hablar con Dios. “Sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias” (Filipenses 4:6).</p>
+<p><strong>Para conversar:</strong> ¿Por qué cosas querés orar esta semana?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · Palabras que suenan igual</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Homófonos; sinónimos, hiperónimos y campo semántico</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 5, págs. 104-105 · Siempre Aprendo 5 (Manual), págs. 76-80 · Siempre Aprendo 5 (Manual), pág. 83</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 25:11 · Efesios 4:29</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las palabras <strong>homófonas</strong> suenan igual pero se escriben distinto y significan cosas diferentes: <em>vaca</em> (animal) y <em>baca</em> (portaequipaje), <em>hola</em> (saludo) y <em>ola</em> (del mar), <em>tuvo</em> (de tener) y <em>tubo</em> (caño).</p>
+<p>Los <strong>sinónimos</strong> tienen significado parecido (alegre, contento); los <strong>hiperónimos</strong> agrupan a otras palabras (fruta: manzana, pera) y el <strong>campo semántico</strong> es el conjunto de palabras relacionadas con un tema (mar: ola, playa, barco, pez).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Homófonos: mismo sonido, distinta escritura y significado.</li>
+<li>El contexto nos dice cuál corresponde.</li>
+<li>Usar sinónimos evita repetir palabras en un texto.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Yo_amo_aprender_5.pdf#page=107" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 5<small>págs. 104-105 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=78" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 76-80 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=85" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 83 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>memotest de homófonos</strong> con dibujos (ola/hola, vaca/baca, casa/caza, botar/votar).</li>
+<li>Elegí un tema (la selva, la Navidad, el mar) y armá su campo semántico en un mapa de palabras.</li>
+<li>Escribí un párrafo y reemplazá las palabras repetidas por sinónimos.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-6"><em>Allen Gardiner, misionero en la Patagonia</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí oraciones con: hola / ola · tuvo / tubo · casa / caza.</li>
+<li>Escribí cinco palabras del campo semántico de «iglesia».</li>
+<li>Escribí el hiperónimo de: rosa, margarita, clavel.</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=SzrX2ZmY818" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/SzrX2ZmY818/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=SzrX2ZmY818"><small>Clases Particulares en Ávila</small>😍 Palabras HOMÓFONAS para NIÑOS ► con EJERCICIOS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=AL7_XR1zJ3A" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/AL7_XR1zJ3A/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=AL7_XR1zJ3A"><small>Happy Learning Español</small>PALABRAS POLISÉMICAS Y HOMÓFONAS | Vídeos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La palabra justa</strong></p>
+<p>Elegir bien las palabras es un arte. “Manzana de oro con figuras de plata Es la palabra dicha como conviene” (Proverbios 25:11).</p>
+<p>“Ninguna palabra corrompida salga de vuestra boca, sino la que sea buena para la necesaria edificación, a fin de dar gracia a los oyentes” (Efesios 4:29).</p>
+<p><strong>Para conversar:</strong> ¿Qué palabras edifican a otros? ¿Cuáles lastiman?</p>
+</div>
+</section>
+</section>
+<section id="s24" class="level2">
+<h2>Semana 24 · Textos que informan</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Textos ficcionales y no ficcionales; textos informativos y artículos de divulgación científica</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 48-53 · Siempre Aprendo 5 (Manual), págs. 60-61</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 17:17 · Proverbios 12:22</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los textos <strong>ficcionales</strong> cuentan historias inventadas (cuentos, novelas); los <strong>no ficcionales</strong> hablan de la realidad (noticias, enciclopedias, biografías). Los <strong>textos informativos</strong> explican un tema con datos precisos, títulos, subtítulos e imágenes con epígrafes.</p>
+<p>El <strong>artículo de divulgación científica</strong> explica temas de ciencia con palabras sencillas para que los entienda cualquier lector. Usa definiciones, ejemplos, comparaciones y datos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Ficción: inventado. No ficción: real.</li>
+<li>Título, subtítulos, párrafos, imágenes y epígrafes organizan el texto.</li>
+<li>Recursos: definición, ejemplo, comparación, datos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=50" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 48-53 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=62" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 60-61 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Elegí un animal o un fenómeno natural que te guste y escribí un <strong>artículo de divulgación</strong> con título, subtítulos, una imagen y su epígrafe.</li>
+<li>Clasificá diez textos de tu casa (folletos, libros, revistas) en ficcionales y no ficcionales.</li>
+<li>Repasá con un familiar los temas de las semanas 13 a 24 para la integradora.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-6"><em>Allen Gardiner, misionero en la Patagonia</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre un texto ficcional y uno no ficcional?</li>
+<li>Nombrá tres recursos de los textos informativos.</li>
+<li>¿Para qué sirve un epígrafe?</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=n7RIOiCh44Q" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/n7RIOiCh44Q/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=n7RIOiCh44Q"><small>Escuela de Aprendices</small>Textos informativos |  Características, estructura y tipos de textos expositivos</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=dIsn7HEFyFM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/dIsn7HEFyFM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=dIsn7HEFyFM"><small>Sonrisas De Bolsillo Kids</small>¿Qué son los textos Informativos? - Para niños 🧒🏻</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La verdad importa</strong></p>
+<p>Un texto informativo tiene que decir la verdad. Jesús oró al Padre: “Santifícalos en tu verdad; tu palabra es verdad” (Juan 17:17).</p>
+<p>“Los labios mentirosos son abominación a Jehová; Pero los que hacen verdad son su contentamiento” (Proverbios 12:22).</p>
+<p><strong>Para conversar:</strong> ¿Por qué es importante buscar información en fuentes confiables?</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Lengua · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Narración:</strong> escribí un párrafo sobre un animal de la selva usando verbos en pretérito perfecto e imperfecto. Subrayalos.</li>
+<li><strong>Adverbios:</strong> agregá un adverbio de modo, uno de tiempo y uno de lugar a: «El yacaré nadó».</li>
+<li><strong>Preposiciones:</strong> escribí cinco de memoria.</li>
+<li><strong>Oración:</strong> separá sujeto y predicado y marcá núcleos y un circunstancial: «Los flamencos bailaron toda la noche en la fiesta».</li>
+<li><strong>Homófonos:</strong> escribí oraciones con «hola/ola» y «tuvo/tubo».</li>
+<li><strong>Textos:</strong> ¿qué diferencia hay entre un texto ficcional y uno no ficcional? Dá un ejemplo de cada uno.</li>
+<li><strong>Producción:</strong> escribí un artículo de divulgación de diez líneas sobre la mangosta, con título y subtítulo.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Juan 17:17 sobre la verdad?</li>
+</ol>
+</section>
+<section id="s25" class="level2">
+<h2>Semana 25 · La noticia</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La noticia y sus partes; la noticia con opinión</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 54-56</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 2:10-11 · Romanos 10:15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Land_on_the_Moon_7_21_1969-repair.jpg?width=900" alt="Portada de diario de 1969 sobre la llegada a la Luna" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Portada%20de%20diario%20de%201969%20sobre%20la%20llegada%20a%20la%20Luna" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La portada de un diario de 1969 anuncia la llegada del hombre a la Luna: título, foto y cuerpo de la noticia. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>noticia</strong> informa un hecho reciente e interesante. Tiene <strong>volanta</strong> (arriba del título), <strong>título</strong>, <strong>copete</strong> (resumen) y <strong>cuerpo</strong>. Responde las preguntas básicas: <strong>¿qué?, ¿quién?, ¿cuándo?, ¿dónde?, ¿cómo? y ¿por qué?</strong></p>
+<p>La información más importante va primero (estructura de pirámide invertida). A veces los diarios mezclan información y <strong>opinión</strong>: hay que aprender a distinguir los hechos de lo que piensa quien escribe.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Partes: volanta, título, copete, cuerpo, foto y epígrafe.</li>
+<li>Las 6 preguntas: qué, quién, cuándo, dónde, cómo, por qué.</li>
+<li>Hecho: se puede comprobar. Opinión: es lo que alguien piensa.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=56" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 54-56 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí una <strong>noticia</strong> sobre un hecho de tu familia o tu barrio (un cumpleaños, una visita, una cosecha en la huerta).</li>
+<li>Armá un <strong>diario familiar</strong> de una página con tu noticia, un pronóstico del tiempo y una entrevista.</li>
+<li>Leé una noticia real con un adulto y marcá con dos colores los hechos y las opiniones.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-7"><em>La travesía del Viajero del Alba</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá las partes de una noticia.</li>
+<li>Respondé las seis preguntas para la noticia que escribiste.</li>
+<li>¿Por qué hay que distinguir hechos de opiniones?</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=xU_Nn_ArxDw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/xU_Nn_ArxDw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=xU_Nn_ArxDw"><small>Clases Particulares en Ávila</small>🎤 La NOTICIA y sus PARTES para NIÑOS de PRIMARIA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=VYxR5j98h0E" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/VYxR5j98h0E/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=VYxR5j98h0E"><small>Smile and Learn - Español</small>Las NOTICIAS para niños 🎙️📰​ Características y elementos 📺​ Lengua para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La mejor noticia</strong></p>
+<p>La palabra «evangelio» significa «buena noticia». Un ángel la anunció a los pastores: “He aquí os doy nuevas de gran gozo, que será para todo el pueblo: que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor” (Lucas 2:10-11).</p>
+<p>“¡Cuán hermosos son los pies de los que anuncian la paz, de los que anuncian buenas nuevas!” (Romanos 10:15).</p>
+<p><strong>Para conversar:</strong> Si escribieras la noticia del nacimiento de Jesús, ¿qué título le pondrías?</p>
+</div>
+</section>
+</section>
+<section id="s26" class="level2">
+<h2>Semana 26 · La entrevista</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La entrevista: preparación, preguntas, presentación y transcripción</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 58-59</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 3:1-3 · Juan 4:7-10</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>entrevista</strong> es una conversación en la que un entrevistador hace preguntas a una persona para conocer su vida, su trabajo o su opinión. Tiene una <strong>presentación</strong> del entrevistado, las <strong>preguntas y respuestas</strong> y un <strong>cierre</strong>.</p>
+<p>Para entrevistar bien hay que <strong>prepararse</strong>: averiguar sobre la persona, escribir preguntas abiertas (que no se respondan solo con sí o no) y escuchar con atención para repreguntar.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Preguntas abiertas: ¿cómo…?, ¿por qué…?, ¿qué recordás de…?</li>
+<li>Al transcribir, se usan guiones o los nombres antes de cada intervención.</li>
+<li>Siempre se pide permiso para grabar.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=60" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 58-59 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Entrevistá</strong> a un pastor, a un misionero o a una persona mayor de tu iglesia sobre cómo conoció a Jesús. Grabala con permiso.</li>
+<li>Transcribí la entrevista con presentación, preguntas y cierre.</li>
+<li>Compartí lo que aprendiste en una <strong>lección oral</strong> de tres minutos.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-7"><em>La travesía del Viajero del Alba</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué partes tiene una entrevista?</li>
+<li>Escribí tres preguntas abiertas y una cerrada. ¿Cuál es la diferencia?</li>
+<li>¿Qué fue lo que más te impactó de tu entrevista?</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=kJSMAsWU1Iw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/kJSMAsWU1Iw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=kJSMAsWU1Iw"><small>Smile and Learn - Español</small>LA ENTREVISTA para niños 🗣️​ Características y elementos ✍️​​ Lengua para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Xjkr3qe20Wo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Xjkr3qe20Wo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Xjkr3qe20Wo"><small>Clases Particulares en Ávila</small>🎤 La ENTREVISTA para NIÑOS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Jesús, el que pregunta y escucha</strong></p>
+<p>Jesús tuvo conversaciones profundas con muchas personas. Nicodemo fue de noche a hacerle preguntas, y Jesús le respondió: “el que no naciere de nuevo, no puede ver el reino de Dios” (Juan 3:3).</p>
+<p>Con la mujer samaritana, Jesús empezó pidiendo agua y terminó hablándole del agua viva (Juan 4:7-10). Sabía escuchar y preguntar.</p>
+<p><strong>Para conversar:</strong> Si pudieras hacerle una pregunta a Jesús, ¿cuál sería?</p>
+</div>
+</section>
+</section>
+<section id="s27" class="level2">
+<h2>Semana 27 · Cartas y correos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La carta, la carta de lectores, el correo electrónico y el mensaje de texto</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 62-64</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Filipenses 1:3-4 · 2 Corintios 3:2-3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Olympia_Simplex.jpg?width=900" alt="Máquina de escribir antigua" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=M%C3%A1quina%20de%20escribir%20antigua" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una máquina de escribir antigua. Antes del correo electrónico, muchas cartas se escribían así. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>carta</strong> es un texto para comunicarse con alguien que no está presente. Tiene <strong>lugar y fecha</strong>, <strong>saludo</strong> inicial, <strong>cuerpo</strong>, <strong>despedida</strong> y <strong>firma</strong>. Puede ser familiar (a alguien querido) o formal (a una institución).</p>
+<p>El <strong>correo electrónico</strong> tiene además destinatario, asunto y se envía al instante. En los mensajes de texto escribimos más rápido, pero también hay que cuidar la ortografía y el respeto.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Partes: lugar y fecha, saludo, cuerpo, despedida, firma.</li>
+<li>Carta formal: «Estimado señor…», «Atentamente».</li>
+<li>El asunto del correo resume el tema en pocas palabras.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=64" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 62-64 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí una <strong>carta a un misionero</strong> (de tu iglesia o conocido) para animarlo y contarle que orás por él. Enviala de verdad.</li>
+<li>Escribí un correo electrónico formal a una biblioteca preguntando por un libro.</li>
+<li>Leé con tu familia alguna carta antigua de un abuelo o bisabuelo, si la tienen.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-7"><em>La travesía del Viajero del Alba</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá las partes de una carta.</li>
+<li>¿Qué diferencia hay entre una carta familiar y una formal?</li>
+<li>Escribí el asunto de tres correos imaginarios.</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=rhbXw28iHGg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/rhbXw28iHGg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=rhbXw28iHGg"><small>Smile and Learn - Español</small>LA CARTA para niños ✉️ Características y elementos 📮​​ Lengua para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=yua4dBjMJig" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/yua4dBjMJig/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=yua4dBjMJig"><small>Smile and Learn - Español</small>La CARTA y el CORREO ELECTRÓNICO para niños ✉️ Características y partes 📬</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Cartas que animan</strong></p>
+<p>Muchos libros del Nuevo Testamento son cartas. Pablo escribía desde la cárcel: “Doy gracias a mi Dios siempre que me acuerdo de vosotros, siempre en todas mis oraciones rogando con gozo por todos vosotros” (Filipenses 1:3-4).</p>
+<p>Pablo dice también que los creyentes son “carta de Cristo… escrita no con tinta, sino con el Espíritu del Dios vivo” (2 Corintios 3:3).</p>
+<p><strong>Para conversar:</strong> ¿Qué significa que nuestra vida sea una «carta» que otros leen?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · Publicidad y propaganda</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La publicidad y la propaganda; textos normativos; lectura crítica</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), pág. 57 · Siempre Aprendo 5 (Manual), pág. 50</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Juan 2:15-17 · Lucas 12:15</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>publicidad</strong> busca convencernos de comprar un producto; la <strong>propaganda</strong> busca convencernos de una idea (por ejemplo, cuidar el agua). Usan imágenes llamativas, colores, frases cortas (<strong>eslóganes</strong>) y personajes simpáticos.</p>
+<p>Hay que leerlas con <strong>espíritu crítico</strong>: ¿qué me quieren vender?, ¿es verdad lo que prometen?, ¿lo necesito de verdad? Los <strong>textos normativos</strong>, en cambio, dicen qué se puede y qué no se puede hacer (reglamentos, normas).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Publicidad: producto. Propaganda: idea.</li>
+<li>Eslogan: frase breve y fácil de recordar.</li>
+<li>Leer con espíritu crítico: no creer todo lo que se promete.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=59" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 57 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=52" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 50 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Analizá tres publicidades de revistas o de la tele: ¿qué venden?, ¿qué recursos usan?, ¿qué prometen?</li>
+<li>Diseñá un <strong>afiche de propaganda</strong> para una buena causa (donar alimentos, cuidar el agua, invitar a la iglesia).</li>
+<li>Escribí un <strong>reglamento</strong> de convivencia para tu casa con tu familia.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-7"><em>La travesía del Viajero del Alba</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre publicidad y propaganda?</li>
+<li>Escribí un eslogan para tu afiche.</li>
+<li>¿Por qué hay que leer las publicidades con espíritu crítico?</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=hxC1uZxnSSQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/hxC1uZxnSSQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=hxC1uZxnSSQ"><small>Clases Particulares en Ávila</small>📺 La PUBLICIDAD 📺 para NIÑOS de PRIMARIA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=5I7RyLjwMbQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/5I7RyLjwMbQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=5I7RyLjwMbQ"><small>Happy Learning Español</small>CUIDADO CON LA PUBLICIDAD | Vídeos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>No todo lo que brilla</strong></p>
+<p>La publicidad nos hace creer que vamos a ser felices si compramos algo. Jesús advirtió: “Mirad, y guardaos de toda avaricia; porque la vida del hombre no consiste en la abundancia de los bienes que posee” (Lucas 12:15).</p>
+<p>“El mundo pasa, y sus deseos; pero el que hace la voluntad de Dios permanece para siempre” (1 Juan 2:17).</p>
+<p><strong>Para conversar:</strong> ¿Alguna vez compraste algo por una publicidad y te desilusionó?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Lengua · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Noticia:</strong> nombrá sus partes y las seis preguntas que responde.</li>
+<li><strong>Hecho u opinión:</strong> a) «Llovió 50 mm en Rosario». b) «Fue la peor tormenta del mundo». c) «La reunión será a las 18».</li>
+<li><strong>Entrevista:</strong> escribí tres preguntas abiertas para entrevistar a un misionero.</li>
+<li><strong>Carta:</strong> escribí una carta breve con todas sus partes a un familiar que vive lejos.</li>
+<li><strong>Publicidad:</strong> ¿qué diferencia hay entre publicidad y propaganda?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué significa la palabra «evangelio»?</li>
+</ol>
+</section>
+</section>
+<section id="u5" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Unidad 5 · Herramientas para estudiar</h1>
+<blockquote>
+<p><em>Palabras clave, subrayado, resumen, cuadro sinóptico, cuadro comparativo, mapa conceptual y exposición oral.</em> <strong>Semanas 29 a 32.</strong> <strong>Versículo de la unidad:</strong> “Procura con diligencia presentarte a Dios aprobado, como obrero que no tiene de qué avergonzarse” (2 Timoteo 2:15).</p>
+</blockquote>
+<section id="s29" class="level2">
+<h2>Semana 29 · Aprender a estudiar</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Técnicas de estudio: palabras clave, subrayado de ideas principales, glosario y fichas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 90-95</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 17:11 · Josué 1:8</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bookshelves_in_Hove_Library_2025-08-20.jpg?width=900" alt="Estantes de una biblioteca" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Estantes%20de%20una%20biblioteca" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Los estantes de una biblioteca pública: un buen lugar para estudiar y conseguir libros. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Estudiar no es leer muchas veces lo mismo: es entender y organizar la información. Primero hacemos una <strong>lectura global</strong> (títulos, imágenes), después leemos con atención y buscamos las <strong>palabras clave</strong>.</p>
+<p>Con el <strong>subrayado</strong> marcamos la <strong>idea principal</strong> de cada párrafo (lo más importante) y, si queremos, con otro color las ideas secundarias. El <strong>glosario</strong> reúne las palabras difíciles y las <strong>fichas</strong> resumen la información para repasar.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Subrayar poco: solo lo esencial.</li>
+<li>Cada párrafo tiene una idea principal.</li>
+<li>Fichas: tema, datos importantes y fuente.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=92" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 90-95 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Elegí un texto de Ciencias Naturales o Sociales y aplicá: lectura global, palabras clave y subrayado.</li>
+<li>Armá un <strong>fichero</strong> con cinco fichas de temas del año.</li>
+<li>Empezá el <strong>glosario</strong> de tus palabras nuevas del año.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-8"><em>El progreso del peregrino (versión para chicos)</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es una palabra clave?</li>
+<li>¿Cómo reconocés la idea principal de un párrafo?</li>
+<li>Escribí los pasos que vas a seguir para estudiar un tema.</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=NWVw51l-JTc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NWVw51l-JTc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NWVw51l-JTc"><small>clasElástica</small>Técnicas de estudio 1: El subrayado</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Escudriñar las Escrituras</strong></p>
+<p>Los creyentes de Berea “recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras para ver si estas cosas eran así” (Hechos 17:11). Estudiaban con atención.</p>
+<p>Dios le dijo a Josué: “Nunca se apartará de tu boca este libro de la ley, sino que de día y de noche meditarás en él” (Josué 1:8).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés usar estas técnicas para estudiar la Biblia?</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · Resumir y organizar</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El resumen textual y el cuadro sinóptico</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 96-97</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 22:37-40</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Gutenberg_Bible%2C_New_York_Public_Library%2C_USA._Pic_01.jpg?width=900" alt="Biblia de Gutenberg" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Biblia%20de%20Gutenberg" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una Biblia de Gutenberg, el primer libro importante impreso con tipos móviles, hacia 1455. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>resumen</strong> es un texto breve que conserva las ideas principales de otro, con nuestras palabras, sin agregar opiniones. Para hacerlo, partimos del subrayado y unimos las ideas con conectores.</p>
+<p>El <strong>cuadro sinóptico</strong> organiza la información con llaves: a la izquierda el tema general y, hacia la derecha, los subtemas y los detalles. Permite ver todo «de un vistazo».</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Resumen: ideas principales + conectores + palabras propias.</li>
+<li>Cuadro sinóptico: de lo general a lo particular, con llaves.</li>
+<li>Un buen resumen ocupa más o menos un tercio del texto original.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=98" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 96-97 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resumí un capítulo del libro del circuito de lectura en diez líneas.</li>
+<li>Hacé un <strong>cuadro sinóptico</strong> de los tipos de textos que estudiaste este año.</li>
+<li>Explicale a un familiar un tema usando solo tu cuadro sinóptico.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-8"><em>El progreso del peregrino (versión para chicos)</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué debe tener un buen resumen?</li>
+<li>¿Qué diferencia hay entre resumen y cuadro sinóptico?</li>
+<li>Resumí en tres oraciones la historia de Rikki-Tikki-Tavi.</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=t7r1sCUvdqc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/t7r1sCUvdqc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=t7r1sCUvdqc"><small>Clases Particulares en Ávila</small>📚 El RESUMEN para NIÑOS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=2KqLkcFKab4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/2KqLkcFKab4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=2KqLkcFKab4"><small>123 aprende más</small>El CUADRO SINÓPTICO para niños.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El mejor resumen</strong></p>
+<p>Un experto en la ley le preguntó a Jesús cuál era el mandamiento más importante. Jesús resumió toda la ley en dos frases: “Amarás al Señor tu Dios con todo tu corazón… Amarás a tu prójimo como a ti mismo. De estos dos mandamientos depende toda la ley y los profetas” (Mateo 22:37-40).</p>
+<p>¡El resumen más importante de la historia!</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés vivir esos dos mandamientos esta semana?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · Comparar y relacionar</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El cuadro comparativo y el mapa conceptual</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), págs. 98-99</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 7:13-14</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<p>El <strong>cuadro comparativo</strong> es una tabla que muestra semejanzas y diferencias entre dos o más elementos según distintos criterios (por ejemplo, comparar la leyenda y el cuento según autor, origen y propósito).</p>
+<p>El <strong>mapa conceptual</strong> organiza conceptos en recuadros unidos por líneas con <strong>palabras de enlace</strong> («es», «tiene», «se divide en»), de modo que se puedan leer como oraciones.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Cuadro comparativo: elementos en columnas, criterios en filas.</li>
+<li>Mapa conceptual: conceptos + palabras de enlace.</li>
+<li>Del concepto más general (arriba) a los más específicos (abajo).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=100" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>págs. 98-99 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé un <strong>cuadro comparativo</strong> entre la novela, el cuento, la leyenda y la historieta.</li>
+<li>Armá un <strong>mapa conceptual</strong> sobre la oración (sujeto, predicado, núcleos, circunstanciales).</li>
+<li>Prepará el tema de tu exposición oral de la semana que viene.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-8"><em>El progreso del peregrino (versión para chicos)</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Para qué sirve un cuadro comparativo?</li>
+<li>¿Qué son las palabras de enlace? Dá tres ejemplos.</li>
+<li>Leé en voz alta una «oración» de tu mapa conceptual y copiala.</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=_vnxQG8uebY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/_vnxQG8uebY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=_vnxQG8uebY"><small>Aprende con TALÍA LUND</small>Mapa Conceptual | CASTELLANO |  Video educativo</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=kyK8g7HZnJA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/kyK8g7HZnJA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=kyK8g7HZnJA"><small>MISS MARSE</small>EL MAPA CONCEPTUAL | CARACTERÍSTICAS | PASO A PASO</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dos caminos</strong></p>
+<p>Jesús comparó dos caminos: “Entrad por la puerta estrecha; porque ancha es la puerta, y espacioso el camino que lleva a la perdición… porque estrecha es la puerta, y angosto el camino que lleva a la vida, y pocos son los que la hallan” (Mateo 7:13-14).</p>
+<p>Es un cuadro comparativo: puerta, camino, destino y cuántos lo eligen.</p>
+<p><strong>Para conversar:</strong> Armá en voz alta el cuadro comparativo de los dos caminos.</p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · Hablar en público</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La exposición oral; feria del libro en casa (cierre del circuito de lectura)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Siempre Aprendo 5 (Manual), pág. 93</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Pedro 3:15 · Éxodo 4:10-12</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pilgrim%27s_Progress_first_edition_1678.jpg?width=900" alt="Portada de la primera edición de El progreso del peregrino" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Portada%20de%20la%20primera%20edici%C3%B3n%20de%20El%20progreso%20del%20peregrino" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Portada de la primera edición de <em>El progreso del peregrino</em>, de John Bunyan (1678). <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>exposición oral</strong> es presentar un tema ante otros de forma ordenada. Tiene <strong>introducción</strong> (presentar el tema y saludar), <strong>desarrollo</strong> (explicar con ejemplos y apoyos visuales) y <strong>cierre</strong> (resumir y agradecer).</p>
+<p>Para que salga bien: prepararse con fichas o un afiche, ensayar en voz alta, mirar al público, hablar claro y despacio y no leer todo el tiempo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Introducción, desarrollo y cierre.</li>
+<li>Apoyos: afiche, imágenes, objetos, fichas.</li>
+<li>Ensayar ayuda a perder los nervios.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Siempre_aprendo_5_Manual.pdf#page=95" target="_blank" rel="noopener"><b>Libro</b> · Siempre Aprendo 5 (Manual)<small>pág. 93 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Feria del libro en casa:</strong> prepará una exposición oral sobre tu libro favorito del circuito de lectura (autor, argumento sin contar el final, personajes y por qué lo recomendás).</li>
+<li>Invitá a tu familia, decorá con dibujos de los libros leídos y prepará un afiche.</li>
+<li>Escribí una lista de los libros que te gustaría leer el año que viene.</li>
+<li>📖 <strong>Circuito de lectura:</strong> seguí leyendo <a href="#lectura-8"><em>El progreso del peregrino (versión para chicos)</em></a> 20 minutos por día.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué partes tiene una exposición oral?</li>
+<li>Escribí tres consejos para exponer bien.</li>
+<li>¿Cuál fue el libro que más te gustó del año? ¿Por qué?</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=y4v2LsOmPgs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/y4v2LsOmPgs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=y4v2LsOmPgs"><small>Profe Paco</small>La Exposición para Niños | Profe. Paco | Nivel Primaria</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=rRAxfL_Nfeg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/rRAxfL_Nfeg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=rRAxfL_Nfeg"><small>Instituto Canadiense</small>La Exposición - 4° Primaria</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Preparados para responder</strong></p>
+<p>Moisés tenía miedo de hablar en público: “nunca he sido hombre de fácil palabra”. Dios le respondió: “Ahora pues, ve, y yo estaré con tu boca, y te enseñaré lo que hayas de hablar” (Éxodo 4:10, 12).</p>
+<p>Pedro anima: “estad siempre preparados para presentar defensa con mansedumbre y reverencia ante todo el que os demande razón de la esperanza que hay en vosotros” (1 Pedro 3:15).</p>
+<p><strong>Para conversar:</strong> ¿A quién te gustaría contarle sobre tu fe? ¿Qué le dirías?</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Lengua · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Literatura:</strong> nombrá un poema, un cuento, una novela y una leyenda que leíste este año, con sus autores si los conocés.</li>
+<li><strong>Recursos:</strong> escribí un ejemplo de metáfora, de personificación y de onomatopeya.</li>
+<li><strong>Gramática:</strong> en «Los chicos de la familia leyeron atentamente un libro de Narnia», marcá sujeto, predicado, sus núcleos y un adverbio.</li>
+<li><strong>Ortografía:</strong> clasificá y tildá: corazon, lapiz, pajaro, cafe, oracion, Biblia.</li>
+<li><strong>Estudio:</strong> hacé un cuadro sinóptico de los textos no ficcionales que estudiaste.</li>
+<li><strong>Resumen:</strong> resumí en cinco oraciones el libro del circuito de lectura que más te gustó.</li>
+<li><strong>Producción:</strong> escribí una carta a un autor del circuito contándole qué te enseñó su libro.</li>
+<li><strong>Mirada bíblica:</strong> ¿cómo resumió Jesús toda la ley en Mateo 22:37-40?</li>
+</ol>
+</section>
+</section>
+<section id="lectura" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">📖 Circuito de lectura anual</h1>
+<blockquote>
+<p><em>Un libro para cada mes: Narnia, biografías de misioneros y clásicos de dominio público, con actividades y una ficha de lectura.</em></p>
+</blockquote>
+<section id="circuito" class="level2">
+<h2>📖 Un libro para cada mes</h2>
+<p>Leer todos los días es la mejor manera de escribir mejor. Este circuito propone <strong>ocho lecturas</strong>, una cada cuatro semanas: tres novelas de <em>Las Crónicas de Narnia</em>, dos biografías de misioneros, dos libros clásicos de dominio público y una alegoría cristiana. La idea es leer <strong>20 minutos por día</strong>, en voz alta o en silencio, y conversar en familia sobre lo leído.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Cuándo</th>
+<th>Libro</th>
+<th>Autor</th>
+<th>Tipo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Semanas 1 a 4</td>
+<td><a href="#lectura-1"><em>Fábulas</em></a></td>
+<td>Félix María de Samaniego (1745-1801)</td>
+<td>Fábulas en verso · dominio público</td>
+</tr>
+<tr class="even">
+<td>Semanas 5 a 8</td>
+<td><a href="#lectura-2"><em>El león, la bruja y el ropero</em></a></td>
+<td>C. S. Lewis</td>
+<td>Novela · Las Crónicas de Narnia</td>
+</tr>
+<tr class="odd">
+<td>Semanas 9 a 12</td>
+<td><a href="#lectura-3"><em>Hudson Taylor, misionero en China</em></a></td>
+<td>Biografía (varias ediciones para chicos)</td>
+<td>Biografía de un misionero</td>
+</tr>
+<tr class="even">
+<td>Semanas 13 a 16</td>
+<td><a href="#lectura-4"><em>Cuentos de la selva</em></a></td>
+<td>Horacio Quiroga (1878-1937)</td>
+<td>Cuentos · dominio público</td>
+</tr>
+<tr class="odd">
+<td>Semanas 17 a 20</td>
+<td><a href="#lectura-5"><em>El príncipe Caspian</em></a></td>
+<td>C. S. Lewis</td>
+<td>Novela · Las Crónicas de Narnia</td>
+</tr>
+<tr class="even">
+<td>Semanas 21 a 24</td>
+<td><a href="#lectura-6"><em>Allen Gardiner, misionero en la Patagonia</em></a></td>
+<td>Biografía · historia de las misiones en la Argentina</td>
+<td>Biografía de un misionero</td>
+</tr>
+<tr class="odd">
+<td>Semanas 25 a 28</td>
+<td><a href="#lectura-7"><em>La travesía del Viajero del Alba</em></a></td>
+<td>C. S. Lewis</td>
+<td>Novela · Las Crónicas de Narnia</td>
+</tr>
+<tr class="even">
+<td>Semanas 29 a 32</td>
+<td><a href="#lectura-8"><em>El progreso del peregrino (versión para chicos)</em></a></td>
+<td>John Bunyan (1628-1688), adaptación</td>
+<td>Alegoría clásica cristiana</td>
+</tr>
+</tbody>
+</table>
+<div class="recordar">
+<p>💡 ¿Dónde consigo los libros?</p>
+<ul>
+<li>Las <strong>Fábulas</strong> de Samaniego y los <strong>Cuentos de la selva</strong> de Quiroga son de <strong>dominio público</strong>: se leen gratis en Wikisource, que también permite bajarlos en PDF o EPUB (botón «Descargar»).</li>
+<li><em>Las Crónicas de Narnia</em> y las biografías tienen <strong>derechos de autor vigentes</strong>: no hay PDF gratuito legal. Se consiguen en librerías cristianas, en bibliotecas públicas o prestados.</li>
+<li>Para seguir leyendo: el resto de <em>Las Crónicas de Narnia</em> (<em>El sobrino del mago</em>, <em>El caballo y el muchacho</em>, <em>La silla de plata</em>, <em>La última batalla</em>) y biografías de William Carey, Amy Carmichael o Corrie ten Boom.</li>
+</ul>
+</div>
+<p><a class="video" href="https://www.youtube.com/watch?v=PKEimNXpuQo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/PKEimNXpuQo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=PKEimNXpuQo"><small>Tráiler</small>Las Crónicas de Narnia: El león, la bruja y el ropero</span></a></p>
+</section>
+<section id="lectura-1" class="level2">
+<h2>Semanas 1 a 4 · <em>Fábulas</em></h2>
+<p><strong>Félix María de Samaniego (1745-1801)</strong> · Fábulas en verso · dominio público</p>
+<p>Fábulas breves en verso, con animales que enseñan una moraleja: «La cigarra y la hormiga», «La zorra y las uvas», «La lechera»… Se leen en voz alta y acompañan la unidad de poesía.</p>
+<ul class="descargas">
+<li><a href="https://es.wikisource.org/wiki/F%C3%A1bulas_de_Samaniego" target="_blank" rel="noopener"><b>Libro libre</b> · Fábulas<small>Leer o descargar en Wikisource · dominio público</small></a></li>
+</ul>
+<p><strong>Para hacer:</strong> Elegí cinco fábulas, copiá sus moralejas y buscá un proverbio de la Biblia que enseñe algo parecido.</p>
+</section>
+<section id="lectura-2" class="level2">
+<h2>Semanas 5 a 8 · <em>El león, la bruja y el ropero</em></h2>
+<p><strong>C. S. Lewis</strong> · Novela · Las Crónicas de Narnia</p>
+<p>Cuatro hermanos atraviesan un ropero y llegan a Narnia, una tierra encantada donde siempre es invierno. Allí conocen a Aslan, el gran león, que entrega su vida para salvar a uno de ellos y vuelve a la vida. Lewis, un escritor cristiano, creó una historia que hace pensar en el sacrificio y la resurrección de Jesús.</p>
+<p><em>Se consigue en librerías, bibliotecas o prestado (tiene derechos de autor vigentes).</em></p>
+<p><strong>Para hacer:</strong> Llevá un <strong>diario de lectura</strong>: después de cada capítulo, escribí qué pasó y qué te hizo pensar. Al final, compará a Aslan con Jesús (Juan 10:11).</p>
+</section>
+<section id="lectura-3" class="level2">
+<h2>Semanas 9 a 12 · <em>Hudson Taylor, misionero en China</em></h2>
+<p><strong>Biografía (varias ediciones para chicos)</strong> · Biografía de un misionero</p>
+<p>James Hudson Taylor (1832-1905) dejó Inglaterra para llevar el Evangelio al interior de China. Aprendió el idioma, se vistió como los chinos para acercarse a ellos y fundó una misión que llevó a cientos de misioneros. Su lema era confiar en Dios para todo.</p>
+<p><em>Se consigue en librerías, bibliotecas o prestado (tiene derechos de autor vigentes).</em></p>
+<p><strong>Para hacer:</strong> Armá una <strong>línea de tiempo</strong> de su vida y ubicá China en un mapa. Videos recomendados: <a href="https://www.youtube.com/watch?v=vRpNdUebzqQ" target="_blank" rel="noopener">Hudson Taylor para niños</a>.</p>
+</section>
+<section id="lectura-4" class="level2">
+<h2>Semanas 13 a 16 · <em>Cuentos de la selva</em></h2>
+<p><strong>Horacio Quiroga (1878-1937)</strong> · Cuentos · dominio público</p>
+<p>Ocho cuentos que Quiroga escribió para sus hijos en la selva de Misiones: «La tortuga gigante», «Las medias de los flamencos», «El loro pelado», «La guerra de los yacarés», «La abeja haragana» y otros. Acompañan la unidad «Relatos de la selva».</p>
+<ul class="descargas">
+<li><a href="https://es.wikisource.org/wiki/Cuentos_de_la_selva" target="_blank" rel="noopener"><b>Libro libre</b> · Cuentos de la selva<small>Leer o descargar en Wikisource · dominio público</small></a></li>
+</ul>
+<p><strong>Para hacer:</strong> Leé un cuento por día y hacé una <strong>ficha de lectura</strong> de cada uno: personajes, lugar, problema y final. Al terminar, escribí la reseña de tu favorito.</p>
+</section>
+<section id="lectura-5" class="level2">
+<h2>Semanas 17 a 20 · <em>El príncipe Caspian</em></h2>
+<p><strong>C. S. Lewis</strong> · Novela · Las Crónicas de Narnia</p>
+<p>Los cuatro hermanos vuelven a Narnia, siglos después, para ayudar al príncipe Caspian a recuperar su reino. Lucy ve a Aslan cuando los demás no lo ven, y aprende a seguirlo aunque nadie más le crea.</p>
+<p><em>Se consigue en librerías, bibliotecas o prestado (tiene derechos de autor vigentes).</em></p>
+<p><strong>Para hacer:</strong> Elegí una escena y transformala en una <strong>historieta</strong> de seis viñetas (como en la semana 19).</p>
+</section>
+<section id="lectura-6" class="level2">
+<h2>Semanas 21 a 24 · <em>Allen Gardiner, misionero en la Patagonia</em></h2>
+<p><strong>Biografía · historia de las misiones en la Argentina</strong> · Biografía de un misionero</p>
+<p>Allen Francis Gardiner (1794-1851) fue un capitán de la marina inglesa que dedicó su vida a llevar el Evangelio a los pueblos del sur de América. Murió en Tierra del Fuego, pero su ejemplo hizo nacer una misión que trabajó durante muchos años en la Patagonia y en el Chaco. Como alternativa, podés leer la vida de <strong>Amy Carmichael</strong>, que rescató a cientos de niñas en la India.</p>
+<p><em>Se consigue en librerías, bibliotecas o prestado (tiene derechos de autor vigentes).</em></p>
+<p><strong>Para hacer:</strong> Ubicá en el mapa de la Argentina los lugares de la historia. <strong>Entrevista:</strong> preguntá en tu iglesia si conocen misioneros argentinos de hoy. Videos: <a href="https://www.youtube.com/watch?v=ETZiDuAs5BQ" target="_blank" rel="noopener">Allen Gardiner (BITE)</a> · <a href="https://www.youtube.com/watch?v=Zzbcb4IdcJg" target="_blank" rel="noopener">Antorchas: Amy Carmichael</a>.</p>
+</section>
+<section id="lectura-7" class="level2">
+<h2>Semanas 25 a 28 · <em>La travesía del Viajero del Alba</em></h2>
+<p><strong>C. S. Lewis</strong> · Novela · Las Crónicas de Narnia</p>
+<p>Lucy, Edmund y su primo Eustace navegan con Caspian hacia el fin del mundo. Eustace, egoísta y quejoso, se convierte en dragón… y solo Aslan puede quitarle esa piel. Una historia sobre el cambio del corazón.</p>
+<p><em>Se consigue en librerías, bibliotecas o prestado (tiene derechos de autor vigentes).</em></p>
+<p><strong>Para hacer:</strong> Escribí una <strong>noticia</strong> sobre un hecho del libro (con volanta, título y copete) para el «Diario de Narnia».</p>
+</section>
+<section id="lectura-8" class="level2">
+<h2>Semanas 29 a 32 · <em>El progreso del peregrino (versión para chicos)</em></h2>
+<p><strong>John Bunyan (1628-1688), adaptación</strong> · Alegoría clásica cristiana</p>
+<p>Cristiano deja la Ciudad de Destrucción con una pesada carga en la espalda y emprende un viaje hacia la Ciudad Celestial. En el camino pasa por el Pantano del Desaliento, la Feria de la Vanidad y el Castillo de la Duda. Es uno de los libros más leídos de la historia después de la Biblia. Conviene buscar una adaptación para chicos.</p>
+<p><em>Se consigue en librerías, bibliotecas o prestado (tiene derechos de autor vigentes).</em></p>
+<p><strong>Para hacer:</strong> Dibujá el <strong>mapa del viaje</strong> de Cristiano y presentá el libro en la <strong>feria del libro en casa</strong> de la semana 32.</p>
+</section>
+<section id="ficha-lectura" class="level2">
+<h2>📝 Modelo de ficha de lectura</h2>
+<p>Completala en la carpeta cada vez que termines un libro:</p>
+<ol>
+<li><strong>Título, autor y editorial.</strong></li>
+<li><strong>Personajes principales</strong> y cómo son.</li>
+<li><strong>¿Dónde y cuándo</strong> sucede la historia?</li>
+<li><strong>Resumen</strong> en cinco oraciones (sin contar el final si lo vas a recomendar).</li>
+<li><strong>La escena que más me gustó</strong>, con un dibujo.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseñanza encontraste? ¿Qué versículo se relaciona?</li>
+<li><strong>Mi opinión:</strong> ¿lo recomendarías? ¿A quién?</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>Caligrama: poema que forma un dibujo · verso: cada línea · estrofa: grupo de versos · rima: repetición de sonidos finales.</li>
+<li>una / laguna.</li>
+<li>a) metáfora · b) comparación · c) metáfora.</li>
+<li>Por ejemplo: «La lluvia golpeaba la ventana pidiendo entrar».</li>
+<li>Se valora la relación entre forma y contenido.</li>
+<li>«Jehová es mi pastor»: Dios cuida, guía y protege a los suyos como un pastor a sus ovejas.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>Concretos: mesa, perro, libro · abstractos: alegría, paz, esperanza.</li>
+<li>«La niña alegre jugaba con la pelota roja» o «Las niñas alegres jugaban con las pelotas rojas».</li>
+<li>des- · -ería · im- · -ito.</li>
+<li>¿Cuándo llegás? · Dijo que vendría (sin tilde) · ¡Qué lindo día!</li>
+<li>La novela es más extensa, con capítulos, más personajes y escenarios.</li>
+<li>Algo imposible (un mamut vivo en una cueva) aparece en la vida cotidiana.</li>
+<li>Amor, gozo, paz, paciencia, benignidad, bondad, fe, mansedumbre, templanza (tres).</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>Se evalúan rima, ritmo y metáfora.</li>
+<li>Situación inicial (José, hijo preferido), conflicto (vendido, preso), desenlace (gobernador, salva a su familia).</li>
+<li>«Entré al túnel y vi un mamut».</li>
+<li>El sábado fuimos al campo. Llevamos mate, pan, queso y frutas. Mi abuelo nos contó historias.</li>
+<li>árbol (grave), canción (aguda), música (esdrújula), mesa (grave, sin tilde), Jesús (aguda), sábado (esdrújula).</li>
+<li>Diptongo, hiato, hiato, diptongo.</li>
+<li>Se valora que algo imposible irrumpa en lo cotidiano, verbos en pasado y puntuación.</li>
+<li>«Vosotros pensasteis mal contra mí, mas Dios lo encaminó a bien».</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>Corrí, corrió, corrimos · corría, corría, corríamos.</li>
+<li>gritó / exclamó · preguntó / susurró.</li>
+<li>Rikki · Nag y Nagaina · el jardín y la casa de una familia en la India.</li>
+<li>Pequeña, ágil, curiosa, valiente, astuta.</li>
+<li>Kipling: nació en Bombay en 1865, escribió El libro de la selva, Premio Nobel 1907 · Quiroga: nació en Salto en 1878, vivió en Misiones, escribió Cuentos de la selva.</li>
+<li>Los dos son pequeños y enfrentan a enemigos más grandes con valentía; David confiaba en Dios.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>Datos del libro, breve argumento, opinión; para no arruinar la lectura.</li>
+<li>Las dos vienen de la tradición oral; la leyenda explica el origen de algo y se ubica en un lugar concreto.</li>
+<li>Se evalúa el uso correcto de los recursos.</li>
+<li>Nombres de personajes, guiones y acotaciones entre paréntesis.</li>
+<li>Que la vanidad y querer aparentar traen problemas.</li>
+<li>Corrió, lo abrazó y lo besó; le hizo una fiesta.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>Se evalúa el uso de los dos pretéritos.</li>
+<li>Por ejemplo: «Ayer el yacaré nadó tranquilamente allí».</li>
+<li>a, ante, bajo, con, contra, de, desde, en, entre, hacia, hasta, para, por, según, sin, sobre, tras.</li>
+<li>Sujeto: «Los flamencos» (núcleo: flamencos) · predicado: «bailaron toda la noche en la fiesta» (núcleo: bailaron) · circunstanciales: toda la noche (tiempo), en la fiesta (lugar).</li>
+<li>Se evalúa el significado correcto de cada palabra.</li>
+<li>Ficción: inventado (un cuento) · no ficción: real (una noticia, una enciclopedia).</li>
+<li>Se evalúan título, subtítulo, datos precisos y claridad.</li>
+<li>«Tu palabra es verdad».</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>Volanta, título, copete, cuerpo · qué, quién, cuándo, dónde, cómo, por qué.</li>
+<li>a) hecho · b) opinión · c) hecho.</li>
+<li>Preguntas con cómo, por qué, qué recordás…</li>
+<li>Lugar y fecha, saludo, cuerpo, despedida, firma.</li>
+<li>La publicidad vende un producto; la propaganda promueve una idea.</li>
+<li>Buena noticia.</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>Respuesta personal: por ejemplo, «Cuando te miro» (Sevilla), «Las medias de los flamencos» (Quiroga), Narnia (Lewis), el urutaú.</li>
+<li>Metáfora: «Jehová es mi pastor» · personificación: «los ríos batan las manos» · onomatopeya: «¡crash!».</li>
+<li>Sujeto: «Los chicos de la familia» (núcleo: chicos) · predicado: «leyeron atentamente un libro de Narnia» (núcleo: leyeron) · adverbio: atentamente.</li>
+<li>corazón (aguda), lápiz (grave), pájaro (esdrújula), café (aguda), oración (aguda), Biblia (grave, sin tilde).</li>
+<li>Noticia, entrevista, carta, publicidad, artículo de divulgación, texto normativo.</li>
+<li>Se valoran ideas principales, orden y conectores.</li>
+<li>Se evalúan las partes de la carta y la claridad.</li>
+<li>Amar a Dios con todo el corazón y al prójimo como a uno mismo.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>

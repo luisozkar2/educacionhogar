@@ -8,7 +8,10 @@ Sitio estático de la "Planificación 8vo año" (1.º año de secundaria, NES, C
 
 | Archivo | Qué es |
 |---|---|
-| [index.html](index.html) | Pantalla de inicio: tarjetas de materias, video tutorial y enlace al staff |
+| [index.html](index.html) | Selector de grado (5.º grado · Primaria y 8.º grado · 1.º año NES) |
+| [octavo.html](octavo.html) | Inicio de 8.º: tarjetas de materias, video tutorial y enlace al staff (antes era `index.html`) |
+| [quinto.html](quinto.html) | Inicio de 5.º grado: tarjetas de las 5 materias (generado; las que no existen aparecen «Próximamente») |
+| `Quinto_Lengua.html`, `Quinto_Matematica.html`, `Quinto_Sociales.html`, `Quinto_Naturales.html`, `Quinto_Ingles.html` | Plataformas de 5.º grado (32 semanas y 8 evaluaciones cada una; Lengua con el anexo «Circuito de lectura anual») |
 | [Historia1_Plataforma.html](Historia1_Plataforma.html) | Plataforma de Historia 1 (del Paleolítico al Feudalismo) |
 | [Geografia1_Plataforma.html](Geografia1_Plataforma.html) | Plataforma de Geografía 1 |
 | [FEC1_Plataforma.html](FEC1_Plataforma.html) | Plataforma de Formación Ética y Ciudadana 1 |
@@ -43,7 +46,20 @@ Todo el contenido está en español rioplatense con voseo ("fijate", "armá", "t
 - `robots.txt` pide a los buscadores no indexar el sitio.
 - **Toda página nueva tiene que incluir** `<script src="acceso.js"></script>` en el `<head>`. Las plataformas generadas lo heredan, porque los generadores copian la cabecera de `Historia1_Plataforma.html`. `login.html` lo carga con `window.ACCESO_LOGIN = true` para que no redirija.
 
-## Pantalla de inicio (`index.html`)
+## 5.º grado (primaria, educación en casa)
+
+- Público: familias que educan en casa (homeschool). Sin ejemplos escolares ni referencias a ESI; cristocéntrico, con citas de la Reina-Valera 1960. Guía: NAP y Diseño Curricular de 5.º; libros *Yo amo aprender 5* (principal) y *Yo amo enseñar 5*, complementados con Siempre Aprendo 5 (Manual y Carpeta) y Triárea 5. Están en `bibliografia/quinto/`.
+- Las plataformas `Quinto_*.html` y `quinto.html` **se generan** con `python -I generar.py lengua matematica sociales naturales ingles` (en `../generador_quinto/`), desde un módulo de datos por materia (`lengua.py`, `matematica.py`, `sociales.py`, `naturales.py`, `ingles.py`: `MATERIA`, `SEMANAS` y `EVALUACIONES`). Se edita el `.py` y se regenera, **no** el HTML. Antes de generar, `python -I verificar.py <materia>` comprueba las imágenes de Commons y los videos (oEmbed) y llena `videos_cache.json`. `buscar_videos.py` y `buscar_imagenes.py` ayudan a buscar.
+- Usan la plantilla de Historia más un bloque CSS «variante primaria» (colores alegres, letra más grande). Cada semana: cuadro, 📖 Para leer (imagen con epígrafe, recuadro 💡 Para recordar y enlaces al libro con `#page=N`), ✏️ Actividades, 📝 Para escribir en la carpeta, 🎬 Videos, 🎧 Para escuchar (solo Inglés) y 🕊️ Mirada bíblica. Evaluación mensual cada 4 semanas (`#p1…#p8`); las de las semanas 12 y 24 son integradoras trimestrales y la 32, la integradora anual. Claves en `#claves`.
+- Claves opcionales de `MATERIA`: `rutina`, `notas`, `descargas`, `descargas_texto` y `anexo` (sección extra antes de las claves; la usa Lengua para `#lectura`, el circuito de lectura). Claves opcionales de cada semana: `imagen`, `recordar`, `audios`.
+- Desfase de páginas: Yo amo aprender, página impresa + 3; Siempre Aprendo Manual, + 2; Triárea, página del PDF; I Love Learning 6 y Leer y escuchar en Inglés 4, + 3.
+- **Inglés:** la Ciudad no publicó libro de Inglés de 5.º; se usan los oficiales y gratuitos *I Love Learning 6* (Student's Book, nivel A2), su guía *I Love Teaching 6* (respuestas y audios) y el cuadernillo *Leer y escuchar en Inglés 4.º*, en `bibliografia/quinto/Ingles_*.pdf`. Los audios son los enlaces bit.ly oficiales. Los versículos van en inglés (King James, dominio público) y en español (RVR1960).
+- **Circuito de lectura (Lengua):** solo se enlazan textos de dominio público en Wikisource (Samaniego, Quiroga). Narnia y las biografías de misioneros tienen derechos vigentes: se recomiendan, sin PDF.
+- Las páginas de 5.º no tienen tutoras ni WhatsApp.
+
+## Pantalla de inicio de 8.º (`octavo.html`)
+
+`index.html` es ahora el selector de grado; el inicio de 8.º pasó a `octavo.html`. El enlace «📚 Todas las materias» de las plataformas de 8.º y los enlaces de `tutoras.html` apuntan a `octavo.html`.
 
 - Las tarjetas de materias se generan desde la lista `MATERIAS`, al principio de su `<script>`. Para sumar una materia, se agrega un objeto. Con `archivo: ""`, la tarjeta aparece como "Próximamente", sin enlace ni botón de tutor. Si cambian el título, el color o las estadísticas de una plataforma, actualizá también su tarjeta.
 - Cada tarjeta tiene "Entrar →" (un `a.ir`, cuyo `:after` cubre toda la tarjeta) y un botón verde de WhatsApp (`a.wa`, por encima, con `z-index`) por cada tutora de la materia, con su nombre corto. Las tarjetas son `div`, no `a`, porque no se pueden anidar enlaces.

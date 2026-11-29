@@ -1,0 +1,3084 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="acceso.js"></script>
+<title>Inglés 5 · 5.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#ff922b; --u1s:#fff4e6;
+  --u2:#40c057; --u2s:#ebfbee;
+  --u3:#4dabf7; --u3s:#e7f5ff;
+  --u4:#9775fa; --u4s:#f3f0ff;
+  --u5:#ff6b6b; --u5s:#ffe3e3;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">💬 Inglés 5</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>💬</span><div><b>Inglés</b><small>5.º grado · Primaria</small></div></div>
+  <a href="quinto.html">🎒 Materias de 5.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> My world</a>
+<a class="nav-s" href="#s1"><i>1</i>Hello again!</a>
+<a class="nav-s" href="#s2"><i>2</i>My family</a>
+<a class="nav-s" href="#s3"><i>3</i>Tim&#x27;s daily routine</a>
+<a class="nav-s" href="#s4"><i>4</i>A typical day</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-s" href="#s5"><i>5</i>Let&#x27;s cook!</a>
+<a class="nav-s" href="#s6"><i>6</i>At the restaurant</a>
+<a class="nav-s" href="#s7"><i>7</i>Be a fit kid</a>
+<a class="nav-u" href="#u2"><b>U2</b> Let&#x27;s go wild!</a>
+<a class="nav-s" href="#s8"><i>8</i>Wonderful landscapes</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-s" href="#s9"><i>9</i>A tourist brochure</a>
+<a class="nav-s" href="#s10"><i>10</i>Bigger, biggest</a>
+<a class="nav-s" href="#s11"><i>11</i>Meet the huemul</a>
+<a class="nav-s" href="#s12"><i>12</i>My brochure</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-u" href="#u3"><b>U3</b> Step by step</a>
+<a class="nav-s" href="#s13"><i>13</i>Technology around us</a>
+<a class="nav-s" href="#s14"><i>14</i>Step by step</a>
+<a class="nav-s" href="#s15"><i>15</i>Rules</a>
+<a class="nav-s" href="#s16"><i>16</i>Lights, camera, action!</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-s" href="#s17"><i>17</i>Cultures around the world</a>
+<a class="nav-u" href="#u4"><b>U4</b> Stories from the past</a>
+<a class="nav-s" href="#s18"><i>18</i>Let&#x27;s sing!</a>
+<a class="nav-s" href="#s19"><i>19</i>My travel diary</a>
+<a class="nav-s" href="#s20"><i>20</i>A day in Buenos Aires</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-s" href="#s21"><i>21</i>People who make a difference</a>
+<a class="nav-s" href="#s22"><i>22</i>Irregular verbs</a>
+<a class="nav-s" href="#s23"><i>23</i>When the dream began</a>
+<a class="nav-s" href="#s24"><i>24</i>My autobiography</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-s" href="#s25"><i>25</i>A hero of faith: William Carey</a>
+<a class="nav-u" href="#u5"><b>U5</b> Caring and storytime</a>
+<a class="nav-s" href="#s26"><i>26</i>Our changing climate</a>
+<a class="nav-s" href="#s27"><i>27</i>If…, then…</a>
+<a class="nav-s" href="#s28"><i>28</i>Environmental problems</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-s" href="#s29"><i>29</i>Our newspaper article</a>
+<a class="nav-s" href="#s30"><i>30</i>A mystery story</a>
+<a class="nav-s" href="#s31"><i>31</i>Mystery solved!</a>
+<a class="nav-s" href="#s32"><i>32</i>My book review</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">💬🌎🎧</div>
+    <div class="wrap">
+      <span class="chip">5.º grado · Primaria</span>
+      <h1>English Explorers</h1>
+      <p>Saludos, la familia, la rutina, la comida, los parques nacionales, la tecnología, las culturas, historias del pasado, el cuidado de la creación y un misterio para resolver: un año para animarse a hablar, leer y escribir en inglés.</p>
+      <div class="stats">
+        <div><b>5</b>unidades</div><div><b>32</b>semanas</div><div><b>57</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Inglés!</h2>
+<p>Este año vamos a aprender inglés hablando de nuestra vida: la familia, la rutina, la comida, los deportes, los paisajes de la Argentina, la tecnología y las culturas del mundo. Vamos a contar historias en pasado, a resolver un misterio con Sherlock Holmes y a escribir folletos, guiones, diarios de viaje y reseñas.</p><p>En cada semana hay un <strong>versículo para memorizar en inglés</strong>, con su traducción. Dios creó los idiomas (Génesis 11) y su Palabra se tradujo a miles de ellos para que todos los pueblos puedan conocer a Jesús. Aprender otro idioma es también una forma de prepararnos para servir a personas de otras culturas.</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. En Inglés conviene practicar <strong>un poquito todos los días</strong> (20 a 30 minutos):</p>
+<ol>
+<li><strong>Lunes:</strong> leer «📖 Para leer» y el recuadro «💡 Para recordar»; mirar el video y repetir en voz alta.</li>
+<li><strong>Martes:</strong> trabajar las páginas del libro y escuchar el audio de «🎧 Para escuchar».</li>
+<li><strong>Miércoles y jueves:</strong> hacer las «✏️ Actividades»: canciones, juegos, diálogos, afiches y proyectos.</li>
+<li><strong>Viernes:</strong> resolver «📝 Para escribir en la carpeta» y decir de memoria el versículo de la semana.</li>
+</ol>
+<p><strong>Sobre el material:</strong> el Ministerio de Educación de la Ciudad no publicó un libro de Inglés para 5.º grado. Por eso usamos su cuadernillo <em>Leer y escuchar en Inglés</em> (semanas 3 a 7) y su libro <em>I Love Learning 6</em> (nivel A2), del que tomamos lecturas y actividades adaptadas a 5.º. No hace falta hacer todas las consignas del libro: seguí las que indica cada semana. Las consignas pensadas para «la clase» o «un compañero» se hacen con un familiar.</p>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>El lenguaje, la diversidad de pueblos y culturas, y la belleza de los paisajes</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>Babel: el orgullo humano que confundió las lenguas; el maltrato de la creación</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Pentecostés: el Evangelio anunciado en todas las lenguas; Cristo que reúne a todas las naciones</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Usar el inglés para servir, hacer amigos y anunciar las buenas noticias en otras culturas</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>Hello again!</td>
+<td>Greetings, introductions and the verb to be</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>My family</td>
+<td>Family members, have got / has got and possessive adjectives</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>Tim&#x27;s daily routine</td>
+<td>Daily routines and the present simple (reading: «Tim&#x27;s Daily Routine»)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>A typical day</td>
+<td>Telling the time and talking about a typical day (listening)</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>Let&#x27;s cook!</td>
+<td>Food vocabulary, recipes and imperatives</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>At the restaurant</td>
+<td>Ordering food: Can I have…? I&#x27;d like… How much is it?</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>Be a fit kid</td>
+<td>Sports, healthy habits and adverbs of frequency</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>Wonderful landscapes</td>
+<td>Landscapes and national parks: vocabulary and reading strategies</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>A tourist brochure</td>
+<td>Reading a tourist brochure: purpose, structure and details (Los Glaciares National Park)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>Bigger, biggest</td>
+<td>Comparatives and superlatives</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>Meet the huemul</td>
+<td>Wild animals, a podcast and conservation (listening: «Nature Up Close: Meet the Huemul»)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>My brochure</td>
+<td>Final task: design a brochure about a national park</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>Technology around us</td>
+<td>Technology vocabulary and reading a digital tutorial</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>Step by step</td>
+<td>Giving instructions: imperatives and sequencing words (listening: «Comic Tutorial»)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>Rules</td>
+<td>Can / can&#x27;t, must / mustn&#x27;t for rules and abilities</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>Lights, camera, action!</td>
+<td>Writing and performing a short script</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>Cultures around the world</td>
+<td>Countries, nationalities, clothes and food (listening: «Cultures Around the World»)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>Let&#x27;s sing!</td>
+<td>Songs: verses, chorus, similes and hyperbole</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>My travel diary</td>
+<td>Reading a travel diary: personal experiences and feelings</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>A day in Buenos Aires</td>
+<td>The simple past: regular verbs (-ed) and was / were (listening: «A Day in Buenos Aires»)</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>People who make a difference</td>
+<td>Reading a life story: Jane Goodall; values and qualities</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>Irregular verbs</td>
+<td>The simple past: irregular verbs and negative sentences</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>When the dream began</td>
+<td>Connecting events in time: connectors and timelines (listening: «When the Dream Began»)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>My autobiography</td>
+<td>Final task: write a short autobiography (listening: «Who is it?»)</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>A hero of faith: William Carey</td>
+<td>Reading and talking about a missionary&#x27;s life in the past</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>Our changing climate</td>
+<td>The environment and climate change: reading a newspaper article</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>If…, then…</td>
+<td>Cause and effect: the zero conditional</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>Environmental problems</td>
+<td>Environmental problems, because and so (listening: «Environmental Problems»)</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>Our newspaper article</td>
+<td>Final task: write an informative article about an environmental problem</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>A mystery story</td>
+<td>Reading a mystery: «The Blue Carbuncle» by Sir Arthur Conan Doyle</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>Mystery solved!</td>
+<td>Asking questions about the past: Did…? and Wh- questions (listening: «Mystery Solved»)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>My book review</td>
+<td>Final task: write a short review of a book or film (listening: «A Story for Every Reader»)</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>I Love Learning 6 · Student's Book</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026 (nivel A2). Libro de distribución gratuita que se puede reproducir con fines educativos. Se citan las páginas impresas; el enlace abre el PDF en esa página. Algunas consignas mencionan la escuela o «la clase»: en casa se hacen con la familia.</li>
+<li><strong>I Love Teaching 6</strong> · Guía para el docente del mismo libro: trae las respuestas, los enlaces a los audios y los exámenes con sus audios. Es la guía del adulto que acompaña.</li>
+<li><strong>Leer y escuchar en Inglés · 4.º grado</strong> · Cuadernillo del Ministerio de Educación de la Ciudad, 2026, con lecturas, audios y respuestas al final de cada unidad. Lo usamos en las semanas 3 a 7 como repaso, porque su nivel es más sencillo.</li>
+<li><strong>Audios</strong> · Los enlaces de «🎧 Para escuchar» son los oficiales de los libros (se abren en Google Drive o en StoryWeaver).</li>
+<li><strong>Diseño Curricular</strong> y <strong>NAP</strong> de Lenguas Extranjeras para el segundo ciclo: guían los temas, los géneros y las prácticas de lectura, escucha, habla y escritura.</li>
+<li><strong>Biblia</strong> · Los versículos en inglés son de la <em>King James Version</em> (dominio público) y su traducción al español, de la Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube (Super Simple Songs, British Council, Smile and Learn, Mr. Pea y otros). <strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons. Si alguna no carga, el recuadro ofrece buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros oficiales y gratuitos de Inglés del Ministerio de Educación de la Ciudad que usamos este año. Podés bajarlos de a uno o todos juntos. Si el navegador pregunta si
+permitís <strong>descargar varios archivos</strong>, respondé que sí.</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf" download><b>Libro</b> · I Love Learning 6 · Student&#x27;s Book<small>Ministerio de Educación de la Ciudad · libro de teoría y actividades · PDF · 76,3 MB</small></a></li>
+<li><a href="bibliografia/quinto/Ingles_I_love_teaching_6.pdf" download><b>Guía</b> · I Love Teaching 6 · Teacher&#x27;s resources<small>Orientaciones, respuestas y enlaces a los audios, para el adulto · PDF · 2,6 MB</small></a></li>
+<li><a href="bibliografia/quinto/Ingles_Leer_y_escuchar_4.pdf" download><b>Cuadernillo</b> · Leer y escuchar en Inglés · 4.º grado<small>Actividades de comprensión lectora y auditiva, con respuestas · PDF · 6,8 MB</small></a></li>
+<li><a href="bibliografia/quinto/Ingles_Leer_y_escuchar_4_docente.pdf" download><b>Guía</b> · Leer y escuchar en Inglés · orientaciones<small>Para el adulto que acompaña · PDF · 2,0 MB</small></a></li>
+</ul>
+<button type="button" class="btn-descargas" id="btn-descargas">📥 Descargar todo (4 archivos · 88 MB)</button>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · Hello again! My world</h1>
+<blockquote>
+<p><em>Greetings, the verb to be, family, daily routines, telling the time, food, ordering at a restaurant and healthy habits.</em> <strong>Semanas 1 a 7.</strong> <strong>Versículo de la unidad:</strong> “This is the day which the LORD hath made; we will rejoice and be glad in it” (Psalm 118:24 · Salmo 118:24).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · Hello again!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Greetings, introductions and the verb to be</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 8-9</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 118:24 · Salmo 118:24</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<p>¡Empezamos! En inglés saludamos con <strong>Hello!</strong> o <strong>Hi!</strong>, y según el momento del día: <em>Good morning</em> (mañana), <em>Good afternoon</em> (tarde), <em>Good evening</em> (noche, al llegar) y <em>Good night</em> (al irse a dormir). Para presentarnos decimos: <em>My name is Sofía. I'm ten years old. I'm from Argentina.</em></p>
+<p>El verbo <strong>to be</strong> (ser o estar) es el más usado: <em>I am</em> (I'm), <em>you are</em> (you're), <em>he/she/it is</em> (he's / she's / it's), <em>we are</em>, <em>they are</em>. Para negar agregamos <em>not</em>: <em>I'm not tired</em>. Para preguntar, lo ponemos adelante: <em>Are you happy?</em> — <em>Yes, I am.</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>I am · You are · He / She / It is · We are · They are.</li>
+<li>Negative: I'm not · He isn't · They aren't.</li>
+<li>Question: Are you…? Is she…? — Yes, she is. / No, she isn't.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=11" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 8-9 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Cantá la canción de saludos del video y saludá en inglés a cada familiar durante toda la semana.</li>
+<li>Hacé una <strong>ficha «All about me»</strong> con tu foto: name, age, country, favourite colour, favourite food.</li>
+<li><strong>Role play:</strong> con un familiar, presentense como si se conocieran por primera vez (Hello! What's your name? How old are you? Where are you from?).</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Complete with am, is or are: I ___ ten. My mum ___ a teacher. We ___ from Argentina.</li>
+<li>Write three sentences about you.</li>
+<li>Answer: How are you today? Where are you from?</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=tVlcKp3bWH8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/tVlcKp3bWH8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=tVlcKp3bWH8"><small>Super Simple Songs - Kids Songs</small>Hello! | Kids Greeting Song and Feelings Song | Super Simple Songs</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=cEzSLzzKkf0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/cEzSLzzKkf0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=cEzSLzzKkf0"><small>Interesting English</small>AM - IS - ARE | Verb to be for kids| English Grammar</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>This is the day</strong></p>
+<p><strong>Memory verse:</strong> “This is the day which the LORD hath made; we will rejoice and be glad in it” (Psalm 118:24).<br><em>En español:</em> “Este es el día que hizo Jehová; Nos gozaremos y alegraremos en él” (Salmo 118:24).</p>
+<p>Cada día es un regalo de Dios. Un buen saludo («Good morning!») puede ser una forma de alegrar el día de otros.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés saludar con alegría a tu familia cada mañana?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · My family</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Family members, have got / has got and possessive adjectives</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 10-11</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 68:6 · Salmo 68:6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los miembros de la familia: <em>mother (mum), father (dad), parents, brother, sister, grandmother (grandma), grandfather (grandpa), uncle, aunt, cousin</em>. Para hablar de lo que tenemos usamos <strong>have got</strong>: <em>I've got two brothers. She's got a dog.</em></p>
+<p>Los <strong>adjetivos posesivos</strong> dicen de quién es algo: <em>my</em> (mi), <em>your</em> (tu), <em>his</em> (de él), <em>her</em> (de ella), <em>our</em> (nuestro), <em>their</em> (de ellos). Por ejemplo: <em>This is my sister. Her name is Ana.</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>I / you / we / they have got · he / she / it has got.</li>
+<li>Negative: haven't got / hasn't got.</li>
+<li>Question: Have you got a cousin? — Yes, I have. / No, I haven't.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=13" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 10-11 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Dibujá tu <strong>árbol genealógico</strong> en inglés con fotos o dibujos y los nombres de cada uno.</li>
+<li>Presentá a tu familia en una <strong>lección oral</strong> de un minuto: <em>This is my dad. His name is… He's got…</em></li>
+<li>Cantá la canción de la familia del video y señalá a cada familiar.</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write: my mother's mother is my ___. My father's brother is my ___.</li>
+<li>Complete with have got / has got: I ___ a sister. My cousin ___ a cat.</li>
+<li>Write four sentences about your family.</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=yDua9ms9_eg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/yDua9ms9_eg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=yDua9ms9_eg"><small>Super Simple Songs - Kids Songs</small>The People In My Family | Mother Father Sister Brother and more! | Super Simple Songs</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=t9MwMrawF_M" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/t9MwMrawF_M/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=t9MwMrawF_M"><small>Interesting English</small>Have got - Has got for kids | Grammar | Have and has</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>God setteth the solitary in families</strong></p>
+<p><strong>Memory verse:</strong> “God setteth the solitary in families” (Psalm 68:6).<br><em>En español:</em> “Dios hace habitar en familia a los desamparados” (Salmo 68:6).</p>
+<p>La familia es un regalo de Dios. Y todos los que creen en Jesús forman parte de una gran familia: la familia de Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué le agradecés a Dios por tu familia?</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · Tim&#x27;s daily routine</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Daily routines and the present simple (reading: «Tim&#x27;s Daily Routine»)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Leer y escuchar en Inglés (cuadernillo), págs. 2-7</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lamentations 3:22-23 · Lamentaciones 3:22-23</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>rutina diaria</strong> son las cosas que hacemos todos los días: <em>wake up, get up, have a shower, get dressed, have breakfast, brush my teeth, read, play, have dinner, go to bed</em>.</p>
+<p>Para hablar de rutinas usamos el <strong>present simple</strong>: <em>I wake up at 7. I have breakfast with my family.</em> Con <em>he, she, it</em> se agrega <strong>-s</strong> al verbo: <em>Tim wakes up early. He reads a lot of books.</em> Esta semana vas a leer «Tim's Daily Routine» en el cuadernillo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>I / you / we / they play · he / she / it plays.</li>
+<li>Negative: I don't play · He doesn't play.</li>
+<li>Question: Do you play…? Does he play…?</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_Leer_y_escuchar_4.pdf#page=5" target="_blank" rel="noopener"><b>Libro</b> · Leer y escuchar en Inglés (cuadernillo)<small>págs. 2-7 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé «Tim's Daily Routine» en el cuadernillo y hacé las actividades. Las respuestas están al final de la unidad.</li>
+<li>Armá un <strong>reloj de tu rutina</strong>: dibujá un reloj grande y escribí qué hacés en cada momento del día.</li>
+<li><strong>Interview:</strong> preguntale a un familiar sobre su rutina (<em>What time do you wake up?</em>) y escribí cinco oraciones sobre él o ella.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write five sentences about your routine.</li>
+<li>Change to «he»: I wake up early → Tim ___ up early. I read books → He ___ books.</li>
+<li>Answer: What time do you have breakfast?</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=eUXkj6j6Ezw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/eUXkj6j6Ezw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=eUXkj6j6Ezw"><small>Dream English Kids</small>Wake Up! Daily Routines Song for Kids</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=VtL2XpvRaSA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/VtL2XpvRaSA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=VtL2XpvRaSA"><small>Interesting English</small>Daily Routines | Present Simple for kids| English Grammar</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s3" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://storyweaver.org.in/stories/85613-tim-s-daily-routine" target="_blank" rel="noopener"><b>Audio</b> · Tim&#x27;s Daily Routine (story)<small>La historia original en StoryWeaver, para leer y escuchar</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>New every morning</strong></p>
+<p><strong>Memory verse:</strong> “his compassions fail not. They are new every morning: great is thy faithfulness” (Lamentations 3:22-23).<br><em>En español:</em> “nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad” (Lamentaciones 3:22-23).</p>
+<p>Cada mañana empieza nuestra rutina… y también se renueva el amor de Dios por nosotros.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés incluir un momento con Dios en tu rutina diaria?</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · A typical day</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Telling the time and talking about a typical day (listening)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Leer y escuchar en Inglés (cuadernillo), págs. 8-11</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 31:15 · Salmo 31:15</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Classic_alarm_clock_20180513.jpg?width=900" alt="Reloj despertador clásico" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Reloj%20despertador%20cl%C3%A1sico" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>What time is it?</em> Un reloj despertador clásico. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Para preguntar la hora decimos <em>What time is it?</em> Respondemos <em>It's seven o'clock</em> (en punto), <em>It's half past seven</em> (y media), <em>It's quarter past seven</em> (y cuarto) o <em>It's quarter to eight</em> (menos cuarto). También <em>It's 7:20</em> (seven twenty).</p>
+<p>Para decir a qué hora hacemos algo usamos <strong>at</strong>: <em>I have lunch at one o'clock.</em> Esta semana vas a escuchar a una chica que describe su día típico.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>o'clock · quarter past · half past · quarter to.</li>
+<li>at + hora: at 8 o'clock.</li>
+<li>in the morning · in the afternoon · in the evening · at night.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_Leer_y_escuchar_4.pdf#page=11" target="_blank" rel="noopener"><b>Libro</b> · Leer y escuchar en Inglés (cuadernillo)<small>págs. 8-11 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá el audio <em>A Typical Day</em> y hacé las actividades del cuadernillo.</li>
+<li>Fabricá un <strong>reloj de cartón</strong> con agujas móviles y jugá con un familiar: uno dice la hora en inglés y el otro la marca.</li>
+<li>Escribí y grabá <strong>«My typical Saturday»</strong> con horarios.</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the time: 8:00 · 9:30 · 10:15 · 11:45.</li>
+<li>Answer: What time do you go to bed?</li>
+<li>Write your typical day with five times.</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=4jn2-Jv7DoE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4jn2-Jv7DoE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4jn2-Jv7DoE"><small>British Council | LearnEnglish Kids</small>How to tell the time</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=EIxaxnageTo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/EIxaxnageTo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=EIxaxnageTo"><small>Fun Kids English</small>Learn to Tell Time #1 | Telling the Time Practice for Children | What&#x27;s the Time? | Fun Kids English</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s4" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/2ZyA8nk" target="_blank" rel="noopener"><b>Audio</b> · A Typical Day<small>Audio oficial del cuadernillo Leer y escuchar en Inglés</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>My times are in thy hand</strong></p>
+<p><strong>Memory verse:</strong> “My times are in thy hand” (Psalm 31:15).<br><em>En español:</em> “En tu mano están mis tiempos” (Salmo 31:15).</p>
+<p>Nuestros horarios están llenos de actividades, pero todo nuestro tiempo está en las manos de Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué momento del día te gusta más? ¿Por qué?</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Inglés · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Complete with am, is or are:</strong> I ___ ten. My brother ___ funny. We ___ from Argentina.</li>
+<li><strong>Family:</strong> write the words: madre, padre, hermano, hermana, abuela, tío.</li>
+<li><strong>Have got / has got:</strong> I ___ a cat. My cousin ___ two dogs.</li>
+<li><strong>Routine:</strong> write four sentences about your routine (wake up, have breakfast, read, go to bed).</li>
+<li><strong>Time:</strong> write the time in English: 7:00 · 8:30 · 9:15.</li>
+<li><strong>Memory verse:</strong> write Psalm 118:24 in English.</li>
+</ol>
+</section>
+<section id="s5" class="level2">
+<h2>Semana 5 · Let&#x27;s cook!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Food vocabulary, recipes and imperatives</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Leer y escuchar en Inglés (cuadernillo), págs. 12-16</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 34:8 · Salmo 34:8</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Baked_macaroni_and_cheese_-_Rocky_%26_Carlo%27s.jpg?width=900" alt="Macarrones con queso gratinados" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Macarrones%20con%20queso%20gratinados" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>Macaroni and cheese</em>: una receta muy popular en los países de habla inglesa. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Vocabulario de comida: <em>bread, cheese, milk, eggs, pasta, rice, meat, chicken, fish, fruit, apple, banana, vegetables, tomato, carrot, water, juice</em>. Algunos se pueden contar (<em>an apple, two eggs</em>) y otros no (<em>some milk, some water</em>).</p>
+<p>Las <strong>recetas</strong> usan el <strong>imperativo</strong>: el verbo solo, sin sujeto, para dar instrucciones: <em>Boil the water. Add the macaroni. Mix with the cheese.</em> Esta semana vas a leer cómo preparar macarrones con queso.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Imperative: Boil · Cut · Add · Mix · Put · Wait.</li>
+<li>Negative: Don't touch! Don't eat it yet!</li>
+<li>Many words are similar in Spanish: pasta, chocolate, banana, tomato (palabras transparentes).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_Leer_y_escuchar_4.pdf#page=15" target="_blank" rel="noopener"><b>Libro</b> · Leer y escuchar en Inglés (cuadernillo)<small>págs. 12-16 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé <em>How to prepare Macaroni and Cheese</em> en el cuadernillo y hacé las actividades.</li>
+<li><strong>Cooking show:</strong> prepará con un adulto una receta sencilla y filmá un video explicándola en inglés con imperativos.</li>
+<li>Hacé un <strong>collage de comidas</strong> con recortes de folletos y escribí el nombre de cada alimento en inglés.</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write ten food words in English.</li>
+<li>Order the recipe: Add the cheese · Boil the water · Cook the macaroni.</li>
+<li>Write your favourite recipe with four instructions.</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=HAinuR8WfXA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/HAinuR8WfXA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=HAinuR8WfXA"><small>Fun Kids English</small>Foods Vocabulary Chant for Kindergarten Children | Fun Kids English</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=aHsgzHDnLyM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/aHsgzHDnLyM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=aHsgzHDnLyM"><small>Smile and Learn - English</small>COOKING VERBS for Kids - Peel, Chop, Fry, Toast, Blend... - Episode 1</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>O taste and see</strong></p>
+<p><strong>Memory verse:</strong> “O taste and see that the LORD is good” (Psalm 34:8).<br><em>En español:</em> “Gustad, y ved que es bueno Jehová” (Salmo 34:8).</p>
+<p>Así como probamos una comida rica, Dios nos invita a «probar» su bondad: conocerlo por experiencia.</p>
+<p><strong>Para conversar:</strong> ¿En qué momentos «probaste» que Dios es bueno?</p>
+</div>
+</section>
+</section>
+<section id="s6" class="level2">
+<h2>Semana 6 · At the restaurant</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Ordering food: Can I have…? I&#x27;d like… How much is it?</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Leer y escuchar en Inglés (cuadernillo), págs. 17-20</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Matthew 6:11 · Mateo 6:11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Homemade_hamburger_with_french_fries_in_Argentina.jpg?width=900" alt="Hamburguesa casera con papas fritas" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Hamburguesa%20casera%20con%20papas%20fritas" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>Can I have a burger and fries, please?</em> Una hamburguesa casera con papas fritas. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En un restaurante o en un local de comida rápida escuchamos y decimos frases como estas: <em>Can I help you?</em> / <em>May I take your order?</em> — <em>Can I have a burger, please?</em> / <em>I'd like a cheese sandwich, please.</em> — <em>Anything else?</em> — <em>An orange juice, please.</em> — <em>For here or to go?</em> — <em>How much is it?</em> — <em>It's ten dollars.</em></p>
+<p>Usar <strong>please</strong> (por favor) y <strong>thank you</strong> (gracias) es fundamental en inglés.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Can I have…, please? · I'd like…, please.</li>
+<li>How much is it? — It's…</li>
+<li>Thank you! — You're welcome.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_Leer_y_escuchar_4.pdf#page=20" target="_blank" rel="noopener"><b>Libro</b> · Leer y escuchar en Inglés (cuadernillo)<small>págs. 17-20 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá la conversación del audio y hacé las actividades del cuadernillo.</li>
+<li><strong>Restaurant role play:</strong> armá un menú en inglés con precios y jueguen al restaurante: uno es el mozo y otro el cliente.</li>
+<li>Escribí un diálogo de ocho líneas en un restaurante.</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Complete: — Can I ___ you? — I'd ___ a pizza, please.</li>
+<li>Write your restaurant menu with five dishes and prices.</li>
+<li>Translate: ¿Cuánto cuesta? · ¿Algo más? · Para llevar.</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=49QFHWIky-k" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/49QFHWIky-k/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=49QFHWIky-k"><small>English Singsing</small>[Order] May I take your order? Anything else? For here or to go. - English for Kids</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=IWMMkp35d6Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/IWMMkp35d6Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=IWMMkp35d6Y"><small>English Singsing</small>[Order] May I take your order? I&#x27;d like a pizza. (At the Restaurant) - Easy English Dialogue</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s6" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/3nMBfZg" target="_blank" rel="noopener"><b>Audio</b> · At a Fast Food Restaurant<small>Audio oficial del cuadernillo Leer y escuchar en Inglés</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Our daily bread</strong></p>
+<p><strong>Memory verse:</strong> “Give us this day our daily bread” (Matthew 6:11).<br><em>En español:</em> “El pan nuestro de cada día, dánoslo hoy” (Mateo 6:11).</p>
+<p>Jesús nos enseñó a pedirle a Dios lo que necesitamos cada día, y a agradecerle por la comida.</p>
+<p><strong>Para conversar:</strong> Aprendé a dar gracias antes de comer en inglés: <em>Thank you, God, for this food. Amen.</em></p>
+</div>
+</section>
+</section>
+<section id="s7" class="level2">
+<h2>Semana 7 · Be a fit kid</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Sports, healthy habits and adverbs of frequency</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Leer y escuchar en Inglés (cuadernillo), págs. 21-24</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corinthians 6:19 · 1 Corintios 6:19</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Children_playing_football_in_street.jpg?width=900" alt="Chicos jugando al fútbol en la calle" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Chicos%20jugando%20al%20f%C3%BAtbol%20en%20la%20calle" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>They often play football.</em> Chicos jugando al fútbol. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Deportes y actividades: <em>play football, play basketball, play tennis, swim, ride a bike, run, skate, dance, jump</em>. Para estar sanos: <em>eat fruit and vegetables, drink water, sleep well, exercise every day</em>.</p>
+<p>Los <strong>adverbios de frecuencia</strong> dicen cada cuánto hacemos algo: <em>always</em> (siempre), <em>usually</em> (generalmente), <em>often</em> (a menudo), <em>sometimes</em> (a veces), <em>never</em> (nunca). Van antes del verbo: <em>I always drink water. He never eats sweets.</em> Pero después de <em>to be</em>: <em>I am always happy.</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>always 100 % · usually · often · sometimes · never 0 %.</li>
+<li>Before the verb: I usually ride my bike.</li>
+<li>After to be: She is never late.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_Leer_y_escuchar_4.pdf#page=24" target="_blank" rel="noopener"><b>Libro</b> · Leer y escuchar en Inglés (cuadernillo)<small>págs. 21-24 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé <em>Live Well: Be a Fit Kid</em> en el cuadernillo y hacé las actividades.</li>
+<li>Hacé una <strong>encuesta en inglés</strong> a tu familia: <em>How often do you exercise?</em> Mostrá los resultados en un gráfico.</li>
+<li>Armá un <strong>afiche</strong> con diez consejos para ser un <em>fit kid</em>.</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write five sentences with always, usually, often, sometimes and never.</li>
+<li>Order: often / I / football / play.</li>
+<li>What sports do you play? How often?</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=5KsJX4xxEPo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/5KsJX4xxEPo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=5KsJX4xxEPo"><small>Smile and Learn - English</small>ADVERBS of FREQUENCY for Kids 🕐 Always, Usually, Often, Sometimes and Never</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=llY4GkzwWWg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/llY4GkzwWWg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=llY4GkzwWWg"><small>Smile and Learn - English</small>💪 The Importance of PHYSICAL ACTIVITY for Kids 🏀 Get Moving and Take Care of Your Body! 🚶‍♀️</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Your body is a temple</strong></p>
+<p><strong>Memory verse:</strong> “know ye not that your body is the temple of the Holy Ghost which is in you” (1 Corinthians 6:19).<br><em>En español:</em> “¿O ignoráis que vuestro cuerpo es templo del Espíritu Santo, el cual está en vosotros?” (1 Corintios 6:19).</p>
+<p>Cuidar el cuerpo con buenos hábitos es una forma de honrar a Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué hábito saludable querés incorporar esta semana?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · Let&#x27;s go wild!</h1>
+<blockquote>
+<p><em>Landscapes and national parks of Argentina, tourist brochures, comparatives and superlatives, and the huemul.</em> <strong>Semanas 8 a 12.</strong> <strong>Versículo de la unidad:</strong> “O LORD, how manifold are thy works! in wisdom hast thou made them all” (Psalm 104:24 · Salmo 104:24).</p>
+</blockquote>
+<section id="s8" class="level2">
+<h2>Semana 8 · Wonderful landscapes</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Landscapes and national parks: vocabulary and reading strategies</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 12-14</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 95:4-5 · Salmo 95:4-5</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Talampaya_NP.jpg?width=900" alt="Parque Nacional Talampaya" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Parque%20Nacional%20Talampaya" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Talampaya National Park, in La Rioja: <em>there are high red cliffs.</em> <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Empezamos la unidad 1 de <em>I Love Learning 6</em>: <em>Let's Go Wild! Exploring National Parks</em>. Vocabulario de paisajes: <em>mountain, lake, river, glacier, forest, waterfall, desert, valley, beach, island, hill</em>.</p>
+<p>En la Argentina hay muchos <strong>national parks</strong>: Los Glaciares, Iguazú, Talampaya, Nahuel Huapi… Para leer textos difíciles usamos <strong>estrategias</strong>: mirar las imágenes y los títulos, buscar palabras parecidas al español (<em>national, park, glacier</em>) y adivinar por el contexto.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>There is a lake. · There are mountains.</li>
+<li>Reading strategies: pictures, titles, similar words, context.</li>
+<li>Adjectives: big, small, high, beautiful, cold, wild.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=15" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 12-14 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé las actividades de <em>Warming Up to Topic</em> y <em>Smart Reading Strategies</em> del libro.</li>
+<li>Armá un <strong>collage</strong> de paisajes de la Argentina con sus nombres en inglés.</li>
+<li>Describí oralmente un paisaje que conozcas: <em>In … there is a big lake and there are mountains.</em></li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write eight landscape words.</li>
+<li>Describe a landscape with there is / there are.</li>
+<li>Name three national parks in Argentina.</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=4JU1TFUJeMM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4JU1TFUJeMM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4JU1TFUJeMM"><small>Inglés para niños con Mr Pea</small>VOCABULARIO DE PAISAJES Y LUGARES GEOGRÁFICOS - INGLÉS PARA NIÑOS CON MR.PEA - ENGLISH FOR KIDS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=BtF50wMBd70" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/BtF50wMBd70/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=BtF50wMBd70"><small>Swoop Adventures</small>Explore Los Glaciares National Park</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>The sea is his</strong></p>
+<p><strong>Memory verse:</strong> “In his hand are the deep places of the earth: the strength of the hills is his also. The sea is his, and he made it” (Psalm 95:4-5).<br><em>En español:</em> “Porque en su mano están las profundidades de la tierra, Y las alturas de los montes son suyas. Suyo también el mar, pues él lo hizo” (Salmo 95:4-5).</p>
+<p>Las montañas, los lagos y los glaciares nos muestran la grandeza del Creador.</p>
+<p><strong>Para conversar:</strong> ¿Qué paisaje de la Argentina te gustaría conocer?</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Inglés · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Food:</strong> write eight food words.</li>
+<li><strong>Imperatives:</strong> write three instructions for a recipe.</li>
+<li><strong>Restaurant:</strong> complete the dialogue: — Can I ___ you? — I'd ___ a pizza, please. — Anything ___? — No, thank you. How ___ is it?</li>
+<li><strong>Frequency:</strong> order: always / water / I / drink · plays / sometimes / he / tennis.</li>
+<li><strong>Landscapes:</strong> write five landscape words.</li>
+<li><strong>Memory verse:</strong> complete: «Give us this day our ___ ___» (Matthew 6:11).</li>
+</ol>
+</section>
+<section id="s9" class="level2">
+<h2>Semana 9 · A tourist brochure</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Reading a tourist brochure: purpose, structure and details (Los Glaciares National Park)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 15-18</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 104:24 · Salmo 104:24</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bah%C3%ADa_Onelli_Parque_Nacional_Los_Glaciares_Patagonia_Argentina_Luca_Galuzzi_2005.JPG?width=900" alt="Bahía Onelli en el Parque Nacional Los Glaciares" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Bah%C3%ADa%20Onelli%20en%20el%20Parque%20Nacional%20Los%20Glaciares" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Los Glaciares National Park, in Santa Cruz: <em>a lake, glaciers and mountains.</em> <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Un <strong>tourist brochure</strong> (folleto turístico) informa sobre un lugar e invita a visitarlo. Tiene <em>title, introduction, what to see, activities, recommendations</em> y <em>visitor information</em>.</p>
+<p>El libro presenta un folleto sobre el <strong>Parque Nacional Los Glaciares</strong>, en Santa Cruz, donde está el glaciar Perito Moreno. Para entenderlo, primero hacemos una lectura global y después buscamos los detalles.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Purpose: to inform and to invite.</li>
+<li>Parts: title, introduction, what to see, activities, recommendations, visitor information.</li>
+<li>True / False / Not stated: decide by finding the evidence in the text.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=18" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 15-18 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el folleto de Los Glaciares y hacé las actividades <em>Why Writers Write</em>, <em>Go Deeper Into the Text</em> e <em>Identifying Elements</em>.</li>
+<li>Buscá en internet, con un adulto, un folleto real de un parque nacional y marcá sus partes.</li>
+<li>Explicale a un familiar, en español, la información del folleto (mediación).</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>What is the purpose of a tourist brochure?</li>
+<li>Write the parts of a brochure.</li>
+<li>Write three things you can do in Los Glaciares National Park.</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=9inRn5phBqA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9inRn5phBqA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9inRn5phBqA"><small>The Travel Guide</small>Ice Giants of Argentina: A Journey through Los Glaciares National Park | Travel Guide</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>How manifold are thy works</strong></p>
+<p><strong>Memory verse:</strong> “O LORD, how manifold are thy works! in wisdom hast thou made them all” (Psalm 104:24).<br><em>En español:</em> “¡Cuán innumerables son tus obras, oh Jehová! Hiciste todas ellas con sabiduría” (Salmo 104:24).</p>
+<p>Un folleto invita a visitar un lugar hermoso. La creación entera es una «invitación» a conocer al Creador.</p>
+<p><strong>Para conversar:</strong> Si hicieras un folleto sobre la creación de Dios, ¿qué pondrías?</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · Bigger, biggest</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Comparatives and superlatives</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 19-21</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 145:3 · Salmo 145:3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para <strong>comparar dos cosas</strong> usamos el <strong>comparative</strong>: adjetivos cortos + <em>-er than</em> (<em>Aconcagua is higher than Lanín</em>); adjetivos largos: <em>more … than</em> (<em>Iguazú is more famous than…</em>).</p>
+<p>Para decir que algo es <strong>el más</strong> de un grupo, usamos el <strong>superlative</strong>: <em>the + -est</em> (<em>Aconcagua is the highest mountain in America</em>) o <em>the most</em> (<em>the most beautiful park</em>). Hay irregulares: <em>good – better – the best</em>; <em>bad – worse – the worst</em>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>big → bigger → the biggest · happy → happier → the happiest.</li>
+<li>beautiful → more beautiful → the most beautiful.</li>
+<li>good → better → the best · bad → worse → the worst.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=22" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 19-21 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé las actividades de <em>Language Zone 1</em> del libro.</li>
+<li><strong>Record cards:</strong> investigá récords de la Argentina (the highest mountain, the longest river, the biggest glacier) y armá tarjetas.</li>
+<li>Compará a tres familiares o mascotas con comparativos y superlativos (con cariño).</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the comparative and superlative: tall, cold, big, beautiful, good.</li>
+<li>Write three sentences comparing two national parks.</li>
+<li>Complete: Aconcagua is the ___ (high) mountain in America.</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=qJAARxFVQvQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/qJAARxFVQvQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=qJAARxFVQvQ"><small>Interesting English</small>Comparative adjectives for kids | Adjective + er than | Reading</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=XTMT9BQU7j0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/XTMT9BQU7j0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=XTMT9BQU7j0"><small>Early Start Play &amp; Learn</small>The Superlatives Song! | Biggest, Smallest, Fastest &amp; Slowest | Fun English Song for Kids!</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>His greatness is unsearchable</strong></p>
+<p><strong>Memory verse:</strong> “Great is the LORD, and greatly to be praised; and his greatness is unsearchable” (Psalm 145:3).<br><em>En español:</em> “Grande es Jehová, y digno de suprema alabanza; Y su grandeza es inescrutable” (Salmo 145:3).</p>
+<p>Podemos comparar montañas y ríos, pero nada se compara con Dios: Él es «the greatest».</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas grandes de la creación te hacen pensar en la grandeza de Dios?</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · Meet the huemul</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Wild animals, a podcast and conservation (listening: «Nature Up Close: Meet the Huemul»)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 25-29</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Genesis 1:25 · Génesis 1:25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Huemul_verdadero.JPG?width=900" alt="Huemul en la Patagonia" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Huemul%20en%20la%20Patagonia" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>The huemul is an endangered deer.</em> Vive en los bosques de la cordillera patagónica. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>huemul</strong> es un ciervo de la Patagonia que está <strong>en peligro de extinción</strong> (<em>endangered</em>) y aparece en el escudo de Chile. Vive en los bosques y montañas de la cordillera, por ejemplo en el Parque Nacional Los Glaciares.</p>
+<p>Esta semana vas a escuchar un <strong>podcast</strong>: un programa de audio que describe al animal, su <em>habitat</em>, qué come y cómo protegerlo. Vocabulario: <em>wild animals, deer, condor, puma, fox, habitat, protect, endangered</em>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>It lives in… · It eats… · It has got…</li>
+<li>Endangered = en peligro de extinción.</li>
+<li>Listening: read the questions first, then listen for key words.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=28" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 25-29 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá el audio <em>Nature Up Close: Meet the Huemul</em> y hacé las actividades del libro.</li>
+<li>Prepará y grabá tu propio <strong>podcast</strong> de un minuto sobre un animal argentino (huemul, yaguareté, cóndor).</li>
+<li>Hacé una <strong>ficha</strong> del animal en inglés con dibujo: name, habitat, food, interesting facts.</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write five wild animals in English.</li>
+<li>Describe the huemul: It lives in… It eats… It is…</li>
+<li>Why is it important to protect endangered animals?</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=CA6Mofzh7jo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/CA6Mofzh7jo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=CA6Mofzh7jo"><small>Smile and Learn - English</small>Wild animals for kids - Vocabulary for kids</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Yoe9m3Kstbo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Yoe9m3Kstbo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Yoe9m3Kstbo"><small>Rewilding Chile</small>Saving Endangered Huemul Deer in Patagonia, Chile</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s11" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/3MvrOhf" target="_blank" rel="noopener"><b>Audio</b> · Nature Up Close: Meet the Huemul (pág. 25)<small>Audio oficial de I Love Learning 6</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>God saw that it was good</strong></p>
+<p><strong>Memory verse:</strong> “And God made the beast of the earth after his kind… and God saw that it was good” (Genesis 1:25).<br><em>En español:</em> “E hizo Dios animales de la tierra según su género… Y vio Dios que era bueno” (Génesis 1:25).</p>
+<p>Cuidar a los animales en peligro es cuidar algo que Dios llamó «bueno».</p>
+<p><strong>Para conversar:</strong> ¿Qué podemos hacer para cuidar a los animales de nuestro país?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · My brochure</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Final task: design a brochure about a national park</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 22-24</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Genesis 1:31 · Génesis 1:31</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<p>¡Llegó la tarea final de la unidad! Vas a diseñar un <strong>folleto turístico</strong> sobre un parque nacional que elijas. Primero hacés un <em>mind map</em> (mapa de ideas), después un borrador y, por último, la versión final.</p>
+<p>Revisá tu trabajo con las preguntas del libro (<em>Build Up Stages: Think. Try. Improve</em>): ¿tiene todas las partes?, ¿usaste comparativos y superlativos?, ¿invita a visitar el lugar?</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Plan → draft → check → final version.</li>
+<li>Use: There is / There are, adjectives, comparatives and superlatives, imperatives (Visit…! Don't miss…!).</li>
+<li>Add pictures with captions.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=25" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 22-24 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé el <em>mind map</em> y el folleto siguiendo los pasos del libro.</li>
+<li>Presentá tu folleto a tu familia en inglés como si fueras guía de turismo.</li>
+<li>Repasá con un familiar todo lo aprendido para la integradora.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the title and introduction of your brochure.</li>
+<li>Write three recommendations for visitors.</li>
+<li>What did you learn in this unit? (in English or Spanish)</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=BtF50wMBd70" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/BtF50wMBd70/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=BtF50wMBd70"><small>Swoop Adventures</small>Explore Los Glaciares National Park</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Very good</strong></p>
+<p><strong>Memory verse:</strong> “And God saw every thing that he had made, and, behold, it was very good” (Genesis 1:31).<br><em>En español:</em> “Y vio Dios todo lo que había hecho, y he aquí que era bueno en gran manera” (Génesis 1:31).</p>
+<p>Al terminar un trabajo, lo revisamos y lo mejoramos. Dios terminó su creación y vio que era «very good».</p>
+<p><strong>Para conversar:</strong> ¿Qué parte de tu folleto te gustó más? ¿Qué mejorarías?</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Inglés · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>About me:</strong> write five sentences about you and your family (name, age, family, routine).</li>
+<li><strong>Present simple:</strong> change to «she»: I wake up at 7. I play football. I go to bed at 10.</li>
+<li><strong>Comparatives:</strong> Aconcagua / Lanín (high) · Paraná River / Luján River (long).</li>
+<li><strong>Superlatives:</strong> complete: Aconcagua is the ___ (high) mountain in America.</li>
+<li><strong>Brochure:</strong> write the parts of a tourist brochure.</li>
+<li><strong>Animals:</strong> describe the huemul (It lives in… It eats… It is…).</li>
+<li><strong>Memory verse:</strong> write Psalm 104:24 in English and in Spanish.</li>
+</ol>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · Step by step</h1>
+<blockquote>
+<p><em>Technology, giving instructions, sequencing words, rules with can, must and mustn&#x27;t, scripts and cultures around the world.</em> <strong>Semanas 13 a 17.</strong> <strong>Versículo de la unidad:</strong> “Whatsoever he saith unto you, do it” (John 2:5 · Juan 2:5).</p>
+</blockquote>
+<section id="s13" class="level2">
+<h2>Semana 13 · Technology around us</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Technology vocabulary and reading a digital tutorial</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 30-35</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbs 4:7 · Proverbios 4:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<p>Empezamos la unidad 2: <em>From Screen to Scene</em>. Vocabulario: <em>computer, laptop, tablet, screen, keyboard, mouse, website, app, click, type, download, save, print</em>.</p>
+<p>Un <strong>digital tutorial</strong> explica paso a paso cómo hacer algo con la computadora. Tiene <em>title, materials (what you need), steps, tips</em> y <em>conclusion</em>. En el libro vas a leer cómo hacer un póster digital.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Parts: title, what you need, steps, tips, conclusion.</li>
+<li>Technology verbs: click, type, open, save, download, print.</li>
+<li>Always use technology with an adult and safely.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=33" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 30-35 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé <em>How to Make an Online Poster</em> y hacé las actividades de comprensión.</li>
+<li>Rotulá en inglés las partes de una computadora con papelitos.</li>
+<li>Con un adulto, seguí el tutorial y hacé un póster digital sencillo.</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write eight technology words.</li>
+<li>What is a digital tutorial for?</li>
+<li>Write the parts of a tutorial.</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=difvQyWFmxw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/difvQyWFmxw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=difvQyWFmxw"><small>Smile and Learn - English</small>Technology I - Vocabulary for Kids - Laptop, monitor, mouse, speakers, webcam, microphone...</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=NNQWZf1FQyE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NNQWZf1FQyE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NNQWZf1FQyE"><small>Smile and Learn - English</small>Technology II - Vocabulary for Kids - Internet, website, search engine, Wi-Fi, homepage, email...</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Get wisdom</strong></p>
+<p><strong>Memory verse:</strong> “Wisdom is the principal thing; therefore get wisdom” (Proverbs 4:7).<br><em>En español:</em> “Sabiduría ante todo; adquiere sabiduría” (Proverbios 4:7).</p>
+<p>La tecnología es útil, pero necesitamos sabiduría para usarla bien: qué miramos, cuánto tiempo y para qué.</p>
+<p><strong>Para conversar:</strong> ¿Qué reglas tiene tu familia para usar las pantallas? ¿Por qué son sabias?</p>
+</div>
+</section>
+</section>
+<section id="s14" class="level2">
+<h2>Semana 14 · Step by step</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Giving instructions: imperatives and sequencing words (listening: «Comic Tutorial»)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 36-39</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>John 2:5 · Juan 2:5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para dar instrucciones usamos el <strong>imperativo</strong> y <strong>palabras de secuencia</strong> que ordenan los pasos: <em>first</em> (primero), <em>then</em> (luego), <em>next</em> (después), <em>after that</em> (después de eso) y <em>finally</em> (finalmente).</p>
+<p>Ejemplo: <em>First, open the app. Then, choose a template. Next, add a picture. Finally, save your work.</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>First → Then → Next → After that → Finally.</li>
+<li>Imperative: Open · Choose · Write · Add · Save.</li>
+<li>Negative: Don't forget to save!</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=39" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 36-39 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá el audio <em>Comic Tutorial</em> y hacé las actividades de <em>Language Zone 1</em>.</li>
+<li>Escribí un <strong>tutorial</strong> con cinco pasos para algo que sepas hacer (un avión de papel, un licuado, armar la cama).</li>
+<li>Grabá un video mostrando tu tutorial y explicándolo en inglés.</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Order the steps with First, Then, Next, Finally.</li>
+<li>Write instructions to make a sandwich.</li>
+<li>Translate: primero, luego, finalmente.</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=pIUiuuv1xYs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/pIUiuuv1xYs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=pIUiuuv1xYs"><small>Inglés para niños con Mr Pea</small>ADVERBIOS DE SECUENCIA EN INGLÉS - INGLÉS PARA NIÑOS CON MR.PEA - ENGLISH FOR KIDS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=mWxahMeRMrA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/mWxahMeRMrA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=mWxahMeRMrA"><small>HELP - Helpful English Learning Place</small>ESL Making a Pizza - Ingredients and Sequencers: First, then, finally</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s14" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/3ZSRBD0" target="_blank" rel="noopener"><b>Audio</b> · Comic Tutorial (pág. 38)<small>Audio oficial de I Love Learning 6</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Whatsoever he saith unto you, do it</strong></p>
+<p><strong>Memory verse:</strong> “Whatsoever he saith unto you, do it” (John 2:5).<br><em>En español:</em> “Haced todo lo que os dijere” (Juan 2:5).</p>
+<p>En las bodas de Caná, María les dijo a los sirvientes que siguieran las instrucciones de Jesús. Ellos obedecieron y Jesús convirtió el agua en vino.</p>
+<p><strong>Para conversar:</strong> ¿Qué «instrucciones» de Jesús podés obedecer esta semana?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · Rules</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Can / can&#x27;t, must / mustn&#x27;t for rules and abilities</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 40-42</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Exodus 20:12 · Éxodo 20:12</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<p>Usamos <strong>can</strong> para hablar de habilidades (<em>I can swim</em>) y de permisos (<em>You can use the computer</em>). <strong>Can't</strong> es la negación: <em>I can't fly</em>.</p>
+<p>Para <strong>reglas y obligaciones</strong> usamos <strong>must</strong> (<em>You must wash your hands</em>) y para prohibiciones, <strong>mustn't</strong> (<em>You mustn't run in the street</em>). Estas palabras no cambian con <em>he/she</em>: <em>She can… He must…</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>can / can't: ability and permission.</li>
+<li>must: obligation · mustn't: prohibition.</li>
+<li>No -s: He can swim. She must listen.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=43" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 40-42 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá el audio <em>Preparing the Open Class with the Drama Teacher</em> y hacé las actividades de <em>Language Zone 2</em>.</li>
+<li>Escribí en un afiche las <strong>reglas de tu casa</strong> en inglés con must y mustn't.</li>
+<li><strong>Talent show:</strong> mostrá a tu familia tres cosas que podés hacer y contalas en inglés.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write five things you can do and three things you can't do.</li>
+<li>Write four rules for your home with must / mustn't.</li>
+<li>Complete: You ___ cross the street without looking (mustn't / must).</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=drZccUfiKnE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/drZccUfiKnE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=drZccUfiKnE"><small>Mini English TV</small>CAN OR CAN&#x27;T (ABILITY)</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=OtnULn4Uf70" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OtnULn4Uf70/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OtnULn4Uf70"><small>Bright and bubbly learning</small>Must &amp; Mustn’t – Easy English Rules for Kids!</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s15" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/4b6qgU9" target="_blank" rel="noopener"><b>Audio</b> · Preparing the Open Class with the Drama Teacher (pág. 40)<small>Audio oficial de I Love Learning 6</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Honour thy father and thy mother</strong></p>
+<p><strong>Memory verse:</strong> “Honour thy father and thy mother” (Exodus 20:12).<br><em>En español:</em> “Honra a tu padre y a tu madre” (Éxodo 20:12).</p>
+<p>Los Diez Mandamientos son las reglas que Dios dio a su pueblo por amor, para que viviera bien. Este es el primero con una promesa.</p>
+<p><strong>Para conversar:</strong> ¿Por qué las reglas de la casa nos ayudan a vivir mejor?</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · Lights, camera, action!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Writing and performing a short script</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 43-47</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Colossians 3:17 · Colosenses 3:17</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<p>Un <strong>script</strong> (guion) es un texto para actuar. Tiene <em>characters</em> (personajes), <em>setting</em> (lugar), <em>dialogue</em> (lo que dicen) y <em>stage directions</em> (indicaciones entre paréntesis): <em>(She opens the door.)</em></p>
+<p>Esta semana vas a escribir y representar una escena corta. Podés transformar un tutorial en un diálogo entre dos personajes: uno explica y el otro pregunta.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>CHARACTER: Line of dialogue.</li>
+<li>(Stage directions in brackets.)</li>
+<li>Expressions: Wow! · Oh no! · Great idea! · Let's do it! · I'm sorry.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=46" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 43-47 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé las actividades de la tarea final del libro para escribir tu guion.</li>
+<li>Representá tu escena con un familiar o con títeres y filmala.</li>
+<li>Completá <em>My Learning Journey</em> (página 47).</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write a short dialogue (six lines) between two characters.</li>
+<li>Add two stage directions.</li>
+<li>What did you learn in this unit?</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Pf2u-yWv4rU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Pf2u-yWv4rU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Pf2u-yWv4rU"><small>Smile and Learn - Español</small>OBRAS DE TEATRO para niños 🎭​​ Características y elementos 🧾​​ Lengua para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>In word or deed</strong></p>
+<p><strong>Memory verse:</strong> “And whatsoever ye do in word or deed, do all in the name of the Lord Jesus” (Colossians 3:17).<br><em>En español:</em> “Y todo lo que hacéis, sea de palabra o de hecho, hacedlo todo en el nombre del Señor Jesús” (Colosenses 3:17).</p>
+<p>En el teatro actuamos un papel; en la vida, queremos que nuestras palabras y acciones honren a Jesús de verdad.</p>
+<p><strong>Para conversar:</strong> ¿Cómo pueden tus palabras y acciones mostrar a Jesús?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Inglés · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Technology:</strong> write six technology words.</li>
+<li><strong>Sequencing:</strong> write instructions to make a paper plane with first, then, next, finally.</li>
+<li><strong>Can / can't:</strong> write two things you can do and two you can't do.</li>
+<li><strong>Rules:</strong> write three rules for your home with must / mustn't.</li>
+<li><strong>Script:</strong> write a dialogue of four lines with one stage direction.</li>
+<li><strong>Memory verse:</strong> complete: «Honour thy ___ and thy ___» (Exodus 20:12).</li>
+</ol>
+</section>
+<section id="s17" class="level2">
+<h2>Semana 17 · Cultures around the world</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Countries, nationalities, clothes and food (listening: «Cultures Around the World»)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 48-50</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Revelation 7:9 · Apocalipsis 7:9</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Antique_World_Map_of_Continents_and_Oceans_1700.png?width=900" alt="Mapa antiguo del mundo" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Mapa%20antiguo%20del%20mundo" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>Countries and cultures around the world:</em> un mapa del mundo de hacia 1700. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Unidad 3: <em>Cultures Around the World</em>. La cultura es cómo vive un pueblo: su idioma, su comida, su ropa, su música, sus fiestas. Países y nacionalidades: <em>Argentina – Argentinian, Brazil – Brazilian, England – English, Japan – Japanese, India – Indian, Mexico – Mexican</em>.</p>
+<p>Ropa: <em>T-shirt, dress, skirt, trousers, jacket, hat, shoes, poncho</em>. Preguntamos <em>Where are you from?</em> — <em>I'm from Argentina. I'm Argentinian.</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Countries and nationalities start with a capital letter.</li>
+<li>Where are you from? — I'm from…</li>
+<li>Clothes: What is she wearing? — She's wearing a red dress.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=51" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 48-50 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá el audio <em>Cultures Around the World</em> y hacé las actividades del libro.</li>
+<li>Elegí un país donde trabaje un misionero y armá una <strong>ficha cultural</strong>: language, food, clothes, a greeting.</li>
+<li><strong>Collage</strong> de ropas típicas del mundo con sus nombres en inglés.</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write six countries and their nationalities.</li>
+<li>Describe what you are wearing today.</li>
+<li>Write three things about the culture of Argentina.</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=4gHbPDdGCFs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4gHbPDdGCFs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4gHbPDdGCFs"><small>English Tree</small>Countries Song | Where Are You From?</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=n35adRLXj_Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/n35adRLXj_Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=n35adRLXj_Y"><small>Fun Kids English</small>Clothes Vocabulary Chant for Children | Fun Kids English</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s17" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/4rCiDdR" target="_blank" rel="noopener"><b>Audio</b> · Cultures Around the World (pág. 50)<small>Audio oficial de I Love Learning 6</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>All nations, and kindreds, and people, and tongues</strong></p>
+<p><strong>Memory verse:</strong> “a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues” (Revelation 7:9).<br><em>En español:</em> “una gran multitud, la cual nadie podía contar, de todas naciones y tribus y pueblos y lenguas” (Apocalipsis 7:9).</p>
+<p>En el cielo habrá personas de todas las culturas y lenguas adorando juntas a Jesús.</p>
+<p><strong>Para conversar:</strong> ¿Por qué a Dios le importan todos los pueblos del mundo?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · Stories from the past</h1>
+<blockquote>
+<p><em>Songs, travel diaries, the simple past, people who make a difference, autobiographies and a hero of faith.</em> <strong>Semanas 18 a 25.</strong> <strong>Versículo de la unidad:</strong> “I will remember the works of the LORD: surely I will remember thy wonders of old” (Psalm 77:11 · Salmo 77:11).</p>
+</blockquote>
+<section id="s18" class="level2">
+<h2>Semana 18 · Let&#x27;s sing!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Songs: verses, chorus, similes and hyperbole</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 51-53</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 96:1 · Salmo 96:1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las <strong>canciones</strong> tienen <em>verses</em> (estrofas) y un <em>chorus</em> (estribillo) que se repite. Usan recursos literarios como el <strong>simile</strong> (comparación con <em>like</em> o <em>as</em>: <em>as bright as the sun</em>) y la <strong>hyperbole</strong> (exageración: <em>I've told you a million times!</em>).</p>
+<p>Cantar en inglés ayuda muchísimo a aprender pronunciación y vocabulario. Esta semana vas a aprender una canción cristiana en inglés.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Verse: a stanza. Chorus: the part that repeats.</li>
+<li>Simile: like / as … as.</li>
+<li>Hyperbole: a big exaggeration.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=54" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 51-53 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé las actividades <em>Let's Sing!</em> y <em>Language Zone 1</em> del libro.</li>
+<li>Aprendé de memoria <em>Jesus Loves Me</em> o el <em>Psalm 23 Song</em> y cantalo para tu familia.</li>
+<li>Escribí una estrofa nueva para una canción que te guste, en inglés.</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>What is a chorus?</li>
+<li>Write two similes: as … as / like.</li>
+<li>Copy the chorus of the song you learned.</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=QSaWPYb6_6k" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/QSaWPYb6_6k/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=QSaWPYb6_6k"><small>Listener Kids</small>&quot;Jesus Loves Me&quot; With Lyrics</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=nGPOMB5ZRq8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/nGPOMB5ZRq8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=nGPOMB5ZRq8"><small>Kids on the Move</small>Psalm 23 Song | Kids on the Move</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>A new song</strong></p>
+<p><strong>Memory verse:</strong> “O sing unto the LORD a new song: sing unto the LORD, all the earth” (Psalm 96:1).<br><em>En español:</em> “Cantad a Jehová cántico nuevo; Cantad a Jehová, toda la tierra” (Salmo 96:1).</p>
+<p>Toda la tierra, en todos los idiomas, está invitada a cantarle a Dios.</p>
+<p><strong>Para conversar:</strong> ¿Conocés alguna canción cristiana en otro idioma?</p>
+</div>
+</section>
+</section>
+<section id="s19" class="level2">
+<h2>Semana 19 · My travel diary</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Reading a travel diary: personal experiences and feelings</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 54-58</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Genesis 12:1 · Génesis 12:1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Big_Ben_at_sunset_-_2014-10-27_17-30.jpg?width=900" alt="El Big Ben de Londres al atardecer" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=El%20Big%20Ben%20de%20Londres%20al%20atardecer" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>Dear diary, today I visited London…</em> El Big Ben al atardecer. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Un <strong>travel diary</strong> (diario de viaje) cuenta experiencias y sentimientos de un viaje. Tiene fecha (<em>Date: July 15th</em>), lugar, lo que hicimos, lo que vimos y cómo nos sentimos (<em>I felt happy / excited / tired</em>).</p>
+<p>Se escribe en <strong>pasado</strong>, porque cuenta lo que ya pasó: <em>Yesterday was a great day. I visited a museum. We walked a lot.</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Date, place, activities, feelings.</li>
+<li>Feelings: happy, excited, tired, surprised, amazed.</li>
+<li>Time words: yesterday, last week, in the morning, then, after that.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=57" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 54-58 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el diario de viaje del libro y hacé las actividades de comprensión.</li>
+<li>Escribí en español y después en inglés tres oraciones sobre un paseo o viaje que hayas hecho.</li>
+<li>Mirá fotos de un viaje familiar y contá en inglés qué hicieron.</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>What information does a travel diary include?</li>
+<li>Write five feelings in English.</li>
+<li>Write the date of today in English.</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=-c_JjRk1L4Q" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-c_JjRk1L4Q/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-c_JjRk1L4Q"><small>ZooZooSong - ABC Kids Song</small>Where are you from?(Part 1) Countries song with flags &amp; English education for beginners</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>A land that I will shew thee</strong></p>
+<p><strong>Memory verse:</strong> “Get thee out of thy country, and from thy kindred, and from thy father's house, unto a land that I will shew thee” (Genesis 12:1).<br><em>En español:</em> “Vete de tu tierra y de tu parentela, y de la casa de tu padre, a la tierra que te mostraré” (Génesis 12:1).</p>
+<p>Abraham hizo el viaje más importante de su vida confiando en Dios, aunque no sabía adónde iba.</p>
+<p><strong>Para conversar:</strong> Si Abraham hubiera escrito un diario de viaje, ¿qué habría contado?</p>
+</div>
+</section>
+</section>
+<section id="s20" class="level2">
+<h2>Semana 20 · A day in Buenos Aires</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>The simple past: regular verbs (-ed) and was / were (listening: «A Day in Buenos Aires»)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 59-63</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 77:11 · Salmo 77:11</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Obelisco_de_Buenos_Aires_at_sunset.jpg?width=900" alt="El Obelisco de Buenos Aires" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=El%20Obelisco%20de%20Buenos%20Aires" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>Yesterday I visited Buenos Aires.</em> El Obelisco al atardecer. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>simple past</strong> cuenta acciones terminadas. Con los <strong>verbos regulares</strong> se agrega <strong>-ed</strong>: <em>visit → visited, walk → walked, dance → danced, play → played, study → studied</em>.</p>
+<p>El pasado de <em>to be</em> es <strong>was</strong> (I, he, she, it) y <strong>were</strong> (you, we, they): <em>It was sunny. We were very happy.</em> En el audio, la autora del diario cuenta su día en Buenos Aires.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Regular verbs: + ed (walked, played) · + d (danced) · y → ied (studied).</li>
+<li>was / were.</li>
+<li>Time expressions: yesterday, last Sunday, two days ago.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=62" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 59-63 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá el audio <em>A Day in Buenos Aires</em> y hacé las actividades de <em>Language Zone 2 y 3</em>.</li>
+<li>Escribí la <strong>página de tu diario de viaje</strong> siguiendo la tarea final del libro (páginas 62-63).</li>
+<li>Contá oralmente qué hiciste el fin de semana pasado.</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the past: play, visit, walk, dance, study, watch.</li>
+<li>Complete with was / were: I ___ at home. They ___ in the park.</li>
+<li>Write four sentences about yesterday.</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=DQlzxDz5T0w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/DQlzxDz5T0w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=DQlzxDz5T0w"><small>Inglés para niños con Mr Pea</small>PAST SIMPLE  - APRENDE INGLÉS CON MR PEA ENGLISH FOR KIDS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=oggGZKVJvfw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/oggGZKVJvfw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=oggGZKVJvfw"><small>Games4esl</small>Regular Past Tense Verbs | Simple Past Tense Rules, Examples, And Pronunciation Practice</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s20" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/4kVWhBv" target="_blank" rel="noopener"><b>Audio</b> · A Day in Buenos Aires (pág. 59)<small>Audio oficial de I Love Learning 6</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>I will remember</strong></p>
+<p><strong>Memory verse:</strong> “I will remember the works of the LORD: surely I will remember thy wonders of old” (Psalm 77:11).<br><em>En español:</em> “Me acordaré de las obras de JAH; Sí, haré yo memoria de tus maravillas antiguas” (Salmo 77:11).</p>
+<p>Recordar lo que Dios hizo en el pasado nos da confianza para el presente.</p>
+<p><strong>Para conversar:</strong> Contá en pasado algo bueno que Dios hizo en tu familia.</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Inglés · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Countries:</strong> write the nationality: Argentina, Brazil, England, Japan.</li>
+<li><strong>Clothes:</strong> describe what you are wearing.</li>
+<li><strong>Songs:</strong> what is a chorus? Write a simile.</li>
+<li><strong>Past:</strong> write the past: visit, play, dance, study, walk.</li>
+<li><strong>Was / were:</strong> I ___ happy. They ___ at the park.</li>
+<li><strong>Diary:</strong> write three sentences about a trip.</li>
+<li><strong>Memory verse:</strong> write Revelation 7:9 (part) in English.</li>
+</ol>
+</section>
+<section id="s21" class="level2">
+<h2>Semana 21 · People who make a difference</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Reading a life story: Jane Goodall; values and qualities</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 66-70</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Micah 6:8 · Miqueas 6:8</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jane_Goodall_2015.jpg?width=900" alt="Jane Goodall en 2015" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Jane%20Goodall%20en%202015" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Jane Goodall</strong> dedicó su vida a estudiar y proteger a los chimpancés. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Unidad 4: <em>The Power of Curiosity and Courage</em>. Hay personas que <strong>make a difference</strong>: ayudan a otros, cuidan la creación, descubren cosas nuevas. Una de ellas es <strong>Jane Goodall</strong>, que dedicó su vida a estudiar y proteger a los chimpancés en África.</p>
+<p>Cualidades en inglés: <em>brave, curious, patient, kind, hard-working, generous, honest</em>. En el texto vas a buscar evidencias de esas cualidades.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Qualities: brave, curious, patient, kind, generous.</li>
+<li>She was born in… · She studied… · She discovered…</li>
+<li>Find evidence in the text to support your answers.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=69" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 66-70 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé <em>Me… Jane</em> y hacé las actividades de comprensión del libro.</li>
+<li>Hacé un <strong>cuadro</strong>: persona, qué hizo, qué cualidades tenía (Jane Goodall y otra persona que admires).</li>
+<li>Preguntale a un familiar quién es una persona que hizo una diferencia en su vida.</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Who was Jane Goodall?</li>
+<li>Write five qualities in English.</li>
+<li>Who is a person that makes a difference in your life? Why?</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=5PwcY_axJwA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/5PwcY_axJwA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=5PwcY_axJwA"><small>SciShow Kids</small>Into the Forest with Jane Goodall!</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=nnXwaTQR2aM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/nnXwaTQR2aM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=nnXwaTQR2aM"><small>Learn Bright</small>Who Was Jane Goodall? | Learn about this amazing woman and her world-changing discoveries</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>What doth the LORD require of thee?</strong></p>
+<p><strong>Memory verse:</strong> “to do justly, and to love mercy, and to walk humbly with thy God” (Micah 6:8).<br><em>En español:</em> “solamente hacer justicia, y amar misericordia, y humillarte ante tu Dios” (Miqueas 6:8).</p>
+<p>Para hacer una diferencia no hace falta ser famoso: Dios nos pide justicia, misericordia y humildad.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés hacer una diferencia en tu familia o tu barrio?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · Irregular verbs</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>The simple past: irregular verbs and negative sentences</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 71-75</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corinthians 15:3-4 · 1 Corintios 15:3-4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<p>Muchos verbos son <strong>irregulares</strong> en pasado: no llevan -ed y hay que aprenderlos: <em>go → went, see → saw, have → had, eat → ate, write → wrote, find → found, give → gave, come → came, make → made, rise → rose</em>.</p>
+<p>Para la <strong>negación</strong> usamos <strong>didn't</strong> + el verbo en presente: <em>She didn't go to school. They didn't see the chimpanzees.</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>go – went · see – saw · have – had · eat – ate · write – wrote.</li>
+<li>Negative: didn't + verb (I didn't eat).</li>
+<li>Learn five irregular verbs every day with flashcards.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=74" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 71-75 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé las actividades de <em>Language Zone</em> del libro (páginas 73-74).</li>
+<li>Armá <strong>flashcards</strong> de verbos irregulares (presente / pasado) y jugá al memotest.</li>
+<li>Cantá la canción de verbos irregulares del video.</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the past: go, see, have, eat, write, come, find, make.</li>
+<li>Make negative: I went to the park. She saw a monkey.</li>
+<li>Write three sentences about last Sunday.</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=wSFDFyRDXzY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/wSFDFyRDXzY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=wSFDFyRDXzY"><small>POP English Kids&#x27; Club</small>Irregular Verbs for Kids | Flew, Caught, Ran| Grammar Song for Kids</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=gf7OdFHCYfo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/gf7OdFHCYfo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=gf7OdFHCYfo"><small>Fox English</small>Present - Past song | Past tense verbs | English SONG for kids | ESL materials #education #english</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>He rose again</strong></p>
+<p><strong>Memory verse:</strong> “Christ died for our sins according to the scriptures; And that he was buried, and that he rose again the third day” (1 Corinthians 15:3-4).<br><em>En español:</em> “Cristo murió por nuestros pecados, conforme a las Escrituras; y que fue sepultado, y que resucitó al tercer día” (1 Corintios 15:3-4).</p>
+<p>En este versículo hay verbos en pasado: <em>died</em> (regular), <em>was buried</em> y <em>rose</em> (irregular de <em>rise</em>). ¡Es el hecho más importante de la historia!</p>
+<p><strong>Para conversar:</strong> ¿Por qué la resurrección de Jesús es una buena noticia?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · When the dream began</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Connecting events in time: connectors and timelines (listening: «When the Dream Began»)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 76-78</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Jeremiah 29:11 · Jeremías 29:11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para contar la vida de una persona en orden usamos <strong>connectors</strong> de tiempo: <em>when she was a child, first, then, after that, later, in 1960, finally</em>. Y una <strong>timeline</strong> (línea de tiempo) ayuda a ordenar los hechos.</p>
+<p>En el audio vas a escuchar cómo empezó el sueño de una persona: a veces los grandes sueños empiezan con algo pequeño, como un libro o un regalo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>When I was a child… · In 2020… · After that… · Later… · Finally…</li>
+<li>Timeline: put events in order with dates.</li>
+<li>Jobs: doctor, teacher, scientist, pilot, nurse, missionary, vet.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=79" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 76-78 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá el audio <em>When the Dream Began</em> y hacé las actividades del libro.</li>
+<li>Armá una <strong>línea de tiempo de tu vida</strong> en inglés con fotos.</li>
+<li><strong>Interview</strong> en inglés a un familiar: <em>What did you want to be when you were a child?</em></li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write eight jobs in English.</li>
+<li>Order a life story with first, then, after that, finally.</li>
+<li>What do you want to be? Why?</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=-OqC1_wFVuk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-OqC1_wFVuk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-OqC1_wFVuk"><small>Minikids</small>LEARNING about JOBS !🌟 VOCABULARY JOBS for KIDS!</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s23" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/4lfbuhz" target="_blank" rel="noopener"><b>Audio</b> · When the Dream Began (pág. 76)<small>Audio oficial de I Love Learning 6</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Thoughts of peace</strong></p>
+<p><strong>Memory verse:</strong> “For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end” (Jeremiah 29:11).<br><em>En español:</em> “Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal, para daros el fin que esperáis” (Jeremías 29:11).</p>
+<p>Dios tiene buenos planes para tu vida. Podés presentarle tus sueños en oración.</p>
+<p><strong>Para conversar:</strong> ¿Qué sueño querés presentarle a Dios?</p>
+</div>
+</section>
+</section>
+<section id="s24" class="level2">
+<h2>Semana 24 · My autobiography</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Final task: write a short autobiography (listening: «Who is it?»)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 79-83</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 139:14 · Salmo 139:14</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<p>Una <strong>autobiography</strong> es la historia de tu vida contada por vos mismo. Incluye: <em>title, childhood, key events, experiences</em> y <em>reflections</em> (qué aprendiste, qué soñás). Se escribe en pasado y en primera persona: <em>I was born in 2016 in Córdoba. When I was five, I learned to ride a bike.</em></p>
+<p>Antes de escribir, organizá tus ideas en el <em>graphic organiser</em> del libro.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>I was born in… · When I was… · I learned… · My favourite memory is…</li>
+<li>Use the past simple and connectors.</li>
+<li>Check: capital letters, full stops, verbs in the past.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=82" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 79-83 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá el audio <em>Who is it?</em> y adiviná de quién se habla.</li>
+<li>Escribí tu <strong>autobiografía</strong> siguiendo los pasos del libro y agregale fotos.</li>
+<li>Leela en voz alta a tu familia y repasá para la integradora.</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the first paragraph of your autobiography.</li>
+<li>Write your favourite memory in three sentences.</li>
+<li>What did you learn in unit 4?</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=DQlzxDz5T0w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/DQlzxDz5T0w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=DQlzxDz5T0w"><small>Inglés para niños con Mr Pea</small>PAST SIMPLE  - APRENDE INGLÉS CON MR PEA ENGLISH FOR KIDS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s24" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/4l1sWGa" target="_blank" rel="noopener"><b>Audio</b> · Who is it? (pág. 79)<small>Audio oficial de I Love Learning 6</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Fearfully and wonderfully made</strong></p>
+<p><strong>Memory verse:</strong> “I will praise thee; for I am fearfully and wonderfully made” (Psalm 139:14).<br><em>En español:</em> “Te alabaré; porque formidables, maravillosas son tus obras” (Salmo 139:14).</p>
+<p>Tu historia empezó en el corazón de Dios. Él te hizo de manera maravillosa.</p>
+<p><strong>Para conversar:</strong> ¿Por qué cosas de tu historia le das gracias a Dios?</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Inglés · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Instructions:</strong> write a short tutorial with four steps.</li>
+<li><strong>Rules:</strong> must or mustn't? You ___ wash your hands. You ___ play with fire.</li>
+<li><strong>Irregular verbs:</strong> go, see, have, eat, write, come.</li>
+<li><strong>Negative:</strong> She went to the zoo → She ___ ___ to the zoo.</li>
+<li><strong>Qualities:</strong> write four qualities of a person who makes a difference.</li>
+<li><strong>Timeline:</strong> write four events of your life with dates and connectors.</li>
+<li><strong>Autobiography:</strong> write the first paragraph of your autobiography.</li>
+<li><strong>Memory verse:</strong> write Psalm 139:14 in English.</li>
+</ol>
+</section>
+<section id="s25" class="level2">
+<h2>Semana 25 · A hero of faith: William Carey</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Reading and talking about a missionary&#x27;s life in the past</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 66-67</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaiah 6:8 · Isaías 6:8</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/William_Carey.jpg?width=900" alt="Retrato de William Carey" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Retrato%20de%20William%20Carey" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>William Carey</strong> (1761-1834) tradujo la Biblia a varias lenguas de la India. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p><strong>William Carey</strong> was born in England in 1761. He was a shoemaker, but he loved to learn. He studied languages while he worked. He read about the world and prayed for people who didn't know Jesus.</p>
+<p>In 1793 he travelled to <strong>India</strong> with his family. It was very difficult, but he never gave up. He learned many languages and translated the Bible into Bengali and other languages. His famous words were: <em>“Expect great things from God; attempt great things for God.”</em> He died in India in 1834.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>was born · loved · studied · travelled · learned · translated · died (regular).</li>
+<li>read · prayed · gave up (irregular: give – gave).</li>
+<li>Expect great things from God; attempt great things for God.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=69" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 66-67 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el texto con un adulto, subrayá los verbos en pasado y clasificalos en regulares e irregulares.</li>
+<li>Mirá el video sobre William Carey y armá una <strong>timeline</strong> de su vida en inglés.</li>
+<li>Hacé un <strong>póster</strong> con la frase de Carey y decorala.</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Where was William Carey born? What was his job?</li>
+<li>Why did he go to India?</li>
+<li>What did he translate?</li>
+<li>Write the past of: study, travel, learn, read, give.</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=3yJlwjl_J6g" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3yJlwjl_J6g/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3yJlwjl_J6g"><small>RubzKidz</small>The Inspiring Story of William Carey 🌍✨ | From Poor Boy to Pioneer 🚢🔥</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=-2GRRsbv_RA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-2GRRsbv_RA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-2GRRsbv_RA"><small>Vision Video</small>The Torchlighters | The William Carey Story</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Here am I; send me</strong></p>
+<p><strong>Memory verse:</strong> “Here am I; send me” (Isaiah 6:8).<br><em>En español:</em> “Heme aquí, envíame a mí” (Isaías 6:8).</p>
+<p>Carey aprendió idiomas para que otros pudieran leer la Biblia en su propia lengua. Aprender inglés también puede ser una herramienta para servir a Dios.</p>
+<p><strong>Para conversar:</strong> ¿Te gustaría usar el inglés para servir a otros? ¿Cómo?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u5" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Unidad 5 · Caring for God&#x27;s world and storytime</h1>
+<blockquote>
+<p><em>Climate and the environment, cause and effect, a newspaper article, a mystery story, questions about the past and a book review.</em> <strong>Semanas 26 a 32.</strong> <strong>Versículo de la unidad:</strong> “The earth is the LORD&#x27;s, and the fulness thereof” (Psalm 24:1 · Salmo 24:1).</p>
+</blockquote>
+<section id="s26" class="level2">
+<h2>Semana 26 · Our changing climate</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>The environment and climate change: reading a newspaper article</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 84-89</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Genesis 2:15 · Génesis 2:15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rawson_Wind_Farm_01.JPG?width=900" alt="Parque eólico de Rawson en Chubut" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Parque%20e%C3%B3lico%20de%20Rawson%20en%20Chubut" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>Clean energy:</em> el parque eólico de Rawson, en Chubut, produce electricidad con el viento. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Unidad 5: <em>Climate Change</em>. El <strong>environment</strong> es todo lo que nos rodea: aire, agua, tierra, plantas, animales y personas. Vocabulario: <em>weather, climate, temperature, pollution, rubbish, recycle, save energy, planet</em>.</p>
+<p>Vas a leer un <strong>artículo</strong> basado en un texto de la NASA para chicos. Primero hacé una lectura global (título, subtítulos) y después buscá los detalles.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Weather: what happens today. Climate: what happens over many years.</li>
+<li>Global reading first, then details.</li>
+<li>Reference words: it, they, this refer to something mentioned before.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=87" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 84-89 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el artículo del libro y hacé las actividades de comprensión.</li>
+<li>Hacé un <strong>registro del tiempo</strong> en inglés durante una semana: <em>Monday: sunny, 25 °C</em>.</li>
+<li>Armá un <strong>glosario ilustrado</strong> del medio ambiente.</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>What is the difference between weather and climate?</li>
+<li>Write eight environment words.</li>
+<li>Write three things your family does to care for the planet.</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=YfWCUYX2_U0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/YfWCUYX2_U0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=YfWCUYX2_U0"><small>NASA</small>Why Does Climate Change Matter? We Asked a NASA Scientist</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=WkvPdUtYhX8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/WkvPdUtYhX8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=WkvPdUtYhX8"><small>Learn Bright</small>Climate Change for Kids | A fun engaging introduction to climate change for kids</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>To dress it and to keep it</strong></p>
+<p><strong>Memory verse:</strong> “And the LORD God took the man, and put him into the garden of Eden to dress it and to keep it” (Genesis 2:15).<br><em>En español:</em> “Tomó, pues, Jehová Dios al hombre, y lo puso en el huerto de Edén, para que lo labrara y lo guardase” (Génesis 2:15).</p>
+<p>Dios nos encargó cuidar su creación. Es una tarea para todos los pueblos y todas las generaciones.</p>
+<p><strong>Para conversar:</strong> ¿Qué significa «guardar» la creación?</p>
+</div>
+</section>
+</section>
+<section id="s27" class="level2">
+<h2>Semana 27 · If…, then…</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cause and effect: the zero conditional</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 90-93</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Galatians 6:7 · Gálatas 6:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<p>El <strong>zero conditional</strong> expresa hechos que siempre se cumplen: <em>If</em> + presente, presente. <em>If you heat ice, it melts. If people recycle, there is less rubbish.</em></p>
+<p>También se puede usar <em>when</em>: <em>When we turn off the lights, we save energy.</em> Es una forma de hablar de <strong>causas y efectos</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>If + present, present: If it rains, the grass gets wet.</li>
+<li>When = cuando (also for facts that always happen).</li>
+<li>Cause → effect.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=93" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 90-93 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé las actividades de <em>Language Zone 1</em> del libro.</li>
+<li>Hacé experimentos simples (hielo al sol, planta sin agua) y escribí el resultado con el zero conditional.</li>
+<li>Inventá un juego de tarjetas «causa / efecto» y uní las mitades.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Complete: If you heat water, it ___. If plants don't get water, they ___.</li>
+<li>Write three sentences with If… about caring for the planet.</li>
+<li>Translate: Si reciclamos, hay menos basura.</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=LLam0xSFLe8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/LLam0xSFLe8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=LLam0xSFLe8"><small>Inglés para niños con Mr Pea</small>ZERO CONDITIONAL - INGLÉS PARA NIÑOS CON MR.PEA - ENGLISH FOR KIDS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=WlStOWpZlyY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/WlStOWpZlyY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=WlStOWpZlyY"><small>English Animated</small>Zero Conditional | English Conditional Tenses</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Whatsoever a man soweth</strong></p>
+<p><strong>Memory verse:</strong> “for whatsoever a man soweth, that shall he also reap” (Galatians 6:7).<br><em>En español:</em> “pues todo lo que el hombre sembrare, eso también segará” (Gálatas 6:7).</p>
+<p>Es una ley de causa y efecto: lo que sembramos (en la tierra y en la vida) es lo que cosechamos.</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas buenas podemos «sembrar» esta semana?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · Environmental problems</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Environmental problems, because and so (listening: «Environmental Problems»)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 94-97</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 24:1 · Salmo 24:1</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Recycling_bins_Drammen.jpg?width=900" alt="Contenedores de reciclaje" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Contenedores%20de%20reciclaje" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>Reduce, reuse, recycle!</em> Contenedores para separar la basura. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Algunos problemas ambientales son la <em>pollution</em> (contaminación), la <em>deforestation</em> (tala de bosques), el <em>plastic in the ocean</em> y la pérdida de animales. Para explicar causas usamos <strong>because</strong> (porque) y para consecuencias, <strong>so</strong> (entonces, por eso).</p>
+<p><em>Fish are in danger because there is plastic in the sea. People cut down trees, so animals lose their homes.</em> Las tres <strong>R</strong>: <em>Reduce, Reuse, Recycle</em>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>because → cause · so → effect.</li>
+<li>Reduce · Reuse · Recycle.</li>
+<li>Question words: What? Why? Where? Who? How?</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=97" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 94-97 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá la entrevista <em>Environmental Problems</em> y hacé las actividades del libro.</li>
+<li>Separá la basura de tu casa durante una semana y armá un <strong>afiche</strong> de las 3 R en inglés.</li>
+<li>Entrevistá en inglés a un familiar sobre lo que hace para cuidar el ambiente.</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Join with because or so: It rained a lot. We stayed at home.</li>
+<li>Write three environmental problems.</li>
+<li>What do the 3 R's mean?</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=6jQ7y_qQYUA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6jQ7y_qQYUA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6jQ7y_qQYUA"><small>Kids Academy</small>Recycling for Kids | Recycling Plastic, Glass and Paper | Recycle Symbol | Kids Academy</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Fex-wvrOZf4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Fex-wvrOZf4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Fex-wvrOZf4"><small>Learn Bright</small>Recycling for Kids | Learn how to Reduce, Reuse, and Recycle</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s28" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/3N4Its3" target="_blank" rel="noopener"><b>Audio</b> · Environmental Problems (pág. 94)<small>Audio oficial de I Love Learning 6</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>The earth is the LORD&#x27;s</strong></p>
+<p><strong>Memory verse:</strong> “The earth is the LORD's, and the fulness thereof” (Psalm 24:1).<br><em>En español:</em> “De Jehová es la tierra y su plenitud” (Salmo 24:1).</p>
+<p>La tierra no es nuestra: es de Dios. Por eso la cuidamos como administradores.</p>
+<p><strong>Para conversar:</strong> ¿Qué cambio pequeño puede hacer tu familia para cuidar la tierra?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Inglés · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>William Carey:</strong> answer: Where was he born? Where did he go? What did he translate?</li>
+<li><strong>Environment:</strong> what is the difference between weather and climate?</li>
+<li><strong>Zero conditional:</strong> If you heat ice, it ___. If plants don't get water, they ___.</li>
+<li><strong>Because / so:</strong> join: There is plastic in the sea. Fish are in danger.</li>
+<li><strong>3 R's:</strong> what are they?</li>
+<li><strong>Memory verse:</strong> complete: «Here am I; ___ ___» (Isaiah 6:8).</li>
+</ol>
+</section>
+<section id="s29" class="level2">
+<h2>Semana 29 · Our newspaper article</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Final task: write an informative article about an environmental problem</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 98-101</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Habakkuk 2:2 · Habacuc 2:2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<p>Vas a escribir un <strong>artículo informativo</strong> sobre un problema ambiental para un periódico. Tiene <em>headline</em> (título), <em>date</em>, <em>by</em> (autor), descripción del problema, causas y efectos, y qué puede hacer la gente para ayudar.</p>
+<p>Usá lo que aprendiste: el zero conditional, <em>because</em> y <em>so</em>, y vocabulario del ambiente.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Headline · Date · By · Problem · Causes and effects · What can we do?</li>
+<li>Check spelling and capital letters.</li>
+<li>Add a picture with a caption.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=101" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 98-101 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí tu artículo siguiendo los pasos y el modelo del libro.</li>
+<li>Armá un <strong>diario familiar</strong> en inglés con tu artículo y otras secciones (weather, recipes, games).</li>
+<li>Completá <em>My Learning Journey</em> de la unidad 5.</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the headline of your article.</li>
+<li>Write two causes and two effects of the problem.</li>
+<li>Write two things people can do to help.</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=12CNNORawk8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/12CNNORawk8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=12CNNORawk8"><small>National Geographic Learning: Young Learners</small>Cause and Effect with &#x27;Why&#x27; and &#x27;Because&#x27;</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Write the vision</strong></p>
+<p><strong>Memory verse:</strong> “Write the vision, and make it plain upon tables” (Habakkuk 2:2).<br><em>En español:</em> “Escribe la visión, y declárala en tablas” (Habacuc 2:2).</p>
+<p>Escribir con claridad ayuda a que otros entiendan y actúen.</p>
+<p><strong>Para conversar:</strong> ¿Qué mensaje importante te gustaría escribir para que todos lo lean?</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · A mystery story</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Reading a mystery: «The Blue Carbuncle» by Sir Arthur Conan Doyle</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 102-108</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Luke 8:17 · Lucas 8:17</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Sherlock_Holmes_by_Sidney_Paget-Cropped.jpg?width=900" alt="Sherlock Holmes dibujado por Sidney Paget" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Sherlock%20Holmes%20dibujado%20por%20Sidney%20Paget" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Sherlock Holmes</strong>, dibujado por Sidney Paget para las primeras ediciones de los cuentos. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Unidad 6: <em>Storytime</em>. Una <strong>mystery story</strong> tiene <em>setting</em> (lugar), <em>characters</em>, un <em>mystery</em> (un misterio o un robo), <em>clues</em> (pistas) y una <em>resolution</em> (la solución).</p>
+<p><strong>Sherlock Holmes</strong> es el detective más famoso de la literatura, creado por Sir Arthur Conan Doyle. En «The Blue Carbuncle», Holmes investiga cómo una piedra preciosa robada terminó… ¡dentro de un ganso!</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Mystery story: setting, characters, mystery, clues, resolution.</li>
+<li>Detective words: clue, thief, steal (stole), solve, suspect.</li>
+<li>Read once for the general idea, then look for the clues.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=105" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 102-108 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé «The Blue Carbuncle» en el libro y hacé las actividades de comprensión.</li>
+<li>Armá un <strong>cuaderno de detective</strong> con las pistas del cuento.</li>
+<li>Organizá un <strong>juego de misterio</strong> en casa: escondé un objeto y dejá pistas en inglés.</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Who is Sherlock Holmes?</li>
+<li>What are the parts of a mystery story?</li>
+<li>Write three clues from the story.</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=I8992A5oAWM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/I8992A5oAWM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=I8992A5oAWM"><small>TED-Ed</small>Who IS Sherlock Holmes - Neil McCaw</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=5lplhg92-KQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/5lplhg92-KQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=5lplhg92-KQ"><small>Lollipop Bubbles</small>Sherlock Holmes: The Mystery of the Missing Colors | Bedtime Stories | Kids Stories</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Nothing is secret</strong></p>
+<p><strong>Memory verse:</strong> “For nothing is secret, that shall not be made manifest” (Luke 8:17).<br><em>En español:</em> “Porque nada hay oculto, que no haya de ser manifestado” (Lucas 8:17).</p>
+<p>En los misterios, la verdad siempre sale a la luz. Dios conoce todo, por eso vivimos con sinceridad.</p>
+<p><strong>Para conversar:</strong> ¿Por qué es mejor decir la verdad aunque cueste?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · Mystery solved!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Asking questions about the past: Did…? and Wh- questions (listening: «Mystery Solved»)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 109-111</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Luke 24:5-6 · Lucas 24:5-6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Conan_Doyle_%28LOC%29.jpg?width=900" alt="Sir Arthur Conan Doyle" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Sir%20Arthur%20Conan%20Doyle" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Sir Arthur Conan Doyle</strong>, el autor de Sherlock Holmes. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Para <strong>preguntar en pasado</strong> usamos <strong>did</strong> + el verbo en presente: <em>Did you see the thief? — Yes, I did. / No, I didn't.</em> Con palabras interrogativas: <em>What did he steal? Where did she go? Who did you see?</em></p>
+<p>Sherlock Holmes hacía muchas preguntas para resolver los casos. En el audio vas a escuchar cómo termina el misterio.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Did + subject + verb? Did he go? — Yes, he did.</li>
+<li>What did…? · Where did…? · When did…? · Who did…?</li>
+<li>The verb goes back to the present: Did she take…? (not took).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=112" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 109-111 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá el audio <em>Mystery Solved</em> y hacé las actividades de <em>Language Zone 1</em>.</li>
+<li><strong>Detective interview:</strong> preguntale en inglés a un familiar qué hizo ayer (<em>What did you do? Where did you go?</em>).</li>
+<li>Inventá un final distinto para el cuento.</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Make questions: You saw the goose. → ___ you ___ the goose?</li>
+<li>Write five questions about last weekend.</li>
+<li>Answer: What did you do yesterday?</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=0tSRok9I6Vc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0tSRok9I6Vc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0tSRok9I6Vc"><small>Kids English Learning</small>Questions in Simple Past (for children)</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=pcWBtzTnpb8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/pcWBtzTnpb8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=pcWBtzTnpb8"><small>English Singsing</small>[Past tense] What did you do? - Easy Dialogue - Role Play</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s31" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/4cfVsBp" target="_blank" rel="noopener"><b>Audio</b> · Mystery Solved (pág. 110)<small>Audio oficial de I Love Learning 6</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>He is not here, but is risen</strong></p>
+<p><strong>Memory verse:</strong> “Why seek ye the living among the dead? He is not here, but is risen” (Luke 24:5-6).<br><em>En español:</em> “¿Por qué buscáis entre los muertos al que vive? No está aquí, sino que ha resucitado” (Lucas 24:5-6).</p>
+<p>Las mujeres fueron a la tumba de Jesús y encontraron una «pista» increíble: la tumba estaba vacía. ¡Jesús había resucitado!</p>
+<p><strong>Para conversar:</strong> Hacé preguntas en pasado sobre la resurrección: <em>Who went to the tomb? What did they find?</em></p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · My book review</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Final task: write a short review of a book or film (listening: «A Story for Every Reader»)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>I Love Learning 6 (Student&#x27;s Book), págs. 112-118</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 119:105 · Salmo 119:105</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Hicks%2C_American_-_Noah%27s_Ark_-_Google_Art_Project.jpg?width=900" alt="El arca de Noé pintada por Edward Hicks" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=El%20arca%20de%20No%C3%A9%20pintada%20por%20Edward%20Hicks" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>Noah's Ark</em>, de Edward Hicks (1846): la Biblia está llena de historias para leer y recomendar. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Una <strong>review</strong> (reseña) da una opinión sobre un libro o una película y recomienda (o no) leerlo o verlo. Tiene <em>introduction</em> (título, autor, género), <em>summary</em> (sin contar el final), <em>opinion</em> y <em>recommendation</em>.</p>
+<p>Expresiones útiles: <em>I think… In my opinion… I really liked… It's exciting / funny / interesting. I recommend it because… You should read it!</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Introduction · Summary · Opinion · Recommendation.</li>
+<li>Don't tell the end!</li>
+<li>Adjectives: exciting, funny, interesting, boring, sad, amazing.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/quinto/Ingles_I_love_learning_6.pdf#page=115" target="_blank" rel="noopener"><b>Libro</b> · I Love Learning 6 (Student&#x27;s Book)<small>págs. 112-118 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá el audio <em>A Story for Every Reader</em> y hacé las actividades del libro.</li>
+<li>Escribí la <strong>reseña en inglés</strong> de un libro del circuito de lectura de Lengua o de una película familiar.</li>
+<li>Presentá tu reseña en una <strong>lección oral</strong> y repasá para la integradora anual.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the parts of a review.</li>
+<li>Write three opinion sentences about a book you liked.</li>
+<li>What was your favourite unit this year? Why?</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=GOsm0hNcAio" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/GOsm0hNcAio/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=GOsm0hNcAio"><small>eHowEducation</small>How to Write a Book Review for Primary Students</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=VA6MZ613K7Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/VA6MZ613K7Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=VA6MZ613K7Y"><small>Minno - Bible Stories for Kids</small>The Story of Noah&#x27;s Ark for Kids | Bible Stories for Kids</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="audios-s32" class="level3">
+<h3>🎧 Para escuchar</h3>
+<ul class="descargas">
+<li><a href="https://bit.ly/4tWQEY1" target="_blank" rel="noopener"><b>Audio</b> · A Story for Every Reader (pág. 112)<small>Audio oficial de I Love Learning 6</small></a></li>
+</ul>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>A lamp unto my feet</strong></p>
+<p><strong>Memory verse:</strong> “Thy word is a lamp unto my feet, and a light unto my path” (Psalm 119:105).<br><em>En español:</em> “Lámpara es a mis pies tu palabra, Y lumbrera a mi camino” (Salmo 119:105).</p>
+<p>De todos los libros, la Biblia es el que más recomendamos: ilumina el camino de nuestra vida.</p>
+<p><strong>Para conversar:</strong> Si escribieras una «review» de la Biblia, ¿qué dirías?</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Inglés · 5.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>About me:</strong> write a paragraph about you: name, age, family, routine, favourite food and sport.</li>
+<li><strong>Grammar mix:</strong> complete: Yesterday I ___ (go) to the park. Aconcagua is the ___ (high) mountain. You ___ (must / mustn't) be kind.</li>
+<li><strong>Past questions:</strong> make questions: You saw a film. → ___ you ___ a film? What ___ you do yesterday?</li>
+<li><strong>Mystery:</strong> write the parts of a mystery story.</li>
+<li><strong>Article:</strong> write two causes and two solutions of an environmental problem with because / so / if.</li>
+<li><strong>Review:</strong> write a short review (five sentences) of your favourite book or film.</li>
+<li><strong>Speaking (oral):</strong> say your favourite memory verse of the year and explain it.</li>
+<li><strong>Reflection:</strong> what did you learn about God in English class this year?</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>am · is · are.</li>
+<li>mother, father, brother, sister, grandmother, uncle.</li>
+<li>have got · has got.</li>
+<li>Por ejemplo: I wake up at 7. I have breakfast with my family…</li>
+<li>It's seven o'clock · It's half past eight · It's quarter past nine.</li>
+<li>This is the day which the LORD hath made; we will rejoice and be glad in it.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>Por ejemplo: bread, cheese, milk, eggs, apple, rice, chicken, water.</li>
+<li>Boil the water. Add the pasta. Mix the cheese.</li>
+<li>help · like · else · much.</li>
+<li>I always drink water · He sometimes plays tennis.</li>
+<li>mountain, lake, river, glacier, forest.</li>
+<li>daily bread.</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>Se evalúan to be, have got y present simple.</li>
+<li>She wakes up at 7. She plays football. She goes to bed at 10.</li>
+<li>Aconcagua is higher than Lanín · The Paraná River is longer than the Luján River.</li>
+<li>highest.</li>
+<li>Title, introduction, what to see, activities, recommendations, visitor information.</li>
+<li>It lives in the forests of Patagonia. It eats leaves and plants. It is endangered.</li>
+<li>O LORD, how manifold are thy works! in wisdom hast thou made them all · ¡Cuán innumerables son tus obras, oh Jehová! Hiciste todas ellas con sabiduría.</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>computer, screen, keyboard, mouse, tablet, app.</li>
+<li>Se evalúa el orden y el uso de las palabras de secuencia.</li>
+<li>I can swim / I can't fly…</li>
+<li>You must… / You mustn't…</li>
+<li>Nombres, diálogo y una indicación entre paréntesis.</li>
+<li>father · mother.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>Argentinian, Brazilian, English, Japanese.</li>
+<li>I'm wearing…</li>
+<li>The part that repeats · as bright as the sun.</li>
+<li>visited, played, danced, studied, walked.</li>
+<li>was · were.</li>
+<li>Se evalúa el pasado y los sentimientos.</li>
+<li>a great multitude… of all nations, and kindreds, and people, and tongues.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>Se evalúa el imperativo y las palabras de secuencia.</li>
+<li>must · mustn't.</li>
+<li>went, saw, had, ate, wrote, came.</li>
+<li>didn't go.</li>
+<li>brave, kind, patient, curious, generous, honest.</li>
+<li>Se evalúan fechas y conectores.</li>
+<li>I was born in… When I was…</li>
+<li>I will praise thee; for I am fearfully and wonderfully made.</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>In England · to India · the Bible.</li>
+<li>Weather: what happens today · climate: over many years.</li>
+<li>melts · die.</li>
+<li>Fish are in danger because there is plastic in the sea / There is plastic in the sea, so fish are in danger.</li>
+<li>Reduce, reuse, recycle.</li>
+<li>send me.</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>Se evalúan to be, have got, present simple y vocabulario.</li>
+<li>went · highest · must.</li>
+<li>Did … see · did.</li>
+<li>Setting, characters, mystery, clues, resolution.</li>
+<li>Se evalúan conectores y vocabulario del ambiente.</li>
+<li>Introduction, summary, opinion, recommendation.</li>
+<li>Respuesta personal.</li>
+<li>Respuesta personal.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>
