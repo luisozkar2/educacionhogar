@@ -5,66 +5,338 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <script src="acceso.js"></script>
-<title>Planificaciones · Elegí el grado</title>
+<title>Educación en el Hogar</title>
+<link rel="canonical" href="https://www.educacionhogar.com.ar/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
+:root{
+  --bg:#f6f3ee; --card:#fff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --acc:#2f6fd6; --gold:#f2b632; --dark:#1d2233; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:22px;
+}
 *{box-sizing:border-box}
-body{margin:0;background:#f6f3ee;color:#1f2330;font:18px/1.6 Nunito,system-ui,sans-serif}
-h1,h2{font-family:Fredoka,Nunito,sans-serif;line-height:1.15}
-.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
-.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:60px 0 120px;position:relative;overflow:hidden}
-.hero .chip{display:inline-block;background:#f2b632;color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
-.hero h1{font-size:clamp(38px,6.5vw,66px);margin:.3em 0 .1em}
-.hero p{font-size:20px;color:#d6dcf0;max-width:640px;margin:0}
-.hero .deco{position:absolute;right:-10px;top:-10px;font-size:120px;opacity:.18;letter-spacing:-18px;user-select:none}
-.grados{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px;margin:-80px 0 50px;position:relative}
-.grado{display:flex;flex-direction:column;background:#fff;border-radius:26px;border-top:12px solid var(--c);padding:24px 26px 26px;text-decoration:none;color:inherit;box-shadow:0 2px 0 #e6e1d8,0 14px 30px -18px rgba(30,30,60,.5);transition:.15s}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.18}
+.wrap{max-width:1060px;margin:0 auto;padding:0 28px}
+
+/* menú superior */
+.menu{position:sticky;top:0;z-index:10;background:rgba(29,34,51,.94);backdrop-filter:blur(6px)}
+.menu .wrap{display:flex;align-items:center;gap:6px;height:56px;overflow-x:auto;scrollbar-width:none}
+.menu .wrap::-webkit-scrollbar{display:none}
+.menu .marca{font-family:Fredoka;font-weight:600;color:#fff;text-decoration:none;font-size:19px;margin-right:auto;white-space:nowrap}
+.menu a.it{color:#cfd5e6;text-decoration:none;font-weight:700;font-size:14.5px;padding:6px 12px;border-radius:99px;white-space:nowrap;transition:.15s}
+.menu a.it:hover{background:rgba(255,255,255,.1);color:#fff}
+.menu a.entrar{background:var(--gold);color:var(--dark)}
+.menu a.entrar:hover{background:#ffc94d;color:var(--dark)}
+
+/* portada */
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:70px 0 130px;position:relative;overflow:hidden}
+.hero .deco{position:absolute;right:-10px;top:-10px;font-size:120px;opacity:.16;letter-spacing:-18px;user-select:none}
+.hero .chip{display:inline-block;background:var(--gold);color:var(--dark);font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(38px,6.5vw,66px);margin:.3em 0 .1em;max-width:780px}
+.hero .bajada{font-family:Fredoka;font-weight:500;font-size:clamp(21px,2.8vw,28px);color:var(--gold);margin:0 0 .6em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;font-weight:800;font-size:16px;border-radius:99px;padding:11px 22px;text-decoration:none;transition:.15s}
+.btn.oro{background:var(--gold);color:var(--dark)}
+.btn.oro:hover{background:#ffc94d}
+.btn.claro{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);color:#fff}
+.btn.claro:hover{background:rgba(255,255,255,.2)}
+
+/* números */
+.numeros{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-radius:var(--radius);margin:-70px 0 0;position:relative;box-shadow:0 2px 0 var(--line),0 14px 30px -18px rgba(30,30,60,.5)}
+.numeros div{text-align:center;padding:22px 10px}
+.numeros div+div{border-left:2px solid var(--line)}
+.numeros b{display:block;font-family:Fredoka;font-size:42px;line-height:1;color:var(--acc)}
+.numeros span{font-size:14px;font-weight:700;color:var(--muted)}
+
+/* secciones */
+section.bloque{padding:70px 0 0}
+.titulo{max-width:680px;margin-bottom:28px}
+.titulo .eti{font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.titulo h2{font-size:clamp(30px,4vw,40px);margin:4px 0 8px}
+.titulo p{margin:0;color:var(--muted);font-size:18px}
+
+/* tarjetas genéricas */
+.grilla{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.tarjeta{background:var(--card);border-radius:var(--radius);border-top:8px solid var(--c,var(--acc));padding:22px 24px 24px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35)}
+.tarjeta .ico{font-size:40px;line-height:1}
+.tarjeta h3{font-size:23px;margin:12px 0 6px;color:var(--c,var(--ink))}
+.tarjeta p{margin:0;font-size:16px;color:var(--muted)}
+
+/* niveles (los enlaces a cada grado) */
+.grado{display:flex;flex-direction:column;background:var(--card);border-radius:var(--radius);border-top:12px solid var(--c);padding:24px 26px 26px;text-decoration:none;color:inherit;box-shadow:0 2px 0 var(--line),0 14px 30px -18px rgba(30,30,60,.5);transition:.15s}
 .grado:hover{transform:translateY(-5px)}
-.grado .ico{font-size:54px;line-height:1}
-.grado .nivel{font-weight:800;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--c);margin-top:12px}
-.grado h2{font-size:34px;margin:2px 0 6px}
-.grado p{flex:1;margin:0 0 18px;font-size:16px;color:#5d6475}
-.grado .ir{align-self:flex-start;background:var(--c);color:#fff;font-weight:800;border-radius:99px;padding:10px 22px}
+.grado .cab{display:flex;align-items:center;gap:14px}
+.grado .ico{font-size:50px;line-height:1}
+.grado .nivel{font-weight:800;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--c)}
+.grado h3{font-size:30px;margin:0}
+.grado .para{margin:14px 0 12px;font-size:16px;color:var(--muted)}
+.grado ul{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-wrap:wrap;gap:8px;flex:1;align-content:flex-start}
+.grado li{background:var(--cs);color:var(--c);font-weight:700;font-size:14px;border-radius:10px;padding:4px 11px}
+.grado .pie{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.grado .dato{font-size:14px;font-weight:700;color:var(--muted)}
+.grados .grado{padding:22px 22px 24px}
+.grado .ir{background:var(--c);color:#fff;font-weight:800;border-radius:99px;padding:10px 22px}
+
+/* una semana por dentro */
+.pasos{counter-reset:p;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.paso{background:var(--card);border-radius:18px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start;box-shadow:0 2px 0 var(--line)}
+.paso .ico{font-size:30px;line-height:1.1}
+.paso b{display:block;font-family:Fredoka;font-weight:600;font-size:19px}
+.paso span{font-size:15px;color:var(--muted)}
+
+/* mirada bíblica */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:var(--radius);padding:28px 30px;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-20px;left:22px;font-size:28px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia h2{font-size:30px;margin:4px 0 8px}
+.biblia > p{margin:0 0 20px;color:#5b4a14}
+.anteojos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.anteojos div{background:#fff;border-radius:16px;padding:14px 16px;border:1px solid #f0dc9a}
+.anteojos b{display:block;font-family:Fredoka;font-weight:600;font-size:19px;color:#8a6a00}
+.anteojos span{font-size:14.5px;color:var(--muted)}
+.biblia .cita{margin:20px 0 0;font-style:italic;color:#5b4a14}
+
+/* acompañamiento */
+.acomp{display:grid;grid-template-columns:1.2fr 1fr;gap:22px}
+.oscura{background:var(--dark);color:#cfd5e6;border-radius:var(--radius);padding:28px 30px;display:flex;flex-direction:column}
+.oscura h3{color:#fff;font-size:26px;margin:0 0 8px}
+.oscura p{margin:0 0 18px}
+.oscura .btn{align-self:flex-start;margin-top:auto}
+.lista{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.lista li{background:var(--card);border-radius:16px;padding:14px 18px;box-shadow:0 2px 0 var(--line);font-size:16px}
+.lista li b{font-family:Fredoka;font-weight:600}
+
+/* preguntas frecuentes */
+.faq details{background:var(--card);border-radius:16px;margin-bottom:12px;box-shadow:0 2px 0 var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 52px 16px 20px;font-weight:800;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-family:Fredoka;font-size:26px;color:var(--acc)}
+.faq details[open] summary:after{content:"−"}
+.faq details p{margin:0;padding:0 20px 18px;color:var(--muted);font-size:16px}
+
+/* cierre */
+.cierre{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;border-radius:var(--radius);padding:38px 34px;margin:70px 0 40px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.cierre h2{margin:0 0 4px;font-size:30px}
+.cierre p{margin:0;color:#d6dcf0}
 footer{text-align:center;color:#868e96;font-size:14px;padding:0 0 40px}
-footer a{color:#2f6fd6;font-weight:700}
-@media (max-width:700px){.wrap{padding:0 16px}.grados{grid-template-columns:1fr}.hero .deco{font-size:80px}}
+footer a{color:var(--acc);font-weight:700}
+
+@media (max-width:860px){
+  .g3,.pasos{grid-template-columns:1fr 1fr}
+  .anteojos{grid-template-columns:1fr 1fr}
+  .acomp{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .hero{padding:48px 0 110px}
+  .hero .deco{font-size:80px}
+  .numeros{grid-template-columns:1fr 1fr}
+  .numeros div:nth-child(3){border-left:0}
+  .numeros div:nth-child(n+3){border-top:2px solid var(--line)}
+  .g3,.g2,.pasos,.anteojos{grid-template-columns:1fr}
+  .biblia,.oscura{padding:24px 20px}
+  .cierre{padding:30px 22px}
+  section.bloque{padding-top:54px}
+}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="deco">🎒📚✏️</div>
+
+<nav class="menu">
   <div class="wrap">
-    <span class="chip">Educación en casa · Con los anteojos de la Biblia</span>
-    <h1>Planificaciones</h1>
-    <p>Elegí el grado. Cada uno tiene sus materias, semana por semana, con lecturas, actividades, videos, evaluaciones y bibliografía para descargar.</p>
+    <a class="marca" href="#top">🏡 Educación en el Hogar</a>
+    <a class="it" href="#nosotros">Nosotros</a>
+    <a class="it" href="#niveles">Niveles</a>
+    <a class="it" href="#semana">Cómo trabajamos</a>
+    <a class="it" href="#acompanamiento">Acompañamiento</a>
+    <a class="it" href="#preguntas">Preguntas</a>
+    <a class="it entrar" href="#niveles">Entrar</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="deco">🏡📚✏️</div>
+  <div class="wrap">
+    <span class="chip">Planificaciones · Con los anteojos de la Biblia</span>
+    <h1>Educación en el Hogar</h1>
+    <p class="bajada">Aprender en casa, semana por semana: padres e hijos que aprenden juntos.</p>
+    <p>Planificaciones completas para acompañar a tus hijos: lecturas, actividades, videos, evaluaciones y bibliografía para descargar, todo ordenado en un solo lugar.</p>
+    <div class="botones">
+      <a class="btn oro" href="#niveles">Elegí el grado →</a>
+      <a class="btn claro" href="#semana">¿Cómo trabajamos?</a>
+    </div>
   </div>
 </header>
+
 <main class="wrap">
-  <div class="grados">
-    <a class="grado" href="quinto.html" style="--c:#7048e8">
-      <div class="ico">🎒</div>
-      <div class="nivel">Primaria</div>
-      <h2>5.º grado</h2>
-      <p>Lengua, Matemática, Ciencias Sociales, Ciencias Naturales e Inglés. Planificación anual de 32 semanas.</p>
-      <span class="ir">Entrar →</span>
-    </a>
-    <a class="grado" href="sexto.html" style="--c:#e8590c">
-      <div class="ico">🔭</div>
-      <div class="nivel">Primaria</div>
-      <h2>6.º grado</h2>
-      <p>Lengua, Matemática, Ciencias Sociales, Ciencias Naturales e Inglés. Planificación anual de 32 semanas.</p>
-      <span class="ir">Entrar →</span>
-    </a>
-    <a class="grado" href="octavo.html" style="--c:#2f6fd6">
-      <div class="ico">📚</div>
-      <div class="nivel">Secundaria</div>
-      <h2>8.º grado · 1.º año NES</h2>
-      <p>Historia, Geografía, FEC, Lengua, Matemática, Biología, Música, Arte e Inglés, con el staff de tutoras.</p>
-      <span class="ir">Entrar →</span>
-    </a>
+
+  <div class="numeros">
+    <div><b>2</b><span>niveles</span></div>
+    <div><b>19</b><span>materias</span></div>
+    <div><b>32</b><span>semanas por año</span></div>
+    <div><b>100%</b><span>para descargar</span></div>
   </div>
+
+  <!-- Nosotros: misión, visión y modo de trabajo -->
+  <section class="bloque" id="nosotros">
+    <div class="titulo">
+      <span class="eti">Nosotros</span>
+      <h2>Una ayuda para la familia que educa</h2>
+      <p>No buscamos copiar la escuela dentro de la casa, sino aprovechar la cercanía de la familia para aprender con libertad, orden y afecto.</p>
+    </div>
+    <div class="grilla g3">
+      <div class="tarjeta" style="--c:#2f6fd6">
+        <div class="ico">🎯</div>
+        <h3>Misión</h3>
+        <p>Darles a las familias recursos claros y organizados para que puedan educar en casa con confianza.</p>
+      </div>
+      <div class="tarjeta" style="--c:#2e9b4e">
+        <div class="ico">🌱</div>
+        <h3>Visión</h3>
+        <p>Hogares donde padres e hijos conviven aprendiendo, y donde cada chico descubre y desarrolla sus dones.</p>
+      </div>
+      <div class="tarjeta" style="--c:#e0782f">
+        <div class="ico">🧭</div>
+        <h3>Nuestro modo de trabajo</h3>
+        <p>Seguimos el diseño curricular oficial y lo miramos desde una cosmovisión bíblica. Vos elegís el ritmo; nosotros te damos el mapa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Niveles: el acceso a cada grado -->
+  <section class="bloque" id="niveles">
+    <div class="titulo">
+      <span class="eti">Plan de estudio</span>
+      <h2>Elegí el grado</h2>
+      <p>Cada grado tiene sus materias, con la planificación completa del año y la bibliografía lista para descargar.</p>
+    </div>
+    <div class="grilla g3 grados">
+      <a class="grado" href="primaria/quinto/index.html" style="--c:#7048e8;--cs:#f0ebff">
+        <div class="cab">
+          <div class="ico">🎒</div>
+          <div><div class="nivel">Primaria</div><h3>5.º grado</h3></div>
+        </div>
+        <p class="para">Guiado por los NAP y el Diseño Curricular, con <em>Yo amo aprender 5</em> como libro principal.</p>
+        <ul><li>Lengua</li><li>Matemática</li><li>Ciencias Sociales</li><li>Ciencias Naturales</li><li>Inglés</li></ul>
+        <div class="pie"><span class="dato">32 semanas · 8 evaluaciones por materia</span><span class="ir">Entrar →</span></div>
+      </a>
+      <a class="grado" href="primaria/sexto/index.html" style="--c:#e8590c;--cs:#fff0e6">
+        <div class="cab">
+          <div class="ico">🔭</div>
+          <div><div class="nivel">Primaria</div><h3>6.º grado</h3></div>
+        </div>
+        <p class="para">Guiado por los NAP y el Diseño Curricular, con <em>Yo amo aprender 6</em> como libro principal.</p>
+        <ul><li>Lengua</li><li>Matemática</li><li>Ciencias Sociales</li><li>Ciencias Naturales</li><li>Inglés</li></ul>
+        <div class="pie"><span class="dato">32 semanas · 8 evaluaciones por materia</span><span class="ir">Entrar →</span></div>
+      </a>
+      <a class="grado" href="secundaria/octavo/index.html" style="--c:#2f6fd6;--cs:#e7effd">
+        <div class="cab">
+          <div class="ico">📚</div>
+          <div><div class="nivel">Secundaria</div><h3>8.º grado</h3><div class="nivel" style="margin-top:2px">1.º año NES</div></div>
+        </div>
+        <p class="para">Basado en la NES de la Ciudad de Buenos Aires, con tutoras que acompañan cada materia.</p>
+        <ul><li>Historia</li><li>Geografía</li><li>FEC</li><li>Lengua</li><li>Matemática</li><li>Biología</li><li>Música</li><li>Arte</li><li>Inglés</li></ul>
+        <div class="pie"><span class="dato">9 materias · staff de tutoras</span><span class="ir">Entrar →</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Cómo es una semana -->
+  <section class="bloque" id="semana">
+    <div class="titulo">
+      <span class="eti">Cómo trabajamos</span>
+      <h2>Así es una semana</h2>
+      <p>Todas las materias siguen el mismo recorrido, así los chicos saben qué viene y la familia sabe qué revisar.</p>
+    </div>
+    <div class="pasos">
+      <div class="paso"><span class="ico">📖</span><div><b>Para leer</b><span>El tema de la semana, con imágenes y las páginas exactas del libro.</span></div></div>
+      <div class="paso"><span class="ico">✏️</span><div><b>Actividades</b><span>Consignas para trabajar en la carpeta y fijar lo aprendido.</span></div></div>
+      <div class="paso"><span class="ico">🎬</span><div><b>Videos</b><span>Videos elegidos para cada tema, con una alternativa por si uno no anda.</span></div></div>
+      <div class="paso"><span class="ico">🕊️</span><div><b>Mirada bíblica</b><span>Un texto breve y una pregunta para conversar en familia.</span></div></div>
+      <div class="paso"><span class="ico">📝</span><div><b>Evaluaciones</b><span>Pruebas periódicas y una integradora, con claves de corrección para el adulto.</span></div></div>
+      <div class="paso"><span class="ico">📥</span><div><b>Bibliografía</b><span>Libros y fichas en PDF para descargar o imprimir.</span></div></div>
+    </div>
+  </section>
+
+  <!-- Mirada bíblica -->
+  <section class="bloque">
+    <div class="biblia">
+      <h2>Todo, mirado con los anteojos de la Biblia</h2>
+      <p>Cada materia se recorre con cuatro preguntas que ayudan a los chicos a pensar el mundo desde la fe:</p>
+      <div class="anteojos">
+        <div><b>Creación</b><span>¿Qué hizo Dios bueno en este tema?</span></div>
+        <div><b>Caída</b><span>¿Qué se rompió por el pecado?</span></div>
+        <div><b>Redención</b><span>¿Cómo lo restaura Cristo?</span></div>
+        <div><b>Propósito</b><span>¿Para qué me sirve aprenderlo?</span></div>
+      </div>
+      <p class="cita">«Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él.» — Proverbios 22:6 (RVR1960)</p>
+    </div>
+  </section>
+
+  <!-- Acompañamiento -->
+  <section class="bloque" id="acompanamiento">
+    <div class="titulo">
+      <span class="eti">Acompañamiento</span>
+      <h2>No estás solo en esto</h2>
+      <p>Pensamos la plataforma para que la familia tenga a mano todo lo que necesita para acompañar.</p>
+    </div>
+    <div class="acomp">
+      <div class="oscura">
+        <h3>👩‍🏫 Staff de tutoras (8.º grado)</h3>
+        <p>Cada materia de secundaria tiene una tutora que responde dudas por WhatsApp, directo desde la tarjeta de la materia.</p>
+        <a class="btn oro" href="secundaria/octavo/tutoras.html">Conocé al staff →</a>
+      </div>
+      <ul class="lista">
+        <li><b>🎬 Video tutorial.</b> En 4 minutos te mostramos cómo navegar la plataforma.</li>
+        <li><b>🔑 Claves de corrección.</b> Al final de cada materia, para el adulto que acompaña.</li>
+        <li><b>🖨️ Lista para imprimir.</b> Cada semana sale en su propia hoja A4.</li>
+        <li><b>📱 Funciona en el celular.</b> El menú de semanas se abre con el botón ☰.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Preguntas frecuentes -->
+  <section class="bloque faq" id="preguntas">
+    <div class="titulo">
+      <span class="eti">Preguntas frecuentes</span>
+      <h2>Lo que más nos preguntan</h2>
+    </div>
+    <details>
+      <summary>¿Por dónde empiezo?</summary>
+      <p>Elegí el grado, después la materia, y arrancá por la bienvenida: ahí está el mapa del año y la bibliografía. Desde ahí, seguí el menú semana por semana.</p>
+    </details>
+    <details>
+      <summary>¿Cuánto tiempo lleva cada semana?</summary>
+      <p>Depende de la materia y de cada chico. Cada semana está pensada para trabajarse en pocos encuentros, y la familia puede ajustar el ritmo.</p>
+    </details>
+    <details>
+      <summary>¿Necesito comprar libros?</summary>
+      <p>No. La bibliografía de cada materia está en PDF para descargar al principio de cada plataforma. Algunos libros se recomiendan como lectura extra, sin PDF.</p>
+    </details>
+    <details>
+      <summary>¿Dónde están las respuestas de las actividades y las pruebas?</summary>
+      <p>Al final de cada materia, en las claves de corrección. Están plegadas detrás de un botón para que las use el adulto.</p>
+    </details>
+    <details>
+      <summary>¿A quién le pregunto si me trabo?</summary>
+      <p>En 8.º, a la tutora de la materia, con el botón de WhatsApp de su tarjeta. Para dudas sobre el uso de la plataforma, mirá el video tutorial.</p>
+    </details>
+  </section>
+
+  <div class="cierre">
+    <div>
+      <h2>¿Listos para empezar?</h2>
+      <p>Elegí el grado y entrá a la primera semana.</p>
+    </div>
+    <a class="btn oro" href="#niveles">Elegí el grado →</a>
+  </div>
+
 </main>
-<footer><a href="login.html" onclick="cerrarSesion();return false;">🔒 Cerrar sesión</a></footer>
+<footer><p style="margin:0 0 6px">Educación en el Hogar · www.educacionhogar.com.ar</p><a href="login.html" onclick="cerrarSesion();return false;">🔒 Cerrar sesión</a></footer>
 </body>
 </html>

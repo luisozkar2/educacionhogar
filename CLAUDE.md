@@ -4,181 +4,247 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Qué es este repositorio
 
-Sitio estático de la "Planificación 8vo año" (1.º año de secundaria, NES, CABA, Argentina), con mirada de colegio cristiano. Lo usan alumnos y familias, y se publica con GitHub Pages desde la rama `master`.
-
-| Archivo | Qué es |
-|---|---|
-| [index.html](index.html) | Selector de grado (5.º y 6.º grado · Primaria, 8.º grado · 1.º año NES) |
-| [octavo.html](octavo.html) | Inicio de 8.º: tarjetas de materias, video tutorial y enlace al staff (antes era `index.html`) |
-| [quinto.html](quinto.html) | Inicio de 5.º grado: tarjetas de las 5 materias (generado; las que no existen aparecen «Próximamente») |
-| `Quinto_Lengua.html`, `Quinto_Matematica.html`, `Quinto_Sociales.html`, `Quinto_Naturales.html`, `Quinto_Ingles.html` | Plataformas de 5.º grado (32 semanas y 8 evaluaciones cada una; Lengua con el anexo «Circuito de lectura anual») |
-| [sexto.html](sexto.html) y `Sexto_*.html` | Inicio de 6.º grado y sus cinco plataformas (mismo formato que 5.º) |
-| [Historia1_Plataforma.html](Historia1_Plataforma.html) | Plataforma de Historia 1 (del Paleolítico al Feudalismo) |
-| [Geografia1_Plataforma.html](Geografia1_Plataforma.html) | Plataforma de Geografía 1 |
-| [FEC1_Plataforma.html](FEC1_Plataforma.html) | Plataforma de Formación Ética y Ciudadana 1 |
-| [Lengua1_Plataforma.html](Lengua1_Plataforma.html) | Plataforma de Lengua 1 (Prácticas del Lenguaje, **anual**: 32 semanas) |
-| [Matematica1_Plataforma.html](Matematica1_Plataforma.html) | Plataforma de Matemática 1 (8.°, **anual**: 8 unidades de 4 semanas) |
-| [Biologia1_Plataforma.html](Biologia1_Plataforma.html) | Plataforma de Biología 1 (30 semanas en 3 secciones) |
-| [Musica1_Plataforma.html](Musica1_Plataforma.html) | Plataforma de Música 1 (12 semanas en 3 meses) |
-| [Arte1_Plataforma.html](Arte1_Plataforma.html) | Plataforma de Arte 1 (arte plástica, 1.er trimestre: 12 semanas en 3 unidades) |
-| [Ingles1_Plataforma.html](Ingles1_Plataforma.html) | Plataforma de Inglés 1 (30 semanas: 5 unidades del programa y un bloque de repaso) |
-| [tutoras.html](tutoras.html) | Staff de tutoras |
-| `bibliografia/` | PDF para descargar (ver más abajo) |
-| `tutoras/web/` | Fotos de las tutoras ya recortadas |
-| `video/` | Video tutorial y su imagen de portada |
+Sitio estático «Educación en el Hogar» (www.educacionhogar.com.ar) con planificaciones anuales para familias que educan en casa, con mirada cristiana. Hoy tiene **5.º y 6.º grado de primaria** y **8.º grado (1.º año de la NES, CABA)**. Se publica con GitHub Pages desde la rama `master`.
 
 No hay paso de compilación, gestor de paquetes, linter ni tests. Para ver una página, abrí el `.html` en el navegador. Para revisar un cambio visual, se puede sacar una captura con Edge sin ventana: `msedge.exe --headless=new --screenshot=... --window-size=1280,900 file:///...`. A veces el primer intento con un perfil nuevo no genera la imagen; repetirlo con el mismo `--user-data-dir` suele funcionar.
 
-Todo el contenido está en español rioplatense con voseo ("fijate", "armá", "tocá") y está dirigido a chicos de 12 y 13 años y a sus familias. Mantené ese tono al editar.
+Todo el contenido está en español rioplatense con voseo («fijate», «armá», «tocá»). Mantené ese tono al editar.
+
+## Estructura
+
+```
+index.html  login.html  404.html  acceso.js  robots.txt  CLAUDE.md  .gitignore
+primaria/
+  quinto/  index.html (inicio del grado) lengua.html matematica.html sociales.html naturales.html ingles.html
+  sexto/   (igual)                                   ← GENERADAS: no se editan a mano
+secundaria/
+  octavo/  index.html (inicio de 8.º) historia.html geografia.html fec.html lengua.html matematica.html
+           biologia.html musica.html arte.html ingles.html tutoras.html   ← se editan a mano
+bibliografia/
+  comun/                        HM y VS (los usan varios grados)
+  primaria/comun/               NAP segundo ciclo, I Love Learning/Teaching 6 (5.º y 6.º)
+  primaria/quinto/  primaria/sexto/
+  secundaria/octavo/<materia>/  historia, geografia, fec, lengua, matematica, biologia, musica, arte, ingles
+recursos/
+  tutoras/web/                  fotos recortadas de las tutoras
+  video/                        video tutorial de 8.º y su portada
+```
+
+- **Rutas relativas:** las páginas de `primaria/<grado>/` y `secundaria/octavo/` están dos niveles abajo: cargan `../../acceso.js` y enlazan `../../index.html`, `../../login.html` y `../../bibliografia/…`. Usá siempre rutas relativas con `index.html` explícito, para que funcionen en GitHub Pages, con el dominio propio y abriendo el archivo local.
+- **Nombres:** carpetas y archivos en minúscula, sin tildes ni espacios. Los grados por su nombre (`quinto`, `sexto`, `septimo`, `octavo`); las materias por su nombre corto (`lengua`, `sociales`…).
 
 ## Publicación (git)
 
 - GitHub Pages publica lo que está en `master` (`origin` = `github.com/luisozkar2/planificaciones-8vo`). El usuario pide los commits y el push a `master`; hacé commit o push **solo cuando lo pida explícitamente** para ese cambio.
-- `.gitignore` excluye `tutoras/*.jpeg`, las fotos originales de las tutoras. No hay que subirlas: algunas son capturas del celular con la interfaz de WhatsApp.
-- Las advertencias de git sobre LF/CRLF son normales en este repositorio y no requieren acción.
-- GitHub admite archivos de hasta 100 MB con `git push`, pero la subida desde la web admite solo 25 MB. El PDF más grande, el de Santillana, pesa unos 90 MB.
+- Para mover o renombrar archivos usá `git mv`: así se conserva el historial y los PDF no se vuelven a subir.
+- `.gitignore` excluye `recursos/tutoras/*.jpeg` y `recursos/tutoras/nuevas fotos/`, las fotos originales de las tutoras. No hay que subirlas: algunas son capturas del celular con la interfaz de WhatsApp.
+- Las advertencias de git sobre LF/CRLF son normales y no requieren acción. El aviso «Large files detected» de GitHub también: es solo una advertencia mientras cada archivo pese menos de 100 MB.
+- GitHub no acepta archivos de más de 100 MB. Si un PDF los pasa, se comprime con PyMuPDF (`doc.rewrite_images(dpi_threshold=160, dpi_target=150, quality=70)` y `save(garbage=3, deflate=True)`), como se hizo con *Mandioca Nacional 6*.
+
+## Enlaces viejos (`404.html`)
+
+En noviembre de 2026 el sitio se reorganizó: antes todas las páginas estaban en la raíz (`Historia1_Plataforma.html`, `Quinto_Lengua.html`, `octavo.html`, `bibliografia/historia/…`). GitHub Pages muestra `404.html` cuando una dirección no existe, y ese archivo redirige las direcciones viejas a las nuevas, conservando el `#ancla`. Usa dos tablas: `PAGINAS` (página vieja → nueva) y `CARPETAS` (prefijo viejo → nuevo, para los PDF, las fotos y el video). **Si movés o renombrás una página o una carpeta, agregá la equivalencia ahí.**
 
 ## Ingreso al sitio (usuario y contraseña)
 
-- Todas las páginas (`index.html`, `tutoras.html` y las `*_Plataforma.html`) cargan [acceso.js](acceso.js) en el `<head>`, junto con `<meta name="robots" content="noindex">`. Si el visitante no ingresó, el script lo manda a [login.html](login.html)`?volver=<página>`, y después de ingresar vuelve ahí. `volver` solo acepta páginas `.html` internas.
-- Es **una sola cuenta compartida** por todas las familias. `acceso.js` guarda solo el SHA-256 de `usuario-en-minúsculas:contraseña:planificacion-8vo`, **nunca la contraseña** (que tampoco va en este archivo ni en los commits). Para cambiarla, se reemplaza `HASH` en `acceso.js` (el comentario del archivo explica cómo calcularlo con Node). Al cambiar el hash, todas las sesiones guardadas dejan de valer.
-- La sesión dura mientras el navegador está abierto (`sessionStorage`) o 30 días si se marca «Recordarme» (`localStorage`). «🔒 Cerrar sesión», al pie de `index.html` y `tutoras.html`, llama a `cerrarSesion()`.
-- **Es solo una barrera visual:** los PDF, las fotos y el HTML siguen accesibles con el enlace directo, y el repositorio de GitHub es público. Si se necesita seguridad real, hay que mudar el sitio a un hosting con control en el servidor (por ejemplo, Cloudflare Pages con una función que pida las credenciales) y poner el repositorio en privado.
-- `robots.txt` pide a los buscadores no indexar el sitio.
-- **Toda página nueva tiene que incluir** `<script src="acceso.js"></script>` en el `<head>`. Las plataformas generadas lo heredan, porque los generadores copian la cabecera de `Historia1_Plataforma.html`. `login.html` lo carga con `window.ACCESO_LOGIN = true` para que no redirija.
+- Todas las páginas cargan [acceso.js](acceso.js) en el `<head>` (con la ruta relativa que corresponda), junto con `<meta name="robots" content="noindex">`. Si el visitante no ingresó, el script lo manda a [login.html](login.html)`?volver=<ruta>` y después de ingresar vuelve ahí.
+  - `acceso.js` calcula la raíz del sitio a partir de su propio `src` (`RAIZ`), así que funciona desde cualquier carpeta.
+  - `volver` es la ruta relativa a la raíz (por ejemplo, `primaria/quinto/lengua.html#s3`).
+  - `login.html` solo acepta rutas internas `.html`, sin `..` ni otros dominios.
+- Es **una sola cuenta compartida** por todas las familias. `acceso.js` guarda solo el SHA-256 de `usuario-en-minúsculas:contraseña:planificacion-8vo`, **nunca la contraseña** (que tampoco va en este archivo ni en los commits).
+  - Para cambiarla, se reemplaza `HASH` en `acceso.js` (el comentario del archivo explica cómo calcularlo con Node).
+  - Al cambiar el hash, todas las sesiones guardadas dejan de valer.
+- La sesión dura mientras el navegador está abierto (`sessionStorage`) o 30 días si se marca «Recordarme» (`localStorage`). «🔒 Cerrar sesión» llama a `cerrarSesion()`, que vuelve al `login.html` de la raíz.
+- **Es solo una barrera visual:** los PDF, las fotos y el HTML siguen accesibles con el enlace directo, y el repositorio de GitHub es público. Para seguridad real hay que mudar el sitio a un hosting con control en el servidor (por ejemplo, Cloudflare Pages con una función que pida las credenciales) y poner el repositorio en privado.
+- `robots.txt` pide a los buscadores no indexar el sitio. `login.html` carga `acceso.js` con `window.ACCESO_LOGIN = true` para que no redirija; `404.html` no lo carga.
+- **Toda página nueva tiene que incluir** el `<script src=".../acceso.js">`. Las plataformas generadas lo heredan, porque el generador copia la cabecera de `secundaria/octavo/historia.html`.
 
-## Primaria: 5.º y 6.º grado (educación en casa)
+## Portada (`index.html`)
 
-- Público: familias que educan en casa (homeschool). Sin ejemplos escolares ni referencias a ESI; cristocéntrico, con citas de la Reina-Valera 1960. Guía: NAP y Diseño Curricular de 5.º; libros *Yo amo aprender 5* (principal) y *Yo amo enseñar 5*, complementados con Siempre Aprendo 5 (Manual y Carpeta) y Triárea 5. Están en `bibliografia/quinto/`.
-- Las plataformas `Quinto_*.html`/`quinto.html` y `Sexto_*.html`/`sexto.html` **se generan** con `python -I generar.py <grado> lengua matematica sociales naturales ingles` (en `../generador_quinto/`; `<grado>` es `quinto` o `sexto`). Cada grado es una carpeta con `grado.py` (GRADO, PAGINA, BIB, LIBROS, DESCARGAS, NOTAS_DEF, MATERIAS) y un módulo por materia (`MATERIA`, `SEMANAS` y `EVALUACIONES`). Para un grado nuevo, se copia una carpeta y se adapta. Se edita el `.py` y se regenera, **no** el HTML. Antes de generar, `python -I verificar.py <grado> <materia>` comprueba las imágenes de Commons y los videos (oEmbed) y llena `videos_cache.json`. `buscar_videos.py` y `buscar_imagenes.py` ayudan a buscar.
-- Usan la plantilla de Historia más un bloque CSS «variante primaria» (colores alegres, letra más grande). Cada semana: cuadro, 📖 Para leer (imagen con epígrafe, recuadro 💡 Para recordar y enlaces al libro con `#page=N`), ✏️ Actividades, 📝 Para escribir en la carpeta, 🎬 Videos, 🎧 Para escuchar (solo Inglés) y 🕊️ Mirada bíblica. Evaluación mensual cada 4 semanas (`#p1…#p8`); las de las semanas 12 y 24 son integradoras trimestrales y la 32, la integradora anual. Claves en `#claves`.
-- Claves opcionales de `MATERIA`: `rutina`, `notas`, `descargas`, `descargas_texto` y `anexo` (sección extra antes de las claves; la usa Lengua para `#lectura`, el circuito de lectura). Claves opcionales de cada semana: `imagen`, `recordar`, `audios`.
-- Desfase de páginas: Yo amo aprender, página impresa + 3; Siempre Aprendo Manual, + 2; Triárea, página del PDF; I Love Learning 6 y Leer y escuchar en Inglés 4, + 3.
-- **Inglés:** la Ciudad no publicó libro de Inglés de 5.º; se usan los oficiales y gratuitos *I Love Learning 6* (Student's Book, nivel A2), su guía *I Love Teaching 6* (respuestas y audios) y el cuadernillo *Leer y escuchar en Inglés 4.º*, en `bibliografia/quinto/Ingles_*.pdf`. Los audios son los enlaces bit.ly oficiales. Los versículos van en inglés (King James, dominio público) y en español (RVR1960).
-- **Circuito de lectura (Lengua):** solo se enlazan textos de dominio público en Wikisource (Samaniego, Quiroga). Narnia y las biografías de misioneros tienen derechos vigentes: se recomiendan, sin PDF.
-- **6.º grado:** libros en `bibliografia/sexto/` (*Yo amo aprender 6*, *Yo amo enseñar 6*, Diseño Curricular 6, *Mandioca Nacional 6* comprimido a 76 MB para no pasar el límite de 100 MB de GitHub, y *Leer y escuchar en Inglés 7.º*). Reutiliza de `bibliografia/quinto/` el NAP y los libros de Inglés *I Love Learning/Teaching 6* (rutas `../quinto/`). Mandioca: página citada = página del PDF.
-- **Contenido excluido por pedido de las familias:** el capítulo de reproducción y sexualidad de Naturales (ESI) y el cuento de terror «La pata de mono» de Lengua (6.º).
+Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), tarjetas de grado en `#niveles` (enlazan a `primaria/quinto/index.html`, `primaria/sexto/index.html` y `secundaria/octavo/index.html`), cómo es una semana, mirada bíblica, acompañamiento (enlaza a `secundaria/octavo/tutoras.html`) y preguntas frecuentes. Si se suma un grado o una materia, actualizá su tarjeta y el contador de materias de la franja de números.
+
+## Primaria (`primaria/`): páginas generadas
+
+- **Público:** familias que educan en casa (homeschool). Sin ejemplos escolares ni referencias a ESI; cristocéntrico, con citas de la Reina-Valera 1960.
+- **Guía:** los NAP y el Diseño Curricular de cada grado.
+- **Libros:**
+  - 5.º: *Yo amo aprender 5* (principal) y *Yo amo enseñar 5*, con Siempre Aprendo 5 (Manual y Carpeta) y Triárea 5.
+  - 6.º: *Yo amo aprender 6* y *Yo amo enseñar 6*, con *Mandioca Nacional 6*.
+- **Se generan** con `python -I generar.py <grado> lengua matematica sociales naturales ingles`, en `C:\wks_planificacion\herramientas\generador_primaria\` (`<grado>` es `quinto` o `sexto`).
+  - Cada grado es una carpeta con `grado.py` (`GRADO`, `CARPETA`, `PAGINA`, `BIB`, `LIBROS`, `DESCARGAS`, `NOTAS_DEF`, `MATERIAS`) y un módulo por materia (`MATERIA`, `SEMANAS` y `EVALUACIONES`).
+  - Se edita el `.py` y se regenera, **no** el HTML.
+  - Antes de generar, `python -I verificar.py <grado> <materia>` comprueba las imágenes de Commons y los videos (oEmbed) y llena `videos_cache.json`. `buscar_videos.py` y `buscar_imagenes.py` ayudan a buscar.
+- **Formato:** usan la plantilla de Historia (de 8.º) más un bloque CSS «variante primaria» (colores alegres, letra más grande).
+  - **Cada semana:** cuadro, 📖 Para leer (imagen con epígrafe, recuadro 💡 Para recordar y enlaces al libro con `#page=N`), ✏️ Actividades, 📝 Para escribir en la carpeta, 🎬 Videos, 🎧 Para escuchar (solo Inglés) y 🕊️ Mirada bíblica.
+  - **Evaluaciones:** una mensual cada 4 semanas (`#p1…#p8`). Las de las semanas 12 y 24 son integradoras trimestrales y la de la 32, la integradora anual. Las claves están en `#claves`.
+- **Claves opcionales:**
+  - de `MATERIA`: `rutina`, `notas`, `descargas`, `descargas_texto` y `anexo` (sección extra antes de las claves; Lengua la usa para el circuito de lectura, `#lectura`);
+  - de cada semana: `imagen`, `recordar`, `audios`.
+- **Desfase de páginas** (página del PDF respecto de la impresa):
+  - *Yo amo aprender*: + 3.
+  - Siempre Aprendo Manual: + 2.
+  - Triárea y *Mandioca*: la misma página del PDF.
+  - *I Love Learning 6* y *Leer y escuchar en Inglés*: + 3.
+- **Inglés:** la Ciudad no publicó libro de Inglés de 5.º.
+  - 5.º usa partes de *I Love Learning 6* y el cuadernillo *Leer y escuchar en Inglés 4.º*.
+  - 6.º sigue *I Love Learning 6* completo, con *Leer y escuchar en Inglés 7.º*.
+  - Los audios son los enlaces bit.ly oficiales. Los versículos van en inglés (King James, dominio público) y en español (RVR1960).
+- **Circuito de lectura (Lengua):** solo se enlazan textos de dominio público en Wikisource. Narnia y las biografías de misioneros tienen derechos vigentes: se recomiendan, sin PDF.
+- **Contenido excluido por pedido de las familias:** los capítulos de reproducción y sexualidad (ESI) y el cuento de terror «La pata de mono» (*Yo amo aprender 6*).
 - Las páginas de primaria no tienen tutoras ni WhatsApp.
 
-## Pantalla de inicio de 8.º (`octavo.html`)
+### Sumar un grado (por ejemplo, 7.º)
 
-`index.html` es ahora el selector de grado; el inicio de 8.º pasó a `octavo.html`. El enlace «📚 Todas las materias» de las plataformas de 8.º y los enlaces de `tutoras.html` apuntan a `octavo.html`.
+1. Copiar el material original a `C:\wks_planificacion\material_original\primaria\septimo\` (ya existe, con los libros de 7.º).
+2. Copiar los PDF que se publican a `bibliografia/primaria/septimo/`, con nombres sin espacios.
+3. En el generador, copiar la carpeta `sexto/` como `septimo/`. En `grado.py`, cambiar `GRADO`, `CARPETA = "primaria/septimo"`, `BIB`, `LIBROS` (archivo, nombre y desfase de página), `DESCARGAS`, `NOTAS_DEF` y `MATERIAS`.
+4. Escribir los cinco módulos de materia, verificar y generar.
+5. Sumar la tarjeta del grado en `index.html` (portada) y actualizar este archivo.
 
-- Las tarjetas de materias se generan desde la lista `MATERIAS`, al principio de su `<script>`. Para sumar una materia, se agrega un objeto. Con `archivo: ""`, la tarjeta aparece como "Próximamente", sin enlace ni botón de tutor. Si cambian el título, el color o las estadísticas de una plataforma, actualizá también su tarjeta.
-- Cada tarjeta tiene "Entrar →" (un `a.ir`, cuyo `:after` cubre toda la tarjeta) y un botón verde de WhatsApp (`a.wa`, por encima, con `z-index`) por cada tutora de la materia, con su nombre corto. Las tarjetas son `div`, no `a`, porque no se pueden anidar enlaces.
-- Las tutoras y sus números están en la constante `TUTORAS` de `index.html` (clave → nombre corto y teléfono). Cada materia de `MATERIAS` dice en `tutoras` qué claves la atienden, y en `materia` cómo se nombra en el mensaje: «Hola, necesito ayuda para la materia: {materia}, me podes ayudar?» (texto pedido así, sin tilde en «podes»). Los números van solo con dígitos: 54 + 9 + característica sin 0 + número sin el 15. Si dos tutoras con el mismo nombre corto atienden la misma materia, hay que distinguirlas (hoy las dos Lore están en tarjetas distintas). [tutoras.html](tutoras.html) tiene su propia constante `WHATSAPP_TUTOR` para el botón general «¿Necesitás ayuda?».
-- La sección `#como-usar` muestra el video tutorial. El botón de la portada y la descripción indican la duración ("4 min") y el tamaño ("14 MB"): actualizalos si cambia el video.
-- Al final está el enlace `.staff-link` a `tutoras.html`.
-- Estas páginas (`index.html` y `tutoras.html`) tienen su propio CSS, que copia el estilo de las plataformas (portada oscura, Fredoka/Nunito, tarjetas con borde de color) pero **no** comparte la plantilla con ellas.
+## Secundaria · 8.º grado (`secundaria/octavo/`): páginas editadas a mano
 
-## Staff de tutoras (`tutoras.html`)
+### Inicio de 8.º (`secundaria/octavo/index.html`)
 
-- Las tarjetas se generan desde la lista `TUTORAS` (nombre, rol con emoji, foto, color del área).
-- Las fotos son recortes verticales de 600×750, centrados en la cara, en `tutoras/web/<nombre-apellido>.jpg`. Se hacen con ffmpeg a partir de los originales: `crop=W:H:X:Y,scale=600:750`. Para una persona nueva, recortá su foto igual y sumá un bloque a la lista.
+- **Tarjetas de materias:** se generan desde la lista `MATERIAS`, al principio de su `<script>`.
+  - `archivo` es el nombre del `.html` en la misma carpeta (`historia.html`…). Con `archivo: ""`, la tarjeta aparece como «Próximamente», sin enlace ni botón de tutor.
+  - Si cambian el título, el color o las estadísticas de una plataforma, actualizá también su tarjeta.
+- **Botones de cada tarjeta:** «Entrar →» (un `a.ir`, cuyo `:after` cubre toda la tarjeta) y un botón verde de WhatsApp (`a.wa`, por encima, con `z-index`) por cada tutora de la materia, con su nombre corto. Las tarjetas son `div`, no `a`, porque no se pueden anidar enlaces.
+- **Tutoras y números:** están en la constante `TUTORAS` (clave → nombre corto y teléfono).
+  - Cada materia dice en `tutoras` qué claves la atienden, y en `materia` cómo se nombra en el mensaje: «Hola, necesito ayuda para la materia: {materia}, me podes ayudar?» (texto pedido así, sin tilde en «podes»).
+  - Los números van solo con dígitos: 54 + 9 + característica sin 0 + número sin el 15.
+  - Si dos tutoras con el mismo nombre corto atienden la misma materia, hay que distinguirlas.
+- **Video y enlaces:** la sección `#como-usar` muestra el video tutorial (`../../recursos/video/`); el botón y la descripción indican su duración y tamaño. Al final está el enlace `.staff-link` a `tutoras.html`, y «← Elegir otro grado» vuelve a la portada.
 
-## Plataformas de cada materia
+### Staff de tutoras (`secundaria/octavo/tutoras.html`)
 
-Los nueve archivos `*_Plataforma.html` comparten la misma plantilla. El CSS (en `<style>`) y el JS (el único `<script>`, al final) son **idénticos byte a byte**, salvo la paleta de las unidades (`--u1`…`--u5` y sus variantes suaves `--uNs` en `:root`). Un cambio de diseño, de estilos o de comportamiento hay que aplicarlo en los tres archivos. Se puede verificar con `diff` sobre los bloques `<style>` y `<script>`.
+- Las tarjetas se generan desde la lista `TUTORAS` (nombre, rol con emoji, foto, color del área). La constante `WHATSAPP_TUTOR` es para el botón general «¿Necesitás ayuda?».
+- Las fotos son recortes verticales de 600×750, centrados en la cara, en `recursos/tutoras/web/<nombre-apellido>.jpg`. Se hacen con ffmpeg a partir de los originales: `crop=W:H:X:Y,scale=600:750`.
 
-El cuerpo usa marcado estilo Pandoc (`section.level1/2/3`, `<colgroup>`, `tr.odd/even`). El repositorio no incluye la fuente que lo generó, así que se edita el HTML directamente y se respeta ese estilo de marcado.
+### Plataformas de cada materia
 
-- `nav#side`: el menú lateral. Empieza con "📚 Todas las materias" (vuelve a `index.html`), "⬆️ Portada" (`#top`), la bienvenida (`#intro`) y "📥 Descargar bibliografía" (`#descargas`). Después siguen las unidades `#u1…`, las semanas `#s1…#sN` (numeradas a lo largo de todo el curso, no por unidad), las pruebas por unidad `#p1…`, `#final`, `#pf` (prueba final) y `#claves` (claves de corrección). **Si agregás, quitás o renombrás una semana o una unidad, actualizá el menú lateral, los números de `.stats` en la portada, la sección "Mapa del cuatrimestre" de la introducción y la tarjeta de `index.html`.**
-- `header.hero#top`: portada con etiqueta, título y estadísticas.
-- `section#intro.level2`: bienvenida, "los cuatro anteojos de la cosmovisión bíblica", cómo se organiza cada semana, el mapa del cuatrimestre, "Notas bibliográficas" y `#descargas`. Las notas definen las abreviaturas de las fuentes que se usan en cada semana (`VS`, `HM`, `CN`, `NES`…).
-- `section.level1.unidad[data-color=uN]`: una unidad. Contiene un `<h1>`, un `<blockquote>` (resumen, programa NES y versículo de la unidad) y después las semanas.
-- Cada semana es `section.level2#sN` y sigue un patrón fijo:
-  1. Una primera `<table>` con los datos de la semana (Contenido NES / Fuentes / Mirada bíblica / Tipo de actividad). El CSS apunta a `section.level2>table:first-of-type` y oculta su `thead` y su `colgroup`.
-  2. Subsecciones `level3` en este orden: 📖 Para leer, 📚 Fuente bibliográfica y páginas (en Geografía se llama "Notas bibliográficas"), ✏️ Actividad, 🎬 Video recomendado y ❓ Preguntas (3 preguntas por semana).
-- Las pruebas por unidad son `section.level2.prueba#pN`. Las claves de corrección están en `section.level2.claves#claves`, que el JS pliega detrás de un botón (al imprimir siempre se muestran).
-- Los id de las subsecciones semanales (`para-leer`, `preguntas-1`, …) se repiten entre unidades. Solo los id `u/s/p` son destinos de enlaces, así que no dependas de los demás.
+Las nueve plataformas de 8.º comparten la misma plantilla.
 
-### Diferencias de Lengua 1
+- **CSS y JS:** el CSS (en `<style>`) y el JS (el único `<script>`, al final) son **idénticos byte a byte**, salvo la paleta de las unidades (`--u1`…`--u5` y sus variantes suaves `--uNs` en `:root`).
+  - Un cambio de diseño, de estilos o de comportamiento hay que aplicarlo en todas. Se puede verificar con `diff` sobre los bloques `<style>` y `<script>`.
+  - Las de primaria copian esta plantilla al regenerarse.
+- **Marcado:** el cuerpo usa marcado estilo Pandoc (`section.level1/2/3`, `<colgroup>`, `tr.odd/even`). Se edita el HTML directamente y se respeta ese estilo.
 
-Lengua usa la misma plantilla, pero su contenido está organizado de otra manera:
+Partes de cada página:
 
-- Es anual: 32 semanas en tres unidades (`#u1` Bloque I · Literatura, semanas 1-15; `#u2` Bloque II · Estudio y ciudadanía, 16-25; `#u3` Ortografía y proyecto final «Mi antología», 26-31). La semana 32, la evaluación final, está en `#final`, junto con `#claves`. No tiene `#pf`.
-- La mirada bíblica no venía en el material original: se agregó después (ver «Mirada bíblica en las plataformas generadas»).
-- La tabla de cada semana tiene las filas Lectura y teoría / Gramática u Ortografía / Proyecto / Cierre / Videos. Las subsecciones tienen ids únicos con sufijo: `para-leer-sN`, `gramatica-sN` u `ortografia-sN`, `videos-sN`, `cierre-sN` y `ficha-sN`. El cierre puede incluir un taller con dos propuestas (`<h4>Propuesta N · …</h4>` + `<ol>`).
-- Las "pruebas" son los 6 diagnósticos (`section.prueba#p1…#p6`, después de las semanas 4, 8, 12, 19, 23 y 29). Cada uno es un enlace a su PDF; `#claves` enlaza los PDF de las claves.
-- Los enlaces a PDF dentro de las semanas, los diagnósticos y las claves usan `ul.descargas` **sin** el atributo `download` (se abren en otra pestaña). Así el botón "Descargar todo", que toma `ul.descargas a[download]`, baja solo la lista de `#descargas` (la planificación y los 16 capítulos).
-- La plataforma se generó una vez con los scripts de `../generador_lengua/` (ver su `LEEME.txt`). Desde entonces se edita el HTML directamente; si se vuelve a generar, se pierden los cambios hechos a mano.
+- **`nav#side`:** el menú lateral.
+  - Empieza con «📚 Todas las materias» (`index.html`), «⬆️ Portada» (`#top`), la bienvenida (`#intro`) y «📥 Descargar bibliografía» (`#descargas`).
+  - Siguen las unidades `#u1…`, las semanas `#s1…#sN` (numeradas a lo largo de todo el curso), las pruebas `#p1…`, `#final`, `#pf` y `#claves`.
+  - **Si agregás, quitás o renombrás una semana o una unidad, actualizá:**
+    - el menú lateral;
+    - los números de `.stats`;
+    - el mapa de la introducción;
+    - la tarjeta en `index.html`.
+- **`section#intro.level2`:** bienvenida, «los cuatro anteojos de la cosmovisión bíblica», cómo se organiza cada semana, el mapa, «Notas bibliográficas» (definen las abreviaturas: `VS`, `HM`, `CN`, `NES`…) y `#descargas`.
+- **`section.level1.unidad[data-color=uN]`:** una unidad, con `<h1>`, `<blockquote>` (resumen, programa NES y versículo) y las semanas.
+- **Cada semana es `section.level2#sN`:**
+  1. Una primera `<table>` con los datos de la semana. El CSS apunta a `section.level2>table:first-of-type` y oculta su `thead` y su `colgroup`.
+  2. Subsecciones `level3`, en este orden: 📖 Para leer, 📚 Fuente bibliográfica y páginas, ✏️ Actividad, 🎬 Video recomendado y ❓ Preguntas.
+- **Pruebas y claves:** las pruebas son `section.level2.prueba#pN`. Las claves están en `section.level2.claves#claves`, que el JS pliega detrás de un botón.
+- **Ids:** los de las subsecciones semanales se repiten entre unidades. Solo los id `u/s/p` son destinos de enlaces.
 
-### Diferencias de Matemática 1
+Diferencias por materia:
 
-- 8 unidades (`#u1`…`#u8`) de 4 semanas (`#s1`…`#s32`). La paleta solo define `u1`…`u5`, así que las unidades 5 a 8 repiten los colores `u1`…`u4`. `#final` (color `u5`) contiene solo `#claves`, el solucionario de las hojas. No hay `pN`: la cuarta semana de cada unidad es de integración y evaluación.
-- La mirada bíblica se agregó después (ver «Mirada bíblica en las plataformas generadas»).
-- Cada semana tiene una tabla (Objetivo / Libro / Materiales / Hoja de ejercitación) y las subsecciones `clases-sN` (tabla de las 5 clases), `teoria-sN` (enlace al PDF de la semana, que trae teoría, ejercicios y su propio solucionario), `videos-sN` (la etiqueta chica dice para qué clase es cada video) y `hoja-sN`.
-- La teoría **no** está pasada a HTML: queda en `bibliografia/matematica/semanas/U#_S#.pdf`, porque tiene fórmulas, tablas y figuras y su formato cambia entre unidades.
-- Las hojas de ejercitación y sus soluciones están todas en un PDF cada una (`Hojas_de_ejercitacion.pdf`, `Solucionario_hojas.pdf`). Cada hoja se enlaza con `#page=N` a la página donde empieza.
-- En el material original faltan las páginas del libro de la semana 8 ("págs. ______ a ______") y de las semanas 12, 20 y 28. En la página se muestra tal cual o "Repaso de toda la unidad."
-- El libro (`Libro_Matematica_F2_Effenberger.pdf`) está escaneado, sin texto.
-- Se generó con `../generador_matematica/generar.py` (ver su `LEEME.txt`). Desde entonces se edita el HTML directamente.
+- **Lengua 1:**
+  - Es anual: 32 semanas en tres unidades (Literatura 1-15; Estudio y ciudadanía 16-25; Ortografía y proyecto «Mi antología» 26-31). La semana 32 está en `#final`.
+  - La tabla de cada semana tiene las filas Lectura y teoría / Gramática u Ortografía / Proyecto / Cierre / Videos. Las subsecciones tienen ids con sufijo `-sN`.
+  - Las «pruebas» son 6 diagnósticos (`#p1…#p6`) con enlaces a sus PDF.
+  - Los enlaces a PDF dentro de las semanas usan `ul.descargas` **sin** `download`, para que «Descargar todo» baje solo la lista de `#descargas`.
+- **Matemática 1:**
+  - 8 unidades de 4 semanas; las unidades 5 a 8 repiten los colores `u1`…`u4`. `#final` contiene solo `#claves` (el solucionario). No hay `pN`.
+  - Cada semana: tabla, `clases-sN`, `teoria-sN` (PDF de la semana en `bibliografia/secundaria/octavo/matematica/semanas/U#_S#.pdf`), `videos-sN` y `hoja-sN` (cada hoja se enlaza con `#page=N`).
+  - En el original faltan las páginas del libro de las semanas 8, 12, 20 y 28. El libro está escaneado.
+- **Biología, Música y Arte:** no tienen `#final` ni `#claves`; unidades `#u1`…`#u3`.
+  - Biología: 30 semanas; el libro, de Santillana, está escaneado.
+  - Música: 12 semanas, con la teoría en la página; tres «videos» son búsquedas de YouTube.
+  - Arte: 12 semanas; las imágenes de ejemplo están en `bibliografia/secundaria/octavo/arte/img/`.
+- **Inglés 1:**
+  - 30 semanas: 5 unidades del programa (*On the Pulse Starter*) y `#u6`, repaso con el Workbook de *iSucceed in English 2*.
+  - Los 7 diagnósticos solo describen qué evalúan.
 
-### Diferencias de Biología, Música y Arte
+### Mirada bíblica en 8.º
 
-Las tres usan la misma plantilla, pero no tienen `#final` ni `#claves`. Sus unidades son `#u1`…`#u3` y las subsecciones de cada semana tienen ids con sufijo (`para-leer-sN`, `videos-sN`, `trabajo-sN`, etc.).
+Historia, Geografía y FEC la traían. En Lengua, Matemática, Biología, Música, Arte e Inglés se agregó con `mirada_biblica/insertar.py`, hoy en `herramientas/octavo_historicos/`.
 
-- **Biología 1:** 30 semanas en tres secciones (evolución 1-11, células y nutrición 12-22, genética y nutrición humana 23-30). Cada semana tiene las páginas del libro, un resumen, un video y una "evaluación rápida" de 2 preguntas. Todo sale del .docx de la planificación. El libro (`Libro_Biologia_1_NES_Santillana.pdf`, unos 86 MB) está escaneado. El título del .docx dice "Biología 2", pero el libro es *Biología 1* NES de Santillana.
-- **Música 1:** 12 semanas en 3 meses, con 2 h por semana. La teoría está escrita en la página. Las semanas 9 a 12 no tienen teoría nueva: enlazan a la de semanas anteriores. Tres de los "videos" son búsquedas de YouTube, no un video fijo. Los libros recomendados no están para descargar. En el .docx original, la teoría del mes 2 repite por error la del mes 1; en la página se usa la teoría correcta de ritmo, forma y textura.
-- **Arte 1:** 12 semanas en 3 unidades (simetría y color; perspectiva geométrica; teoría del color). Cada semana tiene la teoría, la consigna del trabajo práctico y los pasos. Las semanas 1 a 4 muestran imágenes de ejemplo (`bibliografia/arte/img/`) con `<figure>` y estilo en línea, para no tocar el CSS compartido. Los enlaces al apunte de teoría y al PDF del trimestre usan `#page=N`.
-- Las tres se generaron con `../generador_tres/generar.py` (ver su `LEEME.txt`). Desde entonces se editan en el HTML.
+El script agregó:
 
-### Diferencias de Inglés 1
+- el cierre de la portada;
+- los cuatro anteojos en la introducción;
+- el versículo de cada unidad;
+- en cada semana, una fila en el cuadro y la subsección `mirada-biblica-sN` con un `div.biblia`.
 
-- 30 semanas («Week N»): unidades `#u1`…`#u5` del programa de la escuela (Hello, My Things, Family and Home, Fun Time, Everyday Life; semanas 1-20, con *On the Pulse Starter*) y `#u6`, repaso y ampliación con el Workbook de *iSucceed in English 2* (semanas 21-30). `#u6` repite el color `u1`.
-- Cada semana tiene una tabla (Contenido / Libro / Tarea / Mirada bíblica) y las subsecciones `para-trabajar-sN`, `videos-sN`, `cancion-sN` (si hay canción) y `tarea-sN`. Los 7 diagnósticos (`#p1`…`#p7`) solo describen qué evalúan: el material original no trae los PDF, como tampoco las «fichas propias».
-- Los videos se tomaron de los enlaces del PDF de la planificación y coinciden semana por semana. La canción de la semana 11 es una búsqueda de YouTube.
-- Se generó con `../generador_ingles/generar.py`, y después se le agregó la mirada bíblica con `../mirada_biblica/insertar.py ingles`.
+Criterios de los textos:
 
-### Mirada bíblica en las plataformas generadas
+- Las citas textuales van entre comillas y son de la Reina-Valera 1960; si no es textual, se da solo la referencia.
+- HM se cita por capítulo y página.
+- En Biología, cuando la teoría de la evolución y Génesis responden distinto, se dice con claridad y se invita a comparar las fuentes.
+- **No se nombra al autor de la guía temática de grado 8** en ningún texto (tampoco en este archivo, que también se publica).
 
-Lengua, Matemática, Biología, Música, Arte e Inglés no traían mirada bíblica: se la agregó `../mirada_biblica/insertar.py`, con los textos de `lengua.py`, `matematica.py`, `biologia.py`, `musica.py`, `arte.py` e `ingles.py` de esa carpeta. El script agrega:
+### Componentes y comportamiento compartidos (8.º y primaria)
 
-- a la portada, el cierre «Todo, mirado con los anteojos de la Biblia.»;
-- en la introducción, «Los cuatro anteojos de la cosmovisión bíblica» (Creación, Caída, Redención y Propósito, con ejemplos de la materia), un ítem en «Cómo está organizada cada semana» y las notas de la Biblia (Reina-Valera 1960) y de HM;
-- un «Versículo de la unidad» en el `<blockquote>` de cada unidad;
-- en cada semana, una fila «Mirada bíblica» en el cuadro y una subsección `mirada-biblica-sN` con un `div.biblia` (título, uno o dos párrafos y «Para conversar»), justo después de la primera subsección.
+- **Recuadro bíblico:** `<div class="biblia">…</div>`, que termina con «Para conversar».
+- **Foto:** `figure.foto > div.foto-marco > img`.
+  - La imagen se enlaza desde `commons.wikimedia.org/wiki/Special:FilePath/<archivo>?width=900`.
+  - Lleva `onerror` y un enlace `a.foto-fallback` a Google Imágenes por si no carga.
+- **Video:** `a.video` con `span.vthumb` (miniatura de YouTube) y `span.vtxt` con `data-url`.
+- **JS:**
+  - copia el `data-color` de cada unidad a sus tarjetas;
+  - pliega `section.claves`;
+  - mueve la barra de progreso y resalta el enlace activo del menú (solo destinos de `#side a[href^="#"]`);
+  - `#btn-descargas` hace clic en cada `ul.descargas a[download]`, con 900 ms de pausa.
+- **Impresión:** hay un bloque `@media print` completo para A4. Cada unidad y semana empieza en página nueva, se oculta el menú, las claves aparecen desplegadas y se imprimen las URL de los videos.
 
-Criterios de los textos: las citas textuales van entre comillas y son de la Reina-Valera 1960; si no es textual, se da solo la referencia. HM se cita por capítulo y página del archivo. En Biología, cuando la teoría de la evolución y Génesis responden distinto, se dice con claridad y se invita a comparar las fuentes, como en Historia. **No se nombra al autor de la guía temática de grado 8** en ningún texto (tampoco en este archivo, que también se publica). Si se vuelve a generar una de estas plataformas, hay que volver a ejecutar `insertar.py <materia>`; si la página ya tiene la mirada bíblica, el script no la duplica.
+## Bibliografía (`bibliografia/`)
 
-### Componentes de contenido reutilizables
+- Nombres sin espacios ni tildes. En 8.º, con el prefijo de su abreviatura (`VS_`, `HM_`, `NES_`).
+- **`comun/`:** VS y los 4 capítulos de HM. Cada archivo está una sola vez.
+- **`primaria/comun/`:** el NAP del segundo ciclo y los libros de Inglés *I Love Learning/Teaching 6*. En los `grado.py` se citan como `../comun/…`.
+- **`primaria/quinto/` y `primaria/sexto/`:** libros, diseño curricular y cuadernillos de Inglés de cada grado.
+- **`secundaria/octavo/<materia>/`:**
+  - Historia, Geografía y FEC: programa NES y libros complementarios.
+  - Lengua: planificación, 16 capítulos del libro, 32 fichas, 6 diagnósticos y sus claves.
+  - Matemática: programa, planificación, libro, hojas, solucionario, anexo y 32 PDF semanales.
+  - Biología: libro y planificación.
+  - Música: plan de estudio (.docx).
+  - Arte: PDF del trimestre, apunte e imágenes.
+  - Inglés: planificación y libros.
+- **Si agregás o quitás un PDF,** actualizá en la plataforma la lista `ul.descargas`, el tamaño de cada archivo y el texto del botón «Descargar todo (N archivos · X MB)». En primaria, se cambian `DESCARGAS` del `grado.py` y se regenera.
 
-- Recuadro bíblico: `<div class="biblia">…</div>`. Termina con un `<p><strong>Para conversar:</strong> …</p>`.
-- Foto: `figure.foto > div.foto-marco > img` con `onerror="this.parentNode.classList.add('sin-foto');this.remove()"`, más un enlace `a.foto-fallback` a Google Imágenes y un `<figcaption>`. Las imágenes se enlazan directamente desde `commons.wikimedia.org/wiki/Special:FilePath/<archivo>?width=900`. Para agregar una, copiá una figura existente.
-- Video: `a.video` con un `span.vthumb` (miniatura `mqdefault.jpg` de YouTube) y un `span.vtxt` con `data-url`, que el CSS de impresión muestra como URL. En general le sigue un segundo video, precedido por "Alternativa:".
+## Carpeta de trabajo (fuera del repo)
 
-### Comportamiento del JS
+```
+C:\wks_planificacion\
+  planificaciones-8vo\          este repositorio
+  herramientas\
+    generador_primaria\         generar.py, verificar.py, buscar_*.py, quinto\, sexto\, videos_cache.json
+    video_tutorial\             generador del video tutorial (ver su LEEME.txt) y el .mp4 armado
+    octavo_historicos\          generadores que armaron 8.º una sola vez: NO volver a correrlos (ver su LEEME.txt)
+  material_original\
+    primaria\quinto, sexto, septimo           PDF tal como llegaron (libros, NAP, diseño curricular, HM)
+    secundaria\octavo\historia, geografia, fec, ingles
+  documentos\                   Plan_escalar_plataforma.pdf (plan para sumar todos los grados)
+```
 
-- Color de unidad: copia el `data-color` de cada `level1` a las variables `--c`/`--cs` de sus tarjetas `level2`.
-- Claves de corrección: pliega `section.claves`.
-- Desplazamiento: mueve la barra de progreso y resalta el enlace activo del menú lateral. El enlace activo se calcula a partir de los destinos de `#side a[href^="#"]`, así que una semana que no esté en el menú no se va a resaltar.
-- Descargas: `#btn-descargas` hace clic en cada `ul.descargas a[download]`, uno por uno y con una pausa de 900 ms.
+Otros originales de 8.º (Lengua, Matemática, Biología, Música, Arte) están en `Escritorio\PLANIFICACION 8tvo\`.
 
-### Impresión
+## Video tutorial (8.º)
 
-Hay un bloque `@media print` completo para A4. Cada unidad y cada semana empiezan en una página nueva, se ocultan el menú lateral y los demás controles (incluido `.btn-descargas`), las claves de corrección aparecen desplegadas y se imprimen las URL de los videos. Tené en cuenta la versión impresa cuando cambies el diseño.
+- **Archivos:** `recursos/video/Como_usar_la_plataforma.mp4` (3:35, 1920×1080, unos 14 MB) y `recursos/video/portada_video.jpg`.
+- **Es viejo:** es anterior a Lengua, Matemática, Biología, Música y Arte, y a la reorganización. Conviene regenerarlo.
 
-## Bibliografía para descargar
+Se genera con `C:\wks_planificacion\herramientas\video_tutorial\generador\` (ver su `LEEME.txt`):
 
-- Los PDF están en `bibliografia/`, con nombres sin espacios ni tildes y con el prefijo de su abreviatura (`VS_`, `HM_`, `NES_`):
-  - `comun/`: lo que usan las tres materias (VS, los 4 capítulos de HM y la Guía temática). Cada archivo está una sola vez.
-  - `geografia/`, `historia/` y `fec/`: el programa NES y los libros complementarios de cada materia.
-  - `lengua/`: `Planificacion_anual_Lengua_1.pdf`, `libro/LL_NN_*.pdf` (los 16 capítulos del libro *Lengua y Literatura 1*, Serie Llaves, Mandioca), `fichas/Ficha_semana_NN.pdf` (32), `diagnosticos/Diagnostico_N.pdf` (6) y `diagnosticos/claves/Diagnostico_N_Clave.pdf` (6).
-  - `biologia/`, `musica/` y `arte/`: libro y planificación de Biología; plan de estudio de Música (.docx); PDF del trimestre, apunte de teoría e imágenes de ejemplo de Arte. Los originales están en `Escritorio\PLANIFICACION 8tvo\Biologia`, `\Musica` y `\Arte`.
-  - `ingles/`: planificación anual, *On the Pulse Starter* (Student's Book + Workbook, escaneado) y el Workbook de *iSucceed in English 2*. Los originales están en `../ingles/`.
-  - `matematica/`: `Programa_Matematica_8.pdf`, `Planificacion_semana_a_semana.pdf`, `Libro_Matematica_F2_Effenberger.pdf`, `Hojas_de_ejercitacion.pdf`, `Solucionario_hojas.pdf`, `Anexo_Teorema_de_Pitagoras.pdf` y `semanas/U#_S#.pdf` (32).
-- Los originales están fuera del repositorio: en `../bibliografia Geografia/`, `../bibliografia de historia/` y `../bibliografia fec/`; los de Lengua en `Escritorio\PLANIFICACION 8tvo\Lengua 1 - Material para familias\`, y los de Matemática en `Escritorio\PLANIFICACION 8tvo\8vo Home\`.
-- Si agregás o quitás un PDF, actualizá en esa plataforma la lista `ul.descargas`, el tamaño de cada archivo y el texto del botón ("Descargar todo (N archivos · X MB)").
+1. **`escenas.json`:** una entrada por escena, con `texto`, `voz`, `url` (ruta relativa al repo, por ejemplo `secundaria/octavo/historia.html`) y opciones de resaltado.
+2. **`node capturar.mjs C:/wks_planificacion/planificaciones-8vo frames`:** saca una captura por escena con Edge (CDP).
+3. **`python narrar_neural.py [voz] [velocidad]`:** narración con `edge-tts`. La voz es `es-AR-TomasNeural` a `-4%`.
+4. **`bash armar.sh <salida.mp4>`:** une imágenes y audio con ffmpeg (instalado con winget en `%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg_*`, no está en el PATH).
 
-## Video tutorial
+Después de armarlo:
 
-`video/Como_usar_la_plataforma.mp4` (3:35, 1920×1080, unos 14 MB) y `video/portada_video.jpg`. Muestra la pantalla de inicio, una plataforma (Historia como ejemplo), las descargas, cada parte de la semana, el celular, el botón "Tutor" y el staff de tutoras. **Conviene regenerarlo cuando cambia la navegación o el diseño.** La versión actual es anterior a Lengua, Matemática, Biología, Música y Arte: la narración nombra solo tres materias y las capturas muestran tres tarjetas.
-
-Se genera con los scripts de `../video/generador/`, fuera del repositorio (ver su `LEEME.txt`):
-
-1. `escenas.json`: una entrada por escena, con el texto en pantalla (`texto`), la narración (`voz`), la página (`url`) y opciones: `ir` (selector al que bajar), `offset`, `resaltar` (uno o varios selectores), `separado` (un recuadro por elemento), `clic`, `celular`, `resaltarAlto`, y `tipo: "titulo"` para las portadas.
-2. `node capturar.mjs C:/wks_planificacion/planificaciones-8vo frames`: controla Edge por CDP y saca una captura de 1920×1080 por escena, con el resaltado y el texto.
-3. `python narrar_neural.py [voz] [velocidad]`: narración con voces neurales de Microsoft mediante `edge-tts`, una herramienta no oficial. La voz actual es `es-AR-TomasNeural` (hombre, rioplatense) a `-4%`. La alternativa sin internet es `narrar.ps1`, con las voces instaladas en Windows (Raúl o Sabina, es-MX), que suenan menos naturales.
-4. `bash armar.sh <salida.mp4>`: une cada imagen con su audio usando ffmpeg (instalado con winget en `%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg_*`, no está en el PATH de Git Bash).
-
-Después de armarlo: si hace falta, ajustá el volumen (`-af volume=NdB` hasta un `mean_volume` de alrededor de −22 dB), copialo a `video/`, regenerá `portada_video.jpg` desde `frames/escena_01.png` y actualizá la duración y el tamaño en `index.html`. En la narración, escribí las palabras como se pronuncian ("uatsap", "ve, ese"), porque la voz lee el texto literalmente.
+- copialo a `recursos/video/` y regenerá la portada;
+- actualizá la duración y el tamaño en `secundaria/octavo/index.html`;
+- en la narración, escribí las palabras como se pronuncian («uatsap»).

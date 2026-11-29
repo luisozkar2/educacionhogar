@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Página no encontrada</title>
+<script>
+/* =============================================================================
+   ENLACES VIEJOS
+   GitHub Pages muestra esta página cuando una dirección no existe. Si es una
+   dirección de antes de la reorganización (noviembre de 2026), redirige a la
+   nueva conservando el #ancla. Si se mueve o renombra otra página, agregala acá.
+   ============================================================================= */
+(function () {
+  var PAGINAS = {
+    "octavo.html": "secundaria/octavo/index.html",
+    "tutoras.html": "secundaria/octavo/tutoras.html",
+    "Historia1_Plataforma.html": "secundaria/octavo/historia.html",
+    "Geografia1_Plataforma.html": "secundaria/octavo/geografia.html",
+    "FEC1_Plataforma.html": "secundaria/octavo/fec.html",
+    "Lengua1_Plataforma.html": "secundaria/octavo/lengua.html",
+    "Matematica1_Plataforma.html": "secundaria/octavo/matematica.html",
+    "Biologia1_Plataforma.html": "secundaria/octavo/biologia.html",
+    "Musica1_Plataforma.html": "secundaria/octavo/musica.html",
+    "Arte1_Plataforma.html": "secundaria/octavo/arte.html",
+    "Ingles1_Plataforma.html": "secundaria/octavo/ingles.html",
+    "quinto.html": "primaria/quinto/index.html",
+    "Quinto_Lengua.html": "primaria/quinto/lengua.html",
+    "Quinto_Matematica.html": "primaria/quinto/matematica.html",
+    "Quinto_Sociales.html": "primaria/quinto/sociales.html",
+    "Quinto_Naturales.html": "primaria/quinto/naturales.html",
+    "Quinto_Ingles.html": "primaria/quinto/ingles.html",
+    "sexto.html": "primaria/sexto/index.html",
+    "Sexto_Lengua.html": "primaria/sexto/lengua.html",
+    "Sexto_Matematica.html": "primaria/sexto/matematica.html",
+    "Sexto_Sociales.html": "primaria/sexto/sociales.html",
+    "Sexto_Naturales.html": "primaria/sexto/naturales.html",
+    "Sexto_Ingles.html": "primaria/sexto/ingles.html"
+  };
+  /* carpetas viejas → nuevas (para PDF, fotos y video) */
+  var CARPETAS = [
+    ["bibliografia/quinto/NAP_segundo_ciclo.pdf", "bibliografia/primaria/comun/NAP_segundo_ciclo.pdf"],
+    ["bibliografia/quinto/Ingles_I_love_", "bibliografia/primaria/comun/Ingles_I_love_"],
+    ["bibliografia/quinto/", "bibliografia/primaria/quinto/"],
+    ["bibliografia/sexto/", "bibliografia/primaria/sexto/"],
+    ["bibliografia/historia/", "bibliografia/secundaria/octavo/historia/"],
+    ["bibliografia/geografia/", "bibliografia/secundaria/octavo/geografia/"],
+    ["bibliografia/fec/", "bibliografia/secundaria/octavo/fec/"],
+    ["bibliografia/lengua/", "bibliografia/secundaria/octavo/lengua/"],
+    ["bibliografia/matematica/", "bibliografia/secundaria/octavo/matematica/"],
+    ["bibliografia/biologia/", "bibliografia/secundaria/octavo/biologia/"],
+    ["bibliografia/musica/", "bibliografia/secundaria/octavo/musica/"],
+    ["bibliografia/arte/", "bibliografia/secundaria/octavo/arte/"],
+    ["bibliografia/ingles/", "bibliografia/secundaria/octavo/ingles/"],
+    ["tutoras/web/", "recursos/tutoras/web/"],
+    ["video/", "recursos/video/"]
+  ];
+  var ruta = location.pathname, nuevo = null;
+  var nombre = ruta.split("/").pop();
+  if (PAGINAS[decodeURIComponent(nombre)]) {
+    nuevo = ruta.slice(0, ruta.length - nombre.length) + PAGINAS[decodeURIComponent(nombre)];
+  } else {
+    for (var i = 0; i < CARPETAS.length && !nuevo; i++) {
+      var j = ruta.indexOf("/" + CARPETAS[i][0]);
+      if (j >= 0) nuevo = ruta.slice(0, j + 1) + CARPETAS[i][1] + ruta.slice(j + 1 + CARPETAS[i][0].length);
+    }
+  }
+  if (nuevo) location.replace(nuevo + location.search + location.hash);
+})();
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#1d2233;color:#d6dcf0;font:18px/1.6 Nunito,system-ui,sans-serif;text-align:center;padding:24px}
+h1{font-family:Fredoka,sans-serif;color:#fff;font-size:40px;margin:0 0 8px}
+a{display:inline-block;margin-top:18px;background:#f2b632;color:#1d2233;font-weight:700;text-decoration:none;border-radius:99px;padding:10px 22px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Página no encontrada</h1>
+  <p>Puede que la dirección haya cambiado.</p>
+  <a href="/" id="inicio">Ir a la portada</a>
+</main>
+<script>
+/* «Ir a la portada»: en GitHub Pages el sitio está dentro de /planificaciones-8vo/ */
+(function () {
+  var m = location.pathname.match(/^\/planificaciones-8vo\//);
+  document.getElementById("inicio").href = m ? m[0] : "/";
+})();
+</script>
+</body>
+</html>

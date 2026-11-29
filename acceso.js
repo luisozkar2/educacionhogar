@@ -41,8 +41,16 @@
     if (l && l.h === HASH && l.vence > Date.now()) return true;
     return false;
   }
+  /* Raíz del sitio: la carpeta donde está este archivo (las páginas de primaria/ y secundaria/
+     lo cargan con "../../acceso.js"). Funciona en GitHub Pages, con dominio propio y en local. */
+  var RAIZ = (function () {
+    var s = document.currentScript && document.currentScript.src;
+    return s ? s.slice(0, s.lastIndexOf("/") + 1) : location.href.replace(/[^\/]*([?#].*)?$/, "");
+  })();
   function paginaActual() {
-    var p = location.pathname.split("/").pop() || "index.html";
+    var ruta = location.href.split("#")[0].split("?")[0];
+    var p = ruta.indexOf(RAIZ) === 0 ? ruta.slice(RAIZ.length) : ruta.split("/").pop();
+    if (p === "" || /\/$/.test(p)) p += "index.html";
     return p + location.hash;
   }
 
@@ -64,7 +72,7 @@
   };
   window.cerrarSesion = function () {
     borrar();
-    location.href = "login.html";
+    location.href = RAIZ + "login.html";
   };
 
   if (window.ACCESO_LOGIN) return;           // login.html: no redirigir
@@ -72,5 +80,5 @@
   if (sesionValida()) return;
 
   document.documentElement.style.visibility = "hidden";
-  location.replace("login.html?volver=" + encodeURIComponent(paginaActual()));
+  location.replace(RAIZ + "login.html?volver=" + encodeURIComponent(paginaActual()));
 })();

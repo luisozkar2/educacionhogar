@@ -80,8 +80,8 @@ footer{margin-top:auto;text-align:center;color:var(--muted);font-size:14px;paddi
 
   function destino() {
     const v = new URLSearchParams(location.search).get("volver") || "";
-    // solo páginas internas del sitio (evita redirigir a otro dominio)
-    return /^[\w-]+\.html(#[\w%\-.~]*)?$/.test(v) && !/^login\.html/.test(v) ? v : "index.html";
+    // solo páginas internas del sitio, con o sin carpetas (evita redirigir a otro dominio o subir con «..»)
+    return /^[\w-]+(\/[\w-]+)*\.html(#[\w%\-.~]*)?$/.test(v) && !/^login\.html/.test(v) ? v : "index.html";
   }
 
   if (window.Acceso && Acceso.sesionValida()) location.replace(destino());
