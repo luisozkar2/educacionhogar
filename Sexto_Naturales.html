@@ -1,0 +1,3031 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="acceso.js"></script>
+<title>Ciencias Naturales 6 · 6.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#22b8cf; --u1s:#e3fafc;
+  --u2:#40c057; --u2s:#ebfbee;
+  --u3:#ff6b6b; --u3s:#ffe3e3;
+  --u4:#5c7cfa; --u4s:#edf2ff;
+  --u5:#fab005; --u5s:#fff9db;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">🔬 Ciencias Naturales 6</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>🔬</span><div><b>Ciencias Naturales</b><small>6.º grado · Primaria</small></div></div>
+  <a href="sexto.html">🎒 Materias de 6.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> Aire y atmósfera</a>
+<a class="nav-s" href="#s1"><i>1</i>El aire existe</a>
+<a class="nav-s" href="#s2"><i>2</i>Las propiedades de los gases</a>
+<a class="nav-s" href="#s3"><i>3</i>Partículas en movimiento</a>
+<a class="nav-s" href="#s4"><i>4</i>La atmósfera</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-s" href="#s5"><i>5</i>El tiempo atmosférico</a>
+<a class="nav-s" href="#s6"><i>6</i>El clima</a>
+<a class="nav-s" href="#s7"><i>7</i>Efecto invernadero</a>
+<a class="nav-u" href="#u2"><b>U2</b> Ecosistemas</a>
+<a class="nav-s" href="#s8"><i>8</i>¿Qué es un ecosistema?</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-s" href="#s9"><i>9</i>Las ecorregiones</a>
+<a class="nav-s" href="#s10"><i>10</i>¿Quién come a quién?</a>
+<a class="nav-s" href="#s11"><i>11</i>Los recicladores de la naturaleza</a>
+<a class="nav-s" href="#s12"><i>12</i>Relaciones entre seres vivos</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-s" href="#s13"><i>13</i>La ciudad, un ecosistema</a>
+<a class="nav-u" href="#u3"><b>U3</b> La célula y el cuerpo</a>
+<a class="nav-s" href="#s14"><i>14</i>La célula</a>
+<a class="nav-s" href="#s15"><i>15</i>De la célula al organismo</a>
+<a class="nav-s" href="#s16"><i>16</i>Los sentidos y el sistema nervioso</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-s" href="#s17"><i>17</i>Los mensajeros químicos</a>
+<a class="nav-s" href="#s18"><i>18</i>Cambios físicos y químicos</a>
+<a class="nav-u" href="#u4"><b>U4</b> El sistema solar</a>
+<a class="nav-s" href="#s19"><i>19</i>El cielo de día y de noche</a>
+<a class="nav-s" href="#s20"><i>20</i>Modelos de la Antigüedad</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-s" href="#s21"><i>21</i>La revolución de Copérnico y Galileo</a>
+<a class="nav-s" href="#s22"><i>22</i>El sistema solar</a>
+<a class="nav-s" href="#s23"><i>23</i>Distancias enormes</a>
+<a class="nav-s" href="#s24"><i>24</i>Más allá del sistema solar</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-u" href="#u5"><b>U5</b> Materia y energía</a>
+<a class="nav-s" href="#s25"><i>25</i>Fuego y óxido</a>
+<a class="nav-s" href="#s26"><i>26</i>Fuentes de energía</a>
+<a class="nav-s" href="#s27"><i>27</i>El calor y los materiales</a>
+<a class="nav-s" href="#s28"><i>28</i>Dilatación y temperatura</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-s" href="#s29"><i>29</i>Estados y partículas</a>
+<a class="nav-s" href="#s30"><i>30</i>El calor cambia los estados</a>
+<a class="nav-s" href="#s31"><i>31</i>Electricidad</a>
+<a class="nav-s" href="#s32"><i>32</i>Conductores y uso responsable</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">🔬🌍🔭</div>
+    <div class="wrap">
+      <span class="chip">6.º grado · Primaria</span>
+      <h1>Científicos de la creación</h1>
+      <p>El aire que respiramos, la atmósfera y el clima, los ecosistemas, la célula, el sistema solar, la energía, el calor y la electricidad: un año de experimentos para maravillarnos con la obra de Dios y aprender a cuidarla.</p>
+      <div class="stats">
+        <div><b>5</b>unidades</div><div><b>32</b>semanas</div><div><b>59</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Ciencias Naturales!</h2>
+<p>Este año vamos a investigar el aire y los gases, la atmósfera y el clima, los ecosistemas y la nutrición de los seres vivos, la célula y el cuerpo humano, el sistema solar y los modelos del universo, y las transformaciones de la materia y la energía: el calor y la electricidad.</p><p>La ciencia estudia cómo funciona lo que Dios creó. Muchos de los grandes científicos, como Kepler, Galileo o Faraday, eran creyentes que veían en la naturaleza la obra de un Creador sabio. «Grandes son las obras de Jehová, Buscadas de todos los que las quieren» (Salmo 111:2).</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. Una buena rutina es trabajar la materia <strong>tres veces por semana</strong>:</p>
+<ol>
+<li><strong>Primer día:</strong> leer «📖 Para leer», las páginas del libro y mirar el video.</li>
+<li><strong>Segundo día:</strong> hacer el experimento o la actividad. Registrá todo en tu <strong>cuaderno de científico</strong>: pregunta, hipótesis, materiales, procedimiento, resultados y conclusión.</li>
+<li><strong>Tercer día:</strong> responder «📝 Para escribir en la carpeta» y conversar en familia sobre la «🕊️ Mirada bíblica».</li>
+</ol>
+<p><strong>Seguridad:</strong> los experimentos con calor, fuego o electricidad se hacen siempre con un adulto. Nunca se tocan enchufes ni cables de la red eléctrica: se usan solo pilas.</p>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>El aire, el agua, los ecosistemas, la célula y el orden del universo</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>La contaminación, el derroche de energía y el descuido de la creación y del cuerpo</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Dios que sostiene todas las cosas y en Cristo hace nuevas todas las cosas</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Cuidar el aire, la energía y la vida como mayordomos de la creación</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>El aire existe</td>
+<td>El aire y otros gases: el estado gaseoso; usos del metano, el dióxido de carbono y el ozono</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>Las propiedades de los gases</td>
+<td>Forma, volumen, expansión y compresión; el aire ocupa espacio</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>Partículas en movimiento</td>
+<td>La composición de la materia: el modelo corpuscular; los cambios de estado</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>La atmósfera</td>
+<td>La atmósfera y los otros subsistemas; sus capas y características</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>El tiempo atmosférico</td>
+<td>El tiempo meteorológico: temperatura, presión, humedad, viento, precipitaciones e instrumentos de medición</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>El clima</td>
+<td>El clima y los factores que lo modifican: latitud, altitud, relieve y distancia al mar</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>Efecto invernadero</td>
+<td>El efecto invernadero y el cambio climático</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>¿Qué es un ecosistema?</td>
+<td>El estudio de un ambiente: componentes bióticos y abióticos y sus interacciones</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>Las ecorregiones</td>
+<td>Las ecorregiones de la Argentina y de la provincia de Buenos Aires</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>¿Quién come a quién?</td>
+<td>La nutrición en un ecosistema: productores, consumidores y cadenas alimentarias</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>Los recicladores de la naturaleza</td>
+<td>La nutrición de los descomponedores y de las bacterias</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>Relaciones entre seres vivos</td>
+<td>Los seres vivos como sistemas abiertos; niveles de organización y relaciones interespecíficas</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>La ciudad, un ecosistema</td>
+<td>La Ciudad de Buenos Aires como ecosistema; las transformaciones de las ciudades y la protección de los ecosistemas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>La célula</td>
+<td>La célula: descubrimiento, tamaño, forma, función y partes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>De la célula al organismo</td>
+<td>Organismos unicelulares y pluricelulares; niveles de organización; observar células al microscopio</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>Los sentidos y el sistema nervioso</td>
+<td>Relaciones con el medio: los órganos de los sentidos y el sistema nervioso</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>Los mensajeros químicos</td>
+<td>El sistema endocrino: glándulas y hormonas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>Cambios físicos y químicos</td>
+<td>Transformación de la materia: cambios físicos y químicos</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>El cielo de día y de noche</td>
+<td>Los astros en el cielo diurno y nocturno: estrellas y planetas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>Modelos de la Antigüedad</td>
+<td>Modelos cosmológicos en la Antigüedad: el modelo geocéntrico</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>La revolución de Copérnico y Galileo</td>
+<td>Modelos cosmológicos en la modernidad: el modelo heliocéntrico</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>El sistema solar</td>
+<td>Características y componentes del sistema solar</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>Distancias enormes</td>
+<td>Unidades de medida y escalas del sistema solar</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>Más allá del sistema solar</td>
+<td>Estrellas, galaxias y el universo</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>Fuego y óxido</td>
+<td>Cambios químicos: la combustión y la oxidación de los metales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>Fuentes de energía</td>
+<td>La energía: clases, fuentes renovables y no renovables</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>El calor y los materiales</td>
+<td>Las interacciones entre los materiales y el calor; conductores y aislantes térmicos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>Dilatación y temperatura</td>
+<td>La dilatación y contracción de los materiales; la temperatura, los termómetros y las escalas</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>Estados y partículas</td>
+<td>Los estados de los materiales y el modelo de partículas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>El calor cambia los estados</td>
+<td>Los cambios de estado y la transferencia de energía</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>Electricidad</td>
+<td>Cargas eléctricas, electrización y circuitos eléctricos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>Conductores y uso responsable</td>
+<td>Conductores y aislantes eléctricos; la electricidad en el hogar y su uso responsable</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>Yo amo aprender 6</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Libro principal, de distribución
+gratuita, alineado con el Diseño Curricular. Se citan las páginas del libro impreso; el enlace abre el PDF en esa página.</li>
+<li><strong>Yo amo enseñar 6</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Orientaciones para quien enseña.</li>
+<li><strong>Mandioca Nacional 6</strong> · Manual de las cuatro áreas (Mandioca). Complementa los temas que el libro principal no desarrolla.</li>
+<li><strong>Diseño Curricular · Nivel Primario · 6.º grado</strong> · Ministerio de Educación de la Ciudad de Buenos Aires.</li>
+<li><strong>NAP</strong> · Núcleos de Aprendizajes Prioritarios, segundo ciclo, Ministerio de Educación de la Nación. Los temas de esta
+planificación siguen los NAP de 6.º año y el Diseño Curricular.</li>
+<li><strong>HM</strong> · <em>Historia mundial</em>, capítulos 1 a 4 (traducción de <em>History of the World in Christian Perspective</em>):
+<a href="bibliografia/comun/HM_Cap1_El_comienzo.pdf" target="_blank" rel="noopener">HM 1</a>,
+<a href="bibliografia/comun/HM_Cap2_De_Sumeria_a_Canaan.pdf" target="_blank" rel="noopener">HM 2</a>,
+<a href="bibliografia/comun/HM_Cap3_Descenso_a_Egipto.pdf" target="_blank" rel="noopener">HM 3</a> y
+<a href="bibliografia/comun/HM_Cap4_Israel_en_su_tierra.pdf" target="_blank" rel="noopener">HM 4</a>. Se citan por capítulo y página.</li>
+<li><strong>Biblia</strong> · Las citas siguen la versión Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube (Canal Encuentro, Paka Paka, Happy Learning, Smile and Learn y otros canales educativos).
+<strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons, un archivo de imágenes libres. Si alguna no carga, el recuadro ofrece
+buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros que usamos en Lengua, Matemática, Ciencias Sociales y Ciencias Naturales de 6.º grado. Podés bajarlos de a uno o todos juntos. Si el navegador pregunta si
+permitís <strong>descargar varios archivos</strong>, respondé que sí.</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf" download><b>Libro</b> · Yo amo aprender 6 (Ministerio de Educación de la Ciudad)<small>Libro principal de las cuatro áreas · PDF · 60,3 MB</small></a></li>
+<li><a href="bibliografia/sexto/Yo_amo_ensenar_6.pdf" download><b>Guía</b> · Yo amo enseñar 6<small>Orientaciones para el adulto que acompaña · PDF · 1,9 MB</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf" download><b>Libro</b> · Mandioca Nacional 6 · Manual (Mandioca)<small>Complemento de las cuatro áreas · PDF · 72,9 MB</small></a></li>
+<li><a href="bibliografia/sexto/Diseno_curricular_6.pdf" download><b>Diseño</b> · Diseño Curricular · Nivel Primario · 6.º grado<small>Ministerio de Educación de la Ciudad · PDF · 24,7 MB</small></a></li>
+<li><a href="bibliografia/sexto/../quinto/NAP_segundo_ciclo.pdf" download><b>NAP</b> · Núcleos de Aprendizajes Prioritarios · Segundo ciclo<small>Ministerio de Educación de la Nación · PDF · 1,6 MB</small></a></li>
+</ul>
+<button type="button" class="btn-descargas" id="btn-descargas">📥 Descargar todo (5 archivos · 161 MB)</button>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · El aire y la atmósfera</h1>
+<blockquote>
+<p><em>El aire y otros gases, sus propiedades, el modelo de partículas, la atmósfera, el tiempo, el clima y el efecto invernadero.</em> <strong>Semanas 1 a 7.</strong> <strong>Versículo de la unidad:</strong> “Él da a todos vida y aliento y todas las cosas” (Hechos 17:25).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · El aire existe</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El aire y otros gases: el estado gaseoso; usos del metano, el dióxido de carbono y el ozono</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 116-117</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 2:7 · Hechos 17:25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Leon_hot_air_balloon_festival_2010.jpg?width=900" alt="Globos aerostáticos en un festival" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Globos%20aerost%C3%A1ticos%20en%20un%20festival" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Globos aerostáticos: el aire caliente es menos denso y los hace subir. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El aire no se ve, no tiene olor ni sabor, pero existe: ocupa lugar, pesa y lo sentimos cuando sopla el viento. Es una <strong>mezcla de gases</strong>: alrededor de 78 % de nitrógeno, 21 % de oxígeno y pequeñas cantidades de dióxido de carbono, vapor de agua y otros.</p>
+<p>Hay muchos otros gases con usos importantes: el <strong>metano</strong> (gas natural para cocinar), el <strong>dióxido de carbono</strong> (en las bebidas gaseosas y en la fotosíntesis) y el <strong>ozono</strong>, que en la atmósfera nos protege de los rayos ultravioleta.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Aire: mezcla de nitrógeno (78 %), oxígeno (21 %) y otros gases.</li>
+<li>El oxígeno es necesario para la respiración y la combustión.</li>
+<li>El ozono forma una capa protectora en la estratosfera.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=116" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 116-117 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> metés un pañuelo en el fondo de un vaso, lo invertís y lo hundís en agua. ¿Se moja el pañuelo? ¿Por qué?</li>
+<li><strong>Experimento:</strong> colgá dos globos iguales de una varilla en equilibrio, desinflá uno y observá. ¿El aire pesa?</li>
+<li>Hacé un <strong>gráfico circular</strong> de la composición del aire.</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo sabemos que el aire existe si no lo vemos?</li>
+<li>¿Qué gases forman el aire y en qué proporción?</li>
+<li>Nombrá un uso del metano, del dióxido de carbono y del ozono.</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=JNY73QUyraw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/JNY73QUyraw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=JNY73QUyraw"><small>Happy Learning Español</small>¿Qué es el Aire? | Vídeos Educativos para Niños de PRIMARIA | CIENCIAS NATURALES @HappyLearningES</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=-m37kIZ6vsI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-m37kIZ6vsI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-m37kIZ6vsI"><small>academia JAF</small>EL AIRE OCUPA ESPACIO - Experimento con botella y globo - Mis alumnos de sexto colegio Consolación</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El aliento de vida</strong></p>
+<p>“Entonces Jehová Dios formó al hombre del polvo de la tierra, y sopló en su nariz aliento de vida” (Génesis 2:7).</p>
+<p>Dios “da a todos vida y aliento y todas las cosas” (Hechos 17:25). Cada respiración es un regalo.</p>
+<p><strong>Para conversar:</strong> ¿Cuántas veces respirás por minuto? ¿Le agradeciste a Dios por el aire alguna vez?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · Las propiedades de los gases</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Forma, volumen, expansión y compresión; el aire ocupa espacio</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 118-119</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 3:8</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los gases no tienen <strong>forma propia</strong> ni <strong>volumen propio</strong>: ocupan todo el espacio del recipiente que los contiene. Por eso un globo se infla en todas direcciones.</p>
+<p>Los gases se pueden <strong>comprimir</strong> (reducir su volumen, como en una jeringa tapada o en un tubo de gas) y se <strong>expanden</strong> al calentarse. Los científicos estudiaron los gases a lo largo de la historia, desde Torricelli y su barómetro hasta Lavoisier, que descubrió el papel del oxígeno.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Los gases ocupan todo el espacio disponible.</li>
+<li>Se comprimen y se expanden.</li>
+<li>Al calentarlos, aumentan su volumen.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=118" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 118-119 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> poné un globo en el pico de una botella vacía y sumergila en agua caliente y después en agua fría. Registrá qué pasa.</li>
+<li>Tapá la punta de una jeringa (sin aguja) y empujá el émbolo. ¿Hasta dónde llega? ¿Qué pasa si la llenás de agua?</li>
+<li>Hacé un <strong>cuadro comparativo</strong> de sólidos, líquidos y gases (forma, volumen, compresión).</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué decimos que los gases no tienen forma propia?</li>
+<li>¿Qué es la compresión? Dá un ejemplo de la vida cotidiana.</li>
+<li>Explicá qué pasó con el globo en el agua caliente.</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ducBHqyNjNg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ducBHqyNjNg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ducBHqyNjNg"><small>Clases Particulares en Ávila</small>🎈 PROPIEDADES de los GASES</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=YVCU5RRHf0s" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/YVCU5RRHf0s/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=YVCU5RRHf0s"><small>Aprende con Tía Viviana</small>🎈 ¿Qué son los gases? Propiedades y ejemplos (fácil)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El viento sopla de donde quiere</strong></p>
+<p>Jesús le dijo a Nicodemo: “El viento sopla de donde quiere, y oyes su sonido; mas ni sabes de dónde viene, ni a dónde va; así es todo aquel que es nacido del Espíritu” (Juan 3:8).</p>
+<p>No vemos el aire, pero vemos sus efectos. Así obra el Espíritu Santo en las personas.</p>
+<p><strong>Para conversar:</strong> ¿Cómo se notan los efectos del Espíritu Santo en la vida de alguien?</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · Partículas en movimiento</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La composición de la materia: el modelo corpuscular; los cambios de estado</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 120-123</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hebreos 11:3 · Colosenses 1:17</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los científicos usan un <strong>modelo de partículas</strong> para explicar cómo es la materia: todo está formado por partículas muy pequeñas, que no se ven, y que están en movimiento.</p>
+<p>En los <strong>sólidos</strong>, las partículas están muy juntas y solo vibran; en los <strong>líquidos</strong>, están juntas pero pueden deslizarse; en los <strong>gases</strong>, están muy separadas y se mueven libremente. Cuando calentamos, las partículas se mueven más rápido y pueden cambiar de estado.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Un modelo es una representación que ayuda a explicar.</li>
+<li>Más temperatura → más movimiento de partículas.</li>
+<li>Cambios de estado: fusión, solidificación, vaporización, condensación.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=120" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 120-123 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Representá con bolitas, porotos o personas de tu familia cómo están las partículas en cada estado.</li>
+<li><strong>Laboratorio de Mandioca:</strong> hacé la experiencia de la página 122.</li>
+<li>Echá una gota de colorante en agua fría y otra en agua caliente. ¿Dónde se mezcla más rápido? Explicalo con el modelo.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un modelo científico?</li>
+<li>Dibujá las partículas en un sólido, un líquido y un gas.</li>
+<li>Explicá con el modelo por qué el colorante se mezcló más rápido en agua caliente.</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=tcKDHuB7TD4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/tcKDHuB7TD4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=tcKDHuB7TD4"><small>¿Para  qué, Ruperto?</small>Modelo de Partículas. Estado sólido, líquido y gaseoso. Quimica CBC UNAM EBAU UAM</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=cux9sSjtsgw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/cux9sSjtsgw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=cux9sSjtsgw"><small>A Cierta Ciencia</small>💦ESTADOS DE AGREGACIÓN DE LA MATERIA⚡️  [Fácil y Rápido] | QUÍMICA | | FÍSICA |</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Lo visible y lo invisible</strong></p>
+<p>“Por la fe entendemos haber sido constituido el universo por la palabra de Dios, de modo que lo que se ve fue hecho de lo que no se veía” (Hebreos 11:3).</p>
+<p>Las partículas más pequeñas también están sostenidas por Cristo: “todas las cosas en él subsisten” (Colosenses 1:17).</p>
+<p><strong>Para conversar:</strong> ¿Qué te asombra de que todo esté formado por partículas tan pequeñas?</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · La atmósfera</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La atmósfera y los otros subsistemas; sus capas y características</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 280-282 · Mandioca Nacional 6, págs. 124-127</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:6-8 · Isaías 40:22</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Atmosphere_layers-en.svg?width=900" alt="Esquema de las capas de la atmósfera" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Esquema%20de%20las%20capas%20de%20la%20atm%C3%B3sfera" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Las <strong>capas de la atmósfera</strong>: troposfera, estratosfera, mesosfera, termosfera y exosfera. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>atmósfera</strong> es la capa de gases que rodea la Tierra. Junto con la <strong>hidrosfera</strong> (el agua), la <strong>geosfera</strong> (las rocas y el suelo) y la <strong>biosfera</strong> (los seres vivos) forma el sistema Tierra: todos se relacionan.</p>
+<p>Tiene capas: la <strong>troposfera</strong> (donde vivimos y ocurren las lluvias y los vientos), la <strong>estratosfera</strong> (con la capa de ozono), la <strong>mesosfera</strong>, la <strong>termosfera</strong> y la <strong>exosfera</strong>. A mayor altura, el aire es menos denso. La atmósfera nos protege, regula la temperatura y permite la vida.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Capas: troposfera, estratosfera, mesosfera, termosfera, exosfera.</li>
+<li>La capa de ozono filtra los rayos ultravioleta.</li>
+<li>La presión atmosférica es el peso del aire sobre la superficie.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=283" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 280-282 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=124" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 124-127 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Dibujá en un afiche las <strong>capas de la atmósfera</strong> con su altura y una característica de cada una.</li>
+<li><strong>Experimento de la presión:</strong> llená un vaso con agua, tapalo con un cartón y dalo vuelta sobre una pileta. ¿Por qué no se cae el agua?</li>
+<li>Repasá los temas de las semanas 1 a 4 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la atmósfera?</li>
+<li>¿En qué capa vivimos? ¿Qué pasa en ella?</li>
+<li>¿Cómo se relaciona la atmósfera con los demás subsistemas?</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=enbHn4vxY34" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/enbHn4vxY34/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=enbHn4vxY34"><small>Happy Learning Español</small>La atmósfera | Videos Educativos para niños.</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=PbbSHYkAaFo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/PbbSHYkAaFo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=PbbSHYkAaFo"><small>Smile and Learn - Español</small>La Atmósfera - Las capas de la tierra - Ciencias para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El firmamento</strong></p>
+<p>En la creación, Dios hizo “una expansión en medio de las aguas… Y llamó Dios a la expansión Cielos” (Génesis 1:6, 8).</p>
+<p>Dios “extiende los cielos como una cortina, los despliega como una tienda para morar” (Isaías 40:22). La atmósfera es como una tienda que nos protege.</p>
+<p><strong>Para conversar:</strong> ¿De qué cosas nos protege la atmósfera?</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Ciencias Naturales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Composición del aire:</strong> completá con los porcentajes aproximados de nitrógeno y oxígeno.</li>
+<li><strong>Propiedades de los gases:</strong> explicá qué es la compresión y la expansión con un ejemplo.</li>
+<li><strong>Modelo de partículas:</strong> dibujá cómo están las partículas en un sólido, un líquido y un gas.</li>
+<li><strong>Atmósfera:</strong> nombrá sus capas y explicá qué pasa en la troposfera y en la estratosfera.</li>
+<li><strong>Experimento:</strong> ¿por qué no se cae el agua del vaso tapado con cartón?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Hechos 17:25 sobre la vida y el aliento?</li>
+</ol>
+</section>
+<section id="s5" class="level2">
+<h2>Semana 5 · El tiempo atmosférico</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El tiempo meteorológico: temperatura, presión, humedad, viento, precipitaciones e instrumentos de medición</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 283-284 · Mandioca Nacional 6, págs. 128-131</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 16:2-3 · Job 37:5-6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Stevenson_screen_exterior.JPG?width=900" alt="Abrigo meteorológico" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Abrigo%20meteorol%C3%B3gico" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un abrigo meteorológico: protege los termómetros del sol y la lluvia para medir bien la temperatura. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>tiempo atmosférico</strong> es el estado de la atmósfera en un lugar y un momento: si hace frío o calor, si llueve, si hay viento. Se describe con varios elementos: <strong>temperatura</strong>, <strong>presión</strong>, <strong>humedad</strong>, <strong>viento</strong> y <strong>precipitaciones</strong>.</p>
+<p>Para medirlos se usan instrumentos: el <strong>termómetro</strong> (temperatura), el <strong>barómetro</strong> (presión), el <strong>higrómetro</strong> (humedad), el <strong>anemómetro</strong> y la <strong>veleta</strong> (viento) y el <strong>pluviómetro</strong> (lluvia).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Tiempo: estado de la atmósfera ahora.</li>
+<li>Termómetro, barómetro, higrómetro, anemómetro, veleta, pluviómetro.</li>
+<li>El Servicio Meteorológico Nacional hace los pronósticos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=286" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 283-284 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=128" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 128-131 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Construí una <strong>estación meteorológica casera</strong>: un pluviómetro con una botella y una veleta con cartón y un sorbete.</li>
+<li>Registrá durante dos semanas la temperatura, el viento y las lluvias. Hacé un gráfico.</li>
+<li>Compará tus datos con el pronóstico del Servicio Meteorológico Nacional.</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es el tiempo atmosférico?</li>
+<li>Uní cada instrumento con lo que mide.</li>
+<li>¿Qué observaste en tu registro del tiempo?</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=8gII_aUzwn8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8gII_aUzwn8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8gII_aUzwn8"><small>CNTV Infantil</small>Instrumentos meteorológicos | Camaleón</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=C21VJ75bvUY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/C21VJ75bvUY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=C21VJ75bvUY"><small>Smile and Learn - Español</small>VELETA y ANEMÓMETRO 🍃​⛵ Instrumentos meteorológicos para niños 🌀 Episodio 2</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Leer las señales del cielo</strong></p>
+<p>Jesús dijo: “Cuando anochece, decís: Buen tiempo; porque el cielo tiene arreboles… ¡Sabéis distinguir el aspecto del cielo, mas las señales de los tiempos no podéis!” (Mateo 16:2-3).</p>
+<p>“Dios… dice a la nieve: Desciende a la tierra; también a la llovizna, y a los aguaceros torrenciales de su poder” (Job 37:5-6).</p>
+<p><strong>Para conversar:</strong> ¿Qué «señales» del cielo conocés para saber si va a llover?</p>
+</div>
+</section>
+</section>
+<section id="s6" class="level2">
+<h2>Semana 6 · El clima</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El clima y los factores que lo modifican: latitud, altitud, relieve y distancia al mar</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, pág. 285 · Mandioca Nacional 6, págs. 128-129</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 8:22</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<p>El <strong>clima</strong> es el estado promedio de la atmósfera en un lugar durante muchos años (al menos 30). No es lo mismo que el tiempo: el tiempo cambia día a día; el clima describe lo habitual.</p>
+<p>El clima depende de varios <strong>factores</strong>: la <strong>latitud</strong> (cerca del ecuador hace más calor), la <strong>altitud</strong> (cuanto más alto, más frío), el <strong>relieve</strong> (las montañas frenan los vientos húmedos) y la <strong>distancia al mar</strong> (el mar suaviza las temperaturas). Por eso la Argentina tiene climas cálidos, templados, fríos, áridos y de montaña.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Tiempo ≠ clima.</li>
+<li>Latitud, altitud, relieve y distancia al mar modifican el clima.</li>
+<li>Un climograma muestra temperaturas y lluvias de un lugar a lo largo del año.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=288" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>pág. 285 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=128" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 128-129 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>En un mapa de la Argentina, marcá los distintos climas con colores.</li>
+<li>Leé un <strong>climograma</strong> de tu ciudad y otro de Ushuaia. Compará.</li>
+<li>Investigá por qué en la cima del Aconcagua hay nieve todo el año aunque esté lejos del polo.</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre tiempo y clima?</li>
+<li>¿Cómo influye la altitud en la temperatura?</li>
+<li>Nombrá tres climas de la Argentina y una provincia con cada uno.</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=emPKer_pV14" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/emPKer_pV14/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=emPKer_pV14"><small>Cerebralia</small>✅ Diferencia entre Tiempo y Clima</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=z_dZQuZQTQs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/z_dZQuZQTQs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=z_dZQuZQTQs"><small>Smile and Learn - Español</small>El clima para niños - Los tipos de clima del mundo</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Mientras la tierra permanezca</strong></p>
+<p>Después del Diluvio, Dios prometió: “Mientras la tierra permanezca, no cesarán la sementera y la siega, el frío y el calor, el verano y el invierno, y el día y la noche” (Génesis 8:22).</p>
+<p>Los ciclos del clima muestran la fidelidad de Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué estación te gusta más? ¿Qué regalos de Dios disfrutás en ella?</p>
+</div>
+</section>
+</section>
+<section id="s7" class="level2">
+<h2>Semana 7 · Efecto invernadero</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El efecto invernadero y el cambio climático</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 286-287</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 24:1 · Génesis 2:15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Greenhouse_Effect_rev_es.svg?width=900" alt="Esquema del efecto invernadero en español" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Esquema%20del%20efecto%20invernadero%20en%20espa%C3%B1ol" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Esquema del <strong>efecto invernadero</strong>: algunos gases retienen parte del calor del Sol. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Algunos gases de la atmósfera, como el dióxido de carbono y el vapor de agua, retienen parte del calor del Sol: es el <strong>efecto invernadero</strong>. Es un fenómeno natural y necesario: sin él, la Tierra sería helada.</p>
+<p>Pero desde la Revolución Industrial, la quema de petróleo, carbón y gas y la tala de bosques aumentaron esos gases, y la temperatura media del planeta subió. A esto se lo llama <strong>cambio climático</strong>: puede provocar derretimiento de glaciares, sequías e inundaciones más fuertes. Podemos ayudar ahorrando energía y cuidando los bosques.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Efecto invernadero natural: necesario para la vida.</li>
+<li>Más gases de efecto invernadero → más calor retenido.</li>
+<li>Ahorrar energía, plantar árboles, reducir residuos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=289" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 286-287 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> poné dos termómetros al sol, uno dentro de un frasco cerrado y otro afuera. Compará la temperatura después de 20 minutos.</li>
+<li>Hacé con tu familia una <strong>lista de compromisos</strong> para ahorrar energía en casa.</li>
+<li>Plantá un árbol o una planta y registrá su crecimiento.</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es el efecto invernadero? ¿Por qué es necesario?</li>
+<li>¿Qué actividades humanas aumentaron los gases de efecto invernadero?</li>
+<li>Escribí tres acciones para cuidar la atmósfera.</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=uO_6oS4PUkU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/uO_6oS4PUkU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=uO_6oS4PUkU"><small>Smile and Learn - Español</small>¿Qué es el efecto invernadero? - Medio ambiente para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=gXweeQ_2fRo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/gXweeQ_2fRo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=gXweeQ_2fRo"><small>Happy Learning Español</small>¿QUÉ ES EL EFECTO INVERNADERO? 🌎 | Vídeos educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Administradores de la creación</strong></p>
+<p>“De Jehová es la tierra y su plenitud; El mundo, y los que en él habitan” (Salmo 24:1).</p>
+<p>Dios puso al hombre en el huerto “para que lo labrara y lo guardase” (Génesis 2:15). Cuidar la atmósfera es parte de esa tarea.</p>
+<p><strong>Para conversar:</strong> ¿Qué podés hacer vos esta semana para cuidar la creación?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · Los ecosistemas</h1>
+<blockquote>
+<p><em>Los componentes de los ecosistemas, las ecorregiones, la nutrición de los seres vivos, las relaciones entre ellos y su protección.</em> <strong>Semanas 8 a 13.</strong> <strong>Versículo de la unidad:</strong> “Tomó, pues, Jehová Dios al hombre, y lo puso en el huerto de Edén, para que lo labrara y lo guardase” (Génesis 2:15).</p>
+</blockquote>
+<section id="s8" class="level2">
+<h2>Semana 8 · ¿Qué es un ecosistema?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El estudio de un ambiente: componentes bióticos y abióticos y sus interacciones</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 288-290</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 104:10-14</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<p>Un <strong>ecosistema</strong> es un modelo que usan los científicos para estudiar un ambiente: incluye a los <strong>componentes bióticos</strong> (los seres vivos: plantas, animales, hongos, microorganismos) y a los <strong>abióticos</strong> (el agua, el suelo, la luz, la temperatura, el aire).</p>
+<p>Todos se relacionan: las plantas necesitan luz, agua y suelo; los animales comen plantas u otros animales; los descomponedores devuelven nutrientes al suelo. Un cambio en un componente afecta a todo el ecosistema.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Bióticos: seres vivos. Abióticos: agua, suelo, luz, temperatura.</li>
+<li>Todos los componentes interactúan.</li>
+<li>Un ecosistema puede ser grande (un bosque) o pequeño (un charco).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=291" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 288-290 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Estudio de campo:</strong> elegí un rincón del jardín, una plaza o un terreno y registrá todos los componentes bióticos y abióticos que encuentres.</li>
+<li>Armá un <strong>ecosistema en frasco</strong> (terrario) con tierra, piedritas, musgo y plantas pequeñas. Observalo durante semanas.</li>
+<li>Repasá los temas de las semanas 5 a 8 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un ecosistema?</li>
+<li>Clasificá en bióticos y abióticos: lombriz, agua, sol, hongo, piedra, pasto.</li>
+<li>Dá un ejemplo de cómo un cambio afecta a todo el ecosistema.</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=usDVb2JWhHo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/usDVb2JWhHo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=usDVb2JWhHo"><small>Smile and Learn - Español</small>¿Qué son los ecosistemas? - Tipos de ecosistemas para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=SsRdLoYOMQA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/SsRdLoYOMQA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=SsRdLoYOMQA"><small>Happy Learning Español</small>¡Aprende sobre los Ecosistemas! 🌍🐾 | Vídeos Educativos para Niños | @HappyLearningES</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Todo está conectado</strong></p>
+<p>“Tú eres el que envía las fuentes por los arroyos; Van entre los montes; Dan de beber a todas las bestias del campo… Él hace producir el heno para las bestias, Y la hierba para el servicio del hombre” (Salmo 104:10-11, 14).</p>
+<p>El salmo describe un ecosistema: agua, montes, plantas, animales y personas, todos sostenidos por Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué relaciones entre seres vivos observaste en tu estudio de campo?</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Ciencias Naturales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Instrumentos:</strong> uní termómetro, barómetro, pluviómetro y anemómetro con lo que miden.</li>
+<li><strong>Tiempo y clima:</strong> explicá la diferencia con un ejemplo.</li>
+<li><strong>Factores del clima:</strong> ¿por qué en la cima de una montaña hace más frío?</li>
+<li><strong>Efecto invernadero:</strong> ¿por qué es necesario y por qué su aumento es un problema?</li>
+<li><strong>Ecosistema:</strong> clasificá en bióticos y abióticos: hongo, luz, agua, lombriz, suelo, árbol.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué promete Génesis 8:22?</li>
+</ol>
+</section>
+<section id="s9" class="level2">
+<h2>Semana 9 · Las ecorregiones</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las ecorregiones de la Argentina y de la provincia de Buenos Aires</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 291-292</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:11-12, 24-25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bosque_montano_de_Podocarpus_parlatorei_en_Yungas_de_Catamarca%2C_Argentina.JPG?width=900" alt="Bosque de las Yungas en Catamarca" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Bosque%20de%20las%20Yungas%20en%20Catamarca" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un bosque de las <strong>Yungas</strong>, una de las ecorregiones de la Argentina. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Una <strong>ecorregión</strong> es un territorio con clima, suelo, relieve, flora y fauna parecidos. La Argentina tiene 18 ecorregiones, como la Selva Paranaense, las Yungas, el Chaco, la Puna, el Monte, la Estepa Patagónica, los Bosques Patagónicos, la Pampa y el Delta e Islas del Paraná.</p>
+<p>La <strong>Pampa</strong> es una llanura de pastizales con suelos muy fértiles, donde hoy se cultiva soja, trigo y maíz y se cría ganado. Antes vivían allí ñandúes, venados de las pampas y vizcachas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Ecorregión: zona con características naturales parecidas.</li>
+<li>La Argentina tiene 18 ecorregiones.</li>
+<li>La Pampa: pastizales y suelos fértiles.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=294" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 291-292 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Pintá en un mapa de la Argentina las principales ecorregiones.</li>
+<li>Elegí una ecorregión y armá una <strong>ficha</strong> con clima, flora, fauna y una foto.</li>
+<li><strong>Lección oral:</strong> presentá tu ecorregión a la familia.</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es una ecorregión?</li>
+<li>Nombrá cinco ecorregiones argentinas.</li>
+<li>¿Cómo era la Pampa antes y cómo es ahora?</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=XJ3JbB5enPY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/XJ3JbB5enPY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=XJ3JbB5enPY"><small>ideas prestadas</small>Ecorregiones de Argentina</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=usv8SrSRGUI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/usv8SrSRGUI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=usv8SrSRGUI"><small>Prof. Diego MedinaGEO</small>CLIMAS Y ECORREGIONES DE LA ARGENTINA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Según su género</strong></p>
+<p>Dios creó plantas y animales “según su género”, cada uno adaptado a su lugar (Génesis 1:11-12, 24-25). Por eso la selva, la estepa y la montaña tienen seres vivos diferentes.</p>
+<p>“Y vio Dios que era bueno”.</p>
+<p><strong>Para conversar:</strong> ¿Qué ecorregión te gustaría conocer? ¿Por qué?</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · ¿Quién come a quién?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La nutrición en un ecosistema: productores, consumidores y cadenas alimentarias</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 293-294</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 104:27-28 · Mateo 6:26</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Marine_food_web_example.png?width=900" alt="Ejemplo de red alimentaria marina" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Ejemplo%20de%20red%20alimentaria%20marina" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una <strong>red alimentaria</strong> marina: las flechas muestran quién se alimenta de quién. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Las plantas y las algas son <strong>productores</strong>: fabrican su propio alimento con la luz del Sol, el agua y el dióxido de carbono mediante la <strong>fotosíntesis</strong>. Tienen nutrición <strong>autótrofa</strong>.</p>
+<p>Los animales son <strong>consumidores</strong>: tienen nutrición <strong>heterótrofa</strong>, se alimentan de otros seres vivos. Hay herbívoros (consumidores primarios), carnívoros (secundarios y terciarios) y omnívoros. Las <strong>cadenas</strong> y <strong>redes alimentarias</strong> muestran quién se alimenta de quién y cómo pasa la energía.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Autótrofos: fabrican su alimento (fotosíntesis).</li>
+<li>Heterótrofos: comen otros seres vivos.</li>
+<li>Las flechas de una cadena indican hacia dónde va la energía.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=296" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 293-294 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá una <strong>red alimentaria</strong> de la Pampa o del Delta con recortes y flechas.</li>
+<li><strong>Experimento:</strong> tapá una hoja de una planta con papel aluminio unos días. ¿Qué pasa con su color? ¿Por qué?</li>
+<li>Inventá una cadena alimentaria con cuatro eslabones.</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre autótrofos y heterótrofos?</li>
+<li>Ordená la cadena: halcón, pasto, liebre.</li>
+<li>¿Qué pasaría si desaparecieran los productores?</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=gMFO3YuJriA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/gMFO3YuJriA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=gMFO3YuJriA"><small>Smile and Learn - Español</small>CADENAS ALIMENTARIAS para niños 🌱⬅🐝⬅🐦⬅🐺 Niveles tróficos 🌼 Episodio 1</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=LtDpx5HCG_Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/LtDpx5HCG_Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=LtDpx5HCG_Y"><small>FlexFlix Kids en Español</small>¿Qué es la Cadena Alimenticia? | Videos Educativos Aula365</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Todos esperan en ti</strong></p>
+<p>“Todos ellos esperan en ti, Para que les des su comida a su tiempo. Les das, recogen; Abres tu mano, se sacian de bien” (Salmo 104:27-28).</p>
+<p>Jesús dijo: “Mirad las aves del cielo… vuestro Padre celestial las alimenta. ¿No valéis vosotros mucho más que ellas?” (Mateo 6:26).</p>
+<p><strong>Para conversar:</strong> ¿De qué manera te cuida Dios cada día?</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · Los recicladores de la naturaleza</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La nutrición de los descomponedores y de las bacterias</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 295-296</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 3:19 · Juan 12:24</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Mushrooms_in_the_forest_01.jpg?width=900" alt="Hongos en el suelo de un bosque" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Hongos%20en%20el%20suelo%20de%20un%20bosque" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Hongos en un bosque: son <strong>descomponedores</strong> que devuelven nutrientes al suelo. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los <strong>descomponedores</strong>, como los hongos y muchas bacterias, se alimentan de restos de plantas y animales muertos y de desechos. Los transforman en sustancias simples que vuelven al suelo y sirven de nutrientes para las plantas. ¡Son los recicladores de la naturaleza!</p>
+<p>Las <strong>bacterias</strong> son seres vivos microscópicos muy antiguos y diversos. Algunas causan enfermedades, pero la mayoría son beneficiosas: descomponen la materia, ayudan en la digestión y se usan para hacer yogur y queso.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Descomponedores: hongos y bacterias.</li>
+<li>Devuelven nutrientes al suelo.</li>
+<li>El compost aprovecha la descomposición.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=298" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 295-296 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá una <strong>compostera</strong> casera con restos de frutas y verduras, hojas secas y tierra. Registrá los cambios cada semana.</li>
+<li>Observá con lupa un pedazo de pan con moho (sin abrir la bolsa) y dibujá lo que ves.</li>
+<li>Investigá cómo se hace el yogur y preparalo con un adulto.</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué hacen los descomponedores?</li>
+<li>¿Por qué son importantes en el ecosistema?</li>
+<li>Nombrá dos bacterias útiles y una perjudicial.</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=TqW5Dj1Yf4A" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/TqW5Dj1Yf4A/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=TqW5Dj1Yf4A"><small>BIOenciclopedia</small>🍄 ¿Qué son los ORGANISMOS DESCOMPONEDORES en la CADENA ALIMENTICIA? 🦠 (Ejemplos: HONGOS, BACTERIAS)</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=sjXegsXg7V8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/sjXegsXg7V8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=sjXegsXg7V8"><small>Smile and Learn - Español</small>¿Qué son los Microorganismos? - Las bacterias, los virus y los hongos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Del polvo a la vida</strong></p>
+<p>“Polvo eres, y al polvo volverás” (Génesis 3:19). La descomposición nos recuerda que la vida en la tierra es pasajera.</p>
+<p>Pero Jesús habló de vida nueva: “si el grano de trigo no cae en la tierra y muere, queda solo; pero si muere, lleva mucho fruto” (Juan 12:24).</p>
+<p><strong>Para conversar:</strong> ¿Qué quiso enseñar Jesús con el grano de trigo?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · Relaciones entre seres vivos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los seres vivos como sistemas abiertos; niveles de organización y relaciones interespecíficas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 132-141</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romanos 12:4-5 · Filipenses 2:4</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los seres vivos son <strong>sistemas abiertos</strong>: intercambian materia y energía con el ambiente (toman alimento, agua y aire, y eliminan desechos). Se organizan en niveles: <strong>individuo, población</strong> (individuos de la misma especie), <strong>comunidad</strong> (distintas especies) y <strong>ecosistema</strong>.</p>
+<p>Entre las especies hay distintas relaciones: <strong>depredación</strong> (el puma caza liebres), <strong>competencia</strong> (dos especies buscan el mismo alimento), <strong>mutualismo</strong> (la abeja y la flor se benefician), <strong>parasitismo</strong> (la pulga y el perro) y <strong>comensalismo</strong> (uno se beneficia y al otro no le afecta).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Individuo → población → comunidad → ecosistema.</li>
+<li>Mutualismo: ambos ganan. Parasitismo: uno gana y otro pierde.</li>
+<li>Sistema abierto: intercambia materia y energía.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=132" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 132-141 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro</strong> con los tipos de relaciones, una definición y un ejemplo de la Argentina.</li>
+<li>Observá abejas o mariposas en flores y registrá qué hacen.</li>
+<li>Repasá los temas de las semanas 1 a 12 para la integradora.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué los seres vivos son sistemas abiertos?</li>
+<li>Ordená de menor a mayor los niveles de organización.</li>
+<li>Dá un ejemplo de mutualismo y uno de parasitismo.</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=1Pqr7RVMx4A" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/1Pqr7RVMx4A/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=1Pqr7RVMx4A"><small>Smile and Learn - Español</small>RELACIONES INTERESPECÍFICAS para niños 🐻🐟 Depredación, parasitismo, mutualismo y simbiosis 🐦🐮</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=lcRiYcYhryQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/lcRiYcYhryQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=lcRiYcYhryQ"><small>Happy Learning Español</small>🌍 RELACIÓN SERES VIVOS Y ECOSISTEMA | Vídeos Educativos para Niños de PRIMARIA | @HappyLearningES</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Para el bien de todos</strong></p>
+<p>En el mutualismo, ambos se benefician. La Biblia nos enseña a vivir así: “no mirando cada uno por lo suyo propio, sino cada cual también por lo de los otros” (Filipenses 2:4).</p>
+<p>“Así nosotros, siendo muchos, somos un cuerpo en Cristo, y todos miembros los unos de los otros” (Romanos 12:5).</p>
+<p><strong>Para conversar:</strong> ¿Qué relación «mutualista» hay en tu familia (cómo se ayudan unos a otros)?</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Ciencias Naturales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Aire:</strong> describí dos experimentos que muestren que el aire ocupa lugar y pesa.</li>
+<li><strong>Atmósfera y clima:</strong> armá un cuadro con los elementos del tiempo y el instrumento que mide cada uno.</li>
+<li><strong>Cambio climático:</strong> causas y tres acciones para cuidar la atmósfera.</li>
+<li><strong>Ecorregiones:</strong> nombrá cuatro ecorregiones argentinas y una característica de cada una.</li>
+<li><strong>Red alimentaria:</strong> armá una con un productor, dos consumidores y un descomponedor.</li>
+<li><strong>Nutrición:</strong> ¿qué diferencia hay entre autótrofos y heterótrofos?</li>
+<li><strong>Relaciones:</strong> dá un ejemplo de depredación, mutualismo y parasitismo.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña el Salmo 104:27-28?</li>
+</ol>
+</section>
+<section id="s13" class="level2">
+<h2>Semana 13 · La ciudad, un ecosistema</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Ciudad de Buenos Aires como ecosistema; las transformaciones de las ciudades y la protección de los ecosistemas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 297-300 · Mandioca Nacional 6, págs. 142-151</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Jeremías 29:7 · Apocalipsis 22:1-2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Reserva_Ecol%C3%B3gica_Costanera_Sur%2C_04.jpg?width=900" alt="Reserva Ecológica Costanera Sur" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Reserva%20Ecol%C3%B3gica%20Costanera%20Sur" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La Reserva Ecológica Costanera Sur, un área protegida dentro de la Ciudad de Buenos Aires. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Una ciudad también es un ecosistema, muy transformado por las personas: hay edificios, calles, plazas, árboles, aves, insectos, perros, gatos y millones de habitantes. Las ciudades consumen agua, energía y alimentos, y producen residuos y contaminación.</p>
+<p>Para proteger los ecosistemas se crean <strong>áreas protegidas</strong>. En la Ciudad de Buenos Aires está la <strong>Reserva Ecológica Costanera Sur</strong>, donde viven cientos de especies de aves. Cada uno puede ayudar: separar residuos, ahorrar agua y energía, plantar especies nativas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>La ciudad es un ecosistema transformado.</li>
+<li>Las áreas protegidas conservan la biodiversidad.</li>
+<li>Las especies nativas son las propias del lugar.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=300" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 297-300 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=142" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 142-151 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Safari urbano:</strong> recorré tu barrio y registrá cuántas especies de aves, árboles e insectos encontrás.</li>
+<li>Si podés, visitá una reserva natural o un parque y hacé un registro con fotos y dibujos.</li>
+<li>Diseñá un <strong>afiche</strong> con consejos para cuidar el ambiente en tu ciudad.</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué una ciudad es un ecosistema?</li>
+<li>¿Qué problemas ambientales tienen las ciudades?</li>
+<li>¿Para qué sirve la Reserva Ecológica?</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=NuV5URwW9GQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NuV5URwW9GQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NuV5URwW9GQ"><small>Martín Recorre</small>【4K】Buenos Aires - ASÍ está la RESERVA ECOLOGICA COSTANERA SUR en 2026 | Walking Tour</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La ciudad de Dios</strong></p>
+<p>Dios pide buscar el bien de la ciudad donde vivimos: “procurad la paz de la ciudad… y rogad por ella a Jehová” (Jeremías 29:7).</p>
+<p>La Biblia termina con una ciudad con un río de agua de vida y el árbol de la vida, “cuyas hojas eran para la sanidad de las naciones” (Apocalipsis 22:2): creación y ciudad en armonía.</p>
+<p><strong>Para conversar:</strong> ¿Qué podría hacer tu familia para cuidar tu barrio?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · La célula y el cuerpo humano</h1>
+<blockquote>
+<p><em>La célula y sus partes, los niveles de organización, los sentidos, el sistema nervioso y el sistema endocrino.</em> <strong>Semanas 14 a 18.</strong> <strong>Versículo de la unidad:</strong> “Te alabaré; porque formidables, maravillosas son tus obras” (Salmo 139:14).</p>
+</blockquote>
+<section id="s14" class="level2">
+<h2>Semana 14 · La célula</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La célula: descubrimiento, tamaño, forma, función y partes</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 152-155</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 139:13-16</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/RobertHookeMicrographia1665.jpg?width=900" alt="Dibujo de células de corcho de Robert Hooke" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Dibujo%20de%20c%C3%A9lulas%20de%20corcho%20de%20Robert%20Hooke" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Las «celdas» de corcho que <strong>Robert Hooke</strong> dibujó en 1665: así se descubrieron las células. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>célula</strong> es la unidad más pequeña de los seres vivos: todos estamos formados por células. Fueron descubiertas en 1665 por <strong>Robert Hooke</strong>, que observó un pedazo de corcho con un microscopio y vio pequeñas «celdas».</p>
+<p>Toda célula tiene una <strong>membrana</strong> que la rodea, un <strong>citoplasma</strong> donde ocurren sus funciones y material genético. En muchas células, ese material está dentro de un <strong>núcleo</strong>. Las células vegetales tienen además una pared celular y cloroplastos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Célula: unidad de vida.</li>
+<li>Partes: membrana, citoplasma, núcleo.</li>
+<li>Célula vegetal: pared celular y cloroplastos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=152" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 152-155 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá una <strong>maqueta de célula</strong> con gelatina y frutas o golosinas que representen sus partes.</li>
+<li>Investigá la historia de Robert Hooke y Anton van Leeuwenhoek y contala oralmente.</li>
+<li>Hacé un <strong>cuadro comparativo</strong> entre célula animal y célula vegetal.</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la célula?</li>
+<li>¿Quién descubrió las células y cómo?</li>
+<li>¿Qué diferencias hay entre la célula animal y la vegetal?</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=aoj9oTvVJ8o" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/aoj9oTvVJ8o/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=aoj9oTvVJ8o"><small>Smile and Learn - Español</small>La célula para niños - Tipos, estructura, funciones y partes  - Ciencia para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Ps54eXe8YHY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Ps54eXe8YHY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Ps54eXe8YHY"><small>Happy Learning Español</small>La célula y sus partes. Vídeos educativos para niños.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Entretejido en secreto</strong></p>
+<p>“Porque tú formaste mis entrañas; Tú me hiciste en el vientre de mi madre… Mi embrión vieron tus ojos” (Salmo 139:13, 16).</p>
+<p>Cada una de las billones de células de tu cuerpo fue pensada por Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué te asombra de saber que estás formado por tantas células?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · De la célula al organismo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Organismos unicelulares y pluricelulares; niveles de organización; observar células al microscopio</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 156-161</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corintios 12:14-18</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bryum_capillare_leaf_cells.jpg?width=900" alt="Células de una hoja de musgo al microscopio" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=C%C3%A9lulas%20de%20una%20hoja%20de%20musgo%20al%20microscopio" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Células de una hoja de musgo vistas al microscopio: se ven los cloroplastos verdes. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Algunos seres vivos están formados por una sola célula: son <strong>unicelulares</strong>, como las bacterias y muchas algas. Otros, como las plantas y los animales, son <strong>pluricelulares</strong>: tienen millones de células que se organizan en niveles.</p>
+<p>Las células forman <strong>tejidos</strong>; los tejidos forman <strong>órganos</strong>; los órganos forman <strong>sistemas</strong>; y los sistemas forman el <strong>organismo</strong>. Las plantas tienen tejidos de sostén y de conducción que les permiten mantenerse erguidas y transportar el agua.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Unicelular: una célula. Pluricelular: muchas.</li>
+<li>Célula → tejido → órgano → sistema → organismo.</li>
+<li>El microscopio permite ver las células.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=156" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 156-161 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Laboratorio de Mandioca (pág. 160):</strong> observá células de cebolla con un microscopio o una lupa potente, con ayuda de un adulto.</li>
+<li>Armá una <strong>escalera de niveles de organización</strong> con dibujos.</li>
+<li>Poné un tallo de apio en agua con colorante y observá después de un día cómo sube el agua.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre unicelulares y pluricelulares?</li>
+<li>Ordená los niveles de organización.</li>
+<li>¿Qué observaste en el experimento del apio? ¿Por qué pasó?</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=0tTJbBi3Zbw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0tTJbBi3Zbw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0tTJbBi3Zbw"><small>Smile and Learn - Español</small>Las célula eucariotas y sus partes para niños - Célula animal y vegetal</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=sqgn1xolxpI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/sqgn1xolxpI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=sqgn1xolxpI"><small>Es Ciencia </small>Célula Animal y Vegetal</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Muchos miembros, un cuerpo</strong></p>
+<p>“Además, el cuerpo no es un solo miembro, sino muchos… Mas ahora Dios ha colocado los miembros cada uno de ellos en el cuerpo, como él quiso” (1 Corintios 12:14, 18).</p>
+<p>Como las células en un organismo, cada creyente tiene su lugar en la iglesia.</p>
+<p><strong>Para conversar:</strong> ¿Qué «función» cumplís en tu familia o en tu iglesia?</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · Los sentidos y el sistema nervioso</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Relaciones con el medio: los órganos de los sentidos y el sistema nervioso</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 162-163 · Mandioca Nacional 6, págs. 168-169</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 20:12 · Salmo 34:8</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Complete_neuron_cell_diagram_en.svg?width=900" alt="Esquema de una neurona" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Esquema%20de%20una%20neurona" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una <strong>neurona</strong>, la célula del sistema nervioso que transmite la información. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Nos relacionamos con el ambiente gracias a los <strong>sentidos</strong>: la vista (ojos), el oído (oídos), el olfato (nariz), el gusto (lengua) y el tacto (piel). Los órganos de los sentidos tienen <strong>receptores</strong> que captan estímulos: luz, sonido, olores, sabores, temperatura.</p>
+<p>Esa información viaja por los <strong>nervios</strong> hasta el <strong>sistema nervioso central</strong> (encéfalo y médula espinal), que la interpreta y envía órdenes a los músculos. El encéfalo controla también la memoria, el pensamiento y las emociones.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Estímulo → receptor → nervio → encéfalo → respuesta.</li>
+<li>Sistema nervioso central: encéfalo y médula espinal.</li>
+<li>Los actos reflejos son respuestas rápidas e involuntarias.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=162" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 162-163 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=168" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 168-169 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Laboratorio de los sentidos:</strong> con los ojos vendados, identificá alimentos por el gusto y el olfato, y objetos por el tacto.</li>
+<li>Medí tu <strong>tiempo de reacción</strong>: un familiar suelta una regla y vos la atrapás. Registrá en qué centímetro la agarrás.</li>
+<li>Repasá los temas de las semanas 13 a 16 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá los cinco sentidos y su órgano.</li>
+<li>¿Qué camino recorre la información desde un estímulo hasta una respuesta?</li>
+<li>¿Qué es un acto reflejo? Dá un ejemplo.</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=lXoLoeSwivI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/lXoLoeSwivI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=lXoLoeSwivI"><small>Happy Learning Español</small>El Sistema Nervioso | Videos Educativos para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=IhO5Je1Puyw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/IhO5Je1Puyw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=IhO5Je1Puyw"><small>Smile and Learn - Español</small>Los sentidos para niños  - El gusto, el tacto, la vista, el oído y el olfato</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El oído que oye y el ojo que ve</strong></p>
+<p>“El oído que oye, y el ojo que ve, Ambas cosas igualmente ha hecho Jehová” (Proverbios 20:12).</p>
+<p>Los sentidos nos permiten disfrutar la creación: “Gustad, y ved que es bueno Jehová” (Salmo 34:8).</p>
+<p><strong>Para conversar:</strong> ¿Qué es lo más lindo que viste, oíste u oliste esta semana?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Ciencias Naturales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Ciudad:</strong> ¿por qué es un ecosistema? Nombrá dos problemas ambientales urbanos.</li>
+<li><strong>Célula:</strong> dibujá una célula y señalá sus partes.</li>
+<li><strong>Comparación:</strong> célula animal y vegetal.</li>
+<li><strong>Niveles:</strong> ordená: órgano, célula, sistema, tejido, organismo.</li>
+<li><strong>Sentidos:</strong> explicá el camino de un estímulo hasta la respuesta.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Proverbios 20:12?</li>
+</ol>
+</section>
+<section id="s17" class="level2">
+<h2>Semana 17 · Los mensajeros químicos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El sistema endocrino: glándulas y hormonas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 164-165</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Filipenses 4:6-7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<p>El <strong>sistema endocrino</strong> está formado por <strong>glándulas</strong> (hipófisis, tiroides, páncreas, suprarrenales y otras) que producen <strong>hormonas</strong>: sustancias que viajan por la sangre y regulan funciones como el crecimiento, el uso de la energía y la respuesta ante el peligro.</p>
+<p>Por ejemplo, la insulina del páncreas regula el azúcar en la sangre, y la adrenalina de las suprarrenales nos prepara para reaccionar ante un susto. El sistema endocrino trabaja coordinado con el sistema nervioso.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Glándulas → hormonas → sangre → órganos.</li>
+<li>Insulina: regula el azúcar. Adrenalina: respuesta al peligro.</li>
+<li>Sistema nervioso: rápido. Sistema endocrino: más lento y duradero.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=164" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 164-165 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Ubicá en una silueta del cuerpo las principales glándulas.</li>
+<li>Armá un <strong>cuadro comparativo</strong> entre el sistema nervioso y el endocrino.</li>
+<li>Investigá qué es la diabetes y cómo se cuida una persona que la tiene.</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué son las hormonas?</li>
+<li>Nombrá tres glándulas y qué hormona producen.</li>
+<li>¿En qué se diferencia el sistema endocrino del nervioso?</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=2vHIMtKFuGk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/2vHIMtKFuGk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=2vHIMtKFuGk"><small>BIOTUBE Ciencia Animada</small>🟥SISTEMA ENDOCRINO 💚EXPLICADO FÁCIL🧠GLÁNDULAS Y HORMONAS🟥</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La paz que guarda el corazón</strong></p>
+<p>Ante un susto, la adrenalina nos acelera. La Biblia nos enseña qué hacer con la ansiedad: “Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias.</p>
+<p>Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús” (Filipenses 4:6-7).</p>
+<p><strong>Para conversar:</strong> ¿Qué hacés cuando te sentís nervioso o con miedo?</p>
+</div>
+</section>
+</section>
+<section id="s18" class="level2">
+<h2>Semana 18 · Cambios físicos y químicos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Transformación de la materia: cambios físicos y químicos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 178-181</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>2 Corintios 5:17 · Romanos 12:2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rusty_scraps_of_iron.jpg?width=900" alt="Hierro oxidado" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Hierro%20oxidado" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Hierro oxidado: la oxidación es un <strong>cambio químico</strong>. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En un <strong>cambio físico</strong>, el material sigue siendo el mismo aunque cambie su forma o su estado: el hielo que se derrite sigue siendo agua; el papel recortado sigue siendo papel. Muchos son reversibles.</p>
+<p>En un <strong>cambio químico</strong>, los materiales se transforman en otros nuevos, con propiedades diferentes: al quemar papel se forman cenizas y gases; al cocinar una torta, la masa se transforma. Suele haber cambios de color, olor, temperatura o formación de gases. En general son irreversibles.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Físico: mismo material. Químico: material nuevo.</li>
+<li>Señales de cambio químico: color, olor, gas, temperatura, luz.</li>
+<li>La combustión y la oxidación son cambios químicos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=178" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 178-181 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> mezclá bicarbonato y vinagre en una botella con un globo en el pico. ¿Qué pasa? ¿Es un cambio físico o químico?</li>
+<li>Clasificá diez cambios de la cocina en físicos o químicos (derretir manteca, tostar pan, cortar fruta, freír un huevo…).</li>
+<li>Dejá un clavo en agua durante una semana y observá la oxidación.</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre un cambio físico y uno químico?</li>
+<li>Clasificá: hielo que se derrite, pan que se tuesta, hierro que se oxida, azúcar que se disuelve.</li>
+<li>¿Qué señales indican un cambio químico?</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=yUNl64QGzII" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/yUNl64QGzII/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=yUNl64QGzII"><small>A Cierta Ciencia</small>💧 Cambios Físicos y Químicos 🔥  [Fácil y Rápido] | QUÍMICA |</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=UZRcNyCeydw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/UZRcNyCeydw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=UZRcNyCeydw"><small>Aula chachi</small>La Materia | Cambios Físicos y Químicos | Aula chachi - Vídeos educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Transformados</strong></p>
+<p>Un cambio químico produce algo nuevo. La Biblia dice: “si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron; he aquí todas son hechas nuevas” (2 Corintios 5:17).</p>
+<p>“No os conforméis a este siglo, sino transformaos por medio de la renovación de vuestro entendimiento” (Romanos 12:2).</p>
+<p><strong>Para conversar:</strong> ¿Qué cambios hace Dios en el corazón de una persona?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · El cielo y los planetas</h1>
+<blockquote>
+<p><em>Los astros en el cielo, los modelos cosmológicos de la Antigüedad y la modernidad, el sistema solar y lo que hay más allá.</em> <strong>Semanas 19 a 24.</strong> <strong>Versículo de la unidad:</strong> “Los cielos cuentan la gloria de Dios, Y el firmamento anuncia la obra de sus manos” (Salmo 19:1).</p>
+</blockquote>
+<section id="s19" class="level2">
+<h2>Semana 19 · El cielo de día y de noche</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los astros en el cielo diurno y nocturno: estrellas y planetas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 314-317</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 15:5 · Isaías 40:26</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Milky_Way_from_Los_Gigantes.jpg?width=900" alt="La Vía Láctea vista desde las sierras de Córdoba" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=La%20V%C3%ADa%20L%C3%A1ctea%20vista%20desde%20las%20sierras%20de%20C%C3%B3rdoba" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La Vía Láctea vista desde Los Gigantes, en Córdoba. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Durante el día vemos el Sol y a veces la Luna. De noche aparecen miles de <strong>estrellas</strong>, que son soles muy lejanos con luz propia, y algunos <strong>planetas</strong>, que no tienen luz propia: brillan porque reflejan la luz del Sol.</p>
+<p>¿Cómo diferenciarlos? Las estrellas titilan; los planetas brillan con luz más fija. Además, los planetas cambian de posición entre las estrellas de una noche a otra (la palabra «planeta» significa «errante»). Venus, Marte, Júpiter y Saturno se ven a simple vista.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Estrella: luz propia. Planeta: refleja la luz del Sol.</li>
+<li>Las estrellas titilan; los planetas, no tanto.</li>
+<li>Venus es el «lucero» del amanecer o del atardecer.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=317" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 314-317 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Salí una noche despejada con tu familia y buscá la <strong>Cruz del Sur</strong>, las Tres Marías y algún planeta. Dibujalos.</li>
+<li>Usá con un adulto el programa gratuito <strong>Stellarium</strong> para identificar los astros visibles hoy.</li>
+<li>Llevá un registro de la posición de un planeta durante una semana.</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre una estrella y un planeta?</li>
+<li>¿Cómo podés reconocer un planeta en el cielo?</li>
+<li>¿Qué astros observaste?</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=8oyPWLVv3_4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8oyPWLVv3_4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8oyPWLVv3_4"><small>Happy Learning Español</small>El universo, estrellas y galaxias. Vídeos educativos para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=gJyZJ42g5UM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/gJyZJ42g5UM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=gJyZJ42g5UM"><small>CNTV Infantil</small>Estrellas - Camaleón y las naturales ciencias</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Mirá el cielo</strong></p>
+<p>Dios llevó a Abraham afuera y le dijo: “Mira ahora los cielos, y cuenta las estrellas, si las puedes contar… Así será tu descendencia” (Génesis 15:5).</p>
+<p>“Levantad en alto vuestros ojos, y mirad quién creó estas cosas; él saca y cuenta su ejército; a todas llama por sus nombres” (Isaías 40:26).</p>
+<p><strong>Para conversar:</strong> ¿Qué sentís cuando mirás un cielo lleno de estrellas?</p>
+</div>
+</section>
+</section>
+<section id="s20" class="level2">
+<h2>Semana 20 · Modelos de la Antigüedad</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Modelos cosmológicos en la Antigüedad: el modelo geocéntrico</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 318-319</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaías 55:8-9</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cellarius_ptolemaic_system.jpg?width=900" alt="Grabado del sistema geocéntrico de Ptolomeo" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Grabado%20del%20sistema%20geoc%C3%A9ntrico%20de%20Ptolomeo" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>modelo geocéntrico</strong> de Ptolomeo en un atlas de 1660: la Tierra en el centro. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Desde la Antigüedad, las personas intentaron explicar cómo es el universo. Los griegos, como Aristóteles y luego <strong>Ptolomeo</strong> (siglo II), propusieron el <strong>modelo geocéntrico</strong>: la Tierra estaba quieta en el centro y el Sol, la Luna, los planetas y las estrellas giraban a su alrededor.</p>
+<p>Ese modelo explicaba bastante bien lo que se veía a simple vista y se usó durante casi 1.500 años. Un <strong>modelo científico</strong> es una explicación que se acepta mientras sirve, y se cambia cuando nuevas observaciones muestran que hay uno mejor.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Geocéntrico: la Tierra en el centro.</li>
+<li>Ptolomeo lo perfeccionó en el siglo II.</li>
+<li>Los modelos científicos pueden cambiar con nuevas evidencias.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=321" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 318-319 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Representá el modelo geocéntrico con una pelota en el centro y otras girando alrededor.</li>
+<li>Armá una <strong>línea de tiempo</strong> de los modelos del universo (seguila completando la semana que viene).</li>
+<li>Repasá los temas de las semanas 17 a 20 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué decía el modelo geocéntrico?</li>
+<li>¿Por qué fue aceptado durante tanto tiempo?</li>
+<li>¿Qué es un modelo científico?</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=DAzmH0i4bXs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/DAzmH0i4bXs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=DAzmH0i4bXs"><small>A Cierta Ciencia</small>🌎Teoría Geocéntrica y Heliocéntrica🌞 [Fácil y Rápido] | FÍSICA |</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=40Mp-N4YJM0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/40Mp-N4YJM0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=40Mp-N4YJM0"><small>Ciencias con la Bióloga Elena</small>Geocentrismo y Heliocentrismo</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Más altos que nuestros pensamientos</strong></p>
+<p>Los modelos humanos cambian porque nuestro conocimiento es limitado. Dios dice: “Como son más altos los cielos que la tierra, así son mis caminos más altos que vuestros caminos, y mis pensamientos más que vuestros pensamientos” (Isaías 55:9).</p>
+<p>La ciencia avanza con humildad; la Palabra de Dios permanece.</p>
+<p><strong>Para conversar:</strong> ¿Por qué es importante ser humildes cuando aprendemos?</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Ciencias Naturales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Sistema endocrino:</strong> ¿qué son las hormonas? Nombrá dos.</li>
+<li><strong>Cambios:</strong> clasificá en físicos o químicos: tostar pan, derretir chocolate, oxidar un clavo, cortar papel.</li>
+<li><strong>Experimento:</strong> ¿qué pasó al mezclar bicarbonato y vinagre? ¿Qué tipo de cambio es?</li>
+<li><strong>Astros:</strong> ¿cómo se distingue una estrella de un planeta en el cielo?</li>
+<li><strong>Modelo geocéntrico:</strong> ¿qué decía y quién lo perfeccionó?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña 2 Corintios 5:17?</li>
+</ol>
+</section>
+<section id="s21" class="level2">
+<h2>Semana 21 · La revolución de Copérnico y Galileo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Modelos cosmológicos en la modernidad: el modelo heliocéntrico</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 320-321</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 8:3-4 · Proverbios 25:2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/1661_Cellarius%27s_chart_illustrating_Copernicus%27_heliocentric_model_of_the_universe.jpg?width=900" alt="Grabado del modelo heliocéntrico de Copérnico" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Grabado%20del%20modelo%20helioc%C3%A9ntrico%20de%20Cop%C3%A9rnico" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>modelo heliocéntrico</strong> de Copérnico en el mismo atlas: el Sol en el centro. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En 1543, <strong>Nicolás Copérnico</strong> propuso el <strong>modelo heliocéntrico</strong>: el Sol en el centro y la Tierra, que gira sobre sí misma, dando vueltas a su alrededor como los demás planetas.</p>
+<p><strong>Galileo Galilei</strong> usó el telescopio (1609-1610) y vio las lunas de Júpiter y las fases de Venus, que apoyaban a Copérnico. <strong>Johannes Kepler</strong> descubrió que las órbitas son elipses. Los tres eran creyentes: Kepler decía que la ciencia era «pensar los pensamientos de Dios después de Él».</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Heliocéntrico: el Sol en el centro.</li>
+<li>Copérnico (1543), Galileo (telescopio, 1609), Kepler (órbitas elípticas).</li>
+<li>Las observaciones con telescopio apoyaron el nuevo modelo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=323" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 320-321 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro comparativo</strong> entre el modelo geocéntrico y el heliocéntrico.</li>
+<li>Hacé una <strong>ficha biográfica</strong> de Copérnico, Galileo o Kepler.</li>
+<li>Construí un telescopio sencillo con dos lupas y un tubo de cartón (con un adulto, y nunca mirando al Sol).</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué propuso Copérnico?</li>
+<li>¿Qué observó Galileo con el telescopio?</li>
+<li>¿Qué quería decir Kepler con «pensar los pensamientos de Dios»?</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ZJ8DGi5htXw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ZJ8DGi5htXw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ZJ8DGi5htXw"><small>Shackleton Kids</small>Galileo Galilei | Biografía en cuento para niños | Shackleton Kids</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=WrIisod49Rk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/WrIisod49Rk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=WrIisod49Rk"><small>Cerebralia</small>La teoría geocéntrica y heliocéntrica</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La gloria de investigar</strong></p>
+<p>“Cuando veo tus cielos, obra de tus dedos, La luna y las estrellas que tú formaste, Digo: ¿Qué es el hombre, para que tengas de él memoria?” (Salmo 8:3-4).</p>
+<p>“Gloria de Dios es encubrir un asunto; Pero honra del rey es escudriñarlo” (Proverbios 25:2). Investigar la creación es una forma de honrar a Dios.</p>
+<p><strong>Para conversar:</strong> ¿Por qué un cristiano puede disfrutar de la ciencia?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · El sistema solar</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Características y componentes del sistema solar</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 322-323 · Mandioca Nacional 6, págs. 210-215</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Job 38:4-7 · Isaías 45:18</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Moons_of_solar_system_v7.jpg?width=900" alt="Comparación de las lunas del sistema solar" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Comparaci%C3%B3n%20de%20las%20lunas%20del%20sistema%20solar" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Las principales lunas del sistema solar comparadas con la Tierra y su Luna. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>sistema solar</strong> está formado por el <strong>Sol</strong>, una estrella, y todo lo que gira a su alrededor: ocho <strong>planetas</strong> (Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno), sus satélites, planetas enanos como Plutón, asteroides y cometas.</p>
+<p>Los planetas <strong>interiores</strong> son rocosos y pequeños; los <strong>exteriores</strong> son gigantes gaseosos o helados. Todos giran sobre sí mismos (rotación) y alrededor del Sol (traslación). La Tierra es el único planeta conocido con agua líquida y vida.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>8 planetas: 4 rocosos y 4 gigantes.</li>
+<li>Rotación: sobre su eje. Traslación: alrededor del Sol.</li>
+<li>Plutón es un planeta enano desde 2006.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=325" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 322-323 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=210" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 210-215 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Construí una <strong>maqueta del sistema solar</strong> con pelotitas de telgopor pintadas.</li>
+<li>Armá una <strong>ficha</strong> de cada planeta: tamaño, distancia al Sol, duración del año, una curiosidad.</li>
+<li><strong>Lección oral:</strong> presentá tu planeta favorito.</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá los planetas en orden desde el Sol.</li>
+<li>¿Qué diferencia hay entre planetas interiores y exteriores?</li>
+<li>¿Qué hace especial a la Tierra?</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ZykXgSqet6A" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ZykXgSqet6A/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ZykXgSqet6A"><small>Happy Learning Español</small>El Sistema Solar | Videos Educativos para Niños  | Happy Learning</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=mBQ7EShiVfI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/mBQ7EShiVfI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=mBQ7EShiVfI"><small>Happy Learning Español</small>El Sistema Solar para Niños | Happy Learning 🌍🪐✨</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Formada para ser habitada</strong></p>
+<p>Dios le preguntó a Job: “¿Dónde estabas tú cuando yo fundaba la tierra?… cuando alababan todas las estrellas del alba” (Job 38:4, 7).</p>
+<p>Isaías dice que Dios “formó la tierra… no la creó en vano, para que fuese habitada la creó” (Isaías 45:18). La Tierra tiene todo lo necesario para la vida.</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas de la Tierra permiten que haya vida?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · Distancias enormes</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unidades de medida y escalas del sistema solar</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 324-325</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 103:11-12</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Solar_System_scale.jpg?width=900" alt="Escala del sistema solar" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Escala%20del%20sistema%20solar" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Los tamaños del Sol y los planetas a escala. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Las distancias en el espacio son tan grandes que se usan unidades especiales. La <strong>unidad astronómica</strong> (UA) es la distancia media entre la Tierra y el Sol: unos 150 millones de kilómetros. Neptuno está a unas 30 UA.</p>
+<p>Para representar el sistema solar en un modelo hay que usar una <strong>escala</strong>. Si el Sol fuera una pelota de 1 metro, la Tierra sería una bolita de 9 mm a más de 100 metros de distancia, ¡y Neptuno estaría a 3 kilómetros!</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1 UA ≈ 150.000.000 km.</li>
+<li>La luz del Sol tarda unos 8 minutos en llegar a la Tierra.</li>
+<li>En las maquetas, tamaños y distancias suelen estar en escalas distintas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=327" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 324-325 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá en un pasillo largo o en la vereda un <strong>modelo a escala de distancias</strong> del sistema solar con papelitos (1 UA = 1 metro).</li>
+<li>Calculá cuánto tardaría un auto a 100 km/h en llegar al Sol.</li>
+<li>Investigá qué es un año luz.</li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es una unidad astronómica?</li>
+<li>¿Por qué se usan escalas para representar el sistema solar?</li>
+<li>¿Cuánto tarda la luz del Sol en llegar a la Tierra?</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=pS7p6FfU4bE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/pS7p6FfU4bE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=pS7p6FfU4bE"><small>Smile and Learn - Español</small>El Sistema Solar para niños | Planeta a planeta | Recopilación</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Tan alto como los cielos</strong></p>
+<p>“Porque como la altura de los cielos sobre la tierra, Engrandeció su misericordia sobre los que le temen. Cuanto está lejos el oriente del occidente, Hizo alejar de nosotros nuestras rebeliones” (Salmo 103:11-12).</p>
+<p>Las distancias del universo son una imagen del amor inmenso de Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué te dice este salmo sobre el perdón de Dios?</p>
+</div>
+</section>
+</section>
+<section id="s24" class="level2">
+<h2>Semana 24 · Más allá del sistema solar</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Estrellas, galaxias y el universo</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 326-327 · Mandioca Nacional 6, págs. 216-223</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 19:1-4 · Salmo 147:4</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Southern_Night_Sky_%2832391872002%29.jpg?width=900" alt="Cielo nocturno del hemisferio sur" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Cielo%20nocturno%20del%20hemisferio%20sur" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El cielo nocturno del hemisferio sur, con la Vía Láctea. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Más allá del sistema solar hay miles de millones de estrellas. El Sol es una de las aproximadamente 200 mil millones de estrellas de nuestra galaxia, la <strong>Vía Láctea</strong>, que vemos como una franja blanca en el cielo oscuro.</p>
+<p>Y hay miles de millones de <strong>galaxias</strong>. Desde el hemisferio sur se ven a simple vista las <strong>Nubes de Magallanes</strong>, dos galaxias vecinas. Los telescopios espaciales siguen descubriendo maravillas del universo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Galaxia: enorme conjunto de estrellas, gas y polvo.</li>
+<li>Nuestra galaxia es la Vía Láctea.</li>
+<li>Las Nubes de Magallanes se ven desde la Argentina.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=329" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 326-327 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=216" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 216-223 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Si podés, salí al campo una noche sin luna y buscá la Vía Láctea y las Nubes de Magallanes.</li>
+<li><strong>Laboratorio de Mandioca (pág. 222):</strong> hacé la experiencia para apreciar los conjuntos de estrellas.</li>
+<li>Repasá los temas de las semanas 13 a 24 para la integradora.</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es una galaxia?</li>
+<li>¿Cómo se llama nuestra galaxia?</li>
+<li>¿Qué galaxias se ven a simple vista desde la Argentina?</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=m8CyNvH_3RA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/m8CyNvH_3RA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=m8CyNvH_3RA"><small>CNTV Infantil</small>Galaxias - Camaleón y las naturales ciencias</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=8oyPWLVv3_4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8oyPWLVv3_4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8oyPWLVv3_4"><small>Happy Learning Español</small>El universo, estrellas y galaxias. Vídeos educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Los cielos cuentan</strong></p>
+<p>“Los cielos cuentan la gloria de Dios… No hay lenguaje, ni palabras, Ni es oída su voz. Por toda la tierra salió su voz” (Salmo 19:1, 3-4).</p>
+<p>El Dios que hizo miles de millones de galaxias “cuenta el número de las estrellas” y también “sana a los quebrantados de corazón” (Salmo 147:3-4).</p>
+<p><strong>Para conversar:</strong> ¿Cómo puede un Dios tan grande cuidar de cada persona?</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Ciencias Naturales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Célula y organismo:</strong> explicá los niveles de organización con un ejemplo del cuerpo humano.</li>
+<li><strong>Coordinación:</strong> compará el sistema nervioso y el endocrino.</li>
+<li><strong>Modelos del universo:</strong> cuadro comparativo del geocéntrico y el heliocéntrico (quién, cuándo, qué decía).</li>
+<li><strong>Galileo y Kepler:</strong> ¿qué aportó cada uno?</li>
+<li><strong>Sistema solar:</strong> nombrá los planetas y clasificalos en interiores y exteriores.</li>
+<li><strong>Distancias:</strong> ¿qué es la unidad astronómica?</li>
+<li><strong>Universo:</strong> ¿qué es una galaxia? ¿Qué galaxias se ven desde la Argentina?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice el Salmo 19:1?</li>
+</ol>
+</section>
+</section>
+<section id="u5" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Unidad 5 · Materia y energía</h1>
+<blockquote>
+<p><em>Los cambios químicos, las fuentes de energía, los materiales y el calor, los cambios de estado y la electricidad.</em> <strong>Semanas 25 a 32.</strong> <strong>Versículo de la unidad:</strong> “Porque en él fueron creadas todas las cosas… y todas las cosas en él subsisten” (Colosenses 1:16-17).</p>
+</blockquote>
+<section id="s25" class="level2">
+<h2>Semana 25 · Fuego y óxido</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cambios químicos: la combustión y la oxidación de los metales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 182-185</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Éxodo 3:2-5 · Mateo 6:19-20</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>combustión</strong> es un cambio químico en el que un material (el combustible: madera, gas, papel) reacciona con el oxígeno del aire y libera calor y luz. Para que haya fuego se necesitan tres cosas: <strong>combustible, oxígeno y calor</strong> (el «triángulo del fuego»).</p>
+<p>La <strong>oxidación</strong> es otro cambio químico: el hierro, en contacto con el oxígeno y la humedad, se transforma en óxido (herrumbre). Por eso se pintan las rejas y se protegen los metales.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Triángulo del fuego: combustible + oxígeno + calor.</li>
+<li>Para apagar un fuego hay que quitar uno de los tres.</li>
+<li>La oxidación del hierro necesita oxígeno y humedad.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=182" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 182-185 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento (con un adulto):</strong> encendé una vela y tapala con un frasco. ¿Qué pasa? ¿Por qué?</li>
+<li>Poné clavos en tres frascos: uno seco, uno con agua y uno con aceite. Observá cuál se oxida después de una semana.</li>
+<li>Revisá con tu familia el plan de seguridad contra incendios de tu casa.</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué se necesita para que haya combustión?</li>
+<li>¿Por qué se apagó la vela?</li>
+<li>¿Cómo se puede evitar la oxidación?</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=5lFcdILVwZM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/5lFcdILVwZM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=5lFcdILVwZM"><small>Clases Particulares en Ávila</small>🔥 CAMBIOS FÍSICOS y QUÍMICOS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La zarza que no se consumía</strong></p>
+<p>Moisés vio “que la zarza ardía en fuego, y la zarza no se consumía” (Éxodo 3:2). Era una señal de la presencia de Dios, que no depende de las leyes naturales.</p>
+<p>Jesús enseñó a no hacer tesoros “donde la polilla y el orín corrompen” (Mateo 6:19): las cosas materiales se oxidan; lo que hacemos para Dios permanece.</p>
+<p><strong>Para conversar:</strong> ¿Qué tesoros no se oxidan nunca?</p>
+</div>
+</section>
+</section>
+<section id="s26" class="level2">
+<h2>Semana 26 · Fuentes de energía</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La energía: clases, fuentes renovables y no renovables</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 186-193</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaías 40:28-31</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ground_mounted_solar_panels.gk.jpg?width=900" alt="Paneles solares" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Paneles%20solares" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Paneles solares: transforman la luz del Sol en electricidad, una <strong>energía renovable</strong>. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>energía</strong> es la capacidad de producir cambios: mover, calentar, iluminar. Se presenta de muchas formas (eléctrica, térmica, lumínica, química, de movimiento) y se <strong>transforma</strong> de una forma en otra.</p>
+<p>Las <strong>fuentes de energía</strong> pueden ser <strong>no renovables</strong> (petróleo, gas, carbón: se agotan y contaminan) o <strong>renovables</strong> (solar, eólica, hidráulica: se renuevan y contaminan menos). En la Argentina hay represas, parques eólicos en la Patagonia y parques solares en la Puna.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Energía: capacidad de producir cambios.</li>
+<li>Renovables: Sol, viento, agua. No renovables: petróleo, gas, carbón.</li>
+<li>La energía se transforma, no desaparece.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=186" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 186-193 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Laboratorio de Mandioca (pág. 192):</strong> construí una <strong>cocina solar</strong> con una caja, papel aluminio y film.</li>
+<li>Hacé una lista de los aparatos de tu casa y qué transformación de energía hace cada uno.</li>
+<li>Investigá un parque eólico o solar de la Argentina y armá una ficha.</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la energía?</li>
+<li>Clasificá en renovables y no renovables: sol, petróleo, viento, gas, agua de un río, carbón.</li>
+<li>¿Qué transformación de energía ocurre en una lamparita? ¿Y en un ventilador?</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=4eEri5RivV8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4eEri5RivV8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4eEri5RivV8"><small>Smile and Learn - Español</small>Las energías renovables - Tipos de energía para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=C-ITkxudw70" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/C-ITkxudw70/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=C-ITkxudw70"><small>CNTV Infantil</small>Energías renovables - Explicado para niños: Planeta Darwin</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Nuevas fuerzas</strong></p>
+<p>Las fuentes no renovables se agotan, pero la fuerza de Dios no: “El Dios eterno es Jehová, el cual creó los confines de la tierra. No desfallece, ni se fatiga con cansancio” (Isaías 40:28).</p>
+<p>“Los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas” (Isaías 40:31).</p>
+<p><strong>Para conversar:</strong> ¿Cuándo necesitás que Dios te dé nuevas fuerzas?</p>
+</div>
+</section>
+</section>
+<section id="s27" class="level2">
+<h2>Semana 27 · El calor y los materiales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las interacciones entre los materiales y el calor; conductores y aislantes térmicos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 328-331 · Mandioca Nacional 6, págs. 194-195</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Apocalipsis 3:15-16 · Romanos 12:11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<p>El <strong>calor</strong> es la energía que pasa de un cuerpo más caliente a otro más frío, hasta que los dos tienen la misma temperatura (<strong>equilibrio térmico</strong>).</p>
+<p>Algunos materiales, como los metales, dejan pasar fácilmente el calor: son <strong>conductores</strong>. Otros, como la madera, el plástico, la lana o el telgopor, lo conducen mal: son <strong>aislantes</strong>. Por eso las ollas tienen mango de madera o plástico y usamos abrigos de lana en invierno.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>El calor va del cuerpo más caliente al más frío.</li>
+<li>Conductores: metales. Aislantes: madera, plástico, lana, telgopor.</li>
+<li>Equilibrio térmico: igual temperatura.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=331" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 328-331 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=194" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 194-195 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> poné un cubito de hielo sobre una bandeja de metal y otro sobre una tabla de madera. ¿Cuál se derrite antes? ¿Por qué?</li>
+<li>Envolvé dos vasos con agua caliente, uno con una media de lana y otro sin nada. Medí la temperatura cada 10 minutos.</li>
+<li>Buscá en tu casa objetos diseñados para conducir o aislar el calor.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es el calor?</li>
+<li>¿Qué diferencia hay entre conductores y aislantes térmicos?</li>
+<li>Explicá el resultado del experimento de los cubitos.</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=2gYS4uC9xnU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/2gYS4uC9xnU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=2gYS4uC9xnU"><small>Mtro. Rubén de Luna</small>CONDUCCIÓN, CONVECCIÓN Y RADIACIÓN. Transferencia de calor 5°</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=2Z4EREJs0IU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/2Z4EREJs0IU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=2Z4EREJs0IU"><small>Es Ciencia </small>Transferencia de calor por conducción, convección y radiación</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Ni frío ni caliente</strong></p>
+<p>Jesús le dijo a una iglesia: “Yo conozco tus obras, que ni eres frío ni caliente. ¡Ojalá fueses frío o caliente!” (Apocalipsis 3:15). Quería que lo amaran con todo el corazón.</p>
+<p>“En lo que requiere diligencia, no perezosos; fervientes en espíritu, sirviendo al Señor” (Romanos 12:11).</p>
+<p><strong>Para conversar:</strong> ¿Qué significa ser «ferviente» en el amor a Dios?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · Dilatación y temperatura</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La dilatación y contracción de los materiales; la temperatura, los termómetros y las escalas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 332-335 · Mandioca Nacional 6, págs. 196-197</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 139:23-24</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Expansion_joint%2C_Hayle.jpg?width=900" alt="Junta de dilatación en un puente" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Junta%20de%20dilataci%C3%B3n%20en%20un%20puente" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una <strong>junta de dilatación</strong>: deja espacio para que el material se dilate con el calor. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Cuando los materiales se calientan, se <strong>dilatan</strong> (aumentan su tamaño); cuando se enfrían, se <strong>contraen</strong>. Por eso las vías del tren y los puentes tienen juntas de dilatación, y los cables de luz cuelgan más en verano.</p>
+<p>La <strong>temperatura</strong> indica cuán caliente o frío está un cuerpo, y se mide con el <strong>termómetro</strong>. Su líquido se dilata con el calor y sube por un tubo con una escala. En la Argentina usamos la escala <strong>Celsius</strong> (°C): el agua se congela a 0 °C y hierve a 100 °C.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Calor → dilatación. Frío → contracción.</li>
+<li>Termómetro: el líquido se dilata y sube.</li>
+<li>Celsius: 0 °C (hielo) y 100 °C (agua hirviendo).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=335" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 332-335 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=196" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 196-197 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento (con un adulto):</strong> poné un globo en una botella vacía y sumergila en agua caliente. Explicá con la dilatación.</li>
+<li>Construí un <strong>termómetro casero</strong> con una botella, agua con colorante, un sorbete y plastilina.</li>
+<li>Repasá los temas de las semanas 25 a 28 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la dilatación? Dá un ejemplo.</li>
+<li>¿Cómo funciona un termómetro?</li>
+<li>¿A qué temperatura se congela y hierve el agua en la escala Celsius?</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=wKQIsJUW9FY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/wKQIsJUW9FY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=wKQIsJUW9FY"><small>Cienciabit: Ciencia y Tecnología.</small>Dilatación Térmica. EXPERIMENTO.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Examíname</strong></p>
+<p>El termómetro mide lo que no vemos. David le pidió a Dios que «midiera» su corazón: “Examíname, oh Dios, y conoce mi corazón; Pruébame y conoce mis pensamientos; Y ve si hay en mí camino de perversidad, Y guíame en el camino eterno” (Salmo 139:23-24).</p>
+<p><strong>Para conversar:</strong> ¿Por qué es bueno pedirle a Dios que examine nuestro corazón?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Ciencias Naturales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Combustión:</strong> ¿qué tres cosas se necesitan? ¿Cómo se apaga un fuego?</li>
+<li><strong>Oxidación:</strong> ¿qué necesita el hierro para oxidarse?</li>
+<li><strong>Energía:</strong> clasificá en renovables y no renovables: solar, gas, eólica, petróleo, hidráulica.</li>
+<li><strong>Calor:</strong> ¿qué es un material conductor y uno aislante? Dá ejemplos.</li>
+<li><strong>Dilatación:</strong> ¿por qué las vías del tren tienen juntas?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué promete Isaías 40:31?</li>
+</ol>
+</section>
+<section id="s29" class="level2">
+<h2>Semana 29 · Estados y partículas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los estados de los materiales y el modelo de partículas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 336-339 · Mandioca Nacional 6, págs. 198-199</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Colosenses 3:14 · Efesios 4:3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<p>A temperatura ambiente, la manteca es sólida, el agua es líquida y el aire es gaseoso. El <strong>modelo de partículas</strong> explica por qué: en los sólidos, las partículas están muy unidas y ordenadas; en los líquidos, unidas pero desordenadas; en los gases, muy separadas.</p>
+<p>Las partículas se atraen entre sí. Cuanto más fuerte es la atracción, más difícil es separarlas, y más calor hace falta para cambiar de estado. Por eso el hierro necesita mucha más temperatura para fundirse que el hielo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Sólido: ordenado, vibración. Líquido: desordenado, deslizamiento. Gas: separado, movimiento libre.</li>
+<li>Las partículas se atraen.</li>
+<li>Cada material cambia de estado a una temperatura distinta.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=339" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 336-339 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=198" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 198-199 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Representá con tu familia (cada uno una partícula) los tres estados de la materia.</li>
+<li>Hacé una <strong>tabla</strong> de materiales de tu casa en cada estado.</li>
+<li>Dibujá en historieta qué les pasa a las partículas de un cubito que se derrite.</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo están las partículas en cada estado?</li>
+<li>¿Por qué el hierro necesita más calor que el hielo para fundirse?</li>
+<li>Dibujá las partículas del agua en los tres estados.</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=tcKDHuB7TD4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/tcKDHuB7TD4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=tcKDHuB7TD4"><small>¿Para  qué, Ruperto?</small>Modelo de Partículas. Estado sólido, líquido y gaseoso. Quimica CBC UNAM EBAU UAM</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=mYTGvgVS8M0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/mYTGvgVS8M0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=mYTGvgVS8M0"><small>maria cabrera</small>estados de la materia  teoría cinético molecular</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El vínculo perfecto</strong></p>
+<p>Las partículas de un sólido se mantienen unidas por la atracción. La Biblia dice que el amor es lo que nos une: “sobre todas estas cosas vestíos de amor, que es el vínculo perfecto” (Colosenses 3:14).</p>
+<p>“Solícitos en guardar la unidad del Espíritu en el vínculo de la paz” (Efesios 4:3).</p>
+<p><strong>Para conversar:</strong> ¿Qué mantiene unida a tu familia?</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · El calor cambia los estados</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los cambios de estado y la transferencia de energía</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 340-343 · Mandioca Nacional 6, págs. 200-201</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Pedro 1:6-7 · Malaquías 3:3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pot_of_boiling_water_on_the_stove.jpg?width=900" alt="Olla con agua hirviendo" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Olla%20con%20agua%20hirviendo" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Agua hirviendo: un cambio de estado de líquido a gas (vaporización). <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Para que ocurra un cambio de estado hay que dar o quitar energía. Al dar calor: <strong>fusión</strong> (sólido → líquido), <strong>vaporización</strong> (líquido → gas) y <strong>sublimación</strong> (sólido → gas, como la naftalina). Al quitar calor: <strong>solidificación</strong>, <strong>condensación</strong> y sublimación inversa.</p>
+<p>Mientras un material cambia de estado, su temperatura se mantiene constante: el hielo que se derrite está a 0 °C hasta que termina de fundirse. Toda la energía se usa para separar las partículas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Dar calor: fusión, vaporización, sublimación.</li>
+<li>Quitar calor: solidificación, condensación.</li>
+<li>Durante el cambio de estado la temperatura no cambia.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=343" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 340-343 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=200" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 200-201 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento (con un adulto):</strong> medí la temperatura de hielo derritiéndose cada 2 minutos y hacé un gráfico. ¿Qué observás?</li>
+<li>Hacé un <strong>esquema circular</strong> con todos los cambios de estado y flechas.</li>
+<li>Buscá ejemplos de cada cambio de estado en la cocina.</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá los cambios de estado al dar y al quitar calor.</li>
+<li>¿Qué es la sublimación? Dá un ejemplo.</li>
+<li>¿Por qué la temperatura no cambia mientras el hielo se derrite?</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=x2nKoFYolj8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/x2nKoFYolj8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=x2nKoFYolj8"><small>Smile and Learn - Español</small>Los cambios en los estados de la materia - Fusión, Vaporización, Condensación y Solidificación</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=huVPSc9X61E" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/huVPSc9X61E/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=huVPSc9X61E"><small>Happy Learning Español</small>LOS ESTADOS DE LA MATERIA Y SUS CAMBIOS. Sólido, líquido y gaseoso | Vídeos Educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Probados por el fuego</strong></p>
+<p>El oro se purifica con fuego: el calor separa las impurezas. Pedro dice que las pruebas sirven para que nuestra fe, “mucho más preciosa que el oro, el cual aunque perecedero se prueba con fuego, sea hallada en alabanza” (1 Pedro 1:7).</p>
+<p>Dios es como el refinador que “se sentará para afinar y limpiar la plata” (Malaquías 3:3).</p>
+<p><strong>Para conversar:</strong> ¿Cómo puede Dios usar una dificultad para hacernos crecer?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · Electricidad</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cargas eléctricas, electrización y circuitos eléctricos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 202-205</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 15:5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Lightning_cloud_to_cloud_%28aka%29.jpg?width=900" alt="Rayo entre nubes" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Rayo%20entre%20nubes" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un <strong>rayo</strong>: una enorme descarga eléctrica entre nubes. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La materia tiene <strong>cargas eléctricas</strong>, positivas y negativas. Al frotar un globo con el pelo, se carga y atrae papelitos: es la <strong>electrización por frotamiento</strong>. Las cargas iguales se repelen y las distintas se atraen. El rayo es una enorme descarga eléctrica.</p>
+<p>Para usar la electricidad, la corriente tiene que circular por un <strong>circuito cerrado</strong>: una fuente (pila), cables conductores, un receptor (lamparita) y un interruptor. Si el circuito se abre, la corriente se corta.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Cargas iguales se repelen; distintas se atraen.</li>
+<li>Circuito: pila + cables + lamparita + interruptor.</li>
+<li>¡Nunca experimentes con la electricidad de los enchufes!</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=202" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 202-205 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Laboratorio de Mandioca (pág. 208):</strong> frotá un globo y acercalo a papelitos, al pelo o a un hilo de agua.</li>
+<li>Armá un <strong>circuito eléctrico</strong> con una pila de 9 V o 1,5 V, cables y una lamparita LED. Agregale un interruptor con un clip.</li>
+<li>Dibujá el circuito con sus símbolos.</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué pasa cuando frotás un globo?</li>
+<li>¿Qué partes tiene un circuito eléctrico?</li>
+<li>¿Por qué la lamparita se apaga cuando abrís el circuito?</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=a4mY3YMNLz8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/a4mY3YMNLz8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=a4mY3YMNLz8"><small>Smile and Learn - Español</small>ELECTRICIDAD para niños ⚡ Episodio 3 💡 Circuito 🔌 Materiales conductores y materiales aislantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=PFP9LsBdnLA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/PFP9LsBdnLA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=PFP9LsBdnLA"><small>Clases Particulares en Ávila</small>💡 El CIRCUITO ELÉCTRICO y sus COMPONENTES</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Conectados a la fuente</strong></p>
+<p>Una lamparita solo brilla si está conectada a la fuente. Jesús dijo: “Yo soy la vid, vosotros los pámpanos; el que permanece en mí, y yo en él, éste lleva mucho fruto; porque separados de mí nada podéis hacer” (Juan 15:5).</p>
+<p>Nuestra vida da fruto cuando estamos «conectados» a Jesús.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos permanecer conectados a Jesús cada día?</p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · Conductores y uso responsable</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Conductores y aislantes eléctricos; la electricidad en el hogar y su uso responsable</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 206-209</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 5:14-16</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los materiales <strong>conductores</strong> dejan pasar la corriente eléctrica (los metales como el cobre); los <strong>aislantes</strong> no la dejan pasar (plástico, goma, madera seca, vidrio). Por eso los cables son de cobre cubierto de plástico.</p>
+<p>La electricidad que llega a las casas se produce en <strong>centrales</strong> (hidroeléctricas, térmicas, nucleares, eólicas, solares) y viaja por cables de alta tensión. Usarla con responsabilidad es ahorrar energía y cuidarnos: no tocar enchufes con las manos mojadas, no sobrecargar zapatillas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Conductores: metales. Aislantes: plástico, goma, vidrio, madera seca.</li>
+<li>Las centrales producen la electricidad.</li>
+<li>Ahorrar energía cuida la creación y el bolsillo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=206" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 206-209 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con tu circuito, probá qué materiales conducen la electricidad (clip, lápiz de grafito, goma, papel, moneda).</li>
+<li>Hacé con tu familia una <strong>campaña de ahorro de energía</strong>: apagar luces, desenchufar cargadores. Registrá la boleta de luz.</li>
+<li>Prepará una <strong>exposición oral</strong> de cierre del año con tu experimento favorito.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre conductores y aislantes eléctricos?</li>
+<li>¿Por qué los cables están cubiertos de plástico?</li>
+<li>Escribí cinco consejos de seguridad eléctrica.</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ORvsMGMMYDg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ORvsMGMMYDg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ORvsMGMMYDg"><small>A Cierta Ciencia</small>💡Materiales Conductores, Aislantes y Semiconductores⚡️ [Fácil y Rápido] | FÍSICA |</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Ad9dA9atU4Q" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Ad9dA9atU4Q/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Ad9dA9atU4Q"><small>Happy Learning Español</small>LA ELECTRICIDAD | Vídeos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Luz para el mundo</strong></p>
+<p>Jesús dijo: “Vosotros sois la luz del mundo… Ni se enciende una luz y se pone debajo de un almud, sino sobre el candelero, y alumbra a todos los que están en casa” (Mateo 5:14-15).</p>
+<p>“Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos” (Mateo 5:16).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés ser luz en tu casa y en tu barrio?</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Ciencias Naturales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Aire y atmósfera:</strong> explicá la composición del aire y la importancia de la capa de ozono.</li>
+<li><strong>Ecosistemas:</strong> armá una red alimentaria de una ecorregión argentina e indicá productores, consumidores y descomponedores.</li>
+<li><strong>Célula:</strong> describí sus partes y los niveles de organización.</li>
+<li><strong>Universo:</strong> explicá el cambio del modelo geocéntrico al heliocéntrico.</li>
+<li><strong>Materia:</strong> diferenciá un cambio físico de uno químico con dos ejemplos.</li>
+<li><strong>Calor:</strong> explicá con el modelo de partículas qué pasa cuando un cubito se derrite.</li>
+<li><strong>Electricidad:</strong> dibujá un circuito cerrado y nombrá sus partes.</li>
+<li><strong>Mirada bíblica:</strong> elegí un tema del año y explicá qué te enseñó sobre Dios, con un versículo.</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>Nitrógeno 78 % y oxígeno 21 %.</li>
+<li>Compresión: reducir el volumen (jeringa tapada); expansión: aumentar al calentar (globo en agua caliente).</li>
+<li>Sólido: juntas y ordenadas · líquido: juntas y desordenadas · gas: separadas.</li>
+<li>Troposfera, estratosfera, mesosfera, termosfera, exosfera; en la troposfera vivimos y hay fenómenos del tiempo; en la estratosfera está la capa de ozono.</li>
+<li>Por la presión del aire que empuja el cartón desde abajo.</li>
+<li>Que Dios da a todos vida y aliento y todas las cosas.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>Termómetro: temperatura · barómetro: presión · pluviómetro: lluvia · anemómetro: velocidad del viento.</li>
+<li>Tiempo: hoy llueve · clima: en Buenos Aires los veranos son cálidos y húmedos.</li>
+<li>Por la altitud: a mayor altura, menor temperatura.</li>
+<li>Sin él la Tierra sería helada; su aumento eleva la temperatura y provoca el cambio climático.</li>
+<li>Bióticos: hongo, lombriz, árbol · abióticos: luz, agua, suelo.</li>
+<li>Que no cesarán la siembra y la cosecha, el frío y el calor, el verano y el invierno, el día y la noche.</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>Pañuelo en el vaso sumergido; globos en equilibrio.</li>
+<li>Temperatura-termómetro, presión-barómetro, humedad-higrómetro, viento-anemómetro, lluvia-pluviómetro.</li>
+<li>Quema de combustibles y deforestación; ahorrar energía, plantar árboles, reducir residuos.</li>
+<li>Por ejemplo: Selva Paranaense (lluvias, gran biodiversidad), Puna (alta y seca), Pampa (pastizales), Estepa Patagónica (fría y ventosa).</li>
+<li>Pasto → liebre → puma; hongos descomponedores.</li>
+<li>Autótrofos fabrican su alimento; heterótrofos comen otros seres vivos.</li>
+<li>Puma y liebre · abeja y flor · pulga y perro.</li>
+<li>Que todos los seres vivos esperan en Dios su alimento.</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>Tiene componentes bióticos y abióticos que interactúan; contaminación, residuos, falta de espacios verdes.</li>
+<li>Membrana, citoplasma, núcleo.</li>
+<li>La vegetal tiene pared celular y cloroplastos.</li>
+<li>Célula, tejido, órgano, sistema, organismo.</li>
+<li>Estímulo → receptor → nervio → encéfalo → orden a los músculos.</li>
+<li>Que el oído que oye y el ojo que ve los hizo Jehová.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>Sustancias de las glándulas que viajan por la sangre; insulina, adrenalina.</li>
+<li>Químico, físico, químico, físico.</li>
+<li>Se formó un gas que infló el globo; es un cambio químico.</li>
+<li>Las estrellas titilan y tienen luz propia; los planetas brillan fijo y cambian de posición.</li>
+<li>La Tierra en el centro; Ptolomeo.</li>
+<li>Que el que está en Cristo es una nueva criatura.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>Célula muscular → tejido muscular → corazón → sistema circulatorio → organismo.</li>
+<li>Nervioso: rápido, por nervios · endocrino: más lento, por hormonas en la sangre.</li>
+<li>Geocéntrico: Ptolomeo, siglo II, la Tierra en el centro · heliocéntrico: Copérnico, 1543, el Sol en el centro.</li>
+<li>Galileo: telescopio, lunas de Júpiter, fases de Venus · Kepler: órbitas elípticas.</li>
+<li>Interiores: Mercurio, Venus, Tierra, Marte · exteriores: Júpiter, Saturno, Urano, Neptuno.</li>
+<li>La distancia media Tierra-Sol, unos 150 millones de km.</li>
+<li>Un conjunto enorme de estrellas; la Vía Láctea y las Nubes de Magallanes.</li>
+<li>Que los cielos cuentan la gloria de Dios.</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>Combustible, oxígeno y calor; quitando uno de los tres.</li>
+<li>Oxígeno y humedad.</li>
+<li>Renovables: solar, eólica, hidráulica · no renovables: gas, petróleo.</li>
+<li>Conductor: deja pasar el calor (metal) · aislante: no lo deja pasar (madera, telgopor).</li>
+<li>Porque con el calor los rieles se dilatan.</li>
+<li>Que los que esperan en Jehová tendrán nuevas fuerzas.</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>Nitrógeno 78 %, oxígeno 21 % y otros gases; el ozono filtra los rayos ultravioleta.</li>
+<li>Por ejemplo, Pampa: pasto → vizcacha → zorro; hongos y bacterias descomponedores.</li>
+<li>Membrana, citoplasma, núcleo; célula → tejido → órgano → sistema → organismo.</li>
+<li>Copérnico, Galileo y Kepler mostraron con observaciones que el Sol está en el centro.</li>
+<li>Físico: hielo que se derrite, papel cortado · químico: papel quemado, clavo oxidado.</li>
+<li>Al recibir calor las partículas se mueven más, se separan y pasan de ordenadas a desordenadas.</li>
+<li>Pila, cables, lamparita e interruptor formando un camino cerrado.</li>
+<li>Respuesta personal con un versículo pertinente.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>

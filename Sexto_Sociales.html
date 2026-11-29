@@ -1,0 +1,2769 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="acceso.js"></script>
+<title>Ciencias Sociales 6 · 6.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#ff6b6b; --u1s:#ffe3e3;
+  --u2:#4dabf7; --u2s:#e7f5ff;
+  --u3:#9775fa; --u3s:#f3f0ff;
+  --u4:#40c057; --u4s:#ebfbee;
+  --u5:#ff922b; --u5s:#fff4e6;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">🌎 Ciencias Sociales 6</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>🌎</span><div><b>Ciencias Sociales</b><small>6.º grado · Primaria</small></div></div>
+  <a href="sexto.html">🎒 Materias de 6.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> El Estado nacional</a>
+<a class="nav-s" href="#s1"><i>1</i>Dos Argentinas</a>
+<a class="nav-s" href="#s2"><i>2</i>Mitre y Sarmiento</a>
+<a class="nav-s" href="#s3"><i>3</i>Guerra y epidemia</a>
+<a class="nav-s" href="#s4"><i>4</i>La Patagonia y los pueblos originarios</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-s" href="#s5"><i>5</i>Una capital para la nación</a>
+<a class="nav-s" href="#s6"><i>6</i>Máquinas que cambian el mundo</a>
+<a class="nav-s" href="#s7"><i>7</i>El granero del mundo</a>
+<a class="nav-u" href="#u2"><b>U2</b> 1880-1916</a>
+<a class="nav-s" href="#s8"><i>8</i>Paz y administración</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-s" href="#s9"><i>9</i>Nacen los partidos políticos</a>
+<a class="nav-s" href="#s10"><i>10</i>Historias que cruzan océanos</a>
+<a class="nav-s" href="#s11"><i>11</i>Una sociedad que se transforma</a>
+<a class="nav-s" href="#s12"><i>12</i>El Centenario y el voto secreto</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-u" href="#u3"><b>U3</b> Un mundo convulsionado</a>
+<a class="nav-s" href="#s13"><i>13</i>Europa a principios del siglo XX</a>
+<a class="nav-s" href="#s14"><i>14</i>La Gran Guerra</a>
+<a class="nav-s" href="#s15"><i>15</i>La Revolución Rusa</a>
+<a class="nav-s" href="#s16"><i>16</i>De la euforia a la crisis</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-s" href="#s17"><i>17</i>Los gobiernos radicales</a>
+<a class="nav-s" href="#s18"><i>18</i>El primer golpe de Estado</a>
+<a class="nav-s" href="#s19"><i>19</i>Democracia y derechos humanos</a>
+<a class="nav-u" href="#u4"><b>U4</b> La población</a>
+<a class="nav-s" href="#s20"><i>20</i>¿Cuántos somos?</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-s" href="#s21"><i>21</i>Las pirámides de población</a>
+<a class="nav-s" href="#s22"><i>22</i>Dónde y cómo vivimos</a>
+<a class="nav-s" href="#s23"><i>23</i>Los censos y las familias</a>
+<a class="nav-u" href="#u5"><b>U5</b> América Latina</a>
+<a class="nav-s" href="#s24"><i>24</i>América Latina</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-s" href="#s25"><i>25</i>Ambientes y recursos</a>
+<a class="nav-s" href="#s26"><i>26</i>Selvas, pastizales y desiertos</a>
+<a class="nav-s" href="#s27"><i>27</i>Cuando la naturaleza golpea</a>
+<a class="nav-s" href="#s28"><i>28</i>Áreas protegidas</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-s" href="#s29"><i>29</i>El trabajo en el campo</a>
+<a class="nav-s" href="#s30"><i>30</i>Las ciudades de América Latina</a>
+<a class="nav-s" href="#s31"><i>31</i>La economía urbana</a>
+<a class="nav-s" href="#s32"><i>32</i>Un país independiente</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">🗺️🚂🏛️</div>
+    <div class="wrap">
+      <span class="chip">6.º grado · Primaria</span>
+      <h1>La Argentina moderna y el mundo</h1>
+      <p>De la Constitución de 1853 al golpe de 1930, un mundo que cambia con fábricas, trenes y guerras, y una América Latina de ambientes, ciudades y pueblos diversos: un año para entender cómo se formó el país en que vivimos.</p>
+      <div class="stats">
+        <div><b>5</b>unidades</div><div><b>32</b>semanas</div><div><b>47</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Ciencias Sociales!</h2>
+<p>Este año vamos a recorrer la construcción del Estado argentino: las presidencias de Mitre, Sarmiento y Avellaneda, la llegada de millones de inmigrantes, el ferrocarril, el voto secreto y las primeras crisis de la democracia. También vamos a mirar el mundo: la Revolución Industrial, la Primera Guerra Mundial y la crisis de 1929. Y vamos a estudiar la población argentina y los ambientes y ciudades de América Latina.</p><p>La historia no es una lista de fechas: es un gran relato que Dios conduce con sabiduría (HM 1, p. 1). Por eso miramos cada tema con los anteojos de la Biblia: reconocemos lo bueno que los pueblos construyeron, lloramos las injusticias y buscamos aprender para servir mejor a nuestra patria.</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. Una buena rutina es trabajar la materia <strong>tres veces por semana</strong>:</p>
+<ol>
+<li><strong>Primer día:</strong> leer «📖 Para leer» y las páginas del libro, mirar la imagen y el video.</li>
+<li><strong>Segundo día:</strong> hacer las «✏️ Actividades»: cuadros, mapas, entrevistas, collages, maquetas, lecciones orales.</li>
+<li><strong>Tercer día:</strong> responder «📝 Para escribir en la carpeta» y conversar en familia sobre la «🕊️ Mirada bíblica».</li>
+</ol>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>El trabajo, la educación, la diversidad de los pueblos y los recursos de América Latina</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>Las guerras, el despojo de los pueblos originarios, la pobreza injusta y el abuso del poder</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Dios, que escucha el clamor de los oprimidos y en Cristo reconcilia a personas de todas las naciones</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Votar con responsabilidad, recibir al extranjero, cuidar la creación y orar por las autoridades</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>Dos Argentinas</td>
+<td>Acuerdos y desacuerdos: el Estado de Buenos Aires y la Confederación Argentina (1852-1861)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>Mitre y Sarmiento</td>
+<td>Las presidencias de Bartolomé Mitre (1862-1868) y Domingo F. Sarmiento (1868-1874)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>Guerra y epidemia</td>
+<td>La guerra de la Triple Alianza (1865-1870) y la fiebre amarilla en Buenos Aires (1871)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>La Patagonia y los pueblos originarios</td>
+<td>La presidencia de Avellaneda (1874-1880) y la ocupación de la Patagonia: la Zanja de Alsina y la campaña de Roca</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>Una capital para la nación</td>
+<td>La cuestión de la Capital: la federalización de Buenos Aires (1880)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>Máquinas que cambian el mundo</td>
+<td>La Primera y la Segunda Revolución Industrial; la revolución de los transportes y las comunicaciones</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>El granero del mundo</td>
+<td>La Belle Époque, las relaciones económicas entre países y el modelo agroexportador</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>Paz y administración</td>
+<td>La Generación del 80 y el Estado liberal; el régimen oligárquico</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>Nacen los partidos políticos</td>
+<td>La crisis de 1890, la Revolución del Parque y el origen de la Unión Cívica Radical y del Partido Socialista</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>Historias que cruzan océanos</td>
+<td>La inmigración masiva (1880-1930): causas, fomento y llegada</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>Una sociedad que se transforma</td>
+<td>La sociedad moderna: educación, nuevas clases sociales, conventillos y conflictos sociales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>El Centenario y el voto secreto</td>
+<td>El primer Centenario (1910) y la Ley Sáenz Peña (1912)</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>Europa a principios del siglo XX</td>
+<td>El imperialismo, la conferencia de Berlín y el reparto de África; la Paz Armada</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>La Gran Guerra</td>
+<td>La Primera Guerra Mundial (1914-1918)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>La Revolución Rusa</td>
+<td>El Imperio Ruso en la guerra, los opositores al zar y la Revolución de 1917</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>De la euforia a la crisis</td>
+<td>La nueva organización después de la guerra, los Estados Unidos como potencia y la Gran Depresión de 1929</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>Los gobiernos radicales</td>
+<td>Las presidencias de Hipólito Yrigoyen (1916-1922) y Marcelo T. de Alvear (1922-1928)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>El primer golpe de Estado</td>
+<td>La segunda presidencia de Yrigoyen y el golpe de Estado de 1930; democracia y dictaduras</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>Democracia y derechos humanos</td>
+<td>El orden democrático: participación ciudadana, la Constitución y los derechos humanos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>¿Cuántos somos?</td>
+<td>Los censos: para qué sirven y cómo se organizan; el Censo Nacional de Población, Hogares y Viviendas</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>Las pirámides de población</td>
+<td>Una población dinámica: natalidad, mortalidad, migraciones y pirámides de población</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>Dónde y cómo vivimos</td>
+<td>La distribución de la población, la historia de los censos, las migraciones internas y la calidad de vida</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>Los censos y las familias</td>
+<td>El censo, la educación y las migraciones: qué nos cuentan los datos sobre las familias argentinas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>América Latina</td>
+<td>América anglosajona y América Latina; los países latinoamericanos y el Mercosur</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>Ambientes y recursos</td>
+<td>Ambiente y sociedad: los tipos de ambientes y los recursos naturales de América Latina</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>Selvas, pastizales y desiertos</td>
+<td>Selvas y bosques tropicales, pastizales y bosques templados, desiertos y ambientes de altura</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>Cuando la naturaleza golpea</td>
+<td>Las alteraciones del ambiente: problemas ambientales, pérdida de selvas y desastres naturales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>Áreas protegidas</td>
+<td>Las áreas naturales protegidas en América Latina y la protección de los humedales</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>El trabajo en el campo</td>
+<td>Las actividades agropecuarias: la revolución verde, el agronegocio y los trabajadores rurales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>Las ciudades de América Latina</td>
+<td>Espacios urbanos: origen de las ciudades, áreas metropolitanas, primacía urbana y condiciones de vida</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>La economía urbana</td>
+<td>Actividades económicas urbanas: industria, comercio, servicios y transporte</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>Un país independiente</td>
+<td>Efemérides: 9 de Julio, Día de la Independencia; repaso con los mapas de América y de la Argentina</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>Yo amo aprender 6</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Libro principal, de distribución
+gratuita, alineado con el Diseño Curricular. Se citan las páginas del libro impreso; el enlace abre el PDF en esa página.</li>
+<li><strong>Yo amo enseñar 6</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Orientaciones para quien enseña.</li>
+<li><strong>Mandioca Nacional 6</strong> · Manual de las cuatro áreas (Mandioca). Complementa los temas que el libro principal no desarrolla.</li>
+<li><strong>Diseño Curricular · Nivel Primario · 6.º grado</strong> · Ministerio de Educación de la Ciudad de Buenos Aires.</li>
+<li><strong>NAP</strong> · Núcleos de Aprendizajes Prioritarios, segundo ciclo, Ministerio de Educación de la Nación. Los temas de esta
+planificación siguen los NAP de 6.º año y el Diseño Curricular.</li>
+<li><strong>HM</strong> · <em>Historia mundial</em>, capítulos 1 a 4 (traducción de <em>History of the World in Christian Perspective</em>):
+<a href="bibliografia/comun/HM_Cap1_El_comienzo.pdf" target="_blank" rel="noopener">HM 1</a>,
+<a href="bibliografia/comun/HM_Cap2_De_Sumeria_a_Canaan.pdf" target="_blank" rel="noopener">HM 2</a>,
+<a href="bibliografia/comun/HM_Cap3_Descenso_a_Egipto.pdf" target="_blank" rel="noopener">HM 3</a> y
+<a href="bibliografia/comun/HM_Cap4_Israel_en_su_tierra.pdf" target="_blank" rel="noopener">HM 4</a>. Se citan por capítulo y página.</li>
+<li><strong>Biblia</strong> · Las citas siguen la versión Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube (Canal Encuentro, Paka Paka, Happy Learning, Smile and Learn y otros canales educativos).
+<strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons, un archivo de imágenes libres. Si alguna no carga, el recuadro ofrece
+buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros que usamos en Lengua, Matemática, Ciencias Sociales y Ciencias Naturales de 6.º grado. Podés bajarlos de a uno o todos juntos. Si el navegador pregunta si
+permitís <strong>descargar varios archivos</strong>, respondé que sí.</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf" download><b>Libro</b> · Yo amo aprender 6 (Ministerio de Educación de la Ciudad)<small>Libro principal de las cuatro áreas · PDF · 60,3 MB</small></a></li>
+<li><a href="bibliografia/sexto/Yo_amo_ensenar_6.pdf" download><b>Guía</b> · Yo amo enseñar 6<small>Orientaciones para el adulto que acompaña · PDF · 1,9 MB</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf" download><b>Libro</b> · Mandioca Nacional 6 · Manual (Mandioca)<small>Complemento de las cuatro áreas · PDF · 72,9 MB</small></a></li>
+<li><a href="bibliografia/sexto/Diseno_curricular_6.pdf" download><b>Diseño</b> · Diseño Curricular · Nivel Primario · 6.º grado<small>Ministerio de Educación de la Ciudad · PDF · 24,7 MB</small></a></li>
+<li><a href="bibliografia/sexto/../quinto/NAP_segundo_ciclo.pdf" download><b>NAP</b> · Núcleos de Aprendizajes Prioritarios · Segundo ciclo<small>Ministerio de Educación de la Nación · PDF · 1,6 MB</small></a></li>
+</ul>
+<button type="button" class="btn-descargas" id="btn-descargas">📥 Descargar todo (5 archivos · 161 MB)</button>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · La construcción del Estado nacional</h1>
+<blockquote>
+<p><em>Buenos Aires y la Confederación, las presidencias de Mitre, Sarmiento y Avellaneda, la guerra del Paraguay, la Patagonia y la capital.</em> <strong>Semanas 1 a 7.</strong> <strong>Versículo de la unidad:</strong> “Bienaventurada la nación cuyo Dios es Jehová” (Salmo 33:12).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · Dos Argentinas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Acuerdos y desacuerdos: el Estado de Buenos Aires y la Confederación Argentina (1852-1861)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 216-219 · Mandioca Nacional 6, págs. 64-67</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Marcos 3:24-25 · Salmo 133:1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Casa_Hist%C3%B3rica_de_la_Independencia_%E2%80%A2_Casa_de_Tucum%C3%A1n_%2864931%29.jpg?width=900" alt="Casa Histórica de Tucumán" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Casa%20Hist%C3%B3rica%20de%20Tucum%C3%A1n" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La Casa Histórica de Tucumán. Desde 1816 las provincias buscaron organizarse; recién en 1853 tuvieron una Constitución. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Después de la batalla de Caseros (1852), que terminó con el gobierno de Rosas, las provincias firmaron el <strong>Acuerdo de San Nicolás</strong> y convocaron un Congreso que sancionó la <strong>Constitución de 1853</strong>. Pero Buenos Aires no aceptó: no quería perder el control de la aduana del puerto, su principal ingreso.</p>
+<p>Así hubo durante casi diez años dos Argentinas: el <strong>Estado de Buenos Aires</strong> y la <strong>Confederación Argentina</strong>, con capital en Paraná y presidida por Justo José de Urquiza. Después de las batallas de Cepeda (1859) y Pavón (1861), Buenos Aires se incorporó a la nación, con una reforma de la Constitución.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=219" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 216-219 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=64" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 64-67 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro comparativo</strong> entre el Estado de Buenos Aires y la Confederación: capital, gobernante, principal recurso, qué querían.</li>
+<li>En un mapa de la Argentina de esa época, pintá con dos colores Buenos Aires y las provincias de la Confederación.</li>
+<li><strong>Lección oral:</strong> explicá en dos minutos por qué la aduana de Buenos Aires era tan importante.</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué pasó después de la batalla de Caseros?</li>
+<li>¿Por qué Buenos Aires no aceptó la Constitución de 1853?</li>
+<li>¿Cómo se resolvió la separación entre Buenos Aires y la Confederación?</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=kI8_x6Jiql8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/kI8_x6Jiql8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=kI8_x6Jiql8"><small>Canal Siete</small>Episodio 04: La conformación del Estado Nacional (1852-1880) - Ver La Historia</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Un reino dividido</strong></p>
+<p>Jesús enseñó: “Si un reino está dividido contra sí mismo, tal reino no puede permanecer. Y si una casa está dividida contra sí misma, tal casa no puede permanecer” (Marcos 3:24-25).</p>
+<p>La división debilitó a la Argentina. La Biblia celebra la unidad: “¡Mirad cuán bueno y cuán delicioso es Habitar los hermanos juntos en armonía!” (Salmo 133:1).</p>
+<p><strong>Para conversar:</strong> ¿Qué ayuda a una familia o a un país a mantenerse unido?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · Mitre y Sarmiento</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las presidencias de Bartolomé Mitre (1862-1868) y Domingo F. Sarmiento (1868-1874)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 220-221 · Mandioca Nacional 6, págs. 68-69</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 22:6 · Deuteronomio 6:6-7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Domingo_Faustino_Sarmiento_%28c._1884%29_-_Eugenia_Bel%C3%ADn_Sarmiento_-_Google_Arts_%26_Culture.jpg?width=900" alt="Retrato de Domingo Faustino Sarmiento" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Retrato%20de%20Domingo%20Faustino%20Sarmiento" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Domingo Faustino Sarmiento</strong>, pintado por su nieta Eugenia Belín Sarmiento. Como presidente fundó escuelas y bibliotecas en todo el país. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p><strong>Bartolomé Mitre</strong> fue el primer presidente de la Argentina unificada. Organizó el Estado nacional: la Corte Suprema, el Ejército nacional, el correo y los primeros ferrocarriles. También enfrentó levantamientos de caudillos del interior.</p>
+<p><strong>Domingo Faustino Sarmiento</strong>, maestro y escritor, creía que la educación era el camino para el progreso. Durante su presidencia se fundaron cientos de escuelas y bibliotecas populares, escuelas normales para formar maestros (trajo maestras de los Estados Unidos) y el Observatorio de Córdoba. En 1869 hizo el <strong>primer censo nacional</strong>: la Argentina tenía 1.877.490 habitantes.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=223" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 220-221 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=68" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 68-69 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé una <strong>ficha biográfica</strong> de Mitre y otra de Sarmiento: nacimiento, profesión, principales obras de gobierno.</li>
+<li>Leé con un adulto alguna frase célebre de Sarmiento sobre la educación y explicala.</li>
+<li><strong>Entrevista:</strong> preguntale a un abuelo o adulto mayor cómo era la escuela cuando era chico y compará con la época de Sarmiento.</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué instituciones creó Mitre para organizar el Estado?</li>
+<li>¿Por qué decimos que Sarmiento fue el «presidente de la educación»?</li>
+<li>¿Cuántos habitantes tenía la Argentina en 1869? ¿Y hoy?</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=3h4kp9X1b6g" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3h4kp9X1b6g/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3h4kp9X1b6g"><small>Mundo Zamba</small>¡Conoce a Sarmiento con Zamba! 🌟| La historia del padre del aula | Video Educativo para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=S_Tg3QaYDlE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/S_Tg3QaYDlE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=S_Tg3QaYDlE"><small>En Minutos • Educación</small>Presidencia de Domingo Faustino Sarmiento (1868-1874): Resumen y Explicación</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Instruye al niño</strong></p>
+<p>La Biblia valora la educación mucho antes que Sarmiento: “Instruye al niño en su camino, Y aun cuando fuere viejo no se apartará de él” (Proverbios 22:6).</p>
+<p>Dios encargó la enseñanza ante todo a los padres: “estas palabras… las repetirás a tus hijos, y hablarás de ellas estando en tu casa” (Deuteronomio 6:6-7). Por eso la educación en casa tiene una larga historia.</p>
+<p><strong>Para conversar:</strong> ¿Por qué es importante aprender? ¿Para qué querés usar lo que aprendés?</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · Guerra y epidemia</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La guerra de la Triple Alianza (1865-1870) y la fiebre amarilla en Buenos Aires (1871)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 222-224 · Mandioca Nacional 6, págs. 70-71</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 15:13 · Mateo 25:36</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Manuel_Blanes_Episodio_de_la_Fiebre_Amarilla.jpg?width=900" alt="Un episodio de la fiebre amarilla, pintura de Juan Manuel Blanes" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Un%20episodio%20de%20la%20fiebre%20amarilla%2C%20pintura%20de%20Juan%20Manuel%20Blanes" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>«Un episodio de la fiebre amarilla en Buenos Aires», de Juan Manuel Blanes (1871). Los doctores que entran a la casa arriesgaron su vida cuidando enfermos. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Entre 1865 y 1870, la Argentina, el Brasil y el Uruguay (la <strong>Triple Alianza</strong>) lucharon contra el Paraguay, gobernado por Francisco Solano López. Fue la guerra más sangrienta de la historia de América del Sur: el Paraguay perdió gran parte de su población. El pintor Cándido López, que combatió y perdió un brazo, pintó las batallas con la mano izquierda.</p>
+<p>En 1871, una epidemia de <strong>fiebre amarilla</strong> azotó Buenos Aires: murieron unas 14.000 personas. Muchos huyeron, pero médicos, sacerdotes, pastores y vecinos se quedaron a cuidar a los enfermos, y varios murieron. La epidemia mostró la necesidad de agua potable y cloacas.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=225" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 222-224 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=70" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 70-71 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Observá las pinturas de Cándido López (por ejemplo, de la batalla de Curupaytí) y describí qué ves: paisaje, soldados, armas.</li>
+<li>Armá una <strong>línea de tiempo</strong> de 1852 a 1871 con los hechos estudiados.</li>
+<li>Investigá qué es la fiebre amarilla, cómo se transmite (mosquito) y cómo se previene hoy.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué países formaron la Triple Alianza? ¿Contra quién lucharon?</li>
+<li>¿Qué consecuencias tuvo la guerra para el Paraguay?</li>
+<li>¿Qué cambios trajo la epidemia de fiebre amarilla en la ciudad?</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Eh_42iqEmiM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Eh_42iqEmiM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Eh_42iqEmiM"><small>Academia Play</small>La Guerra de la Triple Alianza</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=ZrFqVJT6EVw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ZrFqVJT6EVw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ZrFqVJT6EVw"><small>Felipe Pigna</small>La fiebre amarilla en Buenos Aires. Felipe Pigna</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Cuidar a los enfermos</strong></p>
+<p>Durante la fiebre amarilla, muchos arriesgaron su vida para cuidar a otros. Jesús dijo: “estuve enfermo, y me visitasteis” (Mateo 25:36), y enseñó que cuando servimos al que sufre, lo servimos a Él.</p>
+<p>“Nadie tiene mayor amor que este, que uno ponga su vida por sus amigos” (Juan 15:13).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos ayudar a alguien que está enfermo?</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · La Patagonia y los pueblos originarios</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La presidencia de Avellaneda (1874-1880) y la ocupación de la Patagonia: la Zanja de Alsina y la campaña de Roca</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 224-227 · Mandioca Nacional 6, págs. 70-71</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 17:26 · Miqueas 6:8</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nicol%C3%A1s_Avellaneda.JPG?width=900" alt="Retrato de Nicolás Avellaneda" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Retrato%20de%20Nicol%C3%A1s%20Avellaneda" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Nicolás Avellaneda</strong>, presidente entre 1874 y 1880. Promovió la inmigración y la extensión del ferrocarril. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p><strong>Nicolás Avellaneda</strong> promovió la llegada de inmigrantes (Ley de Inmigración de 1876) y la extensión del ferrocarril. En su gobierno, el Estado avanzó sobre los territorios de la Pampa y la Patagonia, donde vivían pueblos originarios como los mapuches, ranqueles y tehuelches.</p>
+<p>Primero se construyó la <strong>Zanja de Alsina</strong>, una larga línea defensiva. Después, en 1879, el general <strong>Julio A. Roca</strong> encabezó la llamada «Conquista del Desierto». El Estado ocupó millones de hectáreas, pero miles de indígenas murieron, fueron trasladados o separados de sus familias. Hoy reconocemos el sufrimiento que causó y los derechos de los pueblos originarios.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=227" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 224-227 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=70" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 70-71 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>En un mapa, marcá la línea de frontera antes y después de 1879.</li>
+<li>Leé con un adulto testimonios o información sobre los pueblos mapuche y tehuelche. Hacé una <strong>ficha</strong> de su forma de vida.</li>
+<li>Repasá los temas de las semanas 1 a 4 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué fue la Zanja de Alsina?</li>
+<li>¿Qué consecuencias tuvo la campaña de Roca para el Estado y para los pueblos originarios?</li>
+<li>¿Por qué no era realmente un «desierto»?</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=6d3qozKED7w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6d3qozKED7w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6d3qozKED7w"><small>ARGENTUM - Historia Argentina</small>La Conquista del Desierto: Lo Que no Quieren que Sepas</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Todos con la misma dignidad</strong></p>
+<p>“Y de una sangre ha hecho todo el linaje de los hombres, para que habiten sobre toda la faz de la tierra” (Hechos 17:26). Todos los pueblos tienen la misma dignidad ante Dios.</p>
+<p>Dios pide “hacer justicia, y amar misericordia, y humillarte ante tu Dios” (Miqueas 6:8). Mirar la historia con verdad incluye reconocer las injusticias.</p>
+<p><strong>Para conversar:</strong> ¿Por qué es importante conocer también el sufrimiento de los pueblos originarios?</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Ciencias Sociales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Explicá</strong> por qué entre 1852 y 1861 hubo «dos Argentinas».</li>
+<li><strong>Uní</strong> cada presidente con una obra: Mitre · Sarmiento · Avellaneda — (escuelas y censo de 1869) (Ley de Inmigración) (organización del Estado y Corte Suprema).</li>
+<li><strong>Completá:</strong> La guerra de la Triple Alianza enfrentó a ______, ______ y ______ contra el ______.</li>
+<li><strong>Respondé:</strong> ¿qué cambios trajo la epidemia de fiebre amarilla de 1871?</li>
+<li><strong>Opiná:</strong> ¿qué consecuencias tuvo la campaña de Roca para los pueblos originarios?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Hechos 17:26 sobre los pueblos?</li>
+</ol>
+</section>
+<section id="s5" class="level2">
+<h2>Semana 5 · Una capital para la nación</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La cuestión de la Capital: la federalización de Buenos Aires (1880)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 228-229</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 127:1 · Romanos 13:1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Julio_roca_portrait.jpg?width=900" alt="Retrato de Julio Argentino Roca" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Retrato%20de%20Julio%20Argentino%20Roca" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Julio A. Roca</strong>, presidente desde 1880, el año de la federalización de Buenos Aires. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Desde 1853 había un problema sin resolver: ¿cuál sería la capital del país? Buenos Aires era la ciudad más rica y no quería entregarla. En 1880, después de un enfrentamiento armado entre el gobierno nacional y la provincia de Buenos Aires, el Congreso declaró a la ciudad de Buenos Aires <strong>capital federal</strong>.</p>
+<p>La provincia de Buenos Aires construyó entonces una nueva capital: la ciudad de <strong>La Plata</strong>, fundada en 1882 con un diseño moderno de diagonales. Con la federalización, el Estado nacional quedó consolidado. Ese mismo año asumió la presidencia Julio A. Roca.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=231" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 228-229 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Observá el plano de La Plata y explicá qué tiene de especial su diseño.</li>
+<li>Armá una <strong>línea de tiempo</strong> de la unidad (1852-1880) con imágenes.</li>
+<li>Hacé un <strong>cuadro sinóptico</strong> de los presidentes de 1862 a 1880 y sus principales obras.</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué hubo conflicto por la capital?</li>
+<li>¿Qué se decidió en 1880?</li>
+<li>¿Qué ciudad se fundó como capital de la provincia de Buenos Aires?</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Y1zBxJKu3V8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Y1zBxJKu3V8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Y1zBxJKu3V8"><small>No repitas Historia!</small>Federalización de Buenos Aires 1880</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=TMPlYCcar9E" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/TMPlYCcar9E/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=TMPlYCcar9E"><small>ABRA</small>CAP11 FEDERALIZACIÓN DE BS. AS. Y LA REVOLUCIÓN DE 1880</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Edificar con Dios</strong></p>
+<p>“Si Jehová no edificare la casa, En vano trabajan los que la edifican; Si Jehová no guardare la ciudad, En vano vela la guardia” (Salmo 127:1).</p>
+<p>La Biblia enseña a respetar a las autoridades: “no hay autoridad sino de parte de Dios” (Romanos 13:1), y también a orar por ellas.</p>
+<p><strong>Para conversar:</strong> Oren en familia por las autoridades de tu ciudad y de tu país.</p>
+</div>
+</section>
+</section>
+<section id="s6" class="level2">
+<h2>Semana 6 · Máquinas que cambian el mundo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Primera y la Segunda Revolución Industrial; la revolución de los transportes y las comunicaciones</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 230-233</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:28 · Santiago 5:4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Stephenson_Rocket_at_the_National_Railway_Museum_York_Oct25_06.jpg?width=900" alt="La locomotora Rocket de Stephenson" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=La%20locomotora%20Rocket%20de%20Stephenson" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La <strong>Rocket</strong> de George Stephenson (1829), una de las primeras locomotoras a vapor. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>Primera Revolución Industrial</strong> empezó en Inglaterra a fines del siglo XVIII, con la máquina de vapor, las fábricas textiles y el carbón. La <strong>Segunda</strong>, desde 1870, trajo la electricidad, el petróleo, el acero, el automóvil y nuevas industrias químicas.</p>
+<p>Los transportes y las comunicaciones cambiaron por completo: el <strong>ferrocarril</strong>, los barcos a vapor, el telégrafo y luego el teléfono acortaron las distancias. Pero también hubo jornadas de trabajo agotadoras, trabajo infantil y ciudades contaminadas.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=233" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 230-233 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro comparativo</strong> entre la Primera y la Segunda Revolución Industrial: fechas, fuente de energía, inventos, países.</li>
+<li>Hacé un <strong>collage</strong> de inventos de esa época con sus fechas.</li>
+<li>Entrevistá a un familiar: ¿qué invento le parece más importante y por qué?</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué cambios trajo la máquina de vapor?</li>
+<li>¿Qué inventos aparecieron con la Segunda Revolución Industrial?</li>
+<li>Nombrá una consecuencia positiva y una negativa de la industrialización.</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=tRiZ1pUWwrg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/tRiZ1pUWwrg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=tRiZ1pUWwrg"><small>Smile and Learn - Español</small>La Revolución Industrial - 5 cosas que deberías saber - Historia para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=eZtmIClLJWM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/eZtmIClLJWM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=eZtmIClLJWM"><small>Happy Learning Español</small>LA REVOLUCIÓN INDUSTRIAL | Vídeos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dominar la tierra con justicia</strong></p>
+<p>Dios le dio al ser humano capacidad para trabajar y transformar la creación (Génesis 1:28). Los inventos pueden ser una bendición.</p>
+<p>Pero la Biblia condena a quienes explotan a los trabajadores: “el jornal de los obreros que han cosechado vuestras tierras, el cual por engaño no les ha sido pagado por vosotros, clama” (Santiago 5:4).</p>
+<p><strong>Para conversar:</strong> ¿Cómo puede un invento usarse para bien o para mal?</p>
+</div>
+</section>
+</section>
+<section id="s7" class="level2">
+<h2>Semana 7 · El granero del mundo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Belle Époque, las relaciones económicas entre países y el modelo agroexportador</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 234-237 · Mandioca Nacional 6, págs. 74-79</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 41:47-49 · Proverbios 3:9-10</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Barcos_y_gruas_en_el_puerto_centenario_1910.jpg?width=900" alt="Barcos y grúas en el puerto de Buenos Aires en 1910" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Barcos%20y%20gr%C3%BAas%20en%20el%20puerto%20de%20Buenos%20Aires%20en%201910" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Barcos y grúas en el puerto de Buenos Aires en 1910: por allí salían los granos y la carne hacia Europa. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>A fines del siglo XIX se formó una <strong>división internacional del trabajo</strong>: los países industriales, como Inglaterra, vendían manufacturas, y países como la Argentina vendían materias primas: carne, cueros, lana, trigo y maíz.</p>
+<p>Así nació el <strong>modelo agroexportador</strong>. Los ferrocarriles, construidos en gran parte con capitales ingleses, llevaban los productos del campo al puerto de Buenos Aires. La Argentina fue llamada «el granero del mundo». Las ciudades crecieron y la élite vivió la <em>Belle Époque</em>, pero los beneficios no llegaron a todos por igual.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=237" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 234-237 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=74" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 74-79 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé un <strong>esquema</strong> del modelo agroexportador con flechas: campo → ferrocarril → puerto → Europa → manufacturas.</li>
+<li>Observá un mapa de las líneas de ferrocarril de 1910. ¿Hacia dónde convergen? ¿Por qué?</li>
+<li>Leé las etiquetas de alimentos de tu casa: ¿cuáles vienen del campo argentino?</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué vendía y qué compraba la Argentina en el modelo agroexportador?</li>
+<li>¿Por qué las vías del tren llegaban a Buenos Aires?</li>
+<li>¿Por qué decimos que los beneficios no llegaron a todos?</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=KI0zV97-778" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/KI0zV97-778/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=KI0zV97-778"><small>En Minutos • Educación</small>¿Qué Fue el Modelo Agroexportador? Explicación Facil y Completa</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=uC2N42GzqaE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/uC2N42GzqaE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=uC2N42GzqaE"><small>El Profe Nico. </small>¡El Modelo Agroexportador en 4 Minutos!. Lo que tienes que saber...</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Graneros llenos</strong></p>
+<p>José administró los graneros de Egipto en los años de abundancia: “recogió José trigo como arena del mar, mucho en extremo” (Génesis 41:49). Así salvó a muchos del hambre.</p>
+<p>“Honra a Jehová con tus bienes, Y con las primicias de todos tus frutos; Y serán llenos tus graneros con abundancia” (Proverbios 3:9-10).</p>
+<p><strong>Para conversar:</strong> ¿Cómo puede un país rico en alimentos ayudar a los que tienen hambre?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · La Argentina entre 1880 y 1916</h1>
+<blockquote>
+<p><em>El modelo agroexportador, la Generación del 80, los partidos políticos, la inmigración, el Centenario y la ley Sáenz Peña.</em> <strong>Semanas 8 a 12.</strong> <strong>Versículo de la unidad:</strong> “Y no angustiarás al extranjero; porque vosotros sabéis cómo es el alma del extranjero, ya que extranjeros fuisteis en la tierra de Egipto” (Éxodo 23:9).</p>
+</blockquote>
+<section id="s8" class="level2">
+<h2>Semana 8 · Paz y administración</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Generación del 80 y el Estado liberal; el régimen oligárquico</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 238-239 · Mandioca Nacional 6, págs. 90-93</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 29:2 · Amós 5:24</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bartolome_Mitre_Retrato.jpg?width=900" alt="Retrato de Bartolomé Mitre" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Retrato%20de%20Bartolom%C3%A9%20Mitre" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Bartolomé Mitre</strong>, primer presidente de la Argentina unificada (1862-1868). <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Con Roca en el gobierno (1880-1886), el lema fue «<strong>Paz y administración</strong>». Un grupo de políticos e intelectuales, la <strong>Generación del 80</strong>, impulsó la modernización: ferrocarriles, puertos, inmigración y leyes como la <strong>Ley 1420</strong> (1884) de educación común, gratuita y obligatoria, y el Registro Civil.</p>
+<p>Pero el poder político estaba en manos de pocas familias: era un <strong>régimen oligárquico</strong>. Las elecciones no eran limpias: el voto era cantado y había fraude. La mayoría de la población no participaba de las decisiones.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=241" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 238-239 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=90" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 90-93 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé una <strong>ficha</strong> de la Ley 1420: año, qué establecía, por qué fue importante.</li>
+<li>Armá un <strong>cuadro de dos columnas</strong>: «lo que modernizó la Generación del 80» y «lo que dejó afuera».</li>
+<li>Repasá los temas de las semanas 5 a 8 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué significaba el lema «Paz y administración»?</li>
+<li>¿Qué estableció la Ley 1420?</li>
+<li>¿Por qué el régimen era oligárquico?</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=GwO7q0SYOJo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/GwO7q0SYOJo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=GwO7q0SYOJo"><small>En Minutos • Educación</small>La Generación del 80 en Argentina: Historia politica (1880-1916)/ Explicacion Facil</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Gobernar con justicia</strong></p>
+<p>“Cuando los justos dominan, el pueblo se alegra; Mas cuando domina el impío, el pueblo gime” (Proverbios 29:2).</p>
+<p>El profeta Amós reclamaba: “corra el juicio como las aguas, y la justicia como impetuoso arroyo” (Amós 5:24). Dios se interesa por cómo se gobierna.</p>
+<p><strong>Para conversar:</strong> ¿Qué cualidades debería tener un buen gobernante según la Biblia?</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Ciencias Sociales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Respondé:</strong> ¿qué se decidió en 1880 sobre la capital? ¿Qué ciudad se fundó después?</li>
+<li><strong>Cuadro comparativo:</strong> Primera y Segunda Revolución Industrial (fuente de energía, dos inventos).</li>
+<li><strong>Esquema:</strong> explicá con flechas el modelo agroexportador.</li>
+<li><strong>Ley 1420:</strong> ¿qué estableció?</li>
+<li><strong>Verdadero o falso:</strong> a) En el régimen oligárquico votaba toda la población. b) El lema de Roca fue «Paz y administración».</li>
+<li><strong>Mirada bíblica:</strong> ¿qué hizo José con los graneros de Egipto?</li>
+</ol>
+</section>
+<section id="s9" class="level2">
+<h2>Semana 9 · Nacen los partidos políticos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La crisis de 1890, la Revolución del Parque y el origen de la Unión Cívica Radical y del Partido Socialista</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 240-241 · Mandioca Nacional 6, págs. 92-95</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Timoteo 2:1-2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<p>En 1890 hubo una grave crisis económica: deudas, quiebras y desocupación. Ese año, grupos opositores organizaron la <strong>Revolución del Parque</strong> contra el presidente Juárez Celman. Fueron derrotados, pero Juárez Celman renunció.</p>
+<p>De ese movimiento nació la <strong>Unión Cívica Radical</strong> (1891), liderada por Leandro N. Alem y luego por Hipólito Yrigoyen, que reclamaba elecciones limpias. También se formó el <strong>Partido Socialista</strong> (1896), que defendía los derechos de los trabajadores. Así surgieron los <strong>partidos políticos modernos</strong>.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=243" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 240-241 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=92" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 92-95 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro comparativo</strong> entre la UCR y el Partido Socialista: año, fundadores, qué reclamaban.</li>
+<li>Investigá qué partidos políticos existen hoy en la Argentina y qué significa afiliarse.</li>
+<li>Conversá con tu familia: ¿por qué es importante que haya varios partidos?</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué fue la Revolución del Parque?</li>
+<li>¿Qué reclamaba la Unión Cívica Radical?</li>
+<li>¿Qué es un partido político?</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=6jGIVhxAKVg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6jGIVhxAKVg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6jGIVhxAKVg"><small>Videoteca - Historia Argentina</small>1890: Crisis económica y &quot;Revolución del Parque&quot; - Años decisivos - Gabriel Di Meglio</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=fkH9SSLf0Dk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fkH9SSLf0Dk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fkH9SSLf0Dk"><small>Canal Encuentro</small>Testigo de una época. Biografías: La Revolución del Parque - Canal Encuentro HD</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Orar por los que gobiernan</strong></p>
+<p>“Exhorto ante todo, a que se hagan rogativas, oraciones, peticiones y acciones de gracias, por todos los hombres; por los reyes y por todos los que están en eminencia, para que vivamos quieta y reposadamente en toda piedad y honestidad” (1 Timoteo 2:1-2).</p>
+<p>Los cristianos podemos tener distintas opiniones políticas, pero todos oramos por quienes gobiernan.</p>
+<p><strong>Para conversar:</strong> Oren por los gobernantes, aunque piensen distinto de ellos.</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · Historias que cruzan océanos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La inmigración masiva (1880-1930): causas, fomento y llegada</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 242-243 · Mandioca Nacional 6, págs. 82-83</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Levítico 19:33-34 · Hebreos 11:13</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Buenos_Aires_-_Museo_Hotel_de_Inmigrantes_04.JPG?width=900" alt="Museo del Hotel de Inmigrantes en Buenos Aires" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Museo%20del%20Hotel%20de%20Inmigrantes%20en%20Buenos%20Aires" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El antiguo <strong>Hotel de Inmigrantes</strong>, hoy museo, donde se alojaban los recién llegados. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Entre 1880 y 1930 llegaron a la Argentina millones de <strong>inmigrantes</strong>, sobre todo de Italia y España, pero también de Francia, Alemania, Siria y Líbano, Rusia, Polonia, Gales y muchos otros lugares. Escapaban de la pobreza, las guerras o las persecuciones, y buscaban trabajo y tierra.</p>
+<p>Al llegar al puerto se alojaban en el <strong>Hotel de Inmigrantes</strong>. Algunos fueron a colonias agrícolas en Santa Fe, Entre Ríos o Chubut (donde los galeses habían llegado en 1865); otros se quedaron en las ciudades. Con ellos llegaron también iglesias evangélicas, como las de los valdenses y los galeses.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=245" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 242-243 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=82" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 82-83 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Entrevista</strong> a un familiar: ¿de dónde vinieron tus bisabuelos o tatarabuelos? ¿Cuándo y por qué? Armá un <strong>árbol genealógico</strong> con esa información.</li>
+<li>Buscá en el diccionario palabras del lunfardo o comidas que trajeron los inmigrantes (pizza, milanesa, empanadas árabes…).</li>
+<li>Hacé un <strong>collage</strong> de la inmigración con fotos de barcos, del Hotel de Inmigrantes y de las colonias.</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué emigraban las personas de Europa?</li>
+<li>¿Qué era el Hotel de Inmigrantes?</li>
+<li>¿Qué aportaron los inmigrantes a la Argentina?</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=XwJkiwhToqo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/XwJkiwhToqo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=XwJkiwhToqo"><small>En Minutos • Educación</small>¿Qué fue la Gran Inmigración en Argentina? Historia y Impacto 1880-1930</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=LmykvQeKKZo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/LmykvQeKKZo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=LmykvQeKKZo"><small>HistoriaEn10&#x27;</small>¿4.200.000 en casi 30 años? La gran inmigración en Argentina (1880 a 1914)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Extranjeros y peregrinos</strong></p>
+<p>“Cuando el extranjero morare con vosotros en vuestra tierra, no le oprimiréis… lo amarás como a ti mismo; porque extranjeros fuisteis en la tierra de Egipto” (Levítico 19:33-34).</p>
+<p>La Biblia dice que los creyentes somos también «extranjeros y peregrinos sobre la tierra» (Hebreos 11:13): nuestra patria definitiva es la que Dios prepara.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos recibir bien a una familia que llega de otro país?</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · Una sociedad que se transforma</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La sociedad moderna: educación, nuevas clases sociales, conventillos y conflictos sociales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, pág. 244 · Mandioca Nacional 6, págs. 84-87</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Éxodo 20:9-10 · Deuteronomio 24:14-15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Conventillo_Buenos_Aires_c1890.jpg?width=900" alt="Patio de un conventillo de Buenos Aires hacia 1890" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Patio%20de%20un%20conventillo%20de%20Buenos%20Aires%20hacia%201890" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El patio de un <strong>conventillo</strong> de Buenos Aires hacia 1890: muchas familias compartían la casa. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La sociedad argentina cambió muchísimo. Gracias a la escuela y al trabajo, creció una <strong>clase media</strong> de comerciantes, empleados y profesionales. Pero muchos inmigrantes vivían amontonados en los <strong>conventillos</strong>, casas con muchas habitaciones alrededor de un patio, donde cada familia ocupaba un solo cuarto.</p>
+<p>Los trabajadores se organizaron en sindicatos para reclamar mejores condiciones: jornadas de 8 horas, descanso dominical y salarios dignos. Hubo huelgas, como la de los inquilinos de 1907, y en el campo el <strong>Grito de Alcorta</strong> (1912) de los arrendatarios. A todo esto se lo llamó la «cuestión social».</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=247" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>pág. 244 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=84" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 84-87 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Dibujá o armá una <strong>maqueta de un conventillo</strong> con su patio central.</li>
+<li>Leé con un adulto las condiciones de trabajo de esa época y compará con las de hoy en un cuadro.</li>
+<li><strong>Lección oral:</strong> contá cómo era un día en la vida de un chico inmigrante en un conventillo.</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué era un conventillo?</li>
+<li>¿Qué reclamaban los trabajadores?</li>
+<li>¿Qué fue el Grito de Alcorta?</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=-ivYe4Y4Nag" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-ivYe4Y4Nag/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-ivYe4Y4Nag"><small>Lorena Zambrano</small>La inmigración en Argentina</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El descanso y el salario justo</strong></p>
+<p>Dios estableció el descanso semanal: “Seis días trabajarás, y harás toda tu obra; mas el séptimo día es reposo para Jehová tu Dios” (Éxodo 20:9-10).</p>
+<p>También mandó pagar a tiempo: “No oprimirás al jornalero pobre y menesteroso… En su día le darás su jornal” (Deuteronomio 24:14-15). Muchos reclamos de los trabajadores ya estaban en la ley de Dios.</p>
+<p><strong>Para conversar:</strong> ¿Por qué el descanso es un regalo de Dios?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · El Centenario y el voto secreto</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El primer Centenario (1910) y la Ley Sáenz Peña (1912)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 245-247 · Mandioca Nacional 6, págs. 94-95</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Deuteronomio 1:13 · Éxodo 18:21</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Roque_S%C3%A1enz_Pe%C3%B1a01.JPG?width=900" alt="Retrato de Roque Sáenz Peña" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Retrato%20de%20Roque%20S%C3%A1enz%20Pe%C3%B1a" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Roque Sáenz Peña</strong>, el presidente que impulsó la ley del voto secreto y obligatorio (1912). <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En 1910 la Argentina festejó los <strong>cien años de la Revolución de Mayo</strong> con exposiciones, monumentos y visitantes de todo el mundo. Era un país próspero, pero también con conflictos sociales y con una democracia limitada.</p>
+<p>En 1912, el presidente Roque Sáenz Peña impulsó la <strong>Ley Sáenz Peña</strong>: el voto pasó a ser <strong>universal</strong> (para todos los varones mayores de 18 años nativos o naturalizados), <strong>secreto</strong> y <strong>obligatorio</strong>. Las mujeres votarían recién en 1951. Con esta ley, en 1916, ganó la presidencia Hipólito Yrigoyen.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=248" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 245-247 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=94" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 94-95 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá una <strong>línea de tiempo del voto</strong> en la Argentina: voto cantado, Ley Sáenz Peña (1912), voto femenino (1947/1951), voto a los 16 (2012).</li>
+<li>Simulá una <strong>elección familiar</strong> con voto secreto para elegir la comida del domingo: urna, boletas y escrutinio.</li>
+<li>Repasá los temas de las semanas 1 a 12 para la integradora.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué se festejó en 1910?</li>
+<li>¿Qué estableció la Ley Sáenz Peña?</li>
+<li>¿Por qué el voto secreto es más justo que el cantado?</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=rDAfAdQ9bAQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/rDAfAdQ9bAQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=rDAfAdQ9bAQ"><small>En Minutos • Educación</small>¿Qué fue la Ley Sáenz Peña? Explicacion Facil</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=jLR4xGdwtiY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/jLR4xGdwtiY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=jLR4xGdwtiY"><small>Canal Encuentro</small>200 historias destacadas: El centenario de la Revolución de Mayo - Canal Encuentro</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Elegir con sabiduría</strong></p>
+<p>Moisés le dijo al pueblo: “Dadme de entre vosotros, de vuestras tribus, varones sabios y entendidos y expertos, para que yo los ponga por vuestros jefes” (Deuteronomio 1:13).</p>
+<p>Jetro aconsejó elegir “varones de virtud, temerosos de Dios, varones de verdad, que aborrezcan la avaricia” (Éxodo 18:21). Votar es una responsabilidad.</p>
+<p><strong>Para conversar:</strong> ¿Qué tendrías en cuenta para votar a alguien?</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Ciencias Sociales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Línea de tiempo:</strong> ubicá 1853, 1862, 1869, 1880, 1884, 1890, 1910 y 1912, y escribí qué pasó en cada año.</li>
+<li><strong>Presidentes:</strong> nombrá dos obras de Sarmiento y dos de la Generación del 80.</li>
+<li><strong>Partidos:</strong> ¿cómo nació la Unión Cívica Radical? ¿Qué reclamaba?</li>
+<li><strong>Inmigración:</strong> nombrá tres causas por las que llegaban inmigrantes y tres aportes que hicieron.</li>
+<li><strong>Sociedad:</strong> ¿qué era un conventillo? ¿Qué reclamaban los trabajadores?</li>
+<li><strong>Ley Sáenz Peña:</strong> ¿qué características tenía el voto?</li>
+<li><strong>Producción:</strong> escribí una carta imaginaria de un inmigrante a su familia en Europa, contando su llegada.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña Levítico 19:33-34 sobre el extranjero?</li>
+</ol>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · Un mundo convulsionado</h1>
+<blockquote>
+<p><em>Europa a principios del siglo XX, la Primera Guerra Mundial, la Revolución Rusa, la crisis de 1929, los gobiernos radicales y el golpe de 1930.</em> <strong>Semanas 13 a 19.</strong> <strong>Versículo de la unidad:</strong> “Y oiréis de guerras y rumores de guerras; mirad que no os turbéis” (Mateo 24:6).</p>
+</blockquote>
+<section id="s13" class="level2">
+<h2>Semana 13 · Europa a principios del siglo XX</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El imperialismo, la conferencia de Berlín y el reparto de África; la Paz Armada</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 248-251</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Santiago 4:1-2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<p>Hacia 1900, las potencias europeas (Inglaterra, Francia, Alemania) competían por mercados y materias primas. En la <strong>conferencia de Berlín</strong> (1884-1885) se repartieron África sin consultar a sus pueblos: las fronteras se trazaron con regla en los mapas.</p>
+<p>La competencia llevó a la <strong>Paz Armada</strong>: los países fabricaban armas y formaban alianzas, preparándose para una guerra. Se formaron dos bloques: la Triple Entente (Francia, Gran Bretaña, Rusia) y la Triple Alianza (Alemania, Austria-Hungría, Italia).</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=251" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 248-251 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Compará un mapa de África de 1914 con uno actual: ¿qué países europeos tenían colonias?</li>
+<li>Hacé un <strong>esquema</strong> de los dos bloques de alianzas.</li>
+<li>Investigá la vida de un misionero en África en esa época (por ejemplo, David Livingstone, que luchó contra la esclavitud).</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué se decidió en la conferencia de Berlín?</li>
+<li>¿Qué fue la Paz Armada?</li>
+<li>¿Qué países formaban cada bloque?</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Vbu6tH0Hc-o" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Vbu6tH0Hc-o/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Vbu6tH0Hc-o"><small>Academia Play</small>La Primera Guerra Mundial</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>¿De dónde vienen las guerras?</strong></p>
+<p>“¿De dónde vienen las guerras y los pleitos entre vosotros? ¿No es de vuestras pasiones, las cuales combaten en vuestros miembros? Codiciáis, y no tenéis; matáis y ardéis de envidia” (Santiago 4:1-2).</p>
+<p>La codicia de las naciones es la misma codicia del corazón humano, que solo Cristo puede transformar.</p>
+<p><strong>Para conversar:</strong> ¿Qué tiene que ver la codicia con las peleas, en casa y entre países?</p>
+</div>
+</section>
+</section>
+<section id="s14" class="level2">
+<h2>Semana 14 · La Gran Guerra</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Primera Guerra Mundial (1914-1918)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 252-253</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaías 2:4 · Lucas 2:14</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cheshire_Regiment_trench_Somme_1916.jpg?width=900" alt="Soldados en una trinchera durante la batalla del Somme" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Soldados%20en%20una%20trinchera%20durante%20la%20batalla%20del%20Somme" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Soldados británicos en una <strong>trinchera</strong> durante la batalla del Somme (1916). <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En 1914, el asesinato del heredero de Austria-Hungría en Sarajevo desató la <strong>Primera Guerra Mundial</strong>. Por las alianzas, casi toda Europa entró en guerra; luego se sumaron países de otros continentes, como los Estados Unidos en 1917.</p>
+<p>Fue una guerra nueva y terrible: soldados en <strong>trincheras</strong>, ametralladoras, gases tóxicos, tanques y aviones. Murieron alrededor de 10 millones de soldados. Terminó en 1918 con la derrota de Alemania. La Argentina se mantuvo neutral.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=255" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 252-253 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé con un adulto la historia de la <strong>tregua de Navidad de 1914</strong>, cuando soldados enemigos cantaron villancicos juntos. Escribí una reflexión.</li>
+<li>Armá una <strong>línea de tiempo</strong> de la guerra (1914-1918).</li>
+<li>Explicá oralmente qué era una trinchera y cómo se vivía allí.</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué hecho desató la guerra?</li>
+<li>¿Por qué decimos que fue una guerra «mundial»?</li>
+<li>¿Qué posición tuvo la Argentina?</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=MPBRjw7UZYQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/MPBRjw7UZYQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=MPBRjw7UZYQ"><small>Shackleton Kids</small>La Primera Guerra Mundial explicada para niños | Locos por la Historia | Vídeos educativos</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Espadas en arados</strong></p>
+<p>La Biblia anuncia un tiempo de paz que Dios traerá: “volverán sus espadas en rejas de arado, y sus lanzas en hoces; no alzará espada nación contra nación, ni se adiestrarán más para la guerra” (Isaías 2:4).</p>
+<p>En la tregua de Navidad de 1914, por unas horas, los soldados recordaron el anuncio de los ángeles: “¡Gloria a Dios en las alturas, Y en la tierra paz!” (Lucas 2:14).</p>
+<p><strong>Para conversar:</strong> ¿Por qué creés que la Navidad hizo que los soldados dejaran de pelear por un día?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · La Revolución Rusa</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El Imperio Ruso en la guerra, los opositores al zar y la Revolución de 1917</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 254-255</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 5:29 · Mateo 5:10-12</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Vladimir_Lenin%2C_1917.jpg?width=900" alt="Retrato de Lenin en 1917" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Retrato%20de%20Lenin%20en%201917" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Vladimir Lenin en 1917, el año de la Revolución Rusa. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En Rusia gobernaba un <strong>zar</strong> con poder absoluto. La mayoría de la población eran campesinos pobres. La guerra empeoró el hambre y en 1917 estalló una revolución: el zar Nicolás II abdicó y, en octubre, los <strong>bolcheviques</strong>, dirigidos por Lenin, tomaron el poder.</p>
+<p>Así nació la <strong>Unión Soviética</strong> (1922), el primer Estado comunista. Prometía igualdad, pero se convirtió en una dictadura de un solo partido que persiguió a quienes pensaban distinto, incluidos muchos cristianos, y promovió el ateísmo.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=257" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 254-255 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro</strong>: «antes de la revolución» y «después de la revolución» (gobierno, economía, libertades).</li>
+<li>Investigá la historia de un cristiano perseguido en la Unión Soviética y contala oralmente.</li>
+<li>Ubicá Rusia en un planisferio y compará su tamaño con la Argentina.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Quién gobernaba Rusia antes de 1917?</li>
+<li>¿Qué pasó en la Revolución de 1917?</li>
+<li>¿Qué prometía el comunismo y qué pasó en la realidad?</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=-mnRwShLmXc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-mnRwShLmXc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-mnRwShLmXc"><small>Academia Play</small>La Revolución Rusa en 7 minutos</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Fieles en la persecución</strong></p>
+<p>Cuando les prohibieron hablar de Jesús, los apóstoles respondieron: “Es necesario obedecer a Dios antes que a los hombres” (Hechos 5:29).</p>
+<p>Jesús dijo: “Bienaventurados los que padecen persecución por causa de la justicia, porque de ellos es el reino de los cielos” (Mateo 5:10).</p>
+<p><strong>Para conversar:</strong> Oren por los cristianos que hoy son perseguidos en el mundo.</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · De la euforia a la crisis</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La nueva organización después de la guerra, los Estados Unidos como potencia y la Gran Depresión de 1929</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 256-259</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 6:19-21 · Habacuc 3:17-18</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Depression%2C_Breadlines-long_line_of_people_waiting_to_be_fed%2C_New_York_City_-_NARA_-_196499.tif?width=900" alt="Fila de personas esperando comida en Nueva York durante la Gran Depresión" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Fila%20de%20personas%20esperando%20comida%20en%20Nueva%20York%20durante%20la%20Gran%20Depresi%C3%B3n" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una larga fila de personas espera comida en Nueva York durante la <strong>Gran Depresión</strong>. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Después de la guerra, Europa quedó destruida y los <strong>Estados Unidos</strong> se convirtieron en la nueva potencia mundial. En los años 20 vivieron una época de prosperidad: autos, radio, cine y compras a crédito.</p>
+<p>En octubre de 1929 cayó la Bolsa de Nueva York: fue el <strong>crac del 29</strong>. Empresas y bancos quebraron, millones de personas perdieron su trabajo y la crisis se extendió al mundo: la <strong>Gran Depresión</strong>. La Argentina sufrió la caída de los precios de sus exportaciones.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=259" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 256-259 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Mirá fotos de las «filas del pan» de la Gran Depresión y describí qué sentís.</li>
+<li>Explicá con un ejemplo sencillo qué es una crisis económica (podés usar un juego de «banco»).</li>
+<li>Repasá los temas de las semanas 13 a 16 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué los Estados Unidos se volvieron una potencia?</li>
+<li>¿Qué pasó en octubre de 1929?</li>
+<li>¿Cómo afectó la crisis a la Argentina?</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=sxqzgjizzdo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/sxqzgjizzdo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=sxqzgjizzdo"><small>Academia Play</small>El crack del 29 y la Gran Depresión</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=crqa2X1jnaM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/crqa2X1jnaM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=crqa2X1jnaM"><small>Dinero Ilustrado</small>La Gran Depresión en 5 minutos</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Tesoros en el cielo</strong></p>
+<p>Jesús enseñó: “No os hagáis tesoros en la tierra, donde la polilla y el orín corrompen, y donde ladrones minan y hurtan; sino haceos tesoros en el cielo” (Mateo 6:19-20).</p>
+<p>Habacuc decía que aunque faltaran las cosechas, “con todo, yo me alegraré en Jehová” (Habacuc 3:17-18).</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas no puede quitarnos ninguna crisis?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Ciencias Sociales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Respondé:</strong> ¿qué fue la conferencia de Berlín?</li>
+<li><strong>Completá:</strong> La Primera Guerra Mundial comenzó en ______ y terminó en ______. La Argentina fue ______.</li>
+<li><strong>Describí</strong> cómo era la vida en las trincheras.</li>
+<li><strong>Revolución Rusa:</strong> ¿quién gobernaba antes y quiénes tomaron el poder en 1917?</li>
+<li><strong>Crisis de 1929:</strong> ¿qué pasó y cómo afectó a la Argentina?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué anuncia Isaías 2:4?</li>
+</ol>
+</section>
+<section id="s17" class="level2">
+<h2>Semana 17 · Los gobiernos radicales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las presidencias de Hipólito Yrigoyen (1916-1922) y Marcelo T. de Alvear (1922-1928)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 260-263 · Mandioca Nacional 6, págs. 96-97</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romanos 12:18 · Mateo 5:9</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Hip%C3%B3lito_Yrigoyen_-_Dibujo_de_Dem%C3%B3crito_%28Eduardo_Sojo%29_-_Don_Quijote_-_13AG1893_-_AGN.jpg?width=900" alt="Caricatura de Hipólito Yrigoyen de 1893" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Caricatura%20de%20Hip%C3%B3lito%20Yrigoyen%20de%201893" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Hipólito Yrigoyen dibujado en la revista <em>Don Quijote</em> en 1893, cuando ya era un líder radical. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En 1916, con la Ley Sáenz Peña, ganó la presidencia <strong>Hipólito Yrigoyen</strong>, de la Unión Cívica Radical. Por primera vez gobernaba alguien elegido por la mayoría con voto secreto. Su gobierno amplió la participación de la clase media y apoyó la <strong>Reforma Universitaria</strong> de 1918.</p>
+<p>También hubo graves conflictos sociales, como la Semana Trágica (1919) y las huelgas de la Patagonia (1920-1922), reprimidas con violencia. Lo sucedió <strong>Marcelo T. de Alvear</strong>, en una época de prosperidad, y en 1928 Yrigoyen volvió a ganar.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=263" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 260-263 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=96" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 96-97 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé una <strong>ficha comparativa</strong> de Yrigoyen y Alvear.</li>
+<li>Investigá qué fue la Reforma Universitaria y qué reclamaban los estudiantes.</li>
+<li>Armá un <strong>organizador gráfico</strong> de los presidentes de 1880 a 1930.</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué la elección de Yrigoyen fue un cambio importante?</li>
+<li>Nombrá dos conflictos sociales de esa época.</li>
+<li>¿Quién sucedió a Yrigoyen en 1922?</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=L6b6sOdzQi8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/L6b6sOdzQi8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=L6b6sOdzQi8"><small>De Arte</small>BIOGRAFÍA de HIPÓLITO YRIGOYEN - Político, buenos aires, argentina, historia</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=bPCW97Os2_o" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/bPCW97Os2_o/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=bPCW97Os2_o"><small>teXin - Educación Virtual</small>Primera PRESIDENCIA de YRIGOYEN// HIPÓLITO YRIGOYEN resumen</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Pacificadores</strong></p>
+<p>“Si es posible, en cuanto dependa de vosotros, estad en paz con todos los hombres” (Romanos 12:18).</p>
+<p>Jesús dijo: “Bienaventurados los pacificadores, porque ellos serán llamados hijos de Dios” (Mateo 5:9). En los conflictos, los cristianos buscan la justicia y la paz.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés ser un pacificador cuando hay una pelea en casa?</p>
+</div>
+</section>
+</section>
+<section id="s18" class="level2">
+<h2>Semana 18 · El primer golpe de Estado</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La segunda presidencia de Yrigoyen y el golpe de Estado de 1930; democracia y dictaduras</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 263-265 · Mandioca Nacional 6, págs. 104-105</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 16:12 · Salmo 72:1-4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<p>La crisis de 1929 golpeó al gobierno de Yrigoyen, que ya era anciano. El 6 de septiembre de 1930, un grupo de militares encabezado por el general José F. Uriburu lo derrocó: fue el <strong>primer golpe de Estado</strong> de la historia argentina.</p>
+<p>Se rompió el orden constitucional: un gobierno que no fue elegido por el pueblo tomó el poder por la fuerza. En el siglo XX hubo varios golpes más, hasta el de 1976, el más terrible. Desde 1983 la Argentina vive en democracia sin interrupciones.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=266" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 263-265 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=104" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 104-105 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá una <strong>línea de tiempo</strong> de los golpes de Estado en la Argentina (1930, 1943, 1955, 1962, 1966, 1976) y del regreso de la democracia en 1983.</li>
+<li>Explicá con tus palabras la diferencia entre democracia y dictadura.</li>
+<li><strong>Entrevista:</strong> preguntale a un adulto qué recuerda del regreso de la democracia.</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un golpe de Estado?</li>
+<li>¿Qué pasó el 6 de septiembre de 1930?</li>
+<li>¿Por qué es valiosa la democracia?</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=KqmDR6KZPNA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/KqmDR6KZPNA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=KqmDR6KZPNA"><small>Felipe Pigna</small>El golpe de Estado  de 1930 en Argentina. Felipe Pigna</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El trono se afirma con justicia</strong></p>
+<p>“Abominación es a los reyes hacer impiedad, Porque con justicia será afirmado el trono” (Proverbios 16:12).</p>
+<p>El salmista pide un gobernante que “juzgará a tu pueblo con justicia, Y a tus afligidos con juicio” (Salmo 72:2).</p>
+<p><strong>Para conversar:</strong> ¿Por qué el poder conseguido por la fuerza no agrada a Dios?</p>
+</div>
+</section>
+</section>
+<section id="s19" class="level2">
+<h2>Semana 19 · Democracia y derechos humanos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El orden democrático: participación ciudadana, la Constitución y los derechos humanos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 100-103</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:27 · Gálatas 3:28</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>democracia</strong> es el gobierno del pueblo: los ciudadanos eligen a sus representantes con el voto y pueden participar de muchas maneras (en organizaciones, en el barrio, en la iglesia). La Argentina adoptó la forma <strong>representativa, republicana y federal</strong>.</p>
+<p>La Constitución reconoce los <strong>derechos humanos</strong>: a la vida, a la libertad, a la libertad de culto, a expresar ideas, a la educación. Los cristianos creemos que esos derechos tienen su raíz en que cada persona fue creada a imagen de Dios.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=100" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 100-103 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el Preámbulo de la Constitución Nacional con tu familia y explicá qué significa «invocando la protección de Dios, fuente de toda razón y justicia».</li>
+<li>Hacé un <strong>afiche</strong> con cinco derechos humanos y cinco responsabilidades.</li>
+<li>Pensá un proyecto de participación para tu barrio (por ejemplo, una colecta) y planificalo.</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la democracia?</li>
+<li>¿Qué significa que el gobierno sea representativo, republicano y federal?</li>
+<li>¿Por qué la dignidad humana viene de Dios?</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=NV27szHlKQ8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NV27szHlKQ8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NV27szHlKQ8"><small>En Minutos • Educación</small>La Década Infame 1930-1943/ Explicacion Facil</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>A imagen de Dios</strong></p>
+<p>“Y creó Dios al hombre a su imagen, a imagen de Dios lo creó” (Génesis 1:27). Por eso toda persona tiene un valor que ningún gobierno puede quitar.</p>
+<p>En Cristo, “no hay judío ni griego; no hay esclavo ni libre… porque todos vosotros sois uno en Cristo Jesús” (Gálatas 3:28).</p>
+<p><strong>Para conversar:</strong> ¿Qué derechos te parecen más importantes? ¿Por qué?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · La población argentina</h1>
+<blockquote>
+<p><em>Los censos, la población dinámica, las pirámides de población, las migraciones y la calidad de vida.</em> <strong>Semanas 20 a 23.</strong> <strong>Versículo de la unidad:</strong> “Y de una sangre ha hecho todo el linaje de los hombres, para que habiten sobre toda la faz de la tierra” (Hechos 17:26).</p>
+</blockquote>
+<section id="s20" class="level2">
+<h2>Semana 20 · ¿Cuántos somos?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los censos: para qué sirven y cómo se organizan; el Censo Nacional de Población, Hogares y Viviendas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 266-271 · Mandioca Nacional 6, págs. 18-19</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Números 1:2 · Lucas 2:1-4</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Marco_Lavagna_Censo_2022.jpg?width=900" alt="Presentación del Censo 2022" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Presentaci%C3%B3n%20del%20Censo%202022" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Presentación del <strong>Censo 2022</strong> por el INDEC. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Un <strong>censo</strong> es un recuento de todas las personas, hogares y viviendas de un país en un momento determinado. Sirve para saber cuántos somos, dónde vivimos, cómo vivimos y qué necesitamos: escuelas, hospitales, rutas.</p>
+<p>En la Argentina el censo lo organiza el INDEC, con miles de censistas que recorren todas las casas. El último, en 2022, contó unos <strong>46 millones</strong> de habitantes. El primero, en 1869, había contado menos de 2 millones.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=269" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 266-271 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=18" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 18-19 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé un <strong>censo familiar</strong>: cuántas personas, edades, dónde nacieron. Organizá los datos en una tabla.</li>
+<li>Compará la población de 1869, 1914 y 2022 en un gráfico de barras.</li>
+<li>Repasá los temas de las semanas 17 a 20 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un censo?</li>
+<li>¿Para qué sirven los datos de un censo?</li>
+<li>¿Cuántos habitantes tenía la Argentina en 2022?</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=7Q-cMEiRd3U" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/7Q-cMEiRd3U/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=7Q-cMEiRd3U"><small>TICMAS Educación</small>¿Qué es un censo? Definición ✍📝 Historia en Argentina</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Censos en la Biblia</strong></p>
+<p>Dios mandó a Moisés: “Tomad el censo de toda la congregación de los hijos de Israel por sus familias” (Números 1:2).</p>
+<p>Por el censo de César Augusto, José y María viajaron a Belén, y allí nació Jesús, cumpliendo la profecía (Lucas 2:1-4). Dios cuenta y conoce a cada uno.</p>
+<p><strong>Para conversar:</strong> Si Dios conoce a cada persona por su nombre, ¿cómo cambia eso la forma en que miramos a los demás?</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Ciencias Sociales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Yrigoyen:</strong> ¿por qué su elección en 1916 fue un cambio?</li>
+<li><strong>Golpe de 1930:</strong> ¿qué pasó y por qué rompió el orden constitucional?</li>
+<li><strong>Democracia:</strong> ¿qué significa que el gobierno sea representativo, republicano y federal?</li>
+<li><strong>Derechos humanos:</strong> nombrá cuatro.</li>
+<li><strong>Censo:</strong> ¿qué es y para qué sirve?</li>
+<li><strong>Mirada bíblica:</strong> según Génesis 1:27, ¿por qué toda persona tiene dignidad?</li>
+</ol>
+</section>
+<section id="s21" class="level2">
+<h2>Semana 21 · Las pirámides de población</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Una población dinámica: natalidad, mortalidad, migraciones y pirámides de población</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 270-273 · Mandioca Nacional 6, págs. 18-19</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 127:3 · Levítico 19:32</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<p>La población cambia con los nacimientos (<strong>natalidad</strong>), las muertes (<strong>mortalidad</strong>) y las <strong>migraciones</strong> (personas que llegan o se van).</p>
+<p>Una <strong>pirámide de población</strong> es un gráfico que muestra cuántos varones y mujeres hay de cada edad. Si la base es ancha, hay muchos niños (población joven); si es angosta y la parte de arriba ancha, hay muchos adultos mayores (población envejecida).</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=273" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 270-273 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=18" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 18-19 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con los datos de tu familia ampliada (abuelos, tíos, primos), construí una <strong>pirámide de población familiar</strong>.</li>
+<li>Compará la pirámide argentina de 1914 con la actual: ¿qué cambió?</li>
+<li>Explicá oralmente qué significa que una población «envejece».</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué factores hacen cambiar una población?</li>
+<li>¿Qué es una pirámide de población?</li>
+<li>¿Cómo es la pirámide de una población joven?</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=06U85CJCvgw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/06U85CJCvgw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=06U85CJCvgw"><small>En Minutos • Educación</small>Las Pirámides de Población /Explicadas fácilmente</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=xTdgujJjNEI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/xTdgujJjNEI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=xTdgujJjNEI"><small>Learning With Amalia</small>LA POBLACIÓN - LAS PIRÁMIDES DE POBLACIÓN - ANÁLISIS Y TIPOS 3º ESO</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Niños y ancianos</strong></p>
+<p>“He aquí, herencia de Jehová son los hijos; Cosa de estima el fruto del vientre” (Salmo 127:3).</p>
+<p>Y también: “Delante de las canas te levantarás, y honrarás el rostro del anciano” (Levítico 19:32). Cada etapa de la vida es valiosa para Dios.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos honrar a los abuelos y a los mayores?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · Dónde y cómo vivimos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La distribución de la población, la historia de los censos, las migraciones internas y la calidad de vida</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 274-277 · Mandioca Nacional 6, págs. 20-23</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 14:31 · 1 Juan 3:17</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<p>La población argentina está distribuida de forma muy desigual: casi un tercio vive en el Gran Buenos Aires, mientras que hay zonas casi vacías en la Patagonia. La <strong>densidad de población</strong> indica cuántos habitantes hay por km².</p>
+<p>Muchas personas se trasladaron del campo a las ciudades (<strong>migraciones internas</strong>) buscando trabajo. La <strong>calidad de vida</strong> se mide por el acceso a vivienda, agua potable, salud, educación y trabajo; todavía muchas familias viven en la pobreza.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=277" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 274-277 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=20" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 20-23 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>En un mapa de la Argentina, pintá las provincias según su densidad de población (más y menos pobladas).</li>
+<li>Armá un <strong>cuadro</strong> de indicadores de calidad de vida y pensá qué necesita tu barrio.</li>
+<li>Organizá con tu familia una acción solidaria (donar ropa o alimentos) para una familia que lo necesite.</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué la población está distribuida de forma desigual?</li>
+<li>¿Qué es la densidad de población?</li>
+<li>¿Qué indicadores muestran la calidad de vida?</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=WlVDqAB19o4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/WlVDqAB19o4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=WlVDqAB19o4"><small>Clases Particulares en Ávila</small>👨‍👩‍👧‍👦 La POBLACION 👨‍👩‍👧‍👦 para NIÑOS de PRIMARIA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El que tiene misericordia del pobre</strong></p>
+<p>“El que oprime al pobre afrenta a su Hacedor; Mas el que tiene misericordia del pobre, lo honra” (Proverbios 14:31).</p>
+<p>“Pero el que tiene bienes de este mundo y ve a su hermano tener necesidad, y cierra contra él su corazón, ¿cómo mora el amor de Dios en él?” (1 Juan 3:17).</p>
+<p><strong>Para conversar:</strong> ¿Qué puede hacer tu familia por alguien que tiene necesidad?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · Los censos y las familias</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El censo, la educación y las migraciones: qué nos cuentan los datos sobre las familias argentinas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 274-277</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Josué 24:15 · Salmo 68:6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los censos permiten ver cómo cambió el país. Por ejemplo, el censo de 1914 mostró que 3 de cada 10 habitantes eran extranjeros, y que el <strong>analfabetismo</strong> bajaba gracias a la escuela. Hoy casi todos los argentinos saben leer y escribir.</p>
+<p>Los censos también muestran cómo son los <strong>hogares</strong>: cuántas personas viven juntas, si tienen agua corriente o internet. Con esa información, los gobiernos planifican políticas públicas.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=277" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 274-277 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé con un adulto algunos datos del Censo 2022 de tu provincia y hacé un <strong>gráfico</strong>.</li>
+<li><strong>Entrevista</strong> a tus abuelos: ¿cuántos hermanos tenían? ¿Cómo era su casa? Compará con tu familia.</li>
+<li>Escribí un breve <strong>informe</strong> con las conclusiones.</li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué mostró el censo de 1914 sobre los extranjeros?</li>
+<li>¿Para qué usan los gobiernos los datos de los censos?</li>
+<li>¿Cómo cambiaron las familias en los últimos cien años?</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=7Q-cMEiRd3U" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/7Q-cMEiRd3U/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=7Q-cMEiRd3U"><small>TICMAS Educación</small>¿Qué es un censo? Definición ✍📝 Historia en Argentina</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Mi casa y yo</strong></p>
+<p>Josué declaró: “yo y mi casa serviremos a Jehová” (Josué 24:15). La familia es el primer lugar donde se aprende a amar a Dios.</p>
+<p>“Dios hace habitar en familia a los desamparados” (Salmo 68:6).</p>
+<p><strong>Para conversar:</strong> ¿Qué tradición de fe quieren mantener en tu familia?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u5" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Unidad 5 · América Latina: ambientes y sociedades</h1>
+<blockquote>
+<p><em>América Latina y el Mercosur, los ambientes y sus recursos, los problemas ambientales, el campo y las ciudades.</em> <strong>Semanas 24 a 32.</strong> <strong>Versículo de la unidad:</strong> “De Jehová es la tierra y su plenitud; El mundo, y los que en él habitan” (Salmo 24:1).</p>
+</blockquote>
+<section id="s24" class="level2">
+<h2>Semana 24 · América Latina</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>América anglosajona y América Latina; los países latinoamericanos y el Mercosur</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 10-17</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Apocalipsis 7:9 · Hechos 2:8-11</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Mercosur.svg?width=900" alt="Bandera del Mercosur" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Bandera%20del%20Mercosur" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La bandera del <strong>Mercosur</strong>, con la Cruz del Sur. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>América se divide en dos grandes regiones culturales: la <strong>América anglosajona</strong> (Estados Unidos y Canadá), colonizada por ingleses y franceses, y la <strong>América Latina</strong>, colonizada sobre todo por España y Portugal, donde se hablan español y portugués, además de muchas lenguas originarias.</p>
+<p>Los países latinoamericanos comparten historia, idioma y muchos desafíos. Para integrarse, varios formaron el <strong>Mercosur</strong> (1991): Argentina, Brasil, Paraguay y Uruguay, a los que luego se sumó Bolivia, para comerciar con menos barreras.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=10" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 10-17 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro comparativo</strong> entre América anglosajona y América Latina (colonizadores, idiomas, religión, economía).</li>
+<li>En un mapa de América, pintá los países del Mercosur.</li>
+<li>Repasá los temas de las semanas 13 a 24 para la integradora.</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencias hay entre América anglosajona y América Latina?</li>
+<li>¿Qué es el Mercosur? ¿Qué países lo forman?</li>
+<li>¿Qué tienen en común los países latinoamericanos?</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=5yluOi_v-IM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/5yluOi_v-IM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=5yluOi_v-IM"><small>Rosario Lobo Márquez</small>América Anglosajona y América Latina</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=ULYFk9llO9k" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ULYFk9llO9k/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ULYFk9llO9k"><small>En Minutos • Educación</small>¿Qué es el Mercosur? Explicación Facil</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Todas las lenguas</strong></p>
+<p>En Pentecostés, cada uno oyó el Evangelio en su propia lengua (Hechos 2:8-11). Dios ama a todos los pueblos de América.</p>
+<p>En el cielo habrá “una gran multitud… de todas naciones y tribus y pueblos y lenguas” (Apocalipsis 7:9).</p>
+<p><strong>Para conversar:</strong> Oren por un país latinoamericano y por los cristianos que viven allí.</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Ciencias Sociales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Mundo:</strong> armá un cuadro con causas, desarrollo y consecuencias de la Primera Guerra Mundial.</li>
+<li><strong>Comparación:</strong> Estados Unidos en los años 20 y después de 1929.</li>
+<li><strong>Argentina:</strong> línea de tiempo 1916-1930 con Yrigoyen, Alvear, Yrigoyen y el golpe.</li>
+<li><strong>Población:</strong> dibujá una pirámide de población joven y una envejecida y explicá la diferencia.</li>
+<li><strong>Distribución:</strong> ¿por qué la población argentina está distribuida de forma desigual?</li>
+<li><strong>América:</strong> diferencias entre América anglosajona y América Latina; qué es el Mercosur.</li>
+<li><strong>Producción:</strong> escribí un artículo breve sobre por qué es importante votar.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué pide 1 Timoteo 2:1-2?</li>
+</ol>
+</section>
+<section id="s25" class="level2">
+<h2>Semana 25 · Ambientes y recursos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Ambiente y sociedad: los tipos de ambientes y los recursos naturales de América Latina</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 26-29</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 104:24 · Génesis 2:15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Amazon_rainforest_%28Satellite_picture%29.jpg?width=900" alt="La selva amazónica vista desde un satélite" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=La%20selva%20amaz%C3%B3nica%20vista%20desde%20un%20sat%C3%A9lite" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La selva amazónica vista desde un satélite: la selva tropical más grande del mundo. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Un <strong>ambiente</strong> es el resultado de la relación entre la naturaleza y la sociedad. América Latina tiene una enorme variedad: selvas, pastizales, desiertos, montañas, costas y glaciares.</p>
+<p>Los <strong>recursos naturales</strong> son los elementos de la naturaleza que las sociedades valoran y usan. Pueden ser <strong>renovables</strong> (el agua, los bosques, si se los cuida) o <strong>no renovables</strong> (el petróleo, los minerales). América Latina es muy rica en recursos, pero muchos se exportan sin elaborar.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=26" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 26-29 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé un <strong>cuadro</strong> de recursos renovables y no renovables de América Latina con ejemplos y países.</li>
+<li>Armá un <strong>collage</strong> de los ambientes de América Latina.</li>
+<li>Investigá un recurso de tu provincia y cómo se aprovecha.</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un ambiente?</li>
+<li>¿Qué diferencia hay entre recursos renovables y no renovables?</li>
+<li>Nombrá tres recursos naturales de América Latina.</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=9R21B4o6eZc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9R21B4o6eZc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9R21B4o6eZc"><small>Prof. Diego MedinaGEO</small>BIOMAS Y ECORREGIONES DE AMÉRICA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=zS7OWXiJga0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/zS7OWXiJga0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=zS7OWXiJga0"><small>elbibliotecom</small>Los BIOMAS de AMÉRICA 🌲 [Características y Tipos]</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La riqueza de la creación</strong></p>
+<p>“¡Cuán innumerables son tus obras, oh Jehová! Hiciste todas ellas con sabiduría; La tierra está llena de tus beneficios” (Salmo 104:24).</p>
+<p>Somos mayordomos: Dios puso al hombre en el huerto “para que lo labrara y lo guardase” (Génesis 2:15).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos usar los recursos sin agotarlos?</p>
+</div>
+</section>
+</section>
+<section id="s26" class="level2">
+<h2>Semana 26 · Selvas, pastizales y desiertos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Selvas y bosques tropicales, pastizales y bosques templados, desiertos y ambientes de altura</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 30-37</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 65:9-13</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Aconcagua_13.JPG?width=900" alt="El cerro Aconcagua" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=El%20cerro%20Aconcagua" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>Aconcagua</strong> (6.961 m), la montaña más alta de América. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>selva amazónica</strong> es la más grande del mundo: tiene una biodiversidad enorme y regula el clima. Los <strong>pastizales</strong>, como la llanura pampeana, son ideales para la agricultura y la ganadería. Los <strong>bosques fríos</strong> del sur tienen árboles como la lenga y el coihue.</p>
+<p>Hay <strong>desiertos</strong> cálidos y fríos: el de Atacama, en Chile, es de los más secos del mundo; en la Argentina hay una «diagonal árida» que va de la Puna a la Patagonia. En la <strong>alta montaña</strong> de los Andes, como en el Aconcagua, el frío y la falta de oxígeno hacen difícil la vida.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=30" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 30-37 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé una <strong>ficha</strong> de cada ambiente: ubicación, clima, flora, fauna y actividades humanas.</li>
+<li>Construí una <strong>maqueta</strong> de uno de los ambientes en una caja de zapatos.</li>
+<li><strong>Lección oral:</strong> presentá tu maqueta a la familia.</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué es importante la selva amazónica?</li>
+<li>¿Qué es la diagonal árida argentina?</li>
+<li>¿Qué dificultades tiene la vida en la alta montaña?</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ANNpvLwj5ig" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ANNpvLwj5ig/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ANNpvLwj5ig"><small>Eco-Atlas</small>What are the Biomes of South America?</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Coronas el año</strong></p>
+<p>“Visitas la tierra, y la riegas; En gran manera la enriqueces… Tú coronas el año con tus bienes… Se visten de manadas los llanos, Y los valles se cubren de grano” (Salmo 65:9, 11, 13).</p>
+<p>Cada ambiente, con su clima y su vida, muestra la creatividad de Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué ambiente de América te gustaría conocer? ¿Por qué?</p>
+</div>
+</section>
+</section>
+<section id="s27" class="level2">
+<h2>Semana 27 · Cuando la naturaleza golpea</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las alteraciones del ambiente: problemas ambientales, pérdida de selvas y desastres naturales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 38-43</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romanos 8:22 · Lucas 10:33-34</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>problemas ambientales</strong> son causados o agravados por la acción humana: la deforestación, la contaminación del agua y del aire, la pérdida de suelos. La tala de selvas, por ejemplo, destruye el hogar de miles de especies.</p>
+<p>Los <strong>desastres naturales</strong> (terremotos, erupciones volcánicas, huracanes, inundaciones y sequías) afectan más a las personas más <strong>vulnerables</strong>, que viven en casas precarias o en zonas de riesgo. Prevenir y prepararse salva vidas.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=38" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 38-43 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro</strong> de desastres naturales de América Latina: tipo, lugar, consecuencias.</li>
+<li>Prepará con tu familia un <strong>plan de emergencia</strong> para tu casa (qué hacer en una inundación o tormenta fuerte).</li>
+<li>Investigá cómo ayudaron iglesias y organizaciones cristianas después de un desastre en América Latina.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un problema ambiental? Dá dos ejemplos.</li>
+<li>¿Por qué los desastres afectan más a los más vulnerables?</li>
+<li>¿Qué podemos hacer para prevenir?</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=HdO02KGD86U" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/HdO02KGD86U/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=HdO02KGD86U"><small>Smile and Learn - Español</small>DESASTRES NATURALES para niños - TERREMOTO 🌋 VOLCÁN 🌊 TSUNAMI 🌀 HURACAN 🌪️ TORNADO 🔥 INCENDIO</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=dFEtjw0Zlf4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/dFEtjw0Zlf4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=dFEtjw0Zlf4"><small>Smile and Learn - Español</small>DESASTRES NATURALES 🌊🌋 Recopilación 💨⛈️ Huracán, sequía, tsunami, tormenta, terremoto...</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La creación gime</strong></p>
+<p>“Porque sabemos que toda la creación gime a una, y a una está con dolores de parto hasta ahora” (Romanos 8:22). Los desastres nos recuerdan que el mundo está herido por el pecado y espera la restauración.</p>
+<p>El buen samaritano “fue movido a misericordia; y acercándose, vendó sus heridas” (Lucas 10:33-34). Ante el dolor, los cristianos ayudan.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos ayudar a quienes sufren un desastre?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · Áreas protegidas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las áreas naturales protegidas en América Latina y la protección de los humedales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 44-47</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 2:8-9 · Apocalipsis 11:18</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Reserva_ecol%C3%B3gica_de_Buenos_Aires.jpg?width=900" alt="Reserva Ecológica Costanera Sur" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Reserva%20Ecol%C3%B3gica%20Costanera%20Sur" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La Reserva Ecológica Costanera Sur, un área protegida junto al Río de la Plata. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Las <strong>áreas naturales protegidas</strong>, como los parques nacionales y las reservas, cuidan ambientes valiosos y las especies que viven en ellos. En la Argentina hay más de 50 parques nacionales, como Iguazú, Nahuel Huapi, Los Glaciares e Iberá.</p>
+<p>Los <strong>humedales</strong> (esteros, bañados, deltas) son muy importantes: almacenan agua, evitan inundaciones y albergan mucha vida. Por eso se protegen, por ejemplo, con la Convención Ramsar.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=44" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 44-47 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Elegí un parque nacional y armá un <strong>folleto turístico</strong> con su ubicación, ambiente, flora, fauna y normas de cuidado.</li>
+<li>En un mapa de la Argentina, ubicá diez parques nacionales.</li>
+<li>Repasá los temas de las semanas 25 a 28 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Para qué sirven las áreas protegidas?</li>
+<li>¿Por qué son importantes los humedales?</li>
+<li>Nombrá cinco parques nacionales argentinos.</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=9R21B4o6eZc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9R21B4o6eZc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9R21B4o6eZc"><small>Prof. Diego MedinaGEO</small>BIOMAS Y ECORREGIONES DE AMÉRICA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Un jardín para cuidar</strong></p>
+<p>“Y Jehová Dios plantó un huerto en Edén… e hizo Jehová Dios nacer de la tierra todo árbol delicioso a la vista, y bueno para comer” (Génesis 2:8-9).</p>
+<p>La Biblia advierte que Dios juzgará a “los que destruyen la tierra” (Apocalipsis 11:18). Cuidar la naturaleza es obedecer a Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué reglas de un parque nacional cumplís cuando lo visitás?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Ciencias Sociales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Recursos:</strong> clasificá en renovables y no renovables: agua, petróleo, bosque, cobre, suelo, litio.</li>
+<li><strong>Ambientes:</strong> describí la selva amazónica y la diagonal árida argentina.</li>
+<li><strong>Desastres:</strong> nombrá tres desastres naturales y por qué afectan más a los vulnerables.</li>
+<li><strong>Áreas protegidas:</strong> ¿para qué sirven? Nombrá tres parques nacionales.</li>
+<li><strong>Humedales:</strong> ¿por qué son importantes?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña Romanos 8:22?</li>
+</ol>
+</section>
+<section id="s29" class="level2">
+<h2>Semana 29 · El trabajo en el campo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las actividades agropecuarias: la revolución verde, el agronegocio y los trabajadores rurales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 48-55</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Rut 2:2-3 · Santiago 5:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Vendimia.png?width=900" alt="Ilustración de la vendimia" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Ilustraci%C3%B3n%20de%20la%20vendimia" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La <strong>vendimia</strong>: la cosecha de la uva en Cuyo, donde trabajan muchos trabajadores golondrina. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En los <strong>ámbitos rurales</strong> se realiza la producción primaria: agricultura, ganadería, forestación. Desde mediados del siglo XX, la <strong>revolución verde</strong> introdujo máquinas, semillas mejoradas y fertilizantes que aumentaron mucho la producción.</p>
+<p>Hoy conviven grandes empresas del <strong>agronegocio</strong> con pequeños productores. Muchos trabajadores son «<strong>golondrinas</strong>»: viajan de una provincia a otra siguiendo las cosechas (la uva en Mendoza, la manzana en Río Negro, el limón en Tucumán), a veces en condiciones muy duras.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=48" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 48-55 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>calendario de cosechas</strong> de la Argentina con los circuitos de los trabajadores golondrina.</li>
+<li>Si podés, visitá una chacra, una huerta o una feria de productores y entrevistá a un productor.</li>
+<li>Plantá una pequeña <strong>huerta</strong> en casa y llevá un registro.</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué cambió con la revolución verde?</li>
+<li>¿Quiénes son los trabajadores golondrina?</li>
+<li>¿Qué diferencias hay entre un pequeño productor y una gran empresa?</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=GtHYXQISNVU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/GtHYXQISNVU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=GtHYXQISNVU"><small>Canal 10 Río Negro</small>[Fruticultura] Comienzan a llegar los trabajadores &quot;golondrina&quot;</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Sembrar y cosechar</strong></p>
+<p>Rut trabajó recogiendo espigas en el campo de Booz, que la trató con bondad (Rut 2). La ley de Dios pedía dejar parte de la cosecha para los pobres y los extranjeros.</p>
+<p>“Mirad cómo el labrador espera el precioso fruto de la tierra, aguardando con paciencia” (Santiago 5:7).</p>
+<p><strong>Para conversar:</strong> ¿Qué podemos agradecer cuando comemos frutas y verduras?</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · Las ciudades de América Latina</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Espacios urbanos: origen de las ciudades, áreas metropolitanas, primacía urbana y condiciones de vida</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 56-59</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Jeremías 29:7 · Mateo 5:14</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/193_-_Buenos_Aires_-_Puerto_Madero_-_Janvier_2010.jpg?width=900" alt="Panorámica de Puerto Madero en Buenos Aires" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Panor%C3%A1mica%20de%20Puerto%20Madero%20en%20Buenos%20Aires" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Puerto Madero, en Buenos Aires: una de las grandes áreas metropolitanas de América Latina. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La mayoría de los latinoamericanos vive en <strong>ciudades</strong>. Algunas son enormes <strong>áreas metropolitanas</strong>: Ciudad de México, San Pablo, Buenos Aires y Lima tienen millones de habitantes. Cuando una ciudad concentra mucho más población que las demás del país, hablamos de <strong>primacía urbana</strong> o macrocefalia.</p>
+<p>En las ciudades hay grandes <strong>contrastes</strong>: barrios modernos con todos los servicios y asentamientos precarios sin agua potable ni cloacas. Mejorar las condiciones de vida es uno de los grandes desafíos de América Latina.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=56" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 56-59 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé una <strong>tabla</strong> con las diez ciudades más pobladas de América Latina y ubicalas en un mapa.</li>
+<li>Observá fotos de distintos barrios de una gran ciudad y describí los contrastes.</li>
+<li>Investigá cómo trabaja un ministerio cristiano o una ONG en un barrio vulnerable.</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un área metropolitana?</li>
+<li>¿Qué es la primacía urbana?</li>
+<li>¿Qué contrastes hay en las ciudades latinoamericanas?</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=XOo3WGetIbY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/XOo3WGetIbY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=XOo3WGetIbY"><small>Victoria Pagani</small>Ciudades de Latinoamérica</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Buscad la paz de la ciudad</strong></p>
+<p>Dios les dijo a los israelitas que vivían en Babilonia: “procurad la paz de la ciudad… y rogad por ella a Jehová; porque en su paz tendréis vosotros paz” (Jeremías 29:7).</p>
+<p>Jesús dijo: “Vosotros sois la luz del mundo; una ciudad asentada sobre un monte no se puede esconder” (Mateo 5:14).</p>
+<p><strong>Para conversar:</strong> ¿Cómo puede tu familia buscar el bien de tu ciudad?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · La economía urbana</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Actividades económicas urbanas: industria, comercio, servicios y transporte</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Mandioca Nacional 6, págs. 60-63</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Colosenses 3:23-24 · Proverbios 22:29</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<p>En las ciudades se concentran la <strong>industria</strong>, el <strong>comercio</strong> y los <strong>servicios</strong> (educación, salud, bancos, turismo). En las últimas décadas, muchas fábricas cerraron o se trasladaron (<strong>desindustrialización</strong>) y crecieron los servicios.</p>
+<p>El <strong>transporte</strong> es clave: colectivos, trenes, subtes y autos mueven a millones de personas cada día. Los atascos y la contaminación son problemas urbanos que requieren buena planificación.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=60" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 60-63 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé un <strong>relevamiento</strong> de tu barrio: cuántos comercios, industrias y servicios hay. Organizalo en un gráfico.</li>
+<li>Dibujá un <strong>mapa</strong> de los medios de transporte que usa tu familia.</li>
+<li><strong>Entrevista</strong> a alguien que trabaje en un comercio o servicio sobre su tarea.</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué actividades económicas se concentran en las ciudades?</li>
+<li>¿Qué es la desindustrialización?</li>
+<li>¿Qué problemas trae el transporte en las grandes ciudades?</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=DWW8CiPfiyc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/DWW8CiPfiyc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=DWW8CiPfiyc"><small>Perspectiva Latina </small>10 ciudades más visitadas de América Latina 2026</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Trabajar para el Señor</strong></p>
+<p>“Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres… porque a Cristo el Señor servís” (Colosenses 3:23-24).</p>
+<p>“¿Has visto hombre solícito en su trabajo? Delante de los reyes estará” (Proverbios 22:29).</p>
+<p><strong>Para conversar:</strong> ¿Qué trabajo te gustaría hacer? ¿Cómo podrías servir a Dios con él?</p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · Un país independiente</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Efemérides: 9 de Julio, Día de la Independencia; repaso con los mapas de América y de la Argentina</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 6, págs. 278-279 · Mandioca Nacional 6, págs. 108-111</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Gálatas 5:1 · 2 Corintios 3:17</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Casa_Hist%C3%B3rica_de_la_Independencia_%E2%80%A2_Casa_de_Tucum%C3%A1n_%2841211%29.jpg?width=900" alt="Casa Histórica de la Independencia en Tucumán" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Casa%20Hist%C3%B3rica%20de%20la%20Independencia%20en%20Tucum%C3%A1n" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La Casa Histórica de Tucumán, donde se declaró la independencia el 9 de julio de 1816. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>9 de julio de 1816</strong>, en San Miguel de Tucumán, los diputados del Congreso declararon la independencia de las Provincias Unidas en Sud América. Fue el punto de partida de la larga construcción del país que estudiamos este año.</p>
+<p>De aquella declaración a la Argentina de 1930 pasaron guerras, acuerdos, una Constitución, millones de inmigrantes y nuevas formas de votar. Hoy nos toca a nosotros cuidar la libertad, la democracia y la tierra que Dios nos dio.</p>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="bibliografia/sexto/Yo_amo_aprender_6.pdf#page=281" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 6<small>págs. 278-279 · se abre en esa página</small></a></li>
+<li><a href="bibliografia/sexto/Mandioca_Nacional_6.pdf#page=108" target="_blank" rel="noopener"><b>Libro</b> · Mandioca Nacional 6<small>págs. 108-111 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Usá los <strong>mapas del apéndice</strong> de Mandioca para repasar: ubicá provincias, capitales, países de América y ambientes.</li>
+<li>Armá una <strong>gran línea de tiempo</strong> de 1816 a 1930 con todo lo aprendido.</li>
+<li>Prepará una <strong>lección oral</strong> sobre el tema del año que más te gustó.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué pasó el 9 de julio de 1816?</li>
+<li>Elegí tres hechos del año y explicá por qué fueron importantes.</li>
+<li>¿Qué aprendiste sobre Dios mirando la historia?</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=i5yOk0wnBMM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/i5yOk0wnBMM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=i5yOk0wnBMM"><small>Mundo Zamba</small>⌛¡Zamba viaja a 1816!🥁La historia del 9 de julio: Día de nuestra Independencia⛓️‍💥 | Mundo Zamba</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=SJS6npyAiC0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/SJS6npyAiC0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=SJS6npyAiC0"><small>Myriam Arranz</small>9 de julio día de la INDEPENDENCIA ARGENTINA para niños. Video animado</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La verdadera libertad</strong></p>
+<p>“Estad, pues, firmes en la libertad con que Cristo nos hizo libres, y no estéis otra vez sujetos al yugo de esclavitud” (Gálatas 5:1).</p>
+<p>“Donde está el Espíritu del Señor, allí hay libertad” (2 Corintios 3:17). La libertad de un país es valiosa; la libertad que da Cristo es eterna.</p>
+<p><strong>Para conversar:</strong> ¿Qué diferencia hay entre la libertad de un país y la libertad que da Jesús?</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Ciencias Sociales · 6.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Línea de tiempo general:</strong> 1816, 1853, 1862, 1880, 1912, 1914, 1916, 1929, 1930.</li>
+<li><strong>Estado nacional:</strong> explicá cómo se consolidó entre 1852 y 1880.</li>
+<li><strong>Modelo agroexportador e inmigración:</strong> relacioná los dos temas en un párrafo.</li>
+<li><strong>Democracia:</strong> ¿qué cambió con la Ley Sáenz Peña y qué se rompió en 1930?</li>
+<li><strong>Mundo:</strong> elegí la Primera Guerra Mundial, la Revolución Rusa o la crisis de 1929 y explicala.</li>
+<li><strong>Población:</strong> ¿qué información nos da un censo? ¿Qué muestra una pirámide de población?</li>
+<li><strong>América Latina:</strong> describí dos ambientes y un problema ambiental.</li>
+<li><strong>Mirada bíblica:</strong> elegí un tema del año y explicá qué te enseñó sobre Dios, con un versículo.</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>Buenos Aires no aceptó la Constitución de 1853 y se separó de la Confederación, con capital en Paraná.</li>
+<li>Mitre: organización del Estado · Sarmiento: escuelas y censo · Avellaneda: Ley de Inmigración.</li>
+<li>Argentina, Brasil y Uruguay contra el Paraguay.</li>
+<li>La necesidad de agua potable y cloacas; mejoras sanitarias.</li>
+<li>Muerte, traslados y pérdida de sus tierras; se reconoce hoy el sufrimiento causado.</li>
+<li>Que Dios hizo de una sangre a todo el linaje humano: todos tienen la misma dignidad.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>Buenos Aires fue declarada capital federal; se fundó La Plata.</li>
+<li>Primera: vapor y carbón (telar mecánico, ferrocarril) · Segunda: electricidad y petróleo (automóvil, teléfono).</li>
+<li>Campo → ferrocarril → puerto → Europa; Europa → manufacturas → Argentina.</li>
+<li>Educación común, gratuita y obligatoria.</li>
+<li>a) F: el poder estaba en pocas familias y había fraude. b) V.</li>
+<li>Guardó trigo en los años de abundancia y salvó a muchos del hambre.</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>1853 Constitución · 1862 Mitre presidente · 1869 primer censo · 1880 federalización · 1884 Ley 1420 · 1890 Revolución del Parque · 1910 Centenario · 1912 Ley Sáenz Peña.</li>
+<li>Sarmiento: escuelas, maestras, bibliotecas, censo · Generación del 80: Ley 1420, Registro Civil, ferrocarriles.</li>
+<li>Después de la Revolución del Parque (1890); reclamaba elecciones limpias.</li>
+<li>Pobreza, guerras, persecuciones; trabajo, comidas, palabras, iglesias, colonias agrícolas.</li>
+<li>Casa con muchas habitaciones alrededor de un patio; jornada de 8 horas, descanso y salario digno.</li>
+<li>Universal (varones), secreto y obligatorio.</li>
+<li>Se valoran datos históricos (barco, Hotel de Inmigrantes, trabajo) y la forma de la carta.</li>
+<li>No oprimirlo y amarlo como a uno mismo.</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>El reparto de África entre las potencias europeas sin consultar a sus pueblos.</li>
+<li>1914 · 1918 · neutral.</li>
+<li>Barro, frío, ratas, enfermedades, bombardeos y miedo.</li>
+<li>El zar Nicolás II; los bolcheviques de Lenin.</li>
+<li>Cayó la Bolsa de Nueva York; quiebras y desocupación; bajaron los precios de las exportaciones argentinas.</li>
+<li>Que las espadas se convertirán en arados: un tiempo de paz que Dios traerá.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>Fue el primer presidente elegido con voto secreto y obligatorio.</li>
+<li>Los militares derrocaron a Yrigoyen; tomaron el poder por la fuerza sin elecciones.</li>
+<li>Representativo: el pueblo gobierna por medio de representantes · republicano: división de poderes · federal: provincias autónomas.</li>
+<li>Vida, libertad, libertad de culto, expresión, educación…</li>
+<li>Recuento de personas, hogares y viviendas; sirve para planificar.</li>
+<li>Porque fue creada a imagen de Dios.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>Causas: imperialismo, Paz Armada, alianzas, Sarajevo · desarrollo: trincheras, nuevas armas · consecuencias: millones de muertos, EE.UU. potencia, Revolución Rusa.</li>
+<li>Prosperidad y consumo · crac, quiebras y desocupación.</li>
+<li>1916 Yrigoyen · 1922 Alvear · 1928 Yrigoyen · 1930 golpe de Uriburu.</li>
+<li>Base ancha (muchos niños) · base angosta y cima ancha (muchos mayores).</li>
+<li>Concentración en Gran Buenos Aires y grandes ciudades; vacíos en la Patagonia.</li>
+<li>Colonización, idiomas, economía; bloque de integración de Argentina, Brasil, Paraguay, Uruguay y Bolivia.</li>
+<li>Se valoran argumentos y ejemplos.</li>
+<li>Orar por las autoridades para vivir en paz.</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>Renovables: agua, bosque, suelo (si se cuidan) · no renovables: petróleo, cobre, litio.</li>
+<li>Selva: gran biodiversidad, clima cálido y húmedo · diagonal árida: zona seca de la Puna a la Patagonia.</li>
+<li>Terremotos, inundaciones, sequías, huracanes; viven en casas precarias o zonas de riesgo.</li>
+<li>Proteger ambientes y especies; Iguazú, Nahuel Huapi, Los Glaciares, Iberá.</li>
+<li>Almacenan agua, evitan inundaciones y albergan mucha vida.</li>
+<li>Que toda la creación sufre y espera la restauración que Dios traerá.</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>1816 Independencia · 1853 Constitución · 1862 Mitre · 1880 federalización · 1912 Ley Sáenz Peña · 1914 Primera Guerra · 1916 Yrigoyen · 1929 crisis · 1930 golpe.</li>
+<li>Unificación tras Pavón, presidencias de Mitre, Sarmiento y Avellaneda, ocupación de la Patagonia y federalización de Buenos Aires.</li>
+<li>El campo necesitaba trabajadores y el Estado promovió la inmigración; los inmigrantes trabajaron en el campo y en las ciudades.</li>
+<li>Voto universal (varones), secreto y obligatorio · el golpe rompió el orden constitucional.</li>
+<li>Se evalúan causas y consecuencias.</li>
+<li>Cuántos somos, dónde y cómo vivimos · la estructura por edad y sexo.</li>
+<li>Se valoran ubicación, clima, flora, fauna y actividades.</li>
+<li>Respuesta personal con un versículo pertinente.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>
