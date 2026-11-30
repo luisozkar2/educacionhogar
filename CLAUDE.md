@@ -8,7 +8,8 @@ Carpeta de trabajo del proyecto «Educación en el Hogar» (www.educacionhogar.c
 
 Hay **dos repositorios git distintos**, uno dentro del otro:
 
-- `educacionhogar/` (esta carpeta) → `github.com/luisozkar2/educacionhogar`. Solo tiene un commit inicial; `herramientas/`, `material_original/`, `documentos/` y `planificaciones/` no están versionados acá.
+- `educacionhogar/` (esta carpeta) → `github.com/luisozkar2/educacionhogar` (privado). Versiona `herramientas/`, `material_original/` y `documentos/`. El `.gitignore` excluye `/planificaciones`, el perfil de Edge del video tutorial (`capturar.mjs` lo vuelve a crear) y `__pycache__/`. GitHub rechaza archivos de más de 100 MB: los PDF más pesados se comprimen con PyMuPDF (ver `planificaciones/CLAUDE.md`).
+- La carpeta vieja `C:\wks_planificacion\` es un backup: no se modifica.
 - `planificaciones/` → `github.com/luisozkar2/planificaciones-8vo`. Es **el sitio publicado** (GitHub Pages desde `master`). No es un submódulo: no hagas `git add planificaciones` desde esta carpeta.
 
 **Para cualquier cambio en el sitio, leé primero [planificaciones/CLAUDE.md](planificaciones/CLAUDE.md)**: tiene la estructura, las convenciones de rutas, el login, las plantillas de 8.º, el formato de primaria, los desfases de página de cada libro y el contenido excluido. Ese archivo se publica junto con el sitio (el repo es público).
