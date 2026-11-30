@@ -1,0 +1,21 @@
+GENERADORES HISTÓRICOS DE 8.º GRADO (NO VOLVER A CORRER)
+=========================================================
+
+Estos scripts generaron una sola vez las plataformas de 8.º grado:
+
+  generador_lengua/      → Lengua 1
+  generador_matematica/  → Matemática 1
+  generador_tres/        → Biología 1, Música 1 y Arte 1
+  generador_ingles/      → Inglés 1
+  mirada_biblica/        → insertó la «Mirada bíblica» en esas seis plataformas
+
+Desde entonces, las páginas de 8.º se editan directamente en el HTML
+(planificaciones/secundaria/octavo/*.html). Además, estos scripts escriben
+con los nombres y rutas viejos (Lengua1_Plataforma.html en la raíz del sitio,
+bibliografia/<materia>/), anteriores a la reorganización de noviembre de 2026.
+
+Si se vuelven a correr, se pierden los cambios hechos a mano y se rompen los
+enlaces. Quedan solo como referencia: los textos de mirada_biblica/*.py y la
+lógica para leer los PDF y Word originales pueden servir para nuevos grados.
+
+Para primaria (5.º, 6.º, 7.º…) se usa ../generador_primaria/.

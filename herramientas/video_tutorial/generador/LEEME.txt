@@ -1,0 +1,16 @@
+Cómo regenerar el video "Como_usar_la_plataforma.mp4"
+
+Requisitos: Microsoft Edge, Node.js, ffmpeg (winget install Gyan.FFmpeg), Python con edge-tts (pip install edge-tts)
+y una voz en español de Windows (Configuración > Hora e idioma > Voz).
+
+1. escenas.json  -> textos en pantalla y narración de cada escena (editable).
+2. node capturar.mjs C:/wks_homeschool/educacionhogar/planificaciones frames
+3. python narrar_neural.py [voz] [velocidad]   (voz actual: es-AR-TomasNeural, neural de Microsoft)
+   o bien, con las voces instaladas en Windows: powershell -ExecutionPolicy Bypass -File narrar.ps1 [-NombreVoz Raul|Sabina]   (por defecto: Raul, voz de hombre)
+4. bash armar.sh ../Como_usar_la_plataforma.mp4   (desde Git Bash)
+
+Todo se ejecuta dentro de esta carpeta (generador).
+
+Opciones de escenas.json: "ir" (selector al que bajar), "offset", "resaltar" (uno o varios selectores),
+"separado": true (un recuadro por elemento), "clic", "celular": true, "tipo": "titulo".
+Después de armar el video, copiarlo a planificaciones/recursos/video/ y actualizar duración y tamaño en secundaria/octavo/index.html.

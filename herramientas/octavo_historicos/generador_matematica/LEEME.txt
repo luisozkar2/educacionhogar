@@ -1,0 +1,11 @@
+Generador de Matematica1_Plataforma.html
+
+Matematica1_Plataforma.html se generó una sola vez con generar.py a partir de los PDF
+de planificaciones/bibliografia/matematica/ (copiados de Escritorio > PLANIFICACION 8tvo > 8vo Home).
+Desde entonces se puede editar el HTML directamente, como las otras plataformas.
+Si se vuelve a generar, se pierden los cambios hechos a mano en el HTML.
+
+Requiere: pip install pymupdf.   Uso: python generar.py
+Lee de cada semanas/U#_S#.pdf: título, objetivo, libro, materiales, tabla de clases y videos;
+de Planificacion_semana_a_semana.pdf: objetivos de cada unidad; ubica cada hoja en
+Hojas_de_ejercitacion.pdf y Solucionario_hojas.pdf. Toma el CSS y el JS de Historia1_Plataforma.html.

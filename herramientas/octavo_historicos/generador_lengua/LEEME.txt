@@ -1,0 +1,14 @@
+Generador de Lengua1_Plataforma.html
+
+Lengua1_Plataforma.html se generó una sola vez con estos scripts a partir de
+"Lengua 1 - Material para familias" (Escritorio > PLANIFICACION 8tvo). Desde
+entonces se puede editar el HTML directamente, como las otras plataformas.
+Si se vuelve a generar, se pierden los cambios hechos a mano en el HTML.
+
+1. python copiar.py archivos.json   -> copia los PDF a bibliografia/lengua/ y anota tamaños y páginas
+2. pdftotext -enc UTF-8 -layout "<Planificación anual...pdf>" plan.txt
+   pdftotext de cada diagnóstico a diag/<nombre>.txt
+3. python links.py "<Planificación anual...pdf>" links.json   (requiere pip install pymupdf)
+4. python generar.py   -> escribe planificaciones/Lengua1_Plataforma.html
+
+generar.py toma el CSS y el JS de Historia1_Plataforma.html y solo cambia la paleta.

@@ -1,0 +1,9 @@
+Generador de Biologia1_Plataforma.html, Musica1_Plataforma.html y Arte1_Plataforma.html
+
+Uso: python generar.py   (escribe las tres páginas en planificaciones/)
+
+- Biología: lee bibliografia/biologia/Planificacion_Biologia_30_semanas.docx (30 semanas).
+- Música y Arte: el contenido está cargado como datos dentro de generar.py, copiado del plan de
+  Música (.docx) y del PDF del primer trimestre de Arte.
+Toma el CSS y el JS de Historia1_Plataforma.html y solo cambia la paleta.
+Desde que se generaron, las páginas se pueden editar a mano; si se vuelven a generar, se pierden esos cambios.

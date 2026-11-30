@@ -1,0 +1,111 @@
+## abacus
+   3791x3792 jpeg  | Cuxa Cloister MET DP132222.jpg
+   2742x2658 png   | Abacus - architecture (PSF).png
+   1032x1600 jpeg  | Abacus actually in use at kimono shop in Otaru -50418.jpeg
+   1600x1200 jpeg  | Abacus actually in use at kimono shop in Otaru.jpg
+   4096x3072 jpeg  | Abacus of State Department Store.jpg
+## Roman numerals clock
+   6600x4912 jpeg  | Roman numerals on alarm clock (Unsplash).jpg
+   2446x4527 jpeg  | Exeter (Devon, UK), Clock Tower -- 2013 -- 1395.jpg
+   2963x3950 jpeg  | Old French Clock Tower with Roman Numerals.jpg
+   5264x4725 jpeg  | Left transept of Santi Giovanni e Paolo (Venice) - Monumental clock.jpg
+   2279x3370 jpeg  | Highbury Clock-1.jpg
+   2848x4272 jpeg  | Montreal Clock Tower portrait.JPG
+## Egyptian numerals hieroglyphs
+   3648x2736 jpeg  | Edfu Egyptian numerals 2.JPG
+   2253x2089 png   | A History Of Mathematical Notations Vol I - Egyptian numerals. Hieroglyphic, hieratic, and demotic 
+   3225x4300 jpeg  | SFEC-KOM OMBO-2010-05-067 (2) c.jpg
+   3648x2736 jpeg  | Edfu Egyptian numerals.JPG
+   676x1065 jpeg  | Hiero-numeral 9.jpg
+   441x1067 jpeg  | Hiero-numeral 5.jpg
+## Maya numerals
+   1227x1659 jpeg  | Maya Hieroglyphs Fig 53.jpg
+   250x320 svg+xml | Maya.svg
+   1691x497 png   | A glimpse of Guatemala - Maya Numerals 1-19.png
+   351x122 jpeg  | SMT D233 Maya day numerals were painted red.jpg
+   200x317 png   | Maya numerals.png
+   18x66 svg+xml | 10 maya vertical number.svg
+## multiplication table
+   627x696 png   | A treatise of arithmetic Fleuron T051624-1.png
+   3456x4608 jpeg  | Chinese multiplication table.jpg
+   2560x1920 jpeg  | Multiplication table (4643804213).jpg
+   512x512 svg+xml | Multiplication table to scale.svg
+## sieve of Eratosthenes
+   445x369 gif   | Sieve of Eratosthenes animation.gif
+   445x369 gif   | Animation Sieb des Eratosthenes.gif
+   370x366 svg+xml | Sieve of Eratosthenes Highlight.svg
+   445x369 svg+xml | Sieve of Eratosthenes animation-it.svg
+   512x1536 svg+xml | Sieve of Eratosthenes 288.svg
+   886x734 gif   | Sieve of Eratosthenes animation-pt.gif
+## long division
+   405x1204 gif   | אנימציה חילוק ארוך שלמים.gif
+   456x308 png   | Long division.png
+   1600x1200 jpeg  | Choujohou-to-tanjohou.jpg
+   174x182 svg+xml | Long division.svg
+   4320x3240 jpeg  | Long division.JPG
+   806x228 svg+xml | Kaktovik long division (chunked).svg
+## protractor
+   3500x3500 jpeg  | Goniometer IMG 4841.jpg
+   2048x1536 jpeg  | Plastic Protractor Polarized 05375.jpg
+   512x506 svg+xml | Protractor (drawing).svg
+   512x319 svg+xml | Compass, Protractor, Slide Rule.svg
+   892x921 jpeg  | Protractor katomierz.jpg
+   3264x2448 jpeg  | Universal bevel protractor against blue background.jpg
+## triangle types
+   1600x1200 jpeg  | Triangel1.jpg
+   3256x2697 jpeg  | Triangle hg.jpg
+   2561x2395 png   | Triangle instrument and stick.png
+   203x227 png   | Triangle instrument.png
+   3600x2400 jpeg  | Triangle (24129393251).jpg
+   745x600 jpeg  | Triangle (13513809145).jpg
+## Pyramids of Giza
+   4372x2906 jpeg  | All Gizah Pyramids.jpg
+   5400x3605 jpeg  | Giza Pyramids during "Forever is Now" exhibition.jpg
+   1800x1320 jpeg  | Spelterini Pyramids.jpg
+   2560x1626 jpeg  | The Great Sphinx, Pyramids of Gizeh-1839) by David Roberts, RA.jpg
+   1204x1177 svg+xml | Giza pyramid complex (map) tr.svg
+   1204x1177 svg+xml | Giza pyramid complex (map).svg
+## Parallel railroad tracks
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\urllib\requ
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\http\client
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\http\client
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\http\client
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\http\client
+    self.send(msg)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\http\client
+    self.connect()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\http\client
+    super().connect()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\http\client
+    self.sock = self._create_connection(
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\socket.py",
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\socket.py",
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\wks_planificacion\generador_quinto\buscar_imagenes.py", line 40, in <module>
+    for t, w, h, m in buscar(q):
+  File "c:\wks_planificacion\generador_quinto\buscar_imagenes.py", line 18, in buscar
+    data = json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20))
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\urllib\requ
+    return opener.open(url, data, timeout)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\urllib\requ
+    response = self._open(req, data)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\urllib\requ
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\urllib\requ
+    result = func(*args)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\urllib\requ
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\urllib\requ
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 11001] getaddrinfo failed>
