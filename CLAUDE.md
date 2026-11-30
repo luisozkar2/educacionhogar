@@ -1,0 +1,44 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Qué hay en esta carpeta
+
+Carpeta de trabajo del proyecto «Educación en el Hogar» (www.educacionhogar.com.ar): planificaciones anuales para familias que educan en casa, con mirada cristiana. Todo el contenido está en español rioplatense con voseo («fijate», «armá»); mantené ese tono.
+
+Hay **dos repositorios git distintos**, uno dentro del otro:
+
+- `educacionhogar/` (esta carpeta) → `github.com/luisozkar2/educacionhogar`. Solo tiene un commit inicial; `herramientas/`, `material_original/`, `documentos/` y `planificaciones/` no están versionados acá.
+- `planificaciones/` → `github.com/luisozkar2/planificaciones-8vo`. Es **el sitio publicado** (GitHub Pages desde `master`). No es un submódulo: no hagas `git add planificaciones` desde esta carpeta.
+
+**Para cualquier cambio en el sitio, leé primero [planificaciones/CLAUDE.md](planificaciones/CLAUDE.md)**: tiene la estructura, las convenciones de rutas, el login, las plantillas de 8.º, el formato de primaria, los desfases de página de cada libro y el contenido excluido. Ese archivo se publica junto con el sitio (el repo es público).
+
+Hacé commit o push solo cuando el usuario lo pida explícitamente para ese cambio.
+
+## Comandos
+
+No hay compilación, gestor de paquetes, linter ni tests. Las páginas se ven abriendo el `.html` en el navegador (o con captura de Edge headless, ver `planificaciones/CLAUDE.md`).
+
+Generador de primaria (desde `herramientas/generador_primaria/`; `<grado>` = `quinto`, `sexto` o `septimo`):
+
+```
+python -I verificar.py <grado> <materia>     # comprueba imágenes de Commons y videos (oEmbed), llena videos_cache.json
+python -I generar.py <grado> lengua matematica sociales naturales ingles
+```
+
+Se puede generar una sola materia (`python -I generar.py sexto sociales`); siempre se regenera también el `index.html` del grado.
+
+## Arquitectura del generador de primaria
+
+- `generar.py` escribe directamente en `../../planificaciones/primaria/<grado>/` (ruta fija `REPO`). Las páginas de primaria son **salida generada**: se edita el `.py` y se regenera, nunca el HTML.
+- **Toma la plantilla del sitio en vivo:** lee `planificaciones/secundaria/octavo/historia.html` y copia de ahí la cabecera (con `acceso.js`), el CSS, el JS y el botón «arriba», y le suma el bloque `CSS_PRIMARIA`. Por eso un cambio de diseño en las plataformas de 8.º llega a primaria al regenerar, y un `historia.html` roto rompe todo lo generado.
+- Cada grado es una carpeta con `grado.py` (constantes en mayúscula: `GRADO`, `CARPETA`, `PAGINA`, `BIB`, `LIBROS`, `DESCARGAS`, `NOTAS_DEF`, `MATERIAS`, que `generar.py` vuelca a sus globales) y un módulo por materia (`MATERIA`, `SEMANAS`, `EVALUACIONES`). Todos los grados usan el nombre de módulo `grado`, así que cada ejecución procesa un solo grado.
+- Los títulos y canales de los videos salen de `videos_cache.json`: corré `verificar.py` antes de generar si agregaste videos. `buscar_videos.py` y `buscar_imagenes.py` ayudan a encontrar candidatos (las carpetas `busquedas*/` son resultados guardados).
+- Las rutas de libros que empiezan con `https://` se enlazan como externas (caso *Way to Go! 2* de 7.º, que no se aloja por su tamaño).
+
+## Otras herramientas
+
+- `herramientas/octavo_historicos/`: scripts que armaron 8.º una sola vez. **No volver a correrlos**: pisan los cambios hechos a mano y escriben con rutas anteriores a la reorganización de noviembre de 2026. Sirven solo de referencia (textos de `mirada_biblica/`, lectura de PDF y Word).
+- `herramientas/video_tutorial/generador/`: video tutorial de 8.º (escenas → capturas con Edge → narración `edge-tts` → ffmpeg). Pasos en su `LEEME.txt` y en `planificaciones/CLAUDE.md`.
+- `material_original/`: los PDF tal como llegaron; no se modifican. Lo que se publica se copia a `planificaciones/bibliografia/` con nombres sin espacios ni tildes y de menos de 100 MB.
+- `documentos/Plan_escalar_plataforma.pdf`: plan para sumar todos los grados.
