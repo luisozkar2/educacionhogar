@@ -16,14 +16,14 @@ Todo el contenido está en español rioplatense con voseo («fijate», «armá»
 index.html  login.html  404.html  acceso.js  robots.txt  CLAUDE.md  .gitignore
 primaria/
   quinto/  index.html (inicio del grado) lengua.html matematica.html sociales.html naturales.html ingles.html
-  sexto/   (igual)                                   ← GENERADAS: no se editan a mano
+  sexto/  septimo/   (igual)                         ← GENERADAS: no se editan a mano
 secundaria/
   octavo/  index.html (inicio de 8.º) historia.html geografia.html fec.html lengua.html matematica.html
            biologia.html musica.html arte.html ingles.html tutoras.html   ← se editan a mano
 bibliografia/
   comun/                        HM y VS (los usan varios grados)
   primaria/comun/               NAP segundo ciclo, I Love Learning/Teaching 6 (5.º y 6.º)
-  primaria/quinto/  primaria/sexto/
+  primaria/quinto/  primaria/sexto/  primaria/septimo/
   secundaria/octavo/<materia>/  historia, geografia, fec, lengua, matematica, biologia, musica, arte, ingles
 recursos/
   tutoras/web/                  fotos recortadas de las tutoras
@@ -61,7 +61,9 @@ En noviembre de 2026 el sitio se reorganizó: antes todas las páginas estaban e
 
 ## Portada (`index.html`)
 
-Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), tarjetas de grado en `#niveles` (enlazan a `primaria/quinto/index.html`, `primaria/sexto/index.html` y `secundaria/octavo/index.html`), cómo es una semana, mirada bíblica, acompañamiento (enlaza a `secundaria/octavo/tutoras.html`) y preguntas frecuentes. Si se suma un grado o una materia, actualizá su tarjeta y el contador de materias de la franja de números.
+Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), tarjetas de grado en `#niveles` (grilla de 2 × 2: enlazan a `primaria/quinto/index.html`, `primaria/sexto/index.html`, `primaria/septimo/index.html` y `secundaria/octavo/index.html`), cómo es una semana, mirada bíblica, acompañamiento (enlaza a `secundaria/octavo/tutoras.html`) y preguntas frecuentes. Si se suma un grado o una materia, actualizá su tarjeta y el contador de materias de la franja de números.
+
+**Contador de visitas:** al final del `<body>`, la portada carga GoatCounter (sin cookies; panel privado en `https://educacionhogar.goatcounter.com`). Solo se cuenta la portada, y solo de quien ya ingresó (`acceso.js` redirige antes). No cuenta las visitas desde `localhost` ni desde archivos locales. Para contar otra página, copiale el mismo `<script data-goatcounter=…>`.
 
 ## Primaria (`primaria/`): páginas generadas
 
@@ -70,7 +72,8 @@ Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), ta
 - **Libros:**
   - 5.º: *Yo amo aprender 5* (principal) y *Yo amo enseñar 5*, con Siempre Aprendo 5 (Manual y Carpeta) y Triárea 5.
   - 6.º: *Yo amo aprender 6* y *Yo amo enseñar 6*, con *Mandioca Nacional 6*.
-- **Se generan** con `python -I generar.py <grado> lengua matematica sociales naturales ingles`, en `C:\wks_planificacion\herramientas\generador_primaria\` (`<grado>` es `quinto` o `sexto`).
+  - 7.º: *Yo amo aprender 7* y *Yo amo enseñar 7*, con *Ronda de palabras 7* (Lengua), *Matetubers 7* (Matemática) y *Biciencias 7* (Sociales y Naturales).
+- **Se generan** con `python -I generar.py <grado> lengua matematica sociales naturales ingles`, en `C:\wks_planificacion\herramientas\generador_primaria\` (`<grado>` es `quinto`, `sexto` o `septimo`). El generador crea la carpeta del grado si no existe.
   - Cada grado es una carpeta con `grado.py` (`GRADO`, `CARPETA`, `PAGINA`, `BIB`, `LIBROS`, `DESCARGAS`, `NOTAS_DEF`, `MATERIAS`) y un módulo por materia (`MATERIA`, `SEMANAS` y `EVALUACIONES`).
   - Se edita el `.py` y se regenera, **no** el HTML.
   - Antes de generar, `python -I verificar.py <grado> <materia>` comprueba las imágenes de Commons y los videos (oEmbed) y llena `videos_cache.json`. `buscar_videos.py` y `buscar_imagenes.py` ayudan a buscar.
@@ -84,20 +87,26 @@ Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), ta
   - *Yo amo aprender*: + 3.
   - Siempre Aprendo Manual: + 2.
   - Triárea y *Mandioca*: la misma página del PDF.
+  - *Ronda de palabras 7*: − 4. *Matetubers 7*: + 2.
+  - *Biciencias 7*: el escaneo tiene las páginas desordenadas, así que se cita directamente la página del PDF (la etiqueta dice «pág. N del PDF»).
+  - *Way to Go! 2*: la página impresa coincide con la del PDF.
   - *I Love Learning 6* y *Leer y escuchar en Inglés*: + 3.
 - **Inglés:** la Ciudad no publicó libro de Inglés de 5.º.
   - 5.º usa partes de *I Love Learning 6* y el cuadernillo *Leer y escuchar en Inglés 4.º*.
   - 6.º sigue *I Love Learning 6* completo, con *Leer y escuchar en Inglés 7.º*.
+  - 7.º usa *Way to Go! 2* (Student's Book y Workbook), la serie oficial y gratuita de 7.º grado del Ministerio de Educación de Colombia. **No se aloja**: los PDF pesan entre 58 y 260 MB, así que `LIBROS` y `descargas` usan la URL oficial de Colombia Aprende (`generar.py` reconoce las rutas que empiezan con `https://` y las enlaza en una pestaña nueva). El módulo 2 (bullying escolar) se adaptó a la familia, el barrio, el club y la iglesia.
   - Los audios son los enlaces bit.ly oficiales. Los versículos van en inglés (King James, dominio público) y en español (RVR1960).
 - **Circuito de lectura (Lengua):** solo se enlazan textos de dominio público en Wikisource. Narnia y las biografías de misioneros tienen derechos vigentes: se recomiendan, sin PDF.
-- **Contenido excluido por pedido de las familias:** los capítulos de reproducción y sexualidad (ESI) y el cuento de terror «La pata de mono» (*Yo amo aprender 6*).
+- **Contenido excluido por pedido de las familias:** los capítulos de reproducción y sexualidad (ESI; en 7.º, los capítulos 7 a 9 de *Biciencias*) y los relatos de terror: «La pata de mono» (*Yo amo aprender 6*), el capítulo 6 de *Yo amo aprender 7* («De monstruos y sombras»), la Ronda 2 de *Ronda de palabras 7* y «La procesión de los cien fantasmas» (Ronda 1). *El fantasma de Canterville* sí se usa: es una parodia humorística con un final de compasión y oración.
 - Las páginas de primaria no tienen tutoras ni WhatsApp.
 
-### Sumar un grado (por ejemplo, 7.º)
+### Sumar un grado
 
-1. Copiar el material original a `C:\wks_planificacion\material_original\primaria\septimo\` (ya existe, con los libros de 7.º).
-2. Copiar los PDF que se publican a `bibliografia/primaria/septimo/`, con nombres sin espacios.
-3. En el generador, copiar la carpeta `sexto/` como `septimo/`. En `grado.py`, cambiar `GRADO`, `CARPETA = "primaria/septimo"`, `BIB`, `LIBROS` (archivo, nombre y desfase de página), `DESCARGAS`, `NOTAS_DEF` y `MATERIAS`.
+Así se sumó 7.º (`septimo`):
+
+1. Copiar el material original a `C:\wks_planificacion\material_original\primaria\<grado>\`.
+2. Copiar los PDF que se publican a `bibliografia/primaria/<grado>/`, con nombres sin espacios (menos de 100 MB cada uno).
+3. En el generador, crear la carpeta `<grado>/` con su `grado.py` (tomando `septimo/grado.py` de modelo): `GRADO`, `CARPETA = "primaria/<grado>"`, `BIB`, `LIBROS` (archivo, nombre y desfase de página), `DESCARGAS`, `NOTAS_DEF` y `MATERIAS`.
 4. Escribir los cinco módulos de materia, verificar y generar.
 5. Sumar la tarjeta del grado en `index.html` (portada) y actualizar este archivo.
 
@@ -203,7 +212,7 @@ Criterios de los textos:
 - Nombres sin espacios ni tildes. En 8.º, con el prefijo de su abreviatura (`VS_`, `HM_`, `NES_`).
 - **`comun/`:** VS y los 4 capítulos de HM. Cada archivo está una sola vez.
 - **`primaria/comun/`:** el NAP del segundo ciclo y los libros de Inglés *I Love Learning/Teaching 6*. En los `grado.py` se citan como `../comun/…`.
-- **`primaria/quinto/` y `primaria/sexto/`:** libros, diseño curricular y cuadernillos de Inglés de cada grado.
+- **`primaria/quinto/`, `primaria/sexto/` y `primaria/septimo/`:** libros, diseño curricular, NAP y cuadernillos de Inglés de cada grado.
 - **`secundaria/octavo/<materia>/`:**
   - Historia, Geografía y FEC: programa NES y libros complementarios.
   - Lengua: planificación, 16 capítulos del libro, 32 fichas, 6 diagnósticos y sus claves.
@@ -220,7 +229,7 @@ Criterios de los textos:
 C:\wks_planificacion\
   planificaciones-8vo\          este repositorio
   herramientas\
-    generador_primaria\         generar.py, verificar.py, buscar_*.py, quinto\, sexto\, videos_cache.json
+    generador_primaria\         generar.py, verificar.py, buscar_*.py, quinto\, sexto\, septimo\, videos_cache.json
     video_tutorial\             generador del video tutorial (ver su LEEME.txt) y el .mp4 armado
     octavo_historicos\          generadores que armaron 8.º una sola vez: NO volver a correrlos (ver su LEEME.txt)
   material_original\

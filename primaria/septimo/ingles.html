@@ -1,0 +1,2996 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="../../acceso.js"></script>
+<title>Inglés 7 · 7.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#ff922b; --u1s:#fff4e6;
+  --u2:#4dabf7; --u2s:#e7f5ff;
+  --u3:#40c057; --u3s:#ebfbee;
+  --u4:#9775fa; --u4s:#f3f0ff;
+  --u5:#ff6b6b; --u5s:#ffe3e3;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">💬 Inglés 7</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>💬</span><div><b>Inglés</b><small>7.º grado · Primaria</small></div></div>
+  <a href="index.html">🎒 Materias de 7.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> Personal Care</a>
+<a class="nav-s" href="#s1"><i>1</i>Enjoy your free time!</a>
+<a class="nav-s" href="#s2"><i>2</i>How often?</a>
+<a class="nav-s" href="#s3"><i>3</i>My healthy body</a>
+<a class="nav-s" href="#s4"><i>4</i>You should…</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-s" href="#s5"><i>5</i>How do you feel?</a>
+<a class="nav-s" href="#s6"><i>6</i>Taking care of others</a>
+<a class="nav-s" href="#s7"><i>7</i>Module 1 project</a>
+<a class="nav-s" href="#s8"><i>8</i>Module 1 evaluation</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-u" href="#u2"><b>U2</b> Getting Along</a>
+<a class="nav-s" href="#s9"><i>9</i>Let the games begin!</a>
+<a class="nav-s" href="#s10"><i>10</i>Play by the rules</a>
+<a class="nav-s" href="#s11"><i>11</i>Tell your story!</a>
+<a class="nav-s" href="#s12"><i>12</i>Once upon a time</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-s" href="#s13"><i>13</i>Respect everyone</a>
+<a class="nav-s" href="#s14"><i>14</i>Peacemakers</a>
+<a class="nav-s" href="#s15"><i>15</i>Module 2 project</a>
+<a class="nav-s" href="#s16"><i>16</i>Module 2 evaluation</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-u" href="#u3"><b>U3</b> World of Wonders</a>
+<a class="nav-s" href="#s17"><i>17</i>Our beautiful world</a>
+<a class="nav-s" href="#s18"><i>18</i>The highest, the longest</a>
+<a class="nav-s" href="#s19"><i>19</i>Nature is life</a>
+<a class="nav-s" href="#s20"><i>20</i>Wonderful animals</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-s" href="#s21"><i>21</i>Conservation is a must</a>
+<a class="nav-s" href="#s22"><i>22</i>Our future planet</a>
+<a class="nav-s" href="#s23"><i>23</i>Module 3 project</a>
+<a class="nav-s" href="#s24"><i>24</i>Module 3 evaluation</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-u" href="#u4"><b>U4</b> Cultures</a>
+<a class="nav-s" href="#s25"><i>25</i>Let&#x27;s see the world!</a>
+<a class="nav-s" href="#s26"><i>26</i>Travel plans</a>
+<a class="nav-s" href="#s27"><i>27</i>Travelling around</a>
+<a class="nav-s" href="#s28"><i>28</i>A trip to remember</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-s" href="#s29"><i>29</i>Wonderful cultures</a>
+<a class="nav-s" href="#s30"><i>30</i>Food and customs</a>
+<a class="nav-s" href="#s31"><i>31</i>Module 4 project</a>
+<a class="nav-s" href="#s32"><i>32</i>Way to go!</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">💬🌎🎧</div>
+    <div class="wrap">
+      <span class="chip">7.º grado · Primaria</span>
+      <h1>Way to Go!</h1>
+      <p>Free time and healthy habits, games and stories, getting along with others, the wonders of nature and the cultures of the world: un año para leer, escuchar, hablar y escribir en inglés con proyectos reales.</p>
+      <div class="stats">
+        <div><b>4</b>unidades</div><div><b>32</b>semanas</div><div><b>50</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Inglés!</h2>
+<p>Este año usamos <em>Way to Go! 2</em>, la serie oficial y gratuita de Inglés para 7.º grado del Ministerio de Educación de Colombia. Tiene un <strong>Student's Book</strong> (el libro de teoría y lectura) y un <strong>Workbook</strong> (el cuaderno de actividades), con audios. Son cuatro módulos de ocho semanas: el cuidado personal, la convivencia, la naturaleza y las culturas del mundo.</p><p>En cada semana hay un <strong>versículo para memorizar en inglés</strong>, con su traducción. Dios creó la diversidad de lenguas y su Palabra se tradujo a miles de ellas para que todos los pueblos puedan conocer a Jesús. Aprender inglés es también prepararnos para servir a personas de otras culturas.</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. En Inglés conviene practicar <strong>un poquito todos los días</strong> (25 a 35 minutos):</p>
+<ol>
+<li><strong>Lunes:</strong> leer «📖 Para leer» y «💡 Para recordar»; mirar el video y repetir en voz alta.</li>
+<li><strong>Martes y miércoles:</strong> trabajar las páginas del Student's Book y escuchar los audios del libro.</li>
+<li><strong>Jueves:</strong> resolver las páginas del Workbook y las «✏️ Actividades».</li>
+<li><strong>Viernes:</strong> resolver «📝 Para escribir en la carpeta» y decir de memoria el versículo de la semana.</li>
+</ol>
+<p><strong>Sobre el material:</strong> el libro está pensado para la escuela en Colombia; las consignas para «la clase» o «un compañero» se hacen con un familiar, y donde el libro habla de Colombia podés sumar ejemplos de la Argentina. El <em>Teacher's Book</em> tiene las respuestas y las transcripciones de los audios, para el adulto que acompaña. Los audios vienen en un archivo comprimido (ver «Descargas»).</p>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>El lenguaje, el cuidado del cuerpo, la amistad, la belleza de la creación y la diversidad de culturas</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>Babel: el orgullo humano; el maltrato entre personas y el daño a la creación</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Pentecostés: el Evangelio anunciado en todas las lenguas; Cristo que reconcilia y reúne a todas las naciones</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Usar el inglés para servir, hacer amigos, cuidar a otros y anunciar las buenas noticias</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>Enjoy your free time!</td>
+<td>Module 1 presentation · Unit 1: free time activities; like, love, enjoy + -ing</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>How often?</td>
+<td>Unit 1: daily routines and adverbs of frequency; the present simple</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>My healthy body</td>
+<td>Unit 2: I can take care of my body — healthy habits, food and exercise</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>You should…</td>
+<td>Unit 2: giving advice with should and shouldn&#x27;t; body parts</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>How do you feel?</td>
+<td>Unit 3: taking care of myself — feelings and illnesses; What&#x27;s the matter?</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>Taking care of others</td>
+<td>Unit 3: helping others, first aid and safety rules with must and mustn&#x27;t</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>Module 1 project</td>
+<td>Module 1 review and project: a healthy lifestyle campaign</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>Module 1 evaluation</td>
+<td>Module 1 evaluation: reading, listening, writing and speaking</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>Let the games begin!</td>
+<td>Module 2 presentation · Unit 1: games and sports; can and can&#x27;t</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>Play by the rules</td>
+<td>Unit 1: rules of games; imperatives; fair play and good sportsmanship</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>Tell your story!</td>
+<td>Unit 2: the simple past — was/were and regular verbs</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>Once upon a time</td>
+<td>Unit 2: irregular verbs in the past; sequencing words; telling a story</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>Respect everyone</td>
+<td>Unit 3: respect and kindness; solving conflicts at home and in teams</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>Peacemakers</td>
+<td>Unit 3: expressing opinions and feelings; a campaign for kindness</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>Module 2 project</td>
+<td>Module 2 review and project: a kindness campaign or a story</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>Module 2 evaluation</td>
+<td>Module 2 evaluation: reading, listening, writing and speaking</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>Our beautiful world</td>
+<td>Module 3 presentation · Unit 1: natural landscapes; comparatives</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>The highest, the longest</td>
+<td>Unit 1: superlatives; world records of nature</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>Nature is life</td>
+<td>Unit 2: animals and their habitats; the present continuous</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>Wonderful animals</td>
+<td>Unit 2: describing animals; can for abilities; endangered animals</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>Conservation is a must</td>
+<td>Unit 3: environmental problems; must and mustn&#x27;t; recycling</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>Our future planet</td>
+<td>Unit 3: will for predictions and promises; writing an environmental pledge</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>Module 3 project</td>
+<td>Module 3 review and project: a nature brochure or a conservation campaign</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>Module 3 evaluation</td>
+<td>Module 3 evaluation: reading, listening, writing and speaking</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>Let&#x27;s see the world!</td>
+<td>Module 4 presentation · Unit 1: countries, nationalities and languages</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>Travel plans</td>
+<td>Unit 1: future plans with going to; packing for a trip</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>Travelling around</td>
+<td>Unit 2: travelling around Colombia and Argentina; places in a city; directions</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>A trip to remember</td>
+<td>Unit 2: writing a travel blog; past and future together</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>Wonderful cultures</td>
+<td>Unit 3: festivals and traditions around the world</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>Food and customs</td>
+<td>Unit 3: typical food and customs; respecting other cultures</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>Module 4 project</td>
+<td>Module 4 review and project: a culture fair at home</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>Way to go!</td>
+<td>Module 4 evaluation and annual review</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>Way to Go! 2 · Student's Book</strong> · Ministerio de Educación Nacional de Colombia, programa Colombia Bilingüe (nivel A2, 7.º grado). Es material oficial de distribución gratuita. Se enlaza desde el portal Colombia Aprende; la página impresa coincide con la del PDF.</li>
+<li><strong>Way to Go! 2 · Workbook</strong> · Cuaderno de actividades del mismo libro, con un glosario al final (págs. 59-60).</li>
+<li><strong>Way to Go! 2 · Teacher's Book</strong> · Guía con respuestas, transcripciones de los audios e ideas para cada lección. Es la guía del adulto que acompaña.</li>
+<li><strong>Adaptaciones</strong> · El módulo 2 del libro trata sobre el <em>bullying</em> en la escuela; aquí lo trabajamos con situaciones de la familia, el barrio, el club y la iglesia. Donde el libro habla de Colombia, sumamos ejemplos de la Argentina.</li>
+<li><strong>Diseño Curricular</strong> y <strong>NAP</strong> de Lenguas Extranjeras: guían los temas y las prácticas de lectura, escucha, habla y escritura.</li>
+<li><strong>Biblia</strong> · Los versículos en inglés son de la <em>King James Version</em> (dominio público) y su traducción al español, de la Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube. <strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons. Si alguna no carga, el recuadro ofrece buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros oficiales y gratuitos de Inglés que usamos este año. Se descargan desde el portal Colombia Aprende; los archivos son grandes.</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>Ministerio de Educación Nacional de Colombia · libro de teoría y lectura · en el sitio oficial</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf" target="_blank" rel="noopener"><b>Cuadernillo</b> · Way to Go! 2 · Workbook<small>Cuaderno de actividades · en el sitio oficial</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/584/teachers_workbook/6275/way-to-go-2-teachers-book.pdf" target="_blank" rel="noopener"><b>Guía</b> · Way to Go! 2 · Teacher&#x27;s Book<small>Respuestas y transcripciones, para el adulto · en el sitio oficial</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/584/teachers_workbook/6571/way-to-go-2-audios-2.mp3" target="_blank" rel="noopener"><b>Audios</b> · Way to Go! 2 · Audios<small>Archivo comprimido con los audios del libro · en el sitio oficial</small></a></li>
+</ul>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · Integral Personal Care!</h1>
+<blockquote>
+<p><em>Free time activities, routines and adverbs of frequency, healthy habits, advice with should, feelings, illnesses and taking care of others.</em> <strong>Semanas 1 a 8.</strong> <strong>Versículo de la unidad:</strong> “Know ye not that ye are the temple of God?” (1 Corinthians 3:16 · 1 Corintios 3:16).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · Enjoy your free time!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 1 presentation · Unit 1: free time activities; like, love, enjoy + -ing</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 8-15 · Way to Go! 2 · Workbook, págs. 3-4</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Ecclesiastes 3:1 · Eclesiastés 3:1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<p>¡Bienvenido a 7.º! El módulo 1, <em>Integral Personal Care!</em>, trata sobre cuidarnos de manera integral: el tiempo libre, el cuerpo, las emociones y los demás. La unidad 1, <em>Enjoy Your Free Time!</em>, presenta actividades de tiempo libre: <em>reading, playing the guitar, riding a bike, drawing, cooking, swimming, playing board games</em>.</p>
+<p>Para hablar de gustos usamos <strong>like / love / enjoy / hate + verbo con -ing</strong>: <em>I love reading. She enjoys cooking. We don't like watching TV all day.</em> Para preguntar: <em>What do you like doing in your free time?</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>like / love / enjoy / hate + -ing.</li>
+<li>What do you like doing in your free time?</li>
+<li>I love… · I don't like… · My brother enjoys…</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=8" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 8-15 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=3" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 3-4 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Mirá la presentación del módulo (págs. 8-9) y conversá en español qué significa «cuidado integral».</li>
+<li>Hacé una <strong>encuesta</strong> en inglés a tu familia: <em>What do you like doing in your free time?</em> Anotá las respuestas en una tabla.</li>
+<li>Armá un <strong>collage</strong> «My free time» con dibujos o recortes y oraciones en inglés.</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write eight free time activities in English.</li>
+<li>Write five sentences with love, like, enjoy, don't like and hate.</li>
+<li>What does your family like doing on Saturdays?</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=2p32l220EtU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/2p32l220EtU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=2p32l220EtU"><small>English with Al</small>Free Time Activities and Hobbies in English | English Vocabulary</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=AC6r58tMQMk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/AC6r58tMQMk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=AC6r58tMQMk"><small>ESLexpress</small>Learn Free Time Activities Vocabulary for Kids! Fun Quiz Included!</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>A time to every purpose</strong></p>
+<p><strong>Memory verse:</strong> “To every thing there is a season, and a time to every purpose under the heaven” (Ecclesiastes 3:1).<br><em>En español:</em> “Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora” (Eclesiastés 3:1).</p>
+<p>Dios nos dio tiempo para trabajar, descansar y disfrutar. El tiempo libre también es un regalo.</p>
+<p><strong>Para conversar:</strong> ¿Qué actividad de tiempo libre disfrutás con tu familia?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · How often?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 1: daily routines and adverbs of frequency; the present simple</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 16-19 · Way to Go! 2 · Workbook, págs. 5-6</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 55:17 · Salmo 55:17</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para hablar de <strong>rutinas</strong> usamos el <strong>present simple</strong>: <em>I get up at 7. She reads every evening.</em> Con <em>he/she/it</em> el verbo lleva <strong>-s</strong>: <em>he plays, she watches, it goes</em>. Para preguntar: <em>Do you…? Does she…?</em></p>
+<p>Los <strong>adverbs of frequency</strong> dicen con qué frecuencia hacemos algo: <em>always (100 %), usually, often, sometimes, rarely, never (0 %)</em>. Van antes del verbo principal (<em>I always pray before meals</em>) pero después del verbo <em>to be</em> (<em>I am never late</em>). También: <em>How often do you…? — Once a week, twice a day, every day</em>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>always · usually · often · sometimes · rarely · never.</li>
+<li>Adverb + verb: I always read · be + adverb: I am always happy.</li>
+<li>How often…? Once / twice / three times a week.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=16" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 16-19 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=5" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 5-6 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí tu <strong>rutina diaria</strong> en inglés, con horarios y adverbios de frecuencia.</li>
+<li>Entrevistá a un familiar: <em>How often do you…?</em> (exercise, read the Bible, cook, play) y escribí un párrafo sobre él o ella.</li>
+<li>Resolvé las páginas del Workbook.</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Order: never, always, sometimes, usually, rarely, often.</li>
+<li>Write your routine on Saturday with five adverbs of frequency.</li>
+<li>How often do you read? How often do you help at home?</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=WC2tzXPIWMs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/WC2tzXPIWMs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=WC2tzXPIWMs"><small>Inglés para niños con Mr Pea</small>ADVERBIOS DE FRECUENCIA - INGLÉS PARA NIÑOS CON MR.PEA - ENGLISH FOR KIDS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=dFLDkjPaVYw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/dFLDkjPaVYw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=dFLDkjPaVYw"><small>Camila Olivera</small>Present simple: Adverbs of Frequency</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Evening, and morning, and at noon</strong></p>
+<p><strong>Memory verse:</strong> “Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice” (Psalm 55:17).<br><em>En español:</em> “Tarde y mañana y a mediodía oraré y clamaré, Y él oirá mi voz” (Salmo 55:17).</p>
+<p>David tenía una rutina de oración. Daniel también oraba «three times a day» (Daniel 6:10).</p>
+<p><strong>Para conversar:</strong> How often do you pray? ¿Qué rutina te ayuda a hablar con Dios?</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · My healthy body</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 2: I can take care of my body — healthy habits, food and exercise</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 20-25 · Way to Go! 2 · Workbook, págs. 7-8</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corinthians 6:19-20 · 1 Corintios 6:19-20</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<p>La unidad 2, <em>I Can Take Care of my Body</em>, trata sobre los <strong>hábitos saludables</strong>: <em>eat fruit and vegetables, drink water, sleep eight hours, do exercise, wash your hands, brush your teeth</em>, y los hábitos que no son saludables: <em>eat junk food, stay up late, spend too much time on screens</em>.</p>
+<p>Vocabulario de comida: <em>healthy food</em> (fruit, vegetables, fish, beans, rice, milk) y <em>junk food</em> (chips, soda, candy). Para cantidad usamos <em>a lot of, some, a little, a few</em>: <em>I eat a lot of fruit. I drink a little soda.</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Healthy habits: eat well, drink water, sleep, exercise.</li>
+<li>Healthy food vs. junk food.</li>
+<li>a lot of · some · a little (uncountable) · a few (countable).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=20" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 20-25 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=7" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 7-8 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>afiche</strong> en inglés: <em>Healthy habits</em> vs. <em>Unhealthy habits</em>.</li>
+<li>Escribí tu <strong>menú saludable</strong> de un día en inglés (breakfast, lunch, snack, dinner).</li>
+<li>Resolvé las páginas del Student's Book y del Workbook.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write five healthy habits and three unhealthy habits.</li>
+<li>Classify: apples, chips, water, soda, carrots, candy, fish.</li>
+<li>What do you usually eat for breakfast?</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=gqROsijqVsw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/gqROsijqVsw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=gqROsijqVsw"><small>Smile and Learn - English</small>HEALTHY HABITS for TWEENS🏃🏻‍♂️🍏 Learn How to Take Care of Yourself ❤️</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=J6geXfxP6VI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/J6geXfxP6VI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=J6geXfxP6VI"><small>Park Pediatrics</small>Top 5 Healthy Habits for Teens | Nutrition, Sleep, and Fitness Tips from a Pediatrician</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Glorify God in your body</strong></p>
+<p><strong>Memory verse:</strong> “What? know ye not that your body is the temple of the Holy Ghost which is in you… therefore glorify God in your body” (1 Corinthians 6:19-20).<br><em>En español:</em> “¿O ignoráis que vuestro cuerpo es templo del Espíritu Santo, el cual está en vosotros… glorificad, pues, a Dios en vuestro cuerpo” (1 Corintios 6:19-20).</p>
+<p>Cuidar el cuerpo es una forma de honrar a Dios, que lo creó.</p>
+<p><strong>Para conversar:</strong> What healthy habit do you want to start this week?</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · You should…</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 2: giving advice with should and shouldn&#x27;t; body parts</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 26-29 · Way to Go! 2 · Workbook, págs. 9-10</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbs 12:15 · Proverbios 12:15</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para dar <strong>consejos</strong> usamos <strong>should / shouldn't + verbo</strong>: <em>You should drink more water. You shouldn't eat so much candy.</em> Para pedir consejo: <em>What should I do?</em> No se agrega -s con <em>he/she</em>: <em>He should sleep more.</em></p>
+<p>Repasamos las <strong>partes del cuerpo</strong>: <em>head, eyes, ears, nose, mouth, teeth, neck, shoulders, arms, hands, back, stomach, legs, knees, feet</em>. Las necesitamos para la próxima unidad, cuando hablemos de enfermedades.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>should + verb: You should rest.</li>
+<li>shouldn't + verb: You shouldn't stay up late.</li>
+<li>What should I do? — You should…</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=26" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 26-29 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=9" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 9-10 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí cinco <strong>consejos</strong> para un amigo que quiere estar más sano.</li>
+<li>Jugá a <strong>Simon says</strong> con tu familia para practicar las partes del cuerpo.</li>
+<li>Repasá las semanas 1 a 4 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Give advice: «I'm always tired».</li>
+<li>Give advice: «I eat a lot of candy».</li>
+<li>Draw a person and label ten body parts.</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ELhFzpCWdOo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ELhFzpCWdOo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ELhFzpCWdOo"><small>Inglés para niños con Mr Pea</small>SHOULD &amp; SHOULDN&#x27;T - INGLÉS PARA NIÑOS CON MR.PEA - ENGLISH FOR KIDS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=OxO7YB-lNS0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OxO7YB-lNS0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OxO7YB-lNS0"><small>Memovoc English</small>Giving Advice in English with Should and Shouldn&#x27;t</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>He that hearkeneth unto counsel is wise</strong></p>
+<p><strong>Memory verse:</strong> “The way of a fool is right in his own eyes: but he that hearkeneth unto counsel is wise” (Proverbs 12:15).<br><em>En español:</em> “El camino del necio es derecho en su opinión; Mas el que obedece al consejo es sabio” (Proverbios 12:15).</p>
+<p>Escuchar consejos es de sabios. Y el mejor consejo está en la Palabra de Dios.</p>
+<p><strong>Para conversar:</strong> Who gives you good advice? ¿A quién le pedís consejo?</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Inglés · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Free time:</strong> write five sentences with love, like, enjoy, don't like and hate + -ing.</li>
+<li><strong>Frequency:</strong> order from 100 % to 0 %: sometimes, never, always, often, usually, rarely.</li>
+<li><strong>Routine:</strong> write five sentences about your routine with adverbs of frequency.</li>
+<li><strong>Healthy habits:</strong> classify: drink water, eat junk food, sleep eight hours, stay up late, do exercise.</li>
+<li><strong>Advice:</strong> give advice with should/shouldn't: «I have a lot of homework and I'm tired».</li>
+<li><strong>Memory verse:</strong> write 1 Corinthians 6:19 in English or Spanish.</li>
+</ol>
+</section>
+<section id="s5" class="level2">
+<h2>Semana 5 · How do you feel?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 3: taking care of myself — feelings and illnesses; What&#x27;s the matter?</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 30-35 · Way to Go! 2 · Workbook, págs. 11-13</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Peter 5:7 · 1 Pedro 5:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<p>La unidad 3, <em>Taking Care of Myself and of Others</em>, empieza por las <strong>emociones</strong>: <em>happy, sad, angry, worried, scared, nervous, excited, tired, bored, calm</em>. Para preguntar: <em>How do you feel? — I feel nervous because I have a test.</em></p>
+<p>Para hablar de <strong>enfermedades</strong>: <em>What's the matter? — I have a headache / a stomachache / a toothache / a cold / a fever / a sore throat / a cough.</em> Y respondemos con un consejo: <em>You should see a doctor. You should drink hot tea with honey.</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>How do you feel? — I feel… because…</li>
+<li>What's the matter? — I have a headache / a cold / a fever.</li>
+<li>Feelings: happy, sad, angry, worried, scared, excited.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=30" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 30-35 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=11" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 11-13 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Llevá un <strong>diario de emociones</strong> en inglés durante cinco días: <em>Today I feel… because…</em></li>
+<li>Armá un <strong>diálogo</strong> entre un paciente y un médico y representalo con un familiar.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write eight feelings in English.</li>
+<li>Complete: What's the matter? — I have a ______. — You should ______.</li>
+<li>How do you feel today? Why?</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Y42oe10pTgs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Y42oe10pTgs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Y42oe10pTgs"><small>La BiBlioTHeKa</small>WHAT´S THE MATTER? Enfermedades en inglés para niños ✔👩‍🏫 PRIMARIA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=j1bIdWfeutI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/j1bIdWfeutI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=j1bIdWfeutI"><small>Fun Kids English</small>Feelings and Emotions Vocabulary Chant for Children | Fun Kids English</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>He careth for you</strong></p>
+<p><strong>Memory verse:</strong> “Casting all your care upon him; for he careth for you” (1 Peter 5:7).<br><em>En español:</em> “Echando toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros” (1 Pedro 5:7).</p>
+<p>Dios se interesa por cómo te sentís. Podés contarle todo en oración.</p>
+<p><strong>Para conversar:</strong> When you feel worried, what can you do?</p>
+</div>
+</section>
+</section>
+<section id="s6" class="level2">
+<h2>Semana 6 · Taking care of others</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 3: helping others, first aid and safety rules with must and mustn&#x27;t</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 36-41 · Way to Go! 2 · Workbook, págs. 14-16</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Luke 10:33-34 · Lucas 10:33-34</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<p>Cuidarnos incluye <strong>cuidar a los demás</strong>: visitar a un enfermo, ayudar a un abuelo, consolar a un amigo. Expresiones útiles: <em>Can I help you? Are you OK? Don't worry. Let me help you.</em></p>
+<p>Para hablar de <strong>reglas y seguridad</strong> usamos <strong>must</strong> (obligación) y <strong>mustn't</strong> (prohibición): <em>You must wash the wound. You mustn't touch a hot pan. You must call an adult.</em> Vocabulario de primeros auxilios: <em>first aid kit, bandage, plaster, cut, burn, bruise</em>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Can I help you? · Are you OK? · Don't worry.</li>
+<li>must = obligation · mustn't = prohibition.</li>
+<li>First aid kit, bandage, plaster, cut, burn.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=36" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 36-41 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=14" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 14-16 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Revisá con tu familia el <strong>botiquín</strong> de tu casa y hacé una lista en inglés de lo que hay.</li>
+<li>Escribí cinco <strong>reglas de seguridad</strong> para tu casa con must y mustn't.</li>
+<li>Hacé algo concreto para cuidar a alguien esta semana y contalo en inglés.</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write five rules with must and mustn't.</li>
+<li>Write what you can say to a friend who is sad.</li>
+<li>Name five things in a first aid kit.</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Y6gwYN68t2I" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Y6gwYN68t2I/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Y6gwYN68t2I"><small>La BiBlioTHeKa</small>MUST / MUSTN´T for OBLIGATION. Inglés para niños  ✔👩‍🏫 PRIMARIA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=0JHNvpQ9JW8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0JHNvpQ9JW8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0JHNvpQ9JW8"><small>Muse Wellbeing</small>Basic First Aid for Kids | First Aid Training!</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>The good Samaritan</strong></p>
+<p><strong>Memory verse:</strong> “But a certain Samaritan… had compassion on him, and went to him, and bound up his wounds” (Luke 10:33-34).<br><em>En español:</em> “Pero un samaritano… fue movido a misericordia; y acercándose, vendó sus heridas” (Lucas 10:33-34).</p>
+<p>El buen samaritano hizo primeros auxilios. Jesús dijo: «Ve, y haz tú lo mismo» (Lucas 10:37).</p>
+<p><strong>Para conversar:</strong> Who can you help this week?</p>
+</div>
+</section>
+</section>
+<section id="s7" class="level2">
+<h2>Semana 7 · Module 1 project</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 1 review and project: a healthy lifestyle campaign</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 42-45</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>3 John 1:2 · 3 Juan 1:2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<p>Esta semana <strong>repasamos</strong> todo el módulo: tiempo libre, rutinas, hábitos saludables, consejos, emociones, enfermedades y cuidado de los demás. Después hacemos el <strong>proyecto</strong> del módulo.</p>
+<p>Para el proyecto, armá una <strong>campaña</strong> en inglés para promover un estilo de vida saludable en tu familia: un afiche, un folleto o un video corto con consejos (<em>You should…</em>), reglas (<em>You must…</em>) y una rutina saludable.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Review: free time, routines, health, advice, feelings, first aid.</li>
+<li>Project: a healthy lifestyle campaign.</li>
+<li>Use should, must, adverbs of frequency.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=42" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 42-45 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé el <em>Review</em> del módulo (págs. 42-43).</li>
+<li>Hacé el <strong>proyecto</strong> (págs. 44-45) y presentalo a tu familia en inglés.</li>
+<li>Repasá el vocabulario del módulo con tarjetas.</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write a paragraph about your healthy habits.</li>
+<li>Write three pieces of advice for a healthy life.</li>
+<li>What did you like most in Module 1?</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=gqROsijqVsw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/gqROsijqVsw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=gqROsijqVsw"><small>Smile and Learn - English</small>HEALTHY HABITS for TWEENS🏃🏻‍♂️🍏 Learn How to Take Care of Yourself ❤️</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>That thou mayest prosper and be in health</strong></p>
+<p><strong>Memory verse:</strong> “Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth” (3 John 1:2).<br><em>En español:</em> “Amado, yo deseo que tú seas prosperado en todas las cosas, y que tengas salud, así como prospera tu alma” (3 Juan 1:2).</p>
+<p>Dios se interesa por todo nuestro ser: cuerpo, mente y alma.</p>
+<p><strong>Para conversar:</strong> How is your soul? ¿Cómo cuidás tu vida con Dios?</p>
+</div>
+</section>
+</section>
+<section id="s8" class="level2">
+<h2>Semana 8 · Module 1 evaluation</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 1 evaluation: reading, listening, writing and speaking</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 46-47</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Philippians 4:13 · Filipenses 4:13</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<p>Esta semana resolvés la <strong>evaluación del módulo 1</strong> del libro y la evaluación mensual de la plataforma. Antes, repasá el vocabulario y las estructuras.</p>
+<p>Un buen método para repasar: leé en voz alta los textos de las unidades, escuchá otra vez los audios y explicale a un familiar, en inglés, tres hábitos saludables y tres consejos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>like/love + -ing · adverbs of frequency.</li>
+<li>should/shouldn't · must/mustn't.</li>
+<li>What's the matter? — I have…</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=46" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 46-47 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé la evaluación del módulo (págs. 46-47).</li>
+<li>Hacé una <strong>lección oral</strong> de dos minutos en inglés: <em>My healthy life</em>.</li>
+<li>Revisá tus errores con el Teacher's Book y corregilos.</li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write about your free time and how often you do each activity.</li>
+<li>Write a dialogue at the doctor's.</li>
+<li>Write five rules for a healthy home.</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=WC2tzXPIWMs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/WC2tzXPIWMs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=WC2tzXPIWMs"><small>Inglés para niños con Mr Pea</small>ADVERBIOS DE FRECUENCIA - INGLÉS PARA NIÑOS CON MR.PEA - ENGLISH FOR KIDS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>I can do all things through Christ</strong></p>
+<p><strong>Memory verse:</strong> “I can do all things through Christ which strengtheneth me” (Philippians 4:13).<br><em>En español:</em> “Todo lo puedo en Cristo que me fortalece” (Filipenses 4:13).</p>
+<p>Cristo nos da fuerzas para aprender, aun lo que nos cuesta.</p>
+<p><strong>Para conversar:</strong> What is difficult for you in English? Pray about it.</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Inglés · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Feelings:</strong> write six feelings in English.</li>
+<li><strong>Illnesses:</strong> complete: What's the ______? — I have a ______. — You ______ see a doctor.</li>
+<li><strong>Rules:</strong> write four rules with must and mustn't for a safe kitchen.</li>
+<li><strong>Helping:</strong> write three phrases to help someone.</li>
+<li><strong>Reading:</strong> read a text from Module 1 and answer three questions.</li>
+<li><strong>Memory verse:</strong> what does 1 Peter 5:7 say?</li>
+</ol>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · Getting Along with Others</h1>
+<blockquote>
+<p><em>Games and sports, rules, the simple past, telling stories, respect, kindness and solving conflicts at home, in the neighbourhood and in teams.</em> <strong>Semanas 9 a 16.</strong> <strong>Versículo de la unidad:</strong> “Be ye kind one to another, tenderhearted, forgiving one another” (Ephesians 4:32 · Efesios 4:32).</p>
+</blockquote>
+<section id="s9" class="level2">
+<h2>Semana 9 · Let the games begin!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 2 presentation · Unit 1: games and sports; can and can&#x27;t</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 48-55 · Way to Go! 2 · Workbook, págs. 17-18</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corinthians 9:24 · 1 Corintios 9:24</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<p>El módulo 2 trata sobre la <strong>convivencia</strong>: cómo llevarnos bien con los demás y resolver los conflictos. La unidad 1, <em>Let the Games Begin!</em>, presenta juegos y deportes: <em>football, basketball, volleyball, tennis, chess, hide and seek, tag, board games</em>.</p>
+<p>Con los deportes usamos verbos: <em>play</em> (play football, play chess), <em>go</em> + -ing (go swimming, go cycling) y <em>do</em> (do karate, do gymnastics). Para hablar de habilidades: <em>I can swim. She can't play chess. Can you ride a horse?</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>play football · go swimming · do karate.</li>
+<li>can / can't + verb: I can play chess.</li>
+<li>Can you…? — Yes, I can. / No, I can't.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=48" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 48-55 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=17" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 17-18 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí una lista de juegos y deportes que practica tu familia, con play, go o do.</li>
+<li>Hacé una <strong>tabla de habilidades</strong> de tu familia: <em>Who can swim? Who can play chess?</em></li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write five sports with play, three with go and two with do.</li>
+<li>Write five things you can do and three you can't.</li>
+<li>What is your favourite game? Why?</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=9AOAH0j14qQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9AOAH0j14qQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9AOAH0j14qQ"><small>Fun Kids English</small>Sports &amp; Sports Verbs Vocabulary Chant for Children | English Vocabulary | Fun Kids English</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=11e9IzV2cCQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/11e9IzV2cCQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=11e9IzV2cCQ"><small>Smile and Learn - English</small>Sports I - Vocabulary for Kids</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>So run, that ye may obtain</strong></p>
+<p><strong>Memory verse:</strong> “Know ye not that they which run in a race run all, but one receiveth the prize? So run, that ye may obtain” (1 Corinthians 9:24).<br><em>En español:</em> “¿No sabéis que los que corren en el estadio, todos a la verdad corren, pero uno solo se lleva el premio? Corred de tal manera que lo obtengáis” (1 Corintios 9:24).</p>
+<p>Pablo usaba ejemplos del deporte para hablar de la vida cristiana.</p>
+<p><strong>Para conversar:</strong> What can sports teach us about life?</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · Play by the rules</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 1: rules of games; imperatives; fair play and good sportsmanship</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 56-59 · Way to Go! 2 · Workbook, págs. 19-20</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>2 Timothy 2:5 · 2 Timoteo 2:5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<p>Todo juego tiene <strong>reglas</strong>. Para darlas usamos el <strong>imperativo</strong>: <em>Roll the dice. Wait your turn. Don't cheat. Don't shout.</em> También: <em>You have to… / You can't…</em></p>
+<p>El <strong>fair play</strong> (juego limpio) es respetar las reglas, al rival y al árbitro; saber ganar sin burlarse y saber perder sin enojarse. <em>Good game! Well done! Congratulations! Never mind, next time!</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Imperatives: Roll the dice. Don't cheat.</li>
+<li>You have to… · You can't…</li>
+<li>Fair play: Good game! Well done! Never mind!</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=56" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 56-59 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=19" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 19-20 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Inventá un <strong>juego de mesa</strong> con tu familia y escribí sus reglas en inglés.</li>
+<li>Jugá un juego en familia usando solo expresiones en inglés.</li>
+<li>Escribí un <strong>decálogo del fair play</strong> en inglés.</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the rules of your favourite game with five imperatives.</li>
+<li>What can you say when you win? And when you lose?</li>
+<li>Why is fair play important?</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=9AOAH0j14qQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9AOAH0j14qQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9AOAH0j14qQ"><small>Fun Kids English</small>Sports &amp; Sports Verbs Vocabulary Chant for Children | English Vocabulary | Fun Kids English</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Except he strive lawfully</strong></p>
+<p><strong>Memory verse:</strong> “And if a man also strive for masteries, yet is he not crowned, except he strive lawfully” (2 Timothy 2:5).<br><em>En español:</em> “Y también el que lucha como atleta, no es coronado si no lucha legítimamente” (2 Timoteo 2:5).</p>
+<p>Ganar haciendo trampa no es ganar. Dios valora la honestidad.</p>
+<p><strong>Para conversar:</strong> Is it difficult for you to lose? ¿Cómo podés ser buen perdedor?</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · Tell your story!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 2: the simple past — was/were and regular verbs</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 60-65 · Way to Go! 2 · Workbook, págs. 21-22</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 77:11 · Salmo 77:11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<p>La unidad 2, <em>Tell Your Story!</em>, nos enseña a <strong>contar historias</strong> del pasado. El verbo <em>to be</em> en pasado es <strong>was</strong> (I, he, she, it) y <strong>were</strong> (you, we, they): <em>I was happy. They were at home.</em></p>
+<p>Los <strong>verbos regulares</strong> forman el pasado con <strong>-ed</strong>: <em>play → played, visit → visited, study → studied, stop → stopped</em>. Para preguntar y negar se usa <em>did</em>: <em>Did you play? — Yes, I did. I didn't play.</em> Palabras de tiempo: <em>yesterday, last week, last year, ago</em>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>was / were.</li>
+<li>Regular verbs + -ed: played, visited, studied.</li>
+<li>Did you…? · I didn't… · yesterday, last week, ago.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=60" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 60-65 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=21" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 21-22 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí qué hiciste <strong>last weekend</strong> con cinco verbos regulares.</li>
+<li>Entrevistá a un abuelo: <em>Where were you born? What games did you play when you were a child?</em> Escribí sus respuestas en inglés.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Complete with was or were: I ___ tired. They ___ happy.</li>
+<li>Write the past of: play, watch, study, stop, visit.</li>
+<li>Write five sentences about your last birthday.</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=RUGb1q5MwdE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/RUGb1q5MwdE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=RUGb1q5MwdE"><small>Inglés para niños con Mr Pea</small>CUÁNDO USAR WAS, WERE O DID - INGLÉS PARA NIÑOS CON MR.PEA - ENGLISH FOR KIDS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=n6ScysagzoE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/n6ScysagzoE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=n6ScysagzoE"><small>LearnFree en Español</small>Verbos regulares e irregulares en pasado simple en inglés | Gramática en inglés</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>I will remember the works of the LORD</strong></p>
+<p><strong>Memory verse:</strong> “I will remember the works of the LORD: surely I will remember thy wonders of old” (Psalm 77:11).<br><em>En español:</em> “Me acordaré de las obras de JAH; Sí, haré yo memoria de tus maravillas antiguas” (Salmo 77:11).</p>
+<p>Recordar lo que Dios hizo en el pasado nos da confianza para el futuro.</p>
+<p><strong>Para conversar:</strong> What did God do for your family in the past?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · Once upon a time</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 2: irregular verbs in the past; sequencing words; telling a story</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 66-69 · Way to Go! 2 · Workbook, págs. 23-24</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Luke 15:20 · Lucas 15:20</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<p>Muchos verbos son <strong>irregulares</strong> en pasado: <em>go → went, have → had, see → saw, eat → ate, come → came, make → made, take → took, find → found, say → said</em>. Hay que aprenderlos de memoria.</p>
+<p>Para contar una historia en orden usamos <strong>sequencing words</strong>: <em>First, Then, Next, After that, Suddenly, Finally</em>. Una historia tiene <em>beginning</em> (personajes y lugar), <em>middle</em> (el problema) y <em>end</em> (la solución).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Irregular verbs: went, had, saw, ate, came, made, took.</li>
+<li>First · Then · After that · Suddenly · Finally.</li>
+<li>Beginning · middle · end.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=66" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 66-69 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=23" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 23-24 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá <strong>tarjetas</strong> con 20 verbos irregulares y jugá a la memoria con tu familia.</li>
+<li>Escribí en inglés una <strong>historia bíblica</strong> breve (David y Goliat, Jonás) con sequencing words.</li>
+<li>Repasá las semanas 1 a 12 para la integradora del trimestre.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the past of: go, see, eat, have, come, find.</li>
+<li>Order a story with First, Then, After that, Finally.</li>
+<li>Write a short story about a family trip.</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=DQlzxDz5T0w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/DQlzxDz5T0w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=DQlzxDz5T0w"><small>Inglés para niños con Mr Pea</small>PAST SIMPLE  - APRENDE INGLÉS CON MR PEA ENGLISH FOR KIDS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=NH2GfNTfqsE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NH2GfNTfqsE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NH2GfNTfqsE"><small>Learn English with Bob the Canadian</small>How to Tell a Story in English</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>His father saw him</strong></p>
+<p><strong>Memory verse:</strong> “But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him” (Luke 15:20).<br><em>En español:</em> “Y cuando aún estaba lejos, lo vio su padre, y fue movido a misericordia, y corrió, y se echó sobre su cuello, y le besó” (Lucas 15:20).</p>
+<p>Mirá cuántos verbos en pasado: was, saw, had, ran, fell, kissed. La parábola del hijo pródigo es la historia del amor del Padre.</p>
+<p><strong>Para conversar:</strong> Retell the story of the prodigal son in five sentences.</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Inglés · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>About me:</strong> write a paragraph about your free time and routine (present simple and adverbs of frequency).</li>
+<li><strong>Health:</strong> write a dialogue at the doctor's (What's the matter? / should).</li>
+<li><strong>Sports:</strong> complete with play, go or do: ___ football, ___ swimming, ___ karate, ___ chess.</li>
+<li><strong>Abilities:</strong> write three things you can do and two you can't.</li>
+<li><strong>Past:</strong> write the past of: play, visit, study, go, see, eat.</li>
+<li><strong>Story:</strong> write a short story about last weekend with First, Then, After that, Finally.</li>
+<li><strong>Memory verse:</strong> write a verse of the term in English and Spanish.</li>
+</ol>
+</section>
+<section id="s13" class="level2">
+<h2>Semana 13 · Respect everyone</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 3: respect and kindness; solving conflicts at home and in teams</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 70-75 · Way to Go! 2 · Workbook, págs. 25-27</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Ephesians 4:32 · Efesios 4:32</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<p>La unidad 3 trata sobre el <strong>maltrato entre pares</strong> (<em>bullying</em>): cuando alguien lastima a otro una y otra vez con burlas, golpes, exclusión o mensajes. Aquí pensamos en la familia, los primos, el barrio, el club o el grupo de la iglesia: en todos lados puede haber conflictos, y en todos lados podemos elegir respetar.</p>
+<p>Vocabulario: <em>respect, kindness, include, exclude, tease, hurt, apologize, forgive, stand up for someone</em>. Frases útiles: <em>Stop, please. That's not nice. Are you OK? Come and play with us. I'm sorry. I forgive you.</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>respect · kindness · include · apologize · forgive.</li>
+<li>Stop, please. That's not nice. Come and play with us.</li>
+<li>I'm sorry · I forgive you.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=70" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 70-75 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=25" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 25-27 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí en inglés cinco <strong>acciones amables</strong> que podés hacer por tus hermanos, primos o amigos.</li>
+<li>Representá con un familiar un <strong>diálogo</strong> en el que alguien pide perdón y el otro perdona.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>What can you say when someone is unkind to another person?</li>
+<li>Write five words about kindness.</li>
+<li>How can you include someone who is alone?</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=8XmHjCB_sWk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8XmHjCB_sWk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8XmHjCB_sWk"><small>Ece with fun</small>&quot;Bullying Hurts, Kindness Heals&quot;/English story for kids/Moral story for kids/Moral lesson</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Be ye kind one to another</strong></p>
+<p><strong>Memory verse:</strong> “And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you” (Ephesians 4:32).<br><em>En español:</em> “Antes sed benignos unos con otros, misericordiosos, perdonándoos unos a otros, como Dios también os perdonó a vosotros en Cristo” (Efesios 4:32).</p>
+<p>Perdonamos porque Dios nos perdonó primero en Cristo.</p>
+<p><strong>Para conversar:</strong> Is there someone you need to forgive or to say «I'm sorry» to?</p>
+</div>
+</section>
+</section>
+<section id="s14" class="level2">
+<h2>Semana 14 · Peacemakers</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 3: expressing opinions and feelings; a campaign for kindness</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 76-81 · Way to Go! 2 · Workbook, págs. 28-30</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Matthew 5:9 · Mateo 5:9</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para dar <strong>opiniones</strong> usamos <em>I think… · In my opinion… · I agree / I disagree because…</em>. Para expresar sentimientos sin herir: <em>I feel sad when you… · Please don't… · Can we talk?</em></p>
+<p>Un <strong>pacificador</strong> no ignora el conflicto ni lo empeora: escucha a las dos partes, busca una solución y pide ayuda a un adulto cuando hace falta. Pasos: <em>Stop · Listen · Talk · Find a solution · Forgive</em>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>I think… · In my opinion… · I agree / disagree.</li>
+<li>I feel… when you… · Can we talk?</li>
+<li>Stop · Listen · Talk · Find a solution · Forgive.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=76" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 76-81 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=28" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 28-30 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Diseñá un <strong>afiche</strong> en inglés para una campaña de amabilidad en tu barrio, club o iglesia.</li>
+<li>Escribí tu <strong>opinión</strong> en inglés: <em>Why is kindness important?</em> (un párrafo).</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write three opinions with I think and In my opinion.</li>
+<li>Write the five steps of a peacemaker.</li>
+<li>Complete: I feel ___ when ___.</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=8XmHjCB_sWk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8XmHjCB_sWk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8XmHjCB_sWk"><small>Ece with fun</small>&quot;Bullying Hurts, Kindness Heals&quot;/English story for kids/Moral story for kids/Moral lesson</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=BXWNhq-lPD8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/BXWNhq-lPD8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=BXWNhq-lPD8"><small>English Singsing</small>Feel (v2) [Kids Vocab] How Do You Feel? 😊 Happy, Sad &amp; Angry Feelings</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Blessed are the peacemakers</strong></p>
+<p><strong>Memory verse:</strong> “Blessed are the peacemakers: for they shall be called the children of God” (Matthew 5:9).<br><em>En español:</em> “Bienaventurados los pacificadores, porque ellos serán llamados hijos de Dios” (Mateo 5:9).</p>
+<p>Jesús es el gran pacificador: hizo la paz entre Dios y nosotros por la cruz (Colosenses 1:20).</p>
+<p><strong>Para conversar:</strong> How can you be a peacemaker at home?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · Module 2 project</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 2 review and project: a kindness campaign or a story</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 82-85</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romans 12:18 · Romanos 12:18</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<p>Repasamos el módulo 2: juegos y deportes, reglas, el pasado simple, contar historias, respeto y resolución de conflictos.</p>
+<p>Para el <strong>proyecto</strong>, elegí: una <strong>historieta</strong> en inglés sobre un conflicto que se resuelve con perdón, o una <strong>campaña</strong> de amabilidad para tu familia o tu grupo, con reglas y frases útiles.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Review: games, rules, simple past, stories, kindness.</li>
+<li>Project: a comic or a kindness campaign.</li>
+<li>Use past tense and sequencing words.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=82" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 82-85 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé el <em>Review</em> del módulo (págs. 82-83).</li>
+<li>Hacé el <strong>proyecto</strong> (págs. 84-85) y presentalo en inglés.</li>
+<li>Repasá los verbos irregulares.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write a short story about a conflict and its solution.</li>
+<li>Write five rules for getting along at home.</li>
+<li>What did you learn in Module 2?</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=NH2GfNTfqsE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NH2GfNTfqsE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NH2GfNTfqsE"><small>Learn English with Bob the Canadian</small>How to Tell a Story in English</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Live peaceably with all men</strong></p>
+<p><strong>Memory verse:</strong> “If it be possible, as much as lieth in you, live peaceably with all men” (Romans 12:18).<br><em>En español:</em> “Si es posible, en cuanto dependa de vosotros, estad en paz con todos los hombres” (Romanos 12:18).</p>
+<p>La paz depende en parte de nosotros: podemos dar el primer paso.</p>
+<p><strong>Para conversar:</strong> What can you do to live in peace with others?</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · Module 2 evaluation</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 2 evaluation: reading, listening, writing and speaking</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 86-87</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Joshua 1:9 · Josué 1:9</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<p>Esta semana resolvés la <strong>evaluación del módulo 2</strong> del libro y la evaluación mensual de la plataforma.</p>
+<p>Repasá: <em>can / can't</em>, imperativos, <em>was / were</em>, verbos regulares e irregulares en pasado, sequencing words y frases para resolver conflictos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>can / can't · imperatives.</li>
+<li>Simple past: was/were, -ed, irregular verbs.</li>
+<li>Kindness and conflict phrases.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=86" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 86-87 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé la evaluación del módulo (págs. 86-87).</li>
+<li>Contá oralmente en inglés una anécdota de tu infancia (dos minutos).</li>
+<li>Revisá tus errores con el Teacher's Book.</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write about a game you played when you were younger.</li>
+<li>Write the rules of a sport.</li>
+<li>Write what a peacemaker does.</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=DQlzxDz5T0w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/DQlzxDz5T0w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=DQlzxDz5T0w"><small>Inglés para niños con Mr Pea</small>PAST SIMPLE  - APRENDE INGLÉS CON MR PEA ENGLISH FOR KIDS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Be strong and of a good courage</strong></p>
+<p><strong>Memory verse:</strong> “Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest” (Joshua 1:9).<br><em>En español:</em> “Esfuérzate y sé valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas” (Josué 1:9).</p>
+<p>Hace falta valentía para defender a otro y para pedir perdón. Dios está con nosotros.</p>
+<p><strong>Para conversar:</strong> When do you need courage?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Inglés · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Kindness:</strong> write five words about respect and kindness.</li>
+<li><strong>Phrases:</strong> what can you say when someone is unkind? What can you say to apologize?</li>
+<li><strong>Opinions:</strong> write two opinions with I think and In my opinion about kindness.</li>
+<li><strong>Peacemaker:</strong> write the five steps to solve a conflict.</li>
+<li><strong>Past:</strong> write five sentences about a game you played with your family.</li>
+<li><strong>Memory verse:</strong> complete: «Be ye kind one to another, ______, ______ one another» (Ephesians 4:32).</li>
+</ol>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · A World of Wonders</h1>
+<blockquote>
+<p><em>Natural landscapes, comparatives and superlatives, animals and habitats, environmental problems and conservation.</em> <strong>Semanas 17 a 24.</strong> <strong>Versículo de la unidad:</strong> “O LORD, how manifold are thy works! in wisdom hast thou made them all” (Psalm 104:24 · Salmo 104:24).</p>
+</blockquote>
+<section id="s17" class="level2">
+<h2>Semana 17 · Our beautiful world</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 3 presentation · Unit 1: natural landscapes; comparatives</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 88-95 · Way to Go! 2 · Workbook, págs. 31-32</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 104:24 · Salmo 104:24</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_the_Lower_Paran%C3%A1_Delta%2C_2009-03-25.jpg?width=900" alt="Vista aérea del Delta del Paraná" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Vista%20a%C3%A9rea%20del%20Delta%20del%20Paran%C3%A1" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>The Paraná Delta</em>: rivers, islands and wetlands in Argentina. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El módulo 3, <em>A World of Wonders</em>, nos lleva a recorrer la naturaleza. La unidad 1, <em>Our Beautiful Natural World</em>, presenta paisajes: <em>mountain, volcano, river, lake, waterfall, desert, forest, jungle, beach, island, glacier, valley</em>.</p>
+<p>Para comparar dos cosas usamos el <strong>comparative</strong>: <em>-er than</em> con adjetivos cortos (<em>The Andes are higher than the Alps</em>) y <em>more … than</em> con adjetivos largos (<em>Iguazú is more beautiful than…</em>). Irregulares: <em>good → better, bad → worse</em>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Landscapes: mountain, river, waterfall, desert, glacier.</li>
+<li>Short adjectives: taller than · long adjectives: more beautiful than.</li>
+<li>good → better · bad → worse.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=88" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 88-95 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=31" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 31-32 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>glosario ilustrado</strong> de paisajes en inglés con lugares de la Argentina (Aconcagua, Iguazú, Perito Moreno, Talampaya).</li>
+<li>Escribí diez <strong>comparaciones</strong> entre lugares de la Argentina y de Colombia.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write ten landscapes in English.</li>
+<li>Compare: the Paraná River / the Amazon River (long).</li>
+<li>Compare: a desert / a forest (hot, beautiful).</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=btRhExb4Fu8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/btRhExb4Fu8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=btRhExb4Fu8"><small>Interesting English</small>Comparative and Superlative Adjectives for kids</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=UGzKzBsRKrs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/UGzKzBsRKrs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=UGzKzBsRKrs"><small>Scratch Garden</small>Comparatives | Monsters Learn English | Scratch Garden</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>How manifold are thy works!</strong></p>
+<p><strong>Memory verse:</strong> “O LORD, how manifold are thy works! in wisdom hast thou made them all: the earth is full of thy riches” (Psalm 104:24).<br><em>En español:</em> “¡Cuán innumerables son tus obras, oh Jehová! Hiciste todas ellas con sabiduría; La tierra está llena de tus beneficios” (Salmo 104:24).</p>
+<p>Cada paisaje es una obra de arte de Dios.</p>
+<p><strong>Para conversar:</strong> What is the most beautiful place you know?</p>
+</div>
+</section>
+</section>
+<section id="s18" class="level2">
+<h2>Semana 18 · The highest, the longest</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 1: superlatives; world records of nature</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 96-99 · Way to Go! 2 · Workbook, págs. 33-34</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 95:4-5 · Salmo 95:4-5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Salto_Grande_dam.JPG?width=900" alt="Represa de Salto Grande" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Represa%20de%20Salto%20Grande" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>Salto Grande</em>, on the Uruguay River: one of the biggest dams in Argentina. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Para decir que algo es «el más» de un grupo usamos el <strong>superlative</strong>: <em>the -est</em> con adjetivos cortos (<em>Aconcagua is the highest mountain in America</em>) y <em>the most</em> con adjetivos largos (<em>the most famous waterfall</em>). Irregulares: <em>good → the best, bad → the worst</em>.</p>
+<p>Récords de la naturaleza: <em>the longest river</em> (Nile or Amazon), <em>the highest mountain</em> (Everest), <em>the biggest desert</em> (Antarctica!), <em>the largest ocean</em> (Pacific).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>the tallest · the biggest · the most beautiful.</li>
+<li>good → the best · bad → the worst.</li>
+<li>Aconcagua is the highest mountain in America.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=96" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 96-99 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=33" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 33-34 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí un <strong>folleto turístico</strong> en inglés sobre un lugar natural de la Argentina con comparativos y superlativos.</li>
+<li>Investigá cinco <strong>récords</strong> de la naturaleza y escribilos con superlativos.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the superlative: tall, big, long, beautiful, good.</li>
+<li>Write three records of nature in Argentina.</li>
+<li>What is the best place for a family holiday? Why?</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=3C49nBmsVbI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3C49nBmsVbI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3C49nBmsVbI"><small>Inglés para niños con Mr Pea</small>REPASANDO LOS ADJETIVOS COMPARATIVOS Y SUPERLATIVOS-INGLÉS PARA NIÑOS CON MR.PEA - ENGLISH FOR KIDS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=btRhExb4Fu8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/btRhExb4Fu8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=btRhExb4Fu8"><small>Interesting English</small>Comparative and Superlative Adjectives for kids</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>The strength of the hills is his</strong></p>
+<p><strong>Memory verse:</strong> “In his hand are the deep places of the earth: the strength of the hills is his also. The sea is his, and he made it” (Psalm 95:4-5).<br><em>En español:</em> “Porque en su mano están las profundidades de la tierra, Y las alturas de los montes son suyas. Suyo también el mar, pues él lo hizo” (Salmo 95:4-5).</p>
+<p>La montaña más alta y el océano más profundo están en las manos de Dios.</p>
+<p><strong>Para conversar:</strong> What is the biggest thing God made that you have seen?</p>
+</div>
+</section>
+</section>
+<section id="s19" class="level2">
+<h2>Semana 19 · Nature is life</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 2: animals and their habitats; the present continuous</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 100-105 · Way to Go! 2 · Workbook, págs. 35-36</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Genesis 1:25 · Génesis 1:25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<p>La unidad 2, <em>Nature is Life</em>, presenta animales y sus <strong>hábitats</strong>: <em>The jaguar lives in the jungle. The penguin lives in Antarctica. The condor lives in the mountains.</em> Clasificamos animales: <em>mammals, birds, reptiles, amphibians, fish, insects</em>.</p>
+<p>Para describir lo que está pasando ahora usamos el <strong>present continuous</strong>: <em>am/is/are + -ing</em>. <em>The monkey is eating a banana. The birds are flying. Look! The dolphins are jumping!</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Habitats: jungle, desert, ocean, mountains, grasslands.</li>
+<li>mammals, birds, reptiles, amphibians, fish, insects.</li>
+<li>Present continuous: The bird is flying.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=100" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 100-105 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=35" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 35-36 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Elegí un animal de la Argentina y escribí una <strong>ficha</strong> en inglés: habitat, food, size, interesting facts.</li>
+<li>Observá animales (en el jardín, la plaza o un video) y describí en inglés qué están haciendo.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write five animals and their habitats.</li>
+<li>Classify: frog, eagle, whale, snake, butterfly.</li>
+<li>Describe a picture: What are the animals doing?</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=8gp42yzkEtg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8gp42yzkEtg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8gp42yzkEtg"><small>Little Smart Planet</small>Wild Animals habitats - English Educational Videos | Little Smart Planet</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=r_Fnk7dGq8U" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/r_Fnk7dGq8U/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=r_Fnk7dGq8U"><small>Easy English</small>Animal Homes Vocabulary for Kids</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>God saw that it was good</strong></p>
+<p><strong>Memory verse:</strong> “And God made the beast of the earth after his kind… and God saw that it was good” (Genesis 1:25).<br><em>En español:</em> “E hizo Dios animales de la tierra según su género… Y vio Dios que era bueno” (Génesis 1:25).</p>
+<p>Dios creó cada animal con un diseño único y lo llamó «bueno».</p>
+<p><strong>Para conversar:</strong> What is your favourite animal? What does it teach you about God?</p>
+</div>
+</section>
+</section>
+<section id="s20" class="level2">
+<h2>Semana 20 · Wonderful animals</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 2: describing animals; can for abilities; endangered animals</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 106-109 · Way to Go! 2 · Workbook, págs. 37-38</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Job 12:7-10 · Job 12:7-10</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para describir animales usamos <em>has got</em> (<em>It has got sharp teeth</em>), <em>can</em> (<em>It can swim very fast</em>) y adjetivos (<em>big, small, fast, slow, dangerous, beautiful</em>).</p>
+<p>Muchos animales están <strong>en peligro de extinción</strong> (<em>endangered</em>): el yaguareté, el oso hormiguero, la ballena franca austral, el huemul. Están amenazados por la caza, la pérdida de su hábitat y la contaminación.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>It has got… · It can… · It is…</li>
+<li>Endangered animals: jaguar, huemul, southern right whale.</li>
+<li>Threats: hunting, habitat loss, pollution.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=106" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 106-109 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=37" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 37-38 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí un <strong>informe</strong> en inglés sobre un animal en peligro de la Argentina, con foto o dibujo.</li>
+<li>Jugá con tu familia a <strong>«Guess the animal»</strong>: describí un animal en inglés sin decir su nombre.</li>
+<li>Repasá las semanas 17 a 20 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Describe a jaguar with has got, can and is.</li>
+<li>Write three endangered animals.</li>
+<li>Why are animals in danger?</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=E5cVr3HdLa4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/E5cVr3HdLa4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=E5cVr3HdLa4"><small>Learn Bright</small>Extinct and Endangered Animals for Kids | What we can do to protect endangered species</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=7k8CcAU2Lt0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/7k8CcAU2Lt0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=7k8CcAU2Lt0"><small>SciShow Kids</small>Endangered Animals!</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Ask now the beasts</strong></p>
+<p><strong>Memory verse:</strong> “But ask now the beasts, and they shall teach thee; and the fowls of the air, and they shall tell thee… that the hand of the LORD hath wrought this” (Job 12:7, 9).<br><em>En español:</em> “Y en efecto, pregunta ahora a las bestias, y ellas te enseñarán; A las aves de los cielos, y ellas te lo mostrarán… Que la mano de Jehová la hizo” (Job 12:7, 9).</p>
+<p>Los animales nos enseñan sobre la sabiduría del Creador.</p>
+<p><strong>Para conversar:</strong> What can we learn from animals?</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Inglés · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Landscapes:</strong> write eight landscapes in English.</li>
+<li><strong>Comparatives:</strong> compare: Aconcagua / Everest (high); a river / a lake (long).</li>
+<li><strong>Superlatives:</strong> write the superlative of: big, tall, beautiful, good.</li>
+<li><strong>Animals:</strong> write five animals and their habitats.</li>
+<li><strong>Present continuous:</strong> describe what three animals are doing in a picture.</li>
+<li><strong>Memory verse:</strong> what does Genesis 1:25 say about animals?</li>
+</ol>
+</section>
+<section id="s21" class="level2">
+<h2>Semana 21 · Conservation is a must</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 3: environmental problems; must and mustn&#x27;t; recycling</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 110-115 · Way to Go! 2 · Workbook, págs. 39-41</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Genesis 2:15 · Génesis 2:15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<p>La unidad 3, <em>Conservation is a Must</em>, trata sobre los <strong>problemas ambientales</strong>: <em>pollution, deforestation, climate change, plastic in the ocean, forest fires, waste</em>.</p>
+<p>Para dar reglas de cuidado usamos <strong>must / mustn't</strong>: <em>We must recycle. We must save water. We mustn't throw rubbish in the river.</em> Las tres R: <em>Reduce, Reuse, Recycle</em>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>pollution · deforestation · climate change · waste.</li>
+<li>We must recycle · We mustn't waste water.</li>
+<li>Reduce · Reuse · Recycle.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=110" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 110-115 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=39" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 39-41 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí diez <strong>reglas</strong> en inglés para cuidar el ambiente en tu casa.</li>
+<li>Separá los residuos de tu casa durante una semana y hacé un cartel en inglés para cada recipiente (<em>paper, plastic, glass, organic</em>).</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write five environmental problems.</li>
+<li>Write five rules with must and mustn't.</li>
+<li>What do Reduce, Reuse and Recycle mean? Give examples.</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=belXC_IoW4o" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/belXC_IoW4o/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=belXC_IoW4o"><small>Fun World For Kids</small>How to Take Care of the Environment - Save Environment (Learning Videos For Kids)</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=OtnULn4Uf70" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OtnULn4Uf70/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OtnULn4Uf70"><small>Bright and bubbly learning</small>Must &amp; Mustn’t – Easy English Rules for Kids!</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>To dress it and to keep it</strong></p>
+<p><strong>Memory verse:</strong> “And the LORD God took the man, and put him into the garden of Eden to dress it and to keep it” (Genesis 2:15).<br><em>En español:</em> “Tomó, pues, Jehová Dios al hombre, y lo puso en el huerto de Edén, para que lo labrara y lo guardase” (Génesis 2:15).</p>
+<p>Dios nos encargó cuidar su creación.</p>
+<p><strong>Para conversar:</strong> What can your family do to care for creation?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · Our future planet</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 3: will for predictions and promises; writing an environmental pledge</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 116-121 · Way to Go! 2 · Workbook, págs. 42-44</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Revelation 21:5 · Apocalipsis 21:5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para hacer <strong>predicciones</strong> y <strong>promesas</strong> usamos <strong>will / won't + verbo</strong>: <em>If we don't care, there will be more pollution. I will turn off the lights. I won't waste water.</em></p>
+<p>Un <strong>pledge</strong> es un compromiso escrito: <em>I promise I will… · I will try to… · I won't…</em>. Escribir compromisos concretos y alcanzables ayuda a cumplirlos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>will / won't + verb.</li>
+<li>I promise I will… · I won't…</li>
+<li>Predictions about the future.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=116" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 116-121 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=42" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 42-44 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí tu <strong>environmental pledge</strong> en inglés con cinco compromisos y firmalo.</li>
+<li>Escribí cinco <strong>predicciones</strong> sobre cómo será el planeta en 2050.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write five promises with will and won't.</li>
+<li>Write three predictions about the future of nature.</li>
+<li>What is a pledge?</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ecZ8L68OGrs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ecZ8L68OGrs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ecZ8L68OGrs"><small>Infobiteskids</small>Happy World Environment Day! | Easy Ways Kids Can Help the Earth 🌍🌱</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Behold, I make all things new</strong></p>
+<p><strong>Memory verse:</strong> “And he that sat upon the throne said, Behold, I make all things new” (Revelation 21:5).<br><em>En español:</em> “Y el que estaba sentado en el trono dijo: He aquí, yo hago nuevas todas las cosas” (Apocalipsis 21:5).</p>
+<p>Cuidamos la creación con esperanza: Dios promete restaurarla por completo.</p>
+<p><strong>Para conversar:</strong> What do you think the new creation will be like?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · Module 3 project</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 3 review and project: a nature brochure or a conservation campaign</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 122-125</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romans 1:20 · Romanos 1:20</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<p>Repasamos el módulo 3: paisajes, comparativos y superlativos, animales y hábitats, present continuous, problemas ambientales, must y will.</p>
+<p>Para el <strong>proyecto</strong>, armá un <strong>folleto</strong> en inglés sobre un parque nacional argentino (paisajes, animales, reglas para visitantes) o una <strong>campaña</strong> para salvar a un animal en peligro.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Review: landscapes, comparatives, animals, environment.</li>
+<li>Project: a brochure or a conservation campaign.</li>
+<li>Use superlatives, must and will.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=122" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 122-125 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé el <em>Review</em> del módulo (págs. 122-123).</li>
+<li>Hacé el <strong>proyecto</strong> (págs. 124-125) y presentalo en inglés.</li>
+<li>Repasá el vocabulario del módulo.</li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write a description of a national park.</li>
+<li>Write five rules for visitors.</li>
+<li>What did you learn in Module 3?</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=E5cVr3HdLa4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/E5cVr3HdLa4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=E5cVr3HdLa4"><small>Learn Bright</small>Extinct and Endangered Animals for Kids | What we can do to protect endangered species</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>The things that are made</strong></p>
+<p><strong>Memory verse:</strong> “For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made” (Romans 1:20).<br><em>En español:</em> “Porque las cosas invisibles de él… se hacen claramente visibles desde la creación del mundo, siendo entendidas por medio de las cosas hechas” (Romanos 1:20).</p>
+<p>La naturaleza nos habla del poder y la sabiduría de Dios.</p>
+<p><strong>Para conversar:</strong> What does nature teach you about God?</p>
+</div>
+</section>
+</section>
+<section id="s24" class="level2">
+<h2>Semana 24 · Module 3 evaluation</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 3 evaluation: reading, listening, writing and speaking</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 126-127</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 19:1 · Salmo 19:1</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<p>Esta semana resolvés la <strong>evaluación del módulo 3</strong> del libro y la integradora del segundo trimestre.</p>
+<p>Repasá: comparativos y superlativos, present continuous, <em>has got / can</em>, <em>must / mustn't</em>, <em>will / won't</em> y el vocabulario de naturaleza y ambiente.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Comparatives and superlatives.</li>
+<li>Present continuous · has got · can.</li>
+<li>must / mustn't · will / won't.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=126" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 126-127 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé la evaluación del módulo (págs. 126-127).</li>
+<li>Hacé una <strong>lección oral</strong> de dos minutos en inglés sobre un animal o un lugar natural.</li>
+<li>Revisá tus errores con el Teacher's Book.</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Compare two places in Argentina.</li>
+<li>Describe your favourite animal.</li>
+<li>Write your environmental pledge again from memory.</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=belXC_IoW4o" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/belXC_IoW4o/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=belXC_IoW4o"><small>Fun World For Kids</small>How to Take Care of the Environment - Save Environment (Learning Videos For Kids)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>The heavens declare the glory of God</strong></p>
+<p><strong>Memory verse:</strong> “The heavens declare the glory of God; and the firmament sheweth his handywork” (Psalm 19:1).<br><em>En español:</em> “Los cielos cuentan la gloria de Dios, Y el firmamento anuncia la obra de sus manos” (Salmo 19:1).</p>
+<p>Toda la creación alaba a Dios, en todas las lenguas.</p>
+<p><strong>Para conversar:</strong> How can you praise God for creation?</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Inglés · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Story:</strong> write a story about a conflict that ends with forgiveness (simple past).</li>
+<li><strong>Nature:</strong> write a brochure about a natural place in Argentina with comparatives and superlatives.</li>
+<li><strong>Animals:</strong> describe an endangered animal with has got, can and is.</li>
+<li><strong>Environment:</strong> write five environmental problems.</li>
+<li><strong>Rules:</strong> write five rules with must and mustn't to care for nature.</li>
+<li><strong>Future:</strong> write three promises with will and won't.</li>
+<li><strong>Memory verse:</strong> write Genesis 2:15 or Psalm 19:1 in English.</li>
+</ol>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · International Cultures</h1>
+<blockquote>
+<p><em>Countries, nationalities and languages, travel plans with going to, journeys through Colombia and Argentina, festivals and traditions.</em> <strong>Semanas 25 a 32.</strong> <strong>Versículo de la unidad:</strong> “a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues” (Revelation 7:9 · Apocalipsis 7:9).</p>
+</blockquote>
+<section id="s25" class="level2">
+<h2>Semana 25 · Let&#x27;s see the world!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 4 presentation · Unit 1: countries, nationalities and languages</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 128-135 · Way to Go! 2 · Workbook, págs. 45-46</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Acts 2:8 · Hechos 2:8</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<p>El módulo 4, <em>International Cultures</em>, nos lleva a recorrer el mundo. La unidad 1, <em>Let's See the World!</em>, presenta <strong>países, nacionalidades e idiomas</strong>: <em>Argentina – Argentinian – Spanish; Brazil – Brazilian – Portuguese; France – French – French; Japan – Japanese – Japanese; China – Chinese – Chinese</em>.</p>
+<p>Preguntas útiles: <em>Where are you from? — I'm from Argentina. What's your nationality? — I'm Argentinian. What language do you speak? — I speak Spanish.</em> Los nombres de países, nacionalidades e idiomas van con mayúscula en inglés.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Where are you from? — I'm from…</li>
+<li>Nationality: Argentinian, Brazilian, Chinese.</li>
+<li>Countries, nationalities and languages start with a capital letter.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=128" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 128-135 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=45" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 45-46 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá una <strong>tabla</strong> con 15 países, nacionalidades e idiomas.</li>
+<li>Marcá en un planisferio los países donde trabajan misioneros que conoce tu familia o tu iglesia, y escribí en inglés qué idioma se habla.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write ten countries and their nationalities.</li>
+<li>Write five languages.</li>
+<li>Where are you from? What languages do you speak?</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=VPvLduIe_lI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/VPvLduIe_lI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=VPvLduIe_lI"><small>Planet Pop | English Learning</small>What&#x27;s Your Nationality? | ESL Songs | English For Kids | Planet Pop #PlanetPop #learnenglish</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=NJVV1LDt2hE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NJVV1LDt2hE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NJVV1LDt2hE"><small>Top English</small>Countries and nationalities</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Every man in our own tongue</strong></p>
+<p><strong>Memory verse:</strong> “And how hear we every man in our own tongue, wherein we were born?” (Acts 2:8).<br><em>En español:</em> “¿Cómo, pues, les oímos nosotros hablar cada uno en nuestra lengua en la que hemos nacido?” (Hechos 2:8).</p>
+<p>En Pentecostés, personas de muchas naciones oyeron el Evangelio en su propio idioma.</p>
+<p><strong>Para conversar:</strong> Why does God want everyone to hear the Gospel in their own language?</p>
+</div>
+</section>
+</section>
+<section id="s26" class="level2">
+<h2>Semana 26 · Travel plans</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 1: future plans with going to; packing for a trip</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 136-139 · Way to Go! 2 · Workbook, págs. 47-48</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbs 16:9 · Proverbios 16:9</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para hablar de <strong>planes</strong> usamos <strong>going to + verbo</strong>: <em>I'm going to visit my grandparents. We're going to travel to Mendoza. Are you going to take a plane?</em></p>
+<p>Vocabulario de viaje: <em>passport, ticket, suitcase, map, camera, hotel, airport, train station, sightseeing, souvenirs</em>. Para preparar la valija: <em>I'm going to take… because…</em></p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>be going to + verb: I'm going to travel.</li>
+<li>Are you going to…? — Yes, I am. / No, I'm not.</li>
+<li>passport, ticket, suitcase, map, airport.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=136" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 136-139 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=47" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 47-48 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Planificá en inglés un <strong>viaje familiar soñado</strong>: destino, transporte, qué van a visitar y qué van a llevar.</li>
+<li>Escribí la <strong>lista de la valija</strong> en inglés.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write five sentences about your plans for the holidays.</li>
+<li>Write eight things you take on a trip.</li>
+<li>Where are you going to go next summer?</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=MzTzXemnCqo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/MzTzXemnCqo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=MzTzXemnCqo"><small>Inglés para niños con Mr Pea</small>GOING TO - INGLÉS PARA NIÑOS CON MR.PEA - ENGLISH FOR KIDS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=79Yxp84s0KI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/79Yxp84s0KI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=79Yxp84s0KI"><small>English Panda</small>Future Plans in English Conversation | Will, Going to, Present Continuous, Present Simple</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>The LORD directeth his steps</strong></p>
+<p><strong>Memory verse:</strong> “A man's heart deviseth his way: but the LORD directeth his steps” (Proverbs 16:9).<br><em>En español:</em> “El corazón del hombre piensa su camino; Mas Jehová endereza sus pasos” (Proverbios 16:9).</p>
+<p>Hacemos planes, pero confiamos en que Dios guía nuestro camino (Santiago 4:15).</p>
+<p><strong>Para conversar:</strong> What are your plans for the future? Do you pray about them?</p>
+</div>
+</section>
+</section>
+<section id="s27" class="level2">
+<h2>Semana 27 · Travelling around</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 2: travelling around Colombia and Argentina; places in a city; directions</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 140-145 · Way to Go! 2 · Workbook, págs. 49-50</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Acts 1:8 · Hechos 1:8</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<p>La unidad 2, <em>Travelling Around Colombia</em>, recorre regiones y ciudades de Colombia: la costa del Caribe, los Andes, la Amazonia, el café. Nosotros sumamos un recorrido por la Argentina: Buenos Aires, Córdoba, Mendoza, Salta, Bariloche, Ushuaia.</p>
+<p>Para orientarnos en una ciudad: <em>Where is the museum? — Go straight, turn left, turn right. It's next to / opposite / between / near…</em> Lugares: <em>museum, church, square, bank, hospital, market, bus station</em>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Regions and cities of Colombia and Argentina.</li>
+<li>Go straight · turn left · turn right.</li>
+<li>next to · opposite · between · near.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=140" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 140-145 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=49" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 49-50 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>mapa</strong> de tu barrio con nombres en inglés y escribí cómo llegar de tu casa a tres lugares.</li>
+<li>Escribí en inglés un <strong>itinerario</strong> de cinco días por la Argentina.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>How do you go from your house to the nearest square? Write directions.</li>
+<li>Write five places in a city.</li>
+<li>Compare a city in Colombia and a city in Argentina.</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=qyZH4U7_oEk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/qyZH4U7_oEk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=qyZH4U7_oEk"><small>ENGLISH BITES</small>Countries and Nationalities  | Learn English</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Unto the uttermost part of the earth</strong></p>
+<p><strong>Memory verse:</strong> “But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth” (Acts 1:8).<br><em>En español:</em> “Pero recibiréis poder, cuando haya venido sobre vosotros el Espíritu Santo, y me seréis testigos en Jerusalén, en toda Judea, en Samaria, y hasta lo último de la tierra” (Hechos 1:8).</p>
+<p>El Evangelio empezó en una ciudad y llegó a todo el mundo, ¡también a la Argentina y a Colombia!</p>
+<p><strong>Para conversar:</strong> How did the Gospel arrive in your city?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · A trip to remember</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 2: writing a travel blog; past and future together</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 146-149 · Way to Go! 2 · Workbook, págs. 51-52</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Psalm 121:8 · Salmo 121:8</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<p>Un <strong>travel blog</strong> cuenta un viaje con fotos y textos breves. Combina el <strong>pasado</strong> (<em>We visited… We ate… It was amazing!</em>) con planes futuros (<em>Next year we are going to…</em>).</p>
+<p>Para que el texto sea interesante usamos adjetivos (<em>amazing, beautiful, delicious, exciting, crowded</em>), sequencing words y opiniones (<em>I loved… My favourite place was…</em>).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Past: We visited… It was amazing.</li>
+<li>Future: Next year we are going to…</li>
+<li>Adjectives: amazing, delicious, exciting.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=146" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 146-149 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=51" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 51-52 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí una entrada de <strong>travel blog</strong> en inglés sobre un viaje o paseo real de tu familia, con fotos.</li>
+<li>Leé tu blog en voz alta a un familiar.</li>
+<li>Repasá las semanas 25 a 28 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write a paragraph about your last trip or outing.</li>
+<li>Write five adjectives to describe a place.</li>
+<li>Where are you going to travel next? Why?</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=79Yxp84s0KI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/79Yxp84s0KI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=79Yxp84s0KI"><small>English Panda</small>Future Plans in English Conversation | Will, Going to, Present Continuous, Present Simple</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Thy going out and thy coming in</strong></p>
+<p><strong>Memory verse:</strong> “The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore” (Psalm 121:8).<br><em>En español:</em> “Jehová guardará tu salida y tu entrada Desde ahora y para siempre” (Salmo 121:8).</p>
+<p>Los peregrinos cantaban este salmo cuando viajaban a Jerusalén.</p>
+<p><strong>Para conversar:</strong> Before a trip, does your family pray together?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Inglés · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Countries:</strong> write country, nationality and language for: Argentina, Brazil, France, Japan, England.</li>
+<li><strong>Questions:</strong> answer: Where are you from? What's your nationality? What language do you speak?</li>
+<li><strong>Plans:</strong> write four sentences with going to about your next holidays.</li>
+<li><strong>Travel:</strong> write eight travel words.</li>
+<li><strong>Directions:</strong> write how to go from your house to a square near you.</li>
+<li><strong>Memory verse:</strong> what does Proverbs 16:9 say?</li>
+</ol>
+</section>
+<section id="s29" class="level2">
+<h2>Semana 29 · Wonderful cultures</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 3: festivals and traditions around the world</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 150-155 · Way to Go! 2 · Workbook, págs. 53-55</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Luke 2:10-11 · Lucas 2:10-11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_de_Mayo_Casa_Rosada_fuentes_pir%C3%A1mide_palmera.jpg?width=900" alt="Plaza de Mayo en Buenos Aires" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Plaza%20de%20Mayo%20en%20Buenos%20Aires" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><em>Plaza de Mayo</em>, Buenos Aires: the heart of many national celebrations. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La unidad 3, <em>Wonderful Cultures</em>, presenta <strong>fiestas y tradiciones</strong> del mundo: <em>Carnival in Barranquilla, the Flower Festival in Medellín, Chinese New Year, Thanksgiving, Christmas around the world</em>. En la Argentina: la Fiesta de la Vendimia, el Día de la Tradición, la Pachamama.</p>
+<p>Para describir una fiesta: <em>It takes place in… · People wear… · They eat… · They dance / sing… · It celebrates…</em> Las fechas: <em>on the 25th of December, in February</em>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Festivals and traditions.</li>
+<li>It takes place in… · People wear… · They eat…</li>
+<li>on + date · in + month.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=150" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 150-155 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=53" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 53-55 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí en inglés una <strong>descripción</strong> de una fiesta argentina (cuándo, dónde, qué se hace).</li>
+<li>Investigá cómo se celebra la Navidad en tres países y armá un <strong>cuadro comparativo</strong> en inglés.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Describe a festival in your country.</li>
+<li>When is Christmas? When is Independence Day in Argentina?</li>
+<li>What is your favourite celebration? Why?</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=FbUYp_nFs7w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/FbUYp_nFs7w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=FbUYp_nFs7w"><small>Learn English by Pocket Passport</small>Festivals Around the World | World Culture</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Good tidings of great joy</strong></p>
+<p><strong>Memory verse:</strong> “Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord” (Luke 2:10-11).<br><em>En español:</em> “No temáis; porque he aquí os doy nuevas de gran gozo, que será para todo el pueblo: que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor” (Lucas 2:10-11).</p>
+<p>La Navidad se celebra en casi todo el mundo porque la buena noticia es «to all people».</p>
+<p><strong>Para conversar:</strong> How does your family celebrate Christmas?</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · Food and customs</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Unit 3: typical food and customs; respecting other cultures</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 156-161 · Way to Go! 2 · Workbook, págs. 56-58</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corinthians 9:22 · 1 Corintios 9:22</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<p>Cada cultura tiene <strong>comidas típicas</strong>: <em>arepas</em> in Colombia, <em>empanadas</em> and <em>asado</em> in Argentina, <em>sushi</em> in Japan, <em>pasta</em> in Italy, <em>tacos</em> in Mexico. Para describirlas: <em>It's made with… · It tastes… · You eat it with…</em></p>
+<p>También cambian las <strong>costumbres</strong>: cómo se saluda (a kiss, a handshake, a bow), a qué hora se cena, cómo se comporta un invitado. Respetar otras culturas es una forma de amar al prójimo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>It's made with… · It tastes delicious / sweet / spicy.</li>
+<li>Greetings: a kiss, a handshake, a bow.</li>
+<li>Respect other cultures.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=156" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 156-161 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=56" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 56-58 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Cociná con tu familia una <strong>comida típica</strong> de otro país y escribí la receta en inglés.</li>
+<li>Escribí una <strong>guía</strong> en inglés para un extranjero que visita la Argentina: cómo saludar, qué comer, qué costumbres tenemos.</li>
+<li>Resolvé las páginas del libro y del cuaderno.</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write the recipe of an Argentinian dish in English.</li>
+<li>How do people greet in Argentina? And in Japan?</li>
+<li>Why is it important to respect other cultures?</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=FbUYp_nFs7w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/FbUYp_nFs7w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=FbUYp_nFs7w"><small>Learn English by Pocket Passport</small>Festivals Around the World | World Culture</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>All things to all men</strong></p>
+<p><strong>Memory verse:</strong> “I am made all things to all men, that I might by all means save some” (1 Corinthians 9:22).<br><em>En español:</em> “A todos me he hecho de todo, para que de todos modos salve a algunos” (1 Corintios 9:22).</p>
+<p>Pablo se adaptaba a cada cultura para acercar a las personas a Cristo, como hizo Hudson Taylor en China.</p>
+<p><strong>Para conversar:</strong> How can you show love to someone from another culture?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · Module 4 project</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 4 review and project: a culture fair at home</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 162-165 · Way to Go! 2 · Workbook, págs. 59-60</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Matthew 28:19 · Mateo 28:19</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<p>Repasamos el módulo 4: países, nacionalidades e idiomas, <em>going to</em>, viajes, direcciones, fiestas, comidas y costumbres. Usá el <strong>glosario</strong> del Workbook (págs. 59-60) para repasar el vocabulario de todo el año.</p>
+<p>Para el <strong>proyecto</strong>, organizá una <strong>feria de culturas</strong> en casa: elegí un país, preparale un afiche en inglés con su bandera, idioma, comida típica, fiesta principal y cómo llegó el Evangelio allí, y presentalo a tu familia.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Review: countries, travel, festivals, food, customs.</li>
+<li>Project: a culture fair at home.</li>
+<li>Glossary: Workbook pp. 59-60.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=162" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 162-165 · se abre en esa página</small></a></li>
+<li><a href="https://eco.colombiaaprende.edu.co/download/585/stu_works_books/6573/way-to-go-2-workbook.pdf#page=59" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Workbook<small>págs. 59-60 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé el <em>Review</em> del módulo (págs. 162-163).</li>
+<li>Hacé el <strong>proyecto</strong> (págs. 164-165) y presentá tu país en inglés.</li>
+<li>Repasá el glosario de todo el año.</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write a presentation of a country (8 sentences).</li>
+<li>Write your plans for next year with going to.</li>
+<li>What did you learn in Module 4?</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=NJVV1LDt2hE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NJVV1LDt2hE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NJVV1LDt2hE"><small>Top English</small>Countries and nationalities</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Teach all nations</strong></p>
+<p><strong>Memory verse:</strong> “Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost” (Matthew 28:19).<br><em>En español:</em> “Por tanto, id, y haced discípulos a todas las naciones, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo” (Mateo 28:19).</p>
+<p>Aprender idiomas y conocer culturas nos prepara para obedecer la Gran Comisión.</p>
+<p><strong>Para conversar:</strong> Which country would you like to visit to serve God?</p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · Way to go!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Module 4 evaluation and annual review</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Way to Go! 2 · Student&#x27;s Book, págs. 166-167</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Matthew 25:21 · Mateo 25:21</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<p>Esta semana resolvés la <strong>evaluación del módulo 4</strong> y la <strong>integradora anual</strong>. ¡Llegaste al final de <em>Way to Go! 2</em>!</p>
+<p>Este año aprendiste a hablar de tus gustos y rutinas, a dar consejos, a contar historias en pasado, a comparar, a describir lo que está pasando, a hacer reglas, promesas y planes, y a presentar culturas del mundo. <em>Way to go!</em> significa «¡Bien hecho!».</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Present simple · present continuous · simple past.</li>
+<li>should · must · can · will · going to.</li>
+<li>Comparatives and superlatives.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="https://eco.colombiaaprende.edu.co/download/469/student-books/6272/way-to-go-2-students-book.pdf#page=166" target="_blank" rel="noopener"><b>Libro</b> · Way to Go! 2 · Student&#x27;s Book<small>págs. 166-167 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé la evaluación del módulo (págs. 166-167) y la integradora anual.</li>
+<li>Grabá un <strong>video</strong> de tres minutos en inglés presentándote: tus gustos, tu rutina, un recuerdo, tus planes y tu versículo favorito.</li>
+<li>Escribí tu <strong>versículo favorito</strong> del año en inglés y decilo de memoria.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Write about you: likes, routine, a memory and plans (10 sentences).</li>
+<li>Write your favourite memory verse of the year in English and Spanish.</li>
+<li>What was your favourite unit? Why?</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=2p32l220EtU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/2p32l220EtU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=2p32l220EtU"><small>English with Al</small>Free Time Activities and Hobbies in English | English Vocabulary</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=eywIAaKaHUU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/eywIAaKaHUU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=eywIAaKaHUU"><small>Minno - Bible Stories for Kids</small>The Story of Daniel and the Lions&#x27; Den | Bible Stories for Kids</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Well done, thou good and faithful servant</strong></p>
+<p><strong>Memory verse:</strong> “Well done, thou good and faithful servant: thou hast been faithful over a few things, I will make thee ruler over many things” (Matthew 25:21).<br><em>En español:</em> “Bien, buen siervo y fiel; sobre poco has sido fiel, sobre mucho te pondré” (Mateo 25:21).</p>
+<p>«Way to go!» es lo que dice un maestro contento. «Well done» es lo que el Señor dirá a quien le sirvió con fidelidad.</p>
+<p><strong>Para conversar:</strong> How can you use English to serve God in the future?</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Inglés · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>About me:</strong> write a paragraph about your likes and your routine.</li>
+<li><strong>Health:</strong> give three pieces of advice for a healthy life (should).</li>
+<li><strong>Past:</strong> write about your best memory of this year (simple past).</li>
+<li><strong>Nature:</strong> compare two animals or places (comparatives and superlatives).</li>
+<li><strong>Environment:</strong> write three rules (must/mustn't) and two promises (will).</li>
+<li><strong>Cultures:</strong> describe a festival or a typical food of a country.</li>
+<li><strong>Plans:</strong> write your plans for next year with going to.</li>
+<li><strong>Memory verse:</strong> write your favourite verse of the year in English and explain it in Spanish.</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>Example: I love reading. I don't like swimming.</li>
+<li>always, usually, often, sometimes, rarely, never.</li>
+<li>Example: I always get up at 7. I sometimes cook.</li>
+<li>Healthy: drink water, sleep eight hours, do exercise · unhealthy: eat junk food, stay up late.</li>
+<li>You should rest. You should organize your time. You shouldn't stay up late.</li>
+<li>Your body is the temple of the Holy Ghost.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>happy, sad, angry, worried, scared, excited…</li>
+<li>matter · headache/cold/fever · should.</li>
+<li>You must wash your hands. You mustn't touch hot pans…</li>
+<li>Can I help you? Are you OK? Don't worry.</li>
+<li>Answers depend on the text.</li>
+<li>Casting all your care upon him; for he careth for you.</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>Present simple with -s for he/she and adverbs before the verb.</li>
+<li>What's the matter? — I have a… — You should…</li>
+<li>play football, go swimming, do karate, play chess.</li>
+<li>I can… / I can't…</li>
+<li>played, visited, studied, went, saw, ate.</li>
+<li>Past tense and sequencing words.</li>
+<li>Any verse of the term, correctly written.</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>respect, kindness, include, apologize, forgive.</li>
+<li>Stop, please. That's not nice. · I'm sorry.</li>
+<li>I think kindness is important because…</li>
+<li>Stop · Listen · Talk · Find a solution · Forgive.</li>
+<li>Simple past with regular and irregular verbs.</li>
+<li>tenderhearted, forgiving.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>mountain, river, lake, waterfall, desert, forest, glacier, island…</li>
+<li>Everest is higher than Aconcagua. A river is longer than a lake.</li>
+<li>the biggest, the tallest, the most beautiful, the best.</li>
+<li>The jaguar lives in the jungle…</li>
+<li>The bird is flying. The monkey is eating…</li>
+<li>God made them and saw that it was good.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>Past tense, sequencing words and forgiveness.</li>
+<li>Comparatives and superlatives correctly used.</li>
+<li>It has got… It can… It is…</li>
+<li>pollution, deforestation, climate change, waste, forest fires.</li>
+<li>We must recycle. We mustn't throw rubbish…</li>
+<li>I will save water. I won't waste food.</li>
+<li>Verse correctly written.</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>Argentina – Argentinian – Spanish; Brazil – Brazilian – Portuguese; France – French – French; Japan – Japanese – Japanese; England – English – English.</li>
+<li>I'm from Argentina. I'm Argentinian. I speak Spanish.</li>
+<li>I'm going to visit… We're going to travel…</li>
+<li>passport, ticket, suitcase, map, camera, hotel, airport, souvenirs.</li>
+<li>Go straight, turn left… It's next to…</li>
+<li>Man plans his way, but the LORD directs his steps.</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>Present simple, like + -ing, adverbs of frequency.</li>
+<li>You should…</li>
+<li>Simple past, regular and irregular verbs.</li>
+<li>-er than / more … than · the -est / the most.</li>
+<li>must / mustn't · will / won't.</li>
+<li>It takes place in… People eat…</li>
+<li>I'm going to…</li>
+<li>Personal answer with a correctly written verse.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>
