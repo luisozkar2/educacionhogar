@@ -1,0 +1,3016 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="../../acceso.js"></script>
+<title>Matemática 7 · 7.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#4dabf7; --u1s:#e7f5ff;
+  --u2:#ff922b; --u2s:#fff4e6;
+  --u3:#40c057; --u3s:#ebfbee;
+  --u4:#9775fa; --u4s:#f3f0ff;
+  --u5:#ff6b6b; --u5s:#ffe3e3;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">🔢 Matemática 7</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>🔢</span><div><b>Matemática</b><small>7.º grado · Primaria</small></div></div>
+  <a href="index.html">🎒 Materias de 7.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> Números y operaciones</a>
+<a class="nav-s" href="#s1"><i>1</i>¡Hasta el billón!</a>
+<a class="nav-s" href="#s2"><i>2</i>Números muy grandes, números muy chicos</a>
+<a class="nav-s" href="#s3"><i>3</i>Sistemas y escalas</a>
+<a class="nav-s" href="#s4"><i>4</i>Primero lo primero</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-s" href="#s5"><i>5</i>Problemas de varios pasos</a>
+<a class="nav-s" href="#s6"><i>6</i>Potencias y raíces</a>
+<a class="nav-s" href="#s7"><i>7</i>¿De cuántas maneras?</a>
+<a class="nav-s" href="#s8"><i>8</i>Propiedades que ayudan</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-u" href="#u2"><b>U2</b> Múltiplos y divisores</a>
+<a class="nav-s" href="#s9"><i>9</i>Múltiplos y divisores</a>
+<a class="nav-s" href="#s10"><i>10</i>Criterios, mcm y mcd</a>
+<a class="nav-s" href="#s11"><i>11</i>Regularidades y fórmulas</a>
+<a class="nav-s" href="#s12"><i>12</i>Problemas para pensar</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-u" href="#u3"><b>U3</b> Proporciones y datos</a>
+<a class="nav-s" href="#s13"><i>13</i>Proporcionalidad directa</a>
+<a class="nav-s" href="#s14"><i>14</i>Porcentajes</a>
+<a class="nav-s" href="#s15"><i>15</i>Razones y gráficos</a>
+<a class="nav-s" href="#s16"><i>16</i>Proporcionalidad inversa</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-s" href="#s17"><i>17</i>Estadística</a>
+<a class="nav-s" href="#s18"><i>18</i>Moda, media y mediana</a>
+<a class="nav-s" href="#s19"><i>19</i>¿Azar o certeza?</a>
+<a class="nav-u" href="#u4"><b>U4</b> Racionales y medidas</a>
+<a class="nav-s" href="#s20"><i>20</i>Fracciones y decimales</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-s" href="#s21"><i>21</i>Ordenar racionales</a>
+<a class="nav-s" href="#s22"><i>22</i>Sumar y restar fracciones</a>
+<a class="nav-s" href="#s23"><i>23</i>Multiplicar y dividir fracciones</a>
+<a class="nav-s" href="#s24"><i>24</i>Operar con decimales</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-s" href="#s25"><i>25</i>Aproximar y estimar</a>
+<a class="nav-s" href="#s26"><i>26</i>Medir con el SIMELA</a>
+<a class="nav-u" href="#u5"><b>U5</b> Geometría</a>
+<a class="nav-s" href="#s27"><i>27</i>Circunferencias y construcciones</a>
+<a class="nav-s" href="#s28"><i>28</i>Cuerpos geométricos</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-s" href="#s29"><i>29</i>Grados, minutos y segundos</a>
+<a class="nav-s" href="#s30"><i>30</i>Perímetros y áreas</a>
+<a class="nav-s" href="#s31"><i>31</i>Romboides y círculos</a>
+<a class="nav-s" href="#s32"><i>32</i>Matemática para la vida</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">🔢📐🧮</div>
+    <div class="wrap">
+      <span class="chip">7.º grado · Primaria</span>
+      <h1>Pensar, calcular y descubrir</h1>
+      <p>Números hasta el billón, operaciones combinadas, potencias y raíces, combinatoria, múltiplos y divisores, proporcionalidad, probabilidad, fracciones y decimales, cuerpos y áreas: un año para razonar con orden y descubrir el orden que Dios puso en la creación.</p>
+      <div class="stats">
+        <div><b>5</b>unidades</div><div><b>32</b>semanas</div><div><b>57</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Matemática!</h2>
+<p>Este año ampliamos los números naturales hasta el billón y la notación científica, resolvemos cálculos combinados con potencias y raíces, contamos de manera ingeniosa con la combinatoria y descubrimos regularidades con múltiplos y divisores. Después trabajamos la proporcionalidad, los porcentajes, la estadística y la probabilidad, las fracciones y los decimales, las medidas, los cuerpos y las áreas.</p><p>La matemática no la inventamos: la descubrimos. El universo funciona con leyes matemáticas porque fue creado por un Dios de orden, que “midió las aguas con el hueco de su mano y los cielos con su palmo” (Isaías 40:12) y que “cuenta el número de las estrellas” (Salmo 147:4). Razonar con cuidado y ser exactos es una manera de reflejar el carácter de nuestro Creador.</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. En Matemática conviene trabajar <strong>un rato todos los días</strong> (40 a 50 minutos):</p>
+<ol>
+<li><strong>Lunes:</strong> leer «📖 Para leer» y «💡 Para recordar»; mirar el video.</li>
+<li><strong>Martes a jueves:</strong> resolver las páginas de los libros y las «✏️ Actividades».</li>
+<li><strong>Viernes:</strong> resolver «📝 Para escribir en la carpeta», hacer cálculo mental y conversar la «🕊️ Mirada bíblica».</li>
+</ol>
+<p>Usá una <strong>carpeta con hojas cuadriculadas</strong>, escribí siempre los cálculos (no solo el resultado) y <strong>verificá</strong> cada respuesta: ¿tiene sentido? Tené a mano regla, escuadra, compás, transportador y una calculadora para comprobar. El libro <em>Yo amo enseñar 7</em> tiene las respuestas para el adulto.</p>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>El orden, la exactitud, la belleza de los patrones y la utilidad de los números para servir</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>El engaño con números: estadísticas manipuladas, deudas, apuestas y juegos de azar</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Cristo, en quien están escondidos todos los tesoros de la sabiduría y del conocimiento (Colosenses 2:3)</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Administrar con honestidad, medir con justicia, planificar y usar la matemática para ayudar a otros</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>¡Hasta el billón!</td>
+<td>Leer, escribir y descomponer números grandes; el sistema de numeración decimal</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>Números muy grandes, números muy chicos</td>
+<td>La recta numérica, la calculadora y la notación científica</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>Sistemas y escalas</td>
+<td>Escalas en la recta numérica y características del sistema de numeración decimal</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>Primero lo primero</td>
+<td>Las operaciones combinadas: jerarquía de las operaciones y uso de paréntesis</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>Problemas de varios pasos</td>
+<td>Problemas con varias operaciones; distintos cálculos para un mismo problema; cálculo mental</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>Potencias y raíces</td>
+<td>Potenciación y radicación de números naturales; cuadrados y cubos</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>¿De cuántas maneras?</td>
+<td>Problemas de conteo: combinaciones, permutaciones y variaciones; diagramas de árbol</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>Propiedades que ayudan</td>
+<td>Propiedades de la multiplicación y la división: conmutativa, asociativa, distributiva</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>Múltiplos y divisores</td>
+<td>Múltiplos, divisores, números primos y compuestos; descomposición en factores primos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>Criterios, mcm y mcd</td>
+<td>Criterios de divisibilidad; mínimo común múltiplo y máximo común divisor</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>Regularidades y fórmulas</td>
+<td>Regularidades numéricas, generalizaciones y primeras fórmulas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>Problemas para pensar</td>
+<td>Repaso de números, operaciones y divisibilidad; problemas de integración</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>Proporcionalidad directa</td>
+<td>Relaciones de proporcionalidad directa: tablas, constante y propiedades</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>Porcentajes</td>
+<td>El porcentaje: cálculo, descuentos, aumentos y el diezmo</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>Razones y gráficos</td>
+<td>Razones, escalas, velocidad; gráficos de proporcionalidad</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>Proporcionalidad inversa</td>
+<td>Relaciones de proporcionalidad inversa: tablas, producto constante y gráficos</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>Estadística</td>
+<td>Recolección y organización de datos: tablas de frecuencia y gráficos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>Moda, media y mediana</td>
+<td>Medidas de tendencia central: moda, media aritmética (promedio) y mediana</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>¿Azar o certeza?</td>
+<td>Experimentos aleatorios, sucesos y probabilidad</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>Fracciones y decimales</td>
+<td>Los números racionales: fracciones, expresiones decimales finitas y periódicas</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>Ordenar racionales</td>
+<td>Comparar fracciones y decimales; la recta numérica; la densidad de los racionales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>Sumar y restar fracciones</td>
+<td>Suma y resta de fracciones y decimales; cálculo mental con racionales</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>Multiplicar y dividir fracciones</td>
+<td>Multiplicación y división de fracciones; fracción de una fracción</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>Operar con decimales</td>
+<td>Multiplicación y división de números decimales; problemas con dinero y medidas</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>Aproximar y estimar</td>
+<td>Redondeo y truncamiento; estrategias de cálculo y problemas con racionales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>Medir con el SIMELA</td>
+<td>El Sistema Métrico Legal Argentino: longitud, masa, capacidad; equivalencias y conversiones</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>Circunferencias y construcciones</td>
+<td>Circunferencia y círculo; mediatriz, bisectriz y construcciones con regla y compás</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>Cuerpos geométricos</td>
+<td>Poliedros y cuerpos redondos; prismas y pirámides; desarrollos planos; fórmula de Euler</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>Grados, minutos y segundos</td>
+<td>El sistema sexagesimal: medición de ángulos y del tiempo; operaciones</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>Perímetros y áreas</td>
+<td>Perímetro y área de triángulos, cuadriláteros y trapecios; unidades de superficie</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>Romboides y círculos</td>
+<td>Área del rombo y el romboide; longitud de la circunferencia y área del círculo; el número π</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>Matemática para la vida</td>
+<td>Integradora anual: números, operaciones, proporcionalidad, racionales y geometría</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>Yo amo aprender 7</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Libro principal, de distribución gratuita. Se citan las páginas del libro impreso; el enlace abre el PDF en esa página.</li>
+<li><strong>Yo amo enseñar 7</strong> · Guía para el adulto, con orientaciones y respuestas.</li>
+<li><strong>Matetubers 7</strong> · Tinta Fresca. Complemento con más problemas de numeración, operaciones, geometría con GeoGebra, divisibilidad, racionales y cuerpos.</li>
+<li><strong>Diseño Curricular · 7.º grado</strong> y <strong>NAP</strong> de Matemática: los temas de esta planificación siguen los dos documentos.</li>
+<li><strong>GeoGebra</strong> · Programa gratuito de geometría dinámica (<a href="https://www.geogebra.org" target="_blank" rel="noopener">geogebra.org</a>), que se usa en algunas actividades de construcciones.</li>
+<li><strong>Biblia</strong> · Las citas siguen la versión Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube. <strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons. Si alguna no carga, el recuadro ofrece buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros que usamos en Lengua, Matemática, Ciencias Sociales y Ciencias Naturales de 7.º grado. Podés bajarlos de a uno o todos juntos. Si el navegador pregunta si
+permitís <strong>descargar varios archivos</strong>, respondé que sí.</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf" download><b>Libro</b> · Yo amo aprender 7 (Ministerio de Educación de la Ciudad)<small>Libro principal de las cuatro áreas · PDF · 45,7 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_ensenar_7.pdf" download><b>Guía</b> · Yo amo enseñar 7<small>Orientaciones para el adulto que acompaña · PDF · 1,9 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Ronda_de_palabras_7.pdf" download><b>Libro</b> · Ronda de palabras 7 (Kapelusz)<small>Complemento de Lengua · PDF · 58,7 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf" download><b>Libro</b> · Matetubers 7 (Tinta Fresca)<small>Complemento de Matemática · PDF · 23,0 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf" download><b>Libro</b> · Biciencias 7 · Ciencias Sociales y Naturales (Santillana)<small>Complemento de Sociales y Naturales · PDF · 48,0 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Diseno_curricular_7.pdf" download><b>Diseño</b> · Diseño Curricular · Nivel Primario · 7.º grado<small>Ministerio de Educación de la Ciudad · PDF · 24,5 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/NAP_septimo.pdf" download><b>NAP</b> · Núcleos de Aprendizajes Prioritarios · 7.º año<small>Ministerio de Educación de la Nación · PDF · 1,2 MB</small></a></li>
+</ul>
+<button type="button" class="btn-descargas" id="btn-descargas">📥 Descargar todo (7 archivos · 203 MB)</button>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · Números y operaciones</h1>
+<blockquote>
+<p><em>Números hasta el billón, notación científica, operaciones combinadas, potencias, raíces, combinatoria y propiedades.</em> <strong>Semanas 1 a 8.</strong> <strong>Versículo de la unidad:</strong> “Él cuenta el número de las estrellas; A todas ellas llama por sus nombres” (Salmo 147:4).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · ¡Hasta el billón!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Leer, escribir y descomponer números grandes; el sistema de numeración decimal</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 106-110 · Matetubers 7, págs. 8-10</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 15:5 · Salmo 139:17-18</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Abacus_actually_in_use_at_kimono_shop_in_Otaru.jpg?width=900" alt="Ábaco en uso en una tienda de Japón" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=%C3%81baco%20en%20uso%20en%20una%20tienda%20de%20Jap%C3%B3n" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un <strong>ábaco</strong> todavía en uso en una tienda de Japón: una herramienta antigua para contar con el sistema posicional. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Nuestro sistema de numeración es <strong>decimal</strong> (se agrupa de a diez) y <strong>posicional</strong> (el valor de cada cifra depende de su lugar). Para leer números grandes los separamos en grupos de tres cifras: unidades, miles, <strong>millones</strong>… y un <strong>billón</strong> es un millón de millones: 1.000.000.000.000 (un 1 y doce ceros).</p>
+<p>Atención: en inglés <em>billion</em> significa mil millones, no un billón. Un número se puede <strong>descomponer</strong> de varias maneras: 3.450.000 = 3 × 1.000.000 + 4 × 100.000 + 5 × 10.000.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Billón = 1.000.000.000.000 = un millón de millones.</li>
+<li>Mil millones = 1.000.000.000 (en inglés, <em>billion</em>).</li>
+<li>Valor posicional: cada lugar vale 10 veces más que el de su derecha.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=109" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 106-110 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=10" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 8-10 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé las páginas del libro sobre el billón.</li>
+<li>Buscá en diarios o en internet cinco números grandes (población mundial, distancia al Sol, presupuesto) y escribilos en letras y en cifras.</li>
+<li>Jugá con tu familia a <strong>«el número más grande»</strong>: cada uno saca cifras al azar y arma el mayor número posible.</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí en cifras: tres billones doscientos mil millones cuarenta mil.</li>
+<li>Descomponé 45.208.300 usando potencias de 10 o multiplicaciones.</li>
+<li>¿Cuántos millones hay en un billón?</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=OwcbKpwJnyA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OwcbKpwJnyA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OwcbKpwJnyA"><small>Daniel Carreón</small>CÓMO LEER NÚMEROS MUY GRANDES Super facil - Para principiantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=pvLOHzVjuaY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/pvLOHzVjuaY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=pvLOHzVjuaY"><small>matematicapuntocom</small>Cómo leer números grandes | lectura de números de 8, 10, 14 cifras | números mil, millones, billones</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Si los enumero, se multiplican más que la arena</strong></p>
+<p>Dios le pidió a Abraham que contara las estrellas: en nuestra galaxia hay unos cien mil millones (Génesis 15:5).</p>
+<p>David escribió: “¡Cuán preciosos me son, oh Dios, tus pensamientos! ¡Cuán grande es la suma de ellos! Si los enumero, se multiplican más que la arena” (Salmo 139:17-18).</p>
+<p><strong>Para conversar:</strong> Si Dios piensa en vos más veces de las que podés contar, ¿cómo te hace sentir?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · Números muy grandes, números muy chicos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La recta numérica, la calculadora y la notación científica</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 111-115 · Matetubers 7, pág. 11</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaías 40:12 · Isaías 40:26</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para escribir números enormes, los científicos usan la <strong>notación científica</strong>: un número entre 1 y 10 multiplicado por una potencia de 10. Por ejemplo, la distancia de la Tierra al Sol es de unos 150.000.000 km = 1,5 × 10<sup>8</sup> km. La calculadora muestra los resultados muy grandes así: <code>1.5E8</code>.</p>
+<p>En la <strong>recta numérica</strong> podemos ubicar números grandes eligiendo una escala adecuada: si cada rayita vale un millón, el 7.500.000 queda a mitad de camino entre el 7 y el 8 millones.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Notación científica: a × 10<sup>n</sup>, con 1 ≤ a < 10.</li>
+<li>10<sup>6</sup> = un millón · 10<sup>12</sup> = un billón.</li>
+<li>La escala de la recta depende de los números que se ubican.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=114" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 111-115 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=13" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>pág. 11 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí en notación científica: la población mundial, la distancia a la Luna y el número de estrellas de la Vía Láctea.</li>
+<li>Dibujá una <strong>recta numérica</strong> de 0 a 10 millones y ubicá cinco números.</li>
+<li>Probá con la calculadora: ¿qué muestra si multiplicás 99.999.999 × 99?</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí en notación científica: 45.000.000 y 3.200.000.000.</li>
+<li>Escribí en forma común: 7 × 10<sup>9</sup>.</li>
+<li>¿Para qué sirve la notación científica?</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=fYBFpz3ly28" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fYBFpz3ly28/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fYBFpz3ly28"><small>Daniel Carreón</small>NOTACIÓN CIENTÍFICA Super Facil - Para principiantes - Notacion Desarrollada Super facil</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=W4AwXQfn_o4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/W4AwXQfn_o4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=W4AwXQfn_o4"><small>Matemáticas profe Alex</small>Escribir un número en Notación Científica | Ejemplo 1</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>¿Quién midió las aguas con el hueco de su mano?</strong></p>
+<p>“¿Quién midió las aguas con el hueco de su mano y los cielos con su palmo, con tres dedos juntó el polvo de la tierra, y pesó los montes con balanza?” (Isaías 40:12).</p>
+<p>El universo es tan grande que necesitamos notaciones especiales para medirlo, pero para Dios es como medir con la palma de la mano.</p>
+<p><strong>Para conversar:</strong> ¿Qué número muy grande te asombra más?</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · Sistemas y escalas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Escalas en la recta numérica y características del sistema de numeración decimal</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Matetubers 7, págs. 12-18</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 90:12 · Job 38:4-5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<p>Ubicar números en una recta exige elegir bien la <strong>escala</strong>: entre dos marcas consecutivas siempre hay la misma distancia, y esa distancia representa siempre la misma cantidad. Para ubicar 2.350.000 y 2.400.000 conviene una escala de 10.000 en 10.000; para ubicar 3 y 3 billones, no alcanzaría ni el papel más largo.</p>
+<p>Nuestro sistema decimal tiene <strong>diez símbolos</strong> (0 a 9), es posicional y tiene el <strong>cero</strong>, que ocupa los lugares vacíos. Otros sistemas, como el romano, no son posicionales: por eso es tan difícil hacer cuentas con números romanos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Escala: distancias iguales representan cantidades iguales.</li>
+<li>Sistema decimal: diez símbolos, posicional, con cero.</li>
+<li>Sistema romano: no posicional, sin cero.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=14" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 12-18 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé las páginas 12 a 17 de Matetubers y el repaso de la página 18.</li>
+<li>Escribí en números romanos el año en que naciste y el año actual, y explicá por qué es más difícil sumar en romanos.</li>
+<li>Investigá el origen del cero (India y el mundo árabe) y hacé una <strong>ficha</strong>.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué hay que tener en cuenta al elegir una escala?</li>
+<li>¿Qué características tiene nuestro sistema de numeración?</li>
+<li>¿Por qué el cero es tan importante?</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=W4AwXQfn_o4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/W4AwXQfn_o4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=W4AwXQfn_o4"><small>Matemáticas profe Alex</small>Escribir un número en Notación Científica | Ejemplo 1</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Enséñanos de tal modo a contar nuestros días</strong></p>
+<p>“Enséñanos de tal modo a contar nuestros días, Que traigamos al corazón sabiduría” (Salmo 90:12).</p>
+<p>Dios le preguntó a Job: “¿Dónde estabas tú cuando yo fundaba la tierra?… ¿Quién ordenó sus medidas, si lo sabes?” (Job 38:4-5).</p>
+<p><strong>Para conversar:</strong> ¿Qué significa «contar los días» con sabiduría?</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · Primero lo primero</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las operaciones combinadas: jerarquía de las operaciones y uso de paréntesis</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 116-118 · Matetubers 7, págs. 32-33</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corintios 14:40 · Mateo 6:33</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<p>En un cálculo con varias operaciones hay un orden que todos respetamos para llegar al mismo resultado: primero se resuelven los <strong>paréntesis</strong>, después las <strong>potencias y raíces</strong>, después las <strong>multiplicaciones y divisiones</strong> y, por último, las <strong>sumas y restas</strong>.</p>
+<p>Por ejemplo: 5 + 3 × 4 = 5 + 12 = 17 (no 32). Pero (5 + 3) × 4 = 8 × 4 = 32. Para resolverlo ordenadamente, conviene <strong>separar en términos</strong>: los signos + y − separan términos que se resuelven por separado.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Orden: paréntesis → potencias y raíces → × y ÷ → + y −.</li>
+<li>Los signos + y − separan términos.</li>
+<li>Los paréntesis cambian el orden.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=119" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 116-118 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=34" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 32-33 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé las páginas del libro sobre la jerarquía de las operaciones.</li>
+<li>Escribí cinco cálculos combinados y comprobá con una calculadora científica si respeta el orden.</li>
+<li>Repasá las semanas 1 a 4 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Resolvé: 20 − 3 × 4 + 18 ÷ 6.</li>
+<li>Resolvé: (20 − 3) × (4 + 6) ÷ 5.</li>
+<li>Poné paréntesis para que 6 + 4 × 5 − 2 dé 48.</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=w016sdtyv1w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/w016sdtyv1w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=w016sdtyv1w"><small>Daniel Carreón</small>OPERACIONES COMBINADAS Super facil - Para principiantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=XV5PiV2-91U" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/XV5PiV2-91U/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=XV5PiV2-91U"><small>Daniel Carreón</small>JERARQUÍA DE LAS OPERACIONES Superfácil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Hágase todo decentemente y con orden</strong></p>
+<p>“Pero hágase todo decentemente y con orden” (1 Corintios 14:40). En la matemática y en la vida, el orden importa.</p>
+<p>Jesús nos enseñó qué va primero: “Mas buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas” (Mateo 6:33).</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas van «primero» en tu día?</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Matemática · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Escribí en cifras:</strong> dos billones trescientos mil millones quince mil.</li>
+<li><strong>Notación científica:</strong> escribí 6.000.000.000 y 380.000.</li>
+<li><strong>Recta:</strong> ubicá 2.500.000, 3.750.000 y 4.000.000 en una recta con escala adecuada.</li>
+<li><strong>Resolvé:</strong> 36 ÷ 4 + 5 × 3 − 2.</li>
+<li><strong>Resolvé:</strong> (18 − 6) × 2 + 40 ÷ (3 + 5).</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña 1 Corintios 14:40?</li>
+</ol>
+</section>
+<section id="s5" class="level2">
+<h2>Semana 5 · Problemas de varios pasos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Problemas con varias operaciones; distintos cálculos para un mismo problema; cálculo mental</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 119-121 · Matetubers 7, págs. 20-21 · Matetubers 7, págs. 30-31</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 14:28 · Proverbios 27:23</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<p>Muchos problemas necesitan <strong>varios pasos</strong>: hay que leer bien, identificar los datos, decidir qué operaciones hacer y en qué orden, y escribir un <strong>cálculo combinado</strong> que represente todo el problema. Un mismo problema puede resolverse con cálculos distintos.</p>
+<p>El <strong>cálculo mental</strong> usa estrategias: descomponer (48 × 5 = 48 × 10 ÷ 2 = 240), redondear y compensar (299 + 456 = 300 + 456 − 1) o agrupar convenientemente. Antes de usar la calculadora, conviene <strong>estimar</strong> el resultado.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Leer → datos → plan → cálculo → verificar.</li>
+<li>Un problema puede resolverse con distintos cálculos.</li>
+<li>Estrategias de cálculo mental: descomponer, redondear, compensar.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=122" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 119-121 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=22" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 20-21 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=32" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 30-31 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé los problemas de las páginas indicadas.</li>
+<li>Inventá un <strong>problema de varios pasos</strong> sobre las compras de la semana de tu familia y escribí el cálculo combinado que lo resuelve.</li>
+<li>Practicá cálculo mental diez minutos por día con tu familia.</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Una familia compró 3 kg de pan a $1.200 el kg y 2 litros de leche a $950. Pagó con $10.000. Escribí un cálculo combinado y resolvelo.</li>
+<li>Calculá mentalmente 25 × 36 y explicá tu estrategia.</li>
+<li>Estimá 498 × 21 antes de calcular.</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=XV5PiV2-91U" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/XV5PiV2-91U/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=XV5PiV2-91U"><small>Daniel Carreón</small>JERARQUÍA DE LAS OPERACIONES Superfácil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Sienta primero y calcula los gastos</strong></p>
+<p>Jesús enseñó a planificar: “¿quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los gastos, a ver si tiene lo que necesita para acabarla?” (Lucas 14:28).</p>
+<p>“Sé diligente en conocer el estado de tus ovejas, Y mira con cuidado por tus rebaños” (Proverbios 27:23).</p>
+<p><strong>Para conversar:</strong> ¿Qué gastos calcula tu familia antes de hacer una compra grande?</p>
+</div>
+</section>
+</section>
+<section id="s6" class="level2">
+<h2>Semana 6 · Potencias y raíces</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Potenciación y radicación de números naturales; cuadrados y cubos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 122-125 · Matetubers 7, pág. 25</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 18:21-22 · Génesis 1:28</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>potencia</strong> es una multiplicación de factores iguales: 2<sup>5</sup> = 2 × 2 × 2 × 2 × 2 = 32. El 2 es la <strong>base</strong> y el 5 el <strong>exponente</strong>. Los cuadrados (n<sup>2</sup>) se llaman así porque representan el área de un cuadrado, y los cubos (n<sup>3</sup>), el volumen de un cubo.</p>
+<p>La <strong>raíz</strong> es la operación inversa: √49 = 7 porque 7<sup>2</sup> = 49; ∛64 = 4 porque 4<sup>3</sup> = 64. Cualquier número elevado a la 1 es el mismo número, y cualquier número (distinto de cero) elevado a la 0 es 1.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>a<sup>n</sup> = a × a × … × a (n veces).</li>
+<li>√ es la operación inversa del cuadrado; ∛, del cubo.</li>
+<li>a<sup>1</sup> = a · a<sup>0</sup> = 1.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=125" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 122-125 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=27" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>pág. 25 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá una <strong>tabla</strong> con los cuadrados del 1 al 20 y los cubos del 1 al 10.</li>
+<li>Construí con cubitos o terrones de azúcar un cubo de 3 × 3 × 3. ¿Cuántos usaste? Relacionalo con 3<sup>3</sup>.</li>
+<li>Investigá la leyenda del ajedrez y los granos de trigo (2<sup>64</sup>).</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Calculá: 3<sup>4</sup>; 10<sup>6</sup>; 5<sup>3</sup>; √144; ∛125.</li>
+<li>¿Por qué 7<sup>0</sup> = 1?</li>
+<li>Resolvé: 2<sup>3</sup> + √81 × 2 − 4<sup>2</sup>.</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=gPV5VqQ3Ajg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/gPV5VqQ3Ajg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=gPV5VqQ3Ajg"><small>Daniel Carreón</small>RAÍZ CUADRADA Super Facil</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=kqV7KXTFefc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/kqV7KXTFefc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=kqV7KXTFefc"><small>Smile and Learn - Español</small>RAÍZ CUADRADA 🚀 ¿Qué son las RAÍCES CUADRADAS? 👩🏻‍🚀 Matemáticas para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Setenta veces siete</strong></p>
+<p>Pedro preguntó cuántas veces debía perdonar, y Jesús respondió: “No te digo hasta siete, sino aun hasta setenta veces siete” (Mateo 18:22). No era un número para contar, sino un perdón que se multiplica sin límite.</p>
+<p>Dios bendijo a la humanidad diciendo: “Fructificad y multiplicaos” (Génesis 1:28): la vida crece como las potencias.</p>
+<p><strong>Para conversar:</strong> ¿Hay alguien a quien te cuesta perdonar? ¿Qué te enseña «setenta veces siete»?</p>
+</div>
+</section>
+</section>
+<section id="s7" class="level2">
+<h2>Semana 7 · ¿De cuántas maneras?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Problemas de conteo: combinaciones, permutaciones y variaciones; diagramas de árbol</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 126-130 · Matetubers 7, págs. 22-23</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 139:16 · Mateo 10:30</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>combinatoria</strong> estudia de cuántas maneras se pueden combinar elementos. Si tenés 3 remeras y 4 pantalones, podés armar 3 × 4 = 12 conjuntos: lo muestra un <strong>diagrama de árbol</strong>. Esto se llama <strong>principio multiplicativo</strong>.</p>
+<p>Cuando importa el orden y se usan todos los elementos, son <strong>permutaciones</strong>: 4 personas pueden sentarse en fila de 4 × 3 × 2 × 1 = 24 maneras. Cuando importa el orden pero se eligen algunos, son <strong>variaciones</strong>: los podios con 5 corredores son 5 × 4 × 3 = 60. Cuando no importa el orden, son <strong>combinaciones</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Principio multiplicativo: se multiplican las opciones.</li>
+<li>Diagrama de árbol: muestra todas las posibilidades.</li>
+<li>Permutaciones, variaciones y combinaciones.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=129" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 126-130 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=24" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 22-23 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé un <strong>diagrama de árbol</strong> de los menús posibles con 3 comidas y 2 postres de tu casa.</li>
+<li>¿De cuántas maneras puede sentarse tu familia a la mesa? Calculalo y comprobá con algunos ejemplos.</li>
+<li>Resolvé los problemas de conteo de Yo amo aprender y Matetubers.</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cuántos números de tres cifras distintas se forman con 1, 2, 3 y 4?</li>
+<li>¿Cuántos saludos hay si 5 personas se saludan todas entre sí?</li>
+<li>¿Qué diferencia hay entre permutación y combinación?</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=3RAvqpEvYFw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3RAvqpEvYFw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3RAvqpEvYFw"><small>Daniel Carreón</small>DIFERENCIA ENTRE COMBINACIONES Y PERMUTACIONES  Super facil - Para principiantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=3svszuOz368" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3svszuOz368/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3svszuOz368"><small>Daniel Carreón</small>PERMUTACIONES Super facil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Aun vuestros cabellos están todos contados</strong></p>
+<p>Las posibilidades parecen infinitas, pero Dios conoce cada una. “Mi embrión vieron tus ojos, Y en tu libro estaban escritas todas aquellas cosas Que fueron luego formadas” (Salmo 139:16).</p>
+<p>“Pues aun vuestros cabellos están todos contados” (Mateo 10:30).</p>
+<p><strong>Para conversar:</strong> ¿Cómo te ayuda saber que Dios conoce todos los detalles de tu vida?</p>
+</div>
+</section>
+</section>
+<section id="s8" class="level2">
+<h2>Semana 8 · Propiedades que ayudan</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Propiedades de la multiplicación y la división: conmutativa, asociativa, distributiva</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 131-132 · Matetubers 7, págs. 26-29</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Eclesiastés 4:9-12 · Hechos 2:46-47</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las propiedades de las operaciones ayudan a calcular más fácil. La <strong>conmutativa</strong>: el orden de los factores no altera el producto (4 × 25 = 25 × 4). La <strong>asociativa</strong>: se pueden agrupar de distintas maneras ((2 × 5) × 7 = 2 × (5 × 7)). La <strong>distributiva</strong>: 6 × (10 + 3) = 6 × 10 + 6 × 3.</p>
+<p>La división no es conmutativa (12 ÷ 3 ≠ 3 ÷ 12), pero sí es distributiva a la derecha respecto de la suma: (40 + 8) ÷ 4 = 40 ÷ 4 + 8 ÷ 4. En una división entera se cumple: <strong>dividendo = divisor × cociente + resto</strong>, con el resto menor que el divisor.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Conmutativa, asociativa y distributiva.</li>
+<li>La división no es conmutativa.</li>
+<li>D = d × c + r, con r < d.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=134" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 131-132 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=28" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 26-29 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé las páginas de propiedades de Matetubers.</li>
+<li>Calculá mentalmente usando propiedades: 25 × 17 × 4; 8 × 105; 99 × 7. Explicá qué propiedad usaste.</li>
+<li>Repasá las semanas 5 a 8 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Calculá usando la propiedad distributiva: 12 × 103.</li>
+<li>Encontrá el dividendo si el divisor es 7, el cociente 15 y el resto 4.</li>
+<li>Mostrá con un ejemplo que la división no es conmutativa.</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=og9oY96aWbs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/og9oY96aWbs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=og9oY96aWbs"><small>Clases Particulares en Ávila</small>❌ PROPIEDADES de la MULTIPLICACIÓN para NIÑOS de PRIMARIA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=IVqlexUItk0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/IVqlexUItk0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=IVqlexUItk0"><small>Daniel Carreón</small>PROPIEDAD DISTRIBUTIVA - Super facil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Cordón de tres dobleces</strong></p>
+<p>“Mejores son dos que uno… y cordón de tres dobleces no se rompe pronto” (Eclesiastés 4:9, 12). Como en la propiedad asociativa, juntos somos más fuertes.</p>
+<p>La primera iglesia compartía y “el Señor añadía cada día a la iglesia los que habían de ser salvos” (Hechos 2:47).</p>
+<p><strong>Para conversar:</strong> ¿En qué tareas tu familia funciona mejor cuando trabaja junta?</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Matemática · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Problema:</strong> compré 4 paquetes de fideos a $1.300 y 2 kg de tomates a $2.100 el kg. Pagué con $15.000. Escribí un cálculo combinado y resolvelo.</li>
+<li><strong>Potencias y raíces:</strong> 2<sup>6</sup>; 10<sup>4</sup>; √121; ∛27.</li>
+<li><strong>Resolvé:</strong> 3<sup>2</sup> + √64 × 2 − 5<sup>0</sup>.</li>
+<li><strong>Combinatoria:</strong> ¿de cuántas maneras se pueden ordenar 5 libros en un estante?</li>
+<li><strong>Propiedades:</strong> calculá 15 × 102 usando la distributiva.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseñó Jesús en Lucas 14:28?</li>
+</ol>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · Múltiplos, divisores y regularidades</h1>
+<blockquote>
+<p><em>Múltiplos y divisores, criterios de divisibilidad, mcm y mcd, regularidades y primeras fórmulas.</em> <strong>Semanas 9 a 12.</strong> <strong>Versículo de la unidad:</strong> “Porque Dios no es Dios de confusión, sino de paz” (1 Corintios 14:33).</p>
+</blockquote>
+<section id="s9" class="level2">
+<h2>Semana 9 · Múltiplos y divisores</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Múltiplos, divisores, números primos y compuestos; descomposición en factores primos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 133-137 · Matetubers 7, págs. 50-55</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 15:5 · Juan 12:24</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<p>Un número es <strong>múltiplo</strong> de otro si se obtiene multiplicándolo por un natural: 24 es múltiplo de 6 (6 × 4). Y entonces 6 es <strong>divisor</strong> de 24 (24 ÷ 6 da resto 0). Los <strong>números primos</strong> tienen solo dos divisores, el 1 y ellos mismos (2, 3, 5, 7, 11, 13…); los demás son <strong>compuestos</strong>.</p>
+<p>Todo número compuesto se puede escribir como producto de primos de una sola manera: 60 = 2<sup>2</sup> × 3 × 5. Es la <strong>descomposición en factores primos</strong>. El matemático griego Eratóstenes inventó una «criba» para encontrar los primos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Múltiplo: resultado de multiplicar · divisor: divide con resto 0.</li>
+<li>Primo: solo dos divisores · compuesto: más de dos.</li>
+<li>Descomposición en factores primos: 60 = 2<sup>2</sup> × 3 × 5.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=136" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 133-137 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=52" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 50-55 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé la <strong>criba de Eratóstenes</strong> con los números del 1 al 100 y pintá los primos.</li>
+<li>Descomponé en factores primos 36, 84, 120 y 210.</li>
+<li>Resolvé las páginas de múltiplos y divisores de los dos libros.</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí los divisores de 36.</li>
+<li>¿El 1 es primo? ¿Por qué?</li>
+<li>Descomponé 180 en factores primos.</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=9vhJ8jplsgw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9vhJ8jplsgw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9vhJ8jplsgw"><small>Daniel Carreón</small>LA CRIBA DE ERASTOSTENES Super facil - Para principiantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=e1XtzmR-4jk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/e1XtzmR-4jk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=e1XtzmR-4jk"><small>Daniel Carreón</small>NUMEROS PRIMOS Super facil</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Mucho fruto</strong></p>
+<p>Jesús dijo: “Yo soy la vid, vosotros los pámpanos; el que permanece en mí, y yo en él, éste lleva mucho fruto” (Juan 15:5).</p>
+<p>“Si el grano de trigo no cae en la tierra y muere, queda solo; pero si muere, lleva mucho fruto” (Juan 12:24). Un grano se multiplica en muchos.</p>
+<p><strong>Para conversar:</strong> ¿Qué fruto te gustaría que Dios multiplique en tu vida?</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · Criterios, mcm y mcd</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Criterios de divisibilidad; mínimo común múltiplo y máximo común divisor</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 138-139 · Matetubers 7, págs. 56-58</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 2:1 · Amós 3:3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>criterios de divisibilidad</strong> permiten saber si un número es divisible sin hacer la división: por 2, si termina en cifra par; por 3, si la suma de sus cifras es múltiplo de 3; por 5, si termina en 0 o 5; por 9, si la suma de sus cifras es múltiplo de 9; por 10, si termina en 0.</p>
+<p>El <strong>mínimo común múltiplo (mcm)</strong> es el menor múltiplo común a dos números: sirve para saber cuándo vuelven a coincidir dos cosas que se repiten. El <strong>máximo común divisor (mcd)</strong> es el mayor divisor común: sirve para repartir en partes iguales lo más grandes posible.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Criterios: 2, 3, 4, 5, 6, 9, 10.</li>
+<li>mcm: ¿cuándo vuelven a coincidir?</li>
+<li>mcd: ¿cuál es el mayor reparto en partes iguales?</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=141" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 138-139 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=58" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 56-58 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé las páginas de criterios y problemas de Matetubers.</li>
+<li><strong>Problema real:</strong> en tu casa, una planta se riega cada 3 días y otra cada 4. Si hoy se riegan las dos, ¿cuándo vuelven a coincidir?</li>
+<li>Tenés 24 caramelos y 36 chupetines para armar bolsitas iguales sin que sobre nada: ¿cuántas bolsitas como máximo?</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Es 3.456 divisible por 3, por 6 y por 9? Explicá con criterios.</li>
+<li>Calculá el mcm y el mcd de 12 y 18.</li>
+<li>Inventá un problema que se resuelva con el mcm.</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=JO_SRpmojdM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/JO_SRpmojdM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=JO_SRpmojdM"><small>Daniel Carreón</small>CRITERIOS DE DIVISIBILIDAD Super facil</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=F0D8a_VFAKY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/F0D8a_VFAKY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=F0D8a_VFAKY"><small>Clases Particulares en Ávila</small>🤔 CÓMO SABER cuando USAR MCM y MCD en PROBLEMAS ✅ TRUCOS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=TKxOWO7o6SQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/TKxOWO7o6SQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=TKxOWO7o6SQ"><small>Susi Profe</small>CUÁNDO usar MCM y MCD en Problemas 🧩 Truco Fácil</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Estaban todos unánimes juntos</strong></p>
+<p>El día de Pentecostés, “estaban todos unánimes juntos” (Hechos 2:1). El Espíritu Santo vino cuando la iglesia coincidía en un mismo lugar y propósito.</p>
+<p>“¿Andarán dos juntos, si no estuvieren de acuerdo?” (Amós 3:3). Encontrar lo común nos une, como el mcd.</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas tienen en común todos los miembros de tu familia?</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · Regularidades y fórmulas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Regularidades numéricas, generalizaciones y primeras fórmulas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 140-143 · Matetubers 7, págs. 59-61</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 104:24 · Jeremías 33:25-26</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Fibonacci_Spiral.svg?width=900" alt="Espiral de Fibonacci" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Espiral%20de%20Fibonacci" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La <strong>espiral de Fibonacci</strong>, construida con cuadrados cuyos lados son 1, 1, 2, 3, 5, 8… <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Una <strong>regularidad</strong> es algo que se repite siguiendo una regla. En la sucesión 3, 7, 11, 15… cada número es 4 más que el anterior. Si queremos saber cuál es el número de la posición 100, no hace falta escribirlos todos: encontramos una <strong>fórmula</strong>, en este caso 4 × n − 1.</p>
+<p>Usar letras para representar números es el comienzo del <strong>álgebra</strong>. Con fórmulas podemos <strong>generalizar</strong>: por ejemplo, «la suma de dos números pares es par» se demuestra escribiendo 2a + 2b = 2(a + b). La sucesión de Fibonacci (1, 1, 2, 3, 5, 8, 13…) aparece en los girasoles y las piñas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Regularidad: algo que se repite con una regla.</li>
+<li>Fórmula: permite calcular cualquier término.</li>
+<li>Fibonacci: cada número es la suma de los dos anteriores.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=143" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 140-143 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=61" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 59-61 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá con fósforos o escarbadientes una sucesión de cuadrados en fila y encontrá la fórmula de cuántos fósforos necesitás para n cuadrados.</li>
+<li>Contá las espirales de una piña o un girasol y buscá números de Fibonacci.</li>
+<li>Resolvé las páginas de regularidades y afirmaciones de los dos libros.</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí los cinco números siguientes: 2, 5, 8, 11…</li>
+<li>Encontrá la fórmula del término n de 5, 10, 15, 20…</li>
+<li>¿Es verdad que la suma de dos impares es siempre par? Demostralo.</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=UNWFLuUfiX4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/UNWFLuUfiX4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=UNWFLuUfiX4"><small>Daniel Carreón</small>LENGUAJE ALGEBRAICO Superfácil - Para principiantes PARTE 1</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Las leyes del cielo y de la tierra</strong></p>
+<p>Dios habla de “mi pacto con el día y la noche, si yo no he puesto las leyes del cielo y la tierra” (Jeremías 33:25). La creación tiene regularidades porque Dios es fiel.</p>
+<p>“¡Cuán innumerables son tus obras, oh Jehová! Hiciste todas ellas con sabiduría” (Salmo 104:24).</p>
+<p><strong>Para conversar:</strong> ¿Dónde ves patrones o regularidades en la naturaleza?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · Problemas para pensar</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Repaso de números, operaciones y divisibilidad; problemas de integración</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Matetubers 7, pág. 34 · Matetubers 7, pág. 62</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Santiago 1:5 · Proverbios 2:6</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<p>Esta semana integramos todo lo aprendido: números grandes, notación científica, operaciones combinadas, potencias, raíces, combinatoria, múltiplos y divisores. En un problema real casi nunca se usa un solo tema: hay que decidir qué herramienta sirve.</p>
+<p>Para resolver un problema difícil, conviene seguir los pasos del matemático George Pólya: <strong>comprender</strong> el problema, <strong>concebir un plan</strong>, <strong>ejecutarlo</strong> y <strong>mirar hacia atrás</strong> (verificar y pensar si había otro camino).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Pólya: comprender, planificar, ejecutar, verificar.</li>
+<li>Elegir la herramienta adecuada para cada problema.</li>
+<li>Verificar siempre si el resultado tiene sentido.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=36" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>pág. 34 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=64" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>pág. 62 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Resolvé los repasos de los capítulos 2 y 4 de Matetubers.</li>
+<li>Inventá tres problemas para que los resuelva un familiar: uno de combinatoria, uno de mcm y uno de operaciones combinadas.</li>
+<li>Repasá las semanas 1 a 12 para la integradora del trimestre.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué pasos propone Pólya para resolver problemas?</li>
+<li>Escribí el problema que más te costó del trimestre y cómo lo resolviste.</li>
+<li>¿Qué tema te resultó más fácil y cuál más difícil?</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=F0D8a_VFAKY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/F0D8a_VFAKY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=F0D8a_VFAKY"><small>Clases Particulares en Ávila</small>🤔 CÓMO SABER cuando USAR MCM y MCD en PROBLEMAS ✅ TRUCOS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=w016sdtyv1w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/w016sdtyv1w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=w016sdtyv1w"><small>Daniel Carreón</small>OPERACIONES COMBINADAS Super facil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Si alguno tiene falta de sabiduría</strong></p>
+<p>“Y si alguno de vosotros tiene falta de sabiduría, pídala a Dios, el cual da a todos abundantemente y sin reproche, y le será dada” (Santiago 1:5).</p>
+<p>“Porque Jehová da la sabiduría, Y de su boca viene el conocimiento y la inteligencia” (Proverbios 2:6).</p>
+<p><strong>Para conversar:</strong> ¿Le pedís a Dios sabiduría cuando algo te cuesta?</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Matemática · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Números:</strong> escribí en notación científica la distancia Tierra-Sol (150.000.000 km).</li>
+<li><strong>Operaciones:</strong> resolvé 2<sup>4</sup> − 3 × (10 − 7) + √100 ÷ 5.</li>
+<li><strong>Combinatoria:</strong> con 4 sabores de helado, ¿cuántos cucuruchos de dos sabores distintos podés pedir (sin importar el orden)?</li>
+<li><strong>Divisibilidad:</strong> descomponé 252 en factores primos.</li>
+<li><strong>mcm:</strong> un colectivo pasa cada 12 minutos y otro cada 18. Si salen juntos a las 8:00, ¿a qué hora vuelven a coincidir?</li>
+<li><strong>mcd:</strong> se quieren cortar dos varillas de 48 cm y 60 cm en trozos iguales lo más largos posible. ¿Cuánto mide cada trozo?</li>
+<li><strong>Regularidades:</strong> encontrá la fórmula de 4, 7, 10, 13… y calculá el término 50.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué promete Santiago 1:5?</li>
+</ol>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · Proporcionalidad, datos y azar</h1>
+<blockquote>
+<p><em>Proporcionalidad directa e inversa, porcentajes, razones, gráficos, medidas de tendencia central y probabilidad.</em> <strong>Semanas 13 a 19.</strong> <strong>Versículo de la unidad:</strong> “La suerte se echa en el regazo; Mas de Jehová es la decisión de ella” (Proverbios 16:33).</p>
+</blockquote>
+<section id="s13" class="level2">
+<h2>Semana 13 · Proporcionalidad directa</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Relaciones de proporcionalidad directa: tablas, constante y propiedades</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 144-147</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>2 Corintios 9:6 · Gálatas 6:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<p>Dos magnitudes son <strong>directamente proporcionales</strong> cuando, si una se duplica, la otra también se duplica; si una se reduce a la mitad, la otra también. Por ejemplo, la cantidad de kilos de manzanas y el precio: si 1 kg cuesta $2.000, 3 kg cuestan $6.000.</p>
+<p>En una tabla de proporcionalidad directa, el cociente entre las dos magnitudes es siempre el mismo: es la <strong>constante de proporcionalidad</strong>. No todas las relaciones son proporcionales: la edad y la altura de una persona, por ejemplo, no lo son.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Directa: si una aumenta al doble, la otra también.</li>
+<li>Constante de proporcionalidad: y ÷ x es siempre igual.</li>
+<li>No toda relación que crece es proporcional.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=147" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 144-147 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Duplicá o triplicá una <strong>receta</strong> familiar y armá la tabla de proporcionalidad de los ingredientes.</li>
+<li>Resolvé las páginas del libro sobre proporcionalidad.</li>
+<li>Buscá tres relaciones proporcionales y tres que no lo sean en la vida diaria.</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Si 4 cuadernos cuestan $12.000, ¿cuánto cuestan 10?</li>
+<li>¿Cuál es la constante de proporcionalidad en el problema anterior?</li>
+<li>¿La edad y el peso de una persona son proporcionales? ¿Por qué?</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=nP9SwAqhVTI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/nP9SwAqhVTI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=nP9SwAqhVTI"><small>Daniel Carreón</small>PROPORCIONALIDAD DIRECTA Super facil</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=udO7g5kzOLU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/udO7g5kzOLU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=udO7g5kzOLU"><small>Aprendiendo Matemática</small>PROPORCIONALIDAD DIRECTA | SUPER FÁCIL 🤩 | Tabla, gráfico y función</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El que siembra generosamente</strong></p>
+<p>“El que siembra escasamente, también segará escasamente; y el que siembra generosamente, generosamente también segará” (2 Corintios 9:6).</p>
+<p>“Todo lo que el hombre sembrare, eso también segará” (Gálatas 6:7).</p>
+<p><strong>Para conversar:</strong> ¿Qué estás «sembrando» con tus palabras y acciones?</p>
+</div>
+</section>
+</section>
+<section id="s14" class="level2">
+<h2>Semana 14 · Porcentajes</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El porcentaje: cálculo, descuentos, aumentos y el diezmo</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 148-150 · Matetubers 7, pág. 76</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Malaquías 3:10 · 2 Corintios 9:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<p>El <strong>porcentaje</strong> es una proporción sobre 100: el 25 % de algo significa 25 de cada 100, es decir, 1/4. Para calcular un porcentaje se multiplica por el número y se divide por 100: el 15 % de 2.000 = 2.000 × 15 ÷ 100 = 300.</p>
+<p>Algunos porcentajes fáciles: 50 % es la mitad, 25 % la cuarta parte, 10 % la décima parte, 1 % la centésima parte. Los porcentajes aparecen en los <strong>descuentos</strong>, los <strong>aumentos</strong>, los impuestos y los intereses. En la Biblia, el <strong>diezmo</strong> es el 10 % de lo que se recibe.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>n % = n de cada 100.</li>
+<li>50 % = 1/2 · 25 % = 1/4 · 10 % = 1/10.</li>
+<li>Descuento: se resta · aumento: se suma.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=151" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 148-150 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=78" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>pág. 76 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Buscá en folletos o páginas de compras tres productos con descuento y calculá el precio final.</li>
+<li>Calculá el 10 % de distintas cantidades de dinero y conversá con tu familia sobre la ofrenda y la generosidad.</li>
+<li>Resolvé las páginas de porcentajes de los libros.</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Calculá el 20 % de 4.500.</li>
+<li>Un par de zapatillas cuesta $60.000 y tiene un 15 % de descuento. ¿Cuánto se paga?</li>
+<li>¿Qué porcentaje es 30 de 120?</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=RE3XoDORMys" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/RE3XoDORMys/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=RE3XoDORMys"><small>Daniel Carreón</small>CÓMO CALCULAR UN PORCENTAJE | Superfácil - Para principiantes 😎</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=7PauGP5HVC8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/7PauGP5HVC8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=7PauGP5HVC8"><small>Matemáticas profe Alex</small>Porcentajes solución de problemas | Ejemplo 5</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dios ama al dador alegre</strong></p>
+<p>“Traed todos los diezmos al alfolí… y probadme ahora en esto, dice Jehová de los ejércitos, si no os abriré las ventanas de los cielos” (Malaquías 3:10).</p>
+<p>“Cada uno dé como propuso en su corazón: no con tristeza, ni por necesidad, porque Dios ama al dador alegre” (2 Corintios 9:7).</p>
+<p><strong>Para conversar:</strong> ¿Por qué dar con alegría es más importante que la cantidad?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · Razones y gráficos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Razones, escalas, velocidad; gráficos de proporcionalidad</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 151-154 · Matetubers 7, pág. 77</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Ezequiel 40:3 · Apocalipsis 21:15-16</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<p>Una <strong>razón</strong> compara dos cantidades por cociente: si en una receta hay 2 tazas de harina por cada taza de leche, la razón es 2 a 1. Las <strong>escalas</strong> de los mapas son razones: 1 : 100.000 significa que 1 cm en el mapa son 100.000 cm (1 km) en la realidad. La <strong>velocidad</strong> es la razón entre distancia y tiempo.</p>
+<p>Si representamos una relación de proporcionalidad directa en un <strong>gráfico</strong> de ejes cartesianos, los puntos quedan alineados en una recta que pasa por el origen (0; 0).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Razón: comparación por cociente.</li>
+<li>Escala 1 : 100.000 → 1 cm = 1 km.</li>
+<li>Gráfico de proporcionalidad directa: recta que pasa por el origen.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=154" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 151-154 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=79" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>pág. 77 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con un mapa de la Argentina y su escala, calculá la distancia real entre tu ciudad y otras tres.</li>
+<li>Representá en un <strong>gráfico</strong> la tabla de la receta de la semana 13.</li>
+<li>Dibujá el plano de tu habitación a escala 1 : 50.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>En un mapa de escala 1 : 500.000, dos ciudades están a 6 cm. ¿Cuál es la distancia real?</li>
+<li>¿Cómo es el gráfico de una proporcionalidad directa?</li>
+<li>Un auto recorre 180 km en 2 horas. ¿Cuál es la razón entre distancia y tiempo?</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=3eYwW4sDlxM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3eYwW4sDlxM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3eYwW4sDlxM"><small>Daniel Carreón</small>RAZONES Y PROPORCIONES Ejercicio 1 Super facil - Para principiantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=XCc6HtZBFk0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/XCc6HtZBFk0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=XCc6HtZBFk0"><small>Daniel Carreón</small>RAZONES super facil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Una caña de medir</strong></p>
+<p>El profeta Ezequiel vio a un varón “que tenía un cordel de lino en su mano, y una caña de medir” para medir el templo (Ezequiel 40:3).</p>
+<p>En Apocalipsis, un ángel mide la nueva Jerusalén “con una caña de medir, de oro” (Apocalipsis 21:15). Dios es preciso en sus planes.</p>
+<p><strong>Para conversar:</strong> ¿Por qué crees que Dios dio medidas tan exactas para el templo y el arca?</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · Proporcionalidad inversa</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Relaciones de proporcionalidad inversa: tablas, producto constante y gráficos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 155-157</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Eclesiastés 4:9 · Nehemías 4:6</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<p>Dos magnitudes son <strong>inversamente proporcionales</strong> cuando, si una se duplica, la otra se reduce a la mitad. Por ejemplo, si 2 personas tardan 6 horas en pintar una pared, 4 personas tardan 3 horas, y 6 personas, 2 horas.</p>
+<p>En la proporcionalidad inversa, el <strong>producto</strong> entre las magnitudes es constante: 2 × 6 = 4 × 3 = 6 × 2 = 12. Su gráfico no es una recta, sino una curva llamada <strong>hipérbola</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Inversa: si una se duplica, la otra se reduce a la mitad.</li>
+<li>x × y = constante.</li>
+<li>Gráfico: una curva (hipérbola).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=158" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 155-157 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Si tenés 24 galletitas para repartir en partes iguales, armá una tabla de cantidad de personas y galletitas por persona. ¿Es inversa?</li>
+<li>Representá la tabla en un <strong>gráfico</strong>.</li>
+<li>Repasá las semanas 13 a 16 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Si 3 canillas llenan un tanque en 8 horas, ¿cuánto tardan 6 canillas?</li>
+<li>¿Qué tiene de constante una proporcionalidad inversa?</li>
+<li>Dá un ejemplo de proporcionalidad directa y otro de inversa.</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=iDisByLSTS0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/iDisByLSTS0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=iDisByLSTS0"><small>Daniel Carreón</small>PROPORCIONALIDAD INVERSA Super facil, para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El pueblo tuvo ánimo para trabajar</strong></p>
+<p>Nehemías reconstruyó el muro de Jerusalén en solo 52 días porque todo el pueblo trabajó junto (Nehemías 6:15). ¡Cuantos más trabajan, menos tiempo se tarda!</p>
+<p>“Edificamos, pues, el muro… porque el pueblo tuvo ánimo para trabajar” (Nehemías 4:6).</p>
+<p><strong>Para conversar:</strong> ¿Qué tarea de tu casa se hace más rápido si colaboran todos?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Matemática · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Directa:</strong> si 3 kg de manzanas cuestan $7.500, ¿cuánto cuestan 5 kg? ¿Cuál es la constante?</li>
+<li><strong>Porcentaje:</strong> calculá el 35 % de 8.000.</li>
+<li><strong>Descuento:</strong> una campera de $48.000 tiene 25 % de descuento. ¿Cuánto se paga?</li>
+<li><strong>Escala:</strong> en un plano 1 : 200, una pared mide 3 cm. ¿Cuánto mide en realidad?</li>
+<li><strong>Inversa:</strong> 4 obreros tardan 15 días en hacer un trabajo. ¿Cuánto tardan 6 obreros?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña 2 Corintios 9:7 sobre dar?</li>
+</ol>
+</section>
+<section id="s17" class="level2">
+<h2>Semana 17 · Estadística</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Recolección y organización de datos: tablas de frecuencia y gráficos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 158-163</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Números 1:2-3 · Lucas 2:1-4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>estadística</strong> recoge, organiza y analiza datos para tomar decisiones. Primero se formula una pregunta, después se recogen datos (por encuesta u observación), se organizan en una <strong>tabla de frecuencias</strong> y se representan en <strong>gráficos</strong>: de barras, circulares, de líneas o pictogramas.</p>
+<p>Cada gráfico sirve para algo: el de <strong>barras</strong> compara cantidades, el <strong>circular</strong> muestra partes de un total (en porcentajes) y el de <strong>líneas</strong> muestra cambios en el tiempo. Hay que leer los gráficos con atención: a veces se manipulan para engañar (por ejemplo, cortando el eje).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Pregunta → datos → tabla → gráfico → conclusión.</li>
+<li>Barras (comparar), circular (partes de un todo), líneas (cambio en el tiempo).</li>
+<li>Cuidado con los gráficos engañosos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=161" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 158-163 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé una <strong>encuesta</strong> a familiares y amigos (al menos 15 personas) sobre su libro o comida favorita. Organizá los datos en una tabla y un gráfico.</li>
+<li>Registrá la temperatura máxima durante dos semanas y hacé un <strong>gráfico de líneas</strong>.</li>
+<li>Buscá un gráfico en un diario y analizá si es claro o engañoso.</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué pasos sigue un estudio estadístico?</li>
+<li>¿Qué gráfico usarías para mostrar en qué gasta su dinero una familia? ¿Por qué?</li>
+<li>¿Cómo puede engañar un gráfico?</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=0DA7Wtz1ddg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0DA7Wtz1ddg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0DA7Wtz1ddg"><small>Daniel Carreón</small>MEDIA, MODA Y MEDIANA Super facil | Medidas de tendencia central</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Tomad el censo</strong></p>
+<p>Dios le pidió a Moisés: “Tomad el censo de toda la congregación de los hijos de Israel por sus familias” (Números 1:2). ¡Por eso el libro se llama Números!</p>
+<p>Un censo romano llevó a José y María a Belén, donde nació Jesús, como estaba profetizado (Lucas 2:1-4; Miqueas 5:2).</p>
+<p><strong>Para conversar:</strong> ¿Cómo usó Dios un censo para cumplir su promesa?</p>
+</div>
+</section>
+</section>
+<section id="s18" class="level2">
+<h2>Semana 18 · Moda, media y mediana</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Medidas de tendencia central: moda, media aritmética (promedio) y mediana</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 164-165</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 30:8-9 · Filipenses 4:11-12</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las <strong>medidas de tendencia central</strong> resumen un conjunto de datos en un solo número. La <strong>moda</strong> es el dato que más se repite. La <strong>media</strong> o <strong>promedio</strong> se calcula sumando todos los datos y dividiendo por la cantidad. La <strong>mediana</strong> es el dato del medio cuando se ordenan de menor a mayor.</p>
+<p>Por ejemplo, en las notas 6, 7, 7, 8, 10: la moda es 7, la media es 38 ÷ 5 = 7,6 y la mediana es 7. A veces un dato muy grande o muy chico cambia mucho la media, pero no la mediana.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Moda: el que más se repite.</li>
+<li>Media: suma ÷ cantidad.</li>
+<li>Mediana: el del medio (datos ordenados).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=167" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 164-165 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Calculá la moda, la media y la mediana de las edades de tu familia.</li>
+<li>Usá los datos de temperatura de la semana anterior y calculá las tres medidas.</li>
+<li>Resolvé las páginas del libro.</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Calculá moda, media y mediana de: 3, 5, 5, 6, 8, 9, 13.</li>
+<li>¿Qué medida conviene si un dato es muy distinto de los demás?</li>
+<li>Inventá cinco datos con media 10.</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=0DA7Wtz1ddg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0DA7Wtz1ddg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0DA7Wtz1ddg"><small>Daniel Carreón</small>MEDIA, MODA Y MEDIANA Super facil | Medidas de tendencia central</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Ni pobreza ni riquezas</strong></p>
+<p>Agur le pidió a Dios un «punto medio»: “No me des pobreza ni riquezas; Manténme del pan necesario” (Proverbios 30:8).</p>
+<p>Pablo aprendió a estar contento: “sé vivir humildemente, y sé tener abundancia… así para estar saciado como para tener hambre” (Filipenses 4:12).</p>
+<p><strong>Para conversar:</strong> ¿Qué significa estar contento con lo que tenemos?</p>
+</div>
+</section>
+</section>
+<section id="s19" class="level2">
+<h2>Semana 19 · ¿Azar o certeza?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Experimentos aleatorios, sucesos y probabilidad</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 166-169</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 16:33 · Proverbios 13:11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<p>Un experimento es <strong>aleatorio</strong> cuando no se puede saber de antemano el resultado, como tirar un dado. Los resultados posibles forman el <strong>espacio muestral</strong>. Un suceso puede ser <strong>seguro</strong> (siempre ocurre), <strong>imposible</strong> (nunca ocurre) o <strong>posible</strong>.</p>
+<p>La <strong>probabilidad</strong> mide cuán posible es un suceso: casos favorables ÷ casos posibles. La probabilidad de sacar un 6 en un dado es 1/6. Va de 0 (imposible) a 1 (seguro). Las apuestas y los juegos de azar están diseñados para que, en el largo plazo, el jugador pierda.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Experimento aleatorio y espacio muestral.</li>
+<li>Suceso seguro, posible e imposible.</li>
+<li>Probabilidad = casos favorables ÷ casos posibles.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=169" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 166-169 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> tirá una moneda 50 veces y anotá los resultados. ¿Se acerca a 1/2?</li>
+<li>Calculá la probabilidad de sacar una bolilla roja de una bolsa con 3 rojas, 5 azules y 2 verdes.</li>
+<li>Conversá en familia: ¿por qué las apuestas son una trampa? Calculá la probabilidad de ganar una lotería de 6 números entre 46.</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un experimento aleatorio?</li>
+<li>¿Cuál es la probabilidad de sacar un número par en un dado?</li>
+<li>Dá un ejemplo de suceso seguro y uno imposible.</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=tQh29_Noo9w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/tQh29_Noo9w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=tQh29_Noo9w"><small>Matemáticas profe Alex</small>Experimento aleatorio, espacio muestral y evento o suceso</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=WeeEE8o1aqM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/WeeEE8o1aqM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=WeeEE8o1aqM"><small>Daniel Carreón</small>PROBABILIDAD Super facil</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>De Jehová es la decisión</strong></p>
+<p>“La suerte se echa en el regazo; Mas de Jehová es la decisión de ella” (Proverbios 16:33). Para nosotros algo puede ser azar; para Dios, nada es casualidad.</p>
+<p>“Las riquezas de vanidad disminuirán; Pero el que recoge con mano laboriosa las aumenta” (Proverbios 13:11). El trabajo honrado vale más que la apuesta.</p>
+<p><strong>Para conversar:</strong> ¿Por qué el cristiano no confía en la «suerte»?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · Números racionales y medidas</h1>
+<blockquote>
+<p><em>Fracciones y decimales, expresiones periódicas, recta numérica, operaciones, aproximación y el SIMELA.</em> <strong>Semanas 20 a 26.</strong> <strong>Versículo de la unidad:</strong> “Peso cabal y justo tendrás; efa cabal y justo tendrás” (Deuteronomio 25:15).</p>
+</blockquote>
+<section id="s20" class="level2">
+<h2>Semana 20 · Fracciones y decimales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los números racionales: fracciones, expresiones decimales finitas y periódicas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 182-187 · Matetubers 7, págs. 64-69</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Marcos 12:42-44 · Lucas 16:10</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las <strong>fracciones</strong> y los <strong>números decimales</strong> son dos maneras de escribir los <strong>números racionales</strong>. Toda fracción es una división: 3/4 = 3 ÷ 4 = 0,75. Algunas dan expresiones decimales <strong>finitas</strong> (1/8 = 0,125) y otras, <strong>periódicas</strong>, en las que una cifra o grupo se repite sin fin (1/3 = 0,333… = 0,3̂).</p>
+<p>Las fracciones <strong>decimales</strong> tienen denominador 10, 100, 1.000: 0,45 = 45/100. Cada lugar después de la coma vale diez veces menos: décimos, centésimos, milésimos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Fracción = división: a/b = a ÷ b.</li>
+<li>Decimal finito (0,25) y periódico (0,333…).</li>
+<li>Décimos, centésimos, milésimos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=185" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 182-187 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=66" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 64-69 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Pasá a decimal con la calculadora: 1/2, 1/3, 2/5, 5/6, 7/8, 1/11. Clasificalos en finitos y periódicos.</li>
+<li>Resolvé las páginas de los libros.</li>
+<li>Repasá las semanas 17 a 20 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí como decimal: 3/5, 7/4, 2/3.</li>
+<li>Escribí como fracción: 0,6; 0,25; 1,125.</li>
+<li>¿Qué es una expresión decimal periódica?</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=PZOgxa-gJ90" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/PZOgxa-gJ90/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=PZOgxa-gJ90"><small>Daniel Carreón</small>CLASIFICACIÓN DE LOS DECIMALES Super Facil</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=59vzMf9QefM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/59vzMf9QefM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=59vzMf9QefM"><small>Matemáticas profe Alex</small>Convertir decimal periódico mixto a fracción | Ejemplo 1</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dos blancas</strong></p>
+<p>Una viuda pobre echó en la ofrenda “dos blancas, o sea un cuadrante”: monedas pequeñísimas. Jesús dijo que dio más que todos, porque dio todo lo que tenía (Marcos 12:42-44).</p>
+<p>“El que es fiel en lo muy poco, también en lo más es fiel” (Lucas 16:10). Las partes pequeñas también cuentan.</p>
+<p><strong>Para conversar:</strong> ¿Qué cosa «pequeña» podés hacer con fidelidad esta semana?</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Matemática · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Estadística:</strong> ¿qué gráfico usarías para mostrar la temperatura de cada día de un mes? ¿Por qué?</li>
+<li><strong>Medidas:</strong> calculá moda, media y mediana de 4, 6, 6, 7, 9, 10.</li>
+<li><strong>Probabilidad:</strong> en una bolsa hay 4 bolillas rojas y 6 azules. ¿Cuál es la probabilidad de sacar una roja?</li>
+<li><strong>Sucesos:</strong> clasificá en seguro, posible o imposible: sacar 7 en un dado; sacar un número menor que 7; sacar un 3.</li>
+<li><strong>Racionales:</strong> escribí como decimal 3/8 y 5/9. ¿Cuál es periódico?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Proverbios 16:33?</li>
+</ol>
+</section>
+<section id="s21" class="level2">
+<h2>Semana 21 · Ordenar racionales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Comparar fracciones y decimales; la recta numérica; la densidad de los racionales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 188-191 · Matetubers 7, págs. 70-75</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 147:5 · Romanos 11:33</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para <strong>comparar fracciones</strong> conviene buscar un denominador común o pasarlas a decimales. Para comparar decimales, se miran las cifras de izquierda a derecha: 0,5 es mayor que 0,48 porque 5 décimos es más que 4 décimos.</p>
+<p>En la <strong>recta numérica</strong> se pueden ubicar fracciones dividiendo cada unidad en partes iguales. Entre dos racionales siempre hay otro (entre 0,1 y 0,2 está 0,15; entre 0,1 y 0,15 está 0,12…): por eso decimos que los racionales son <strong>densos</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Comparar: igualar denominadores o pasar a decimal.</li>
+<li>0,5 > 0,48 (comparar cifra por cifra).</li>
+<li>Densidad: entre dos racionales siempre hay otro.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=191" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 188-191 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=72" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 70-75 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Ubicá en una recta: 1/4, 0,5, 3/4, 1,2, 3/2 y 2/3.</li>
+<li>Jugá a <strong>«adiviná el número»</strong>: alguien piensa un decimal entre 0 y 1 y vos preguntás «¿es mayor que…?».</li>
+<li>Resolvé las páginas de comparación y densidad de los dos libros.</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Ordená de menor a mayor: 0,7; 3/4; 0,68; 2/3.</li>
+<li>Escribí tres números entre 1,5 y 1,6.</li>
+<li>¿Qué significa que los racionales sean densos?</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ZqnHbXCCSIc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ZqnHbXCCSIc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ZqnHbXCCSIc"><small>Daniel Carreón</small>CUÁL FRACCIÓN ES MAYOR  -   Comparando fracciones</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=TvLbbFKIfEw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/TvLbbFKIfEw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=TvLbbFKIfEw"><small>Daniel Carreón</small>UBICAR VARIAS FRACCIONES EN LA RECTA Super facil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Su entendimiento es infinito</strong></p>
+<p>Entre dos números siempre hay infinitos más. “Grande es el Señor nuestro, y de mucho poder; Y su entendimiento es infinito” (Salmo 147:5).</p>
+<p>“¡Oh profundidad de las riquezas de la sabiduría y de la ciencia de Dios! ¡Cuán insondables son sus juicios!” (Romanos 11:33).</p>
+<p><strong>Para conversar:</strong> ¿Qué te enseña el infinito sobre la grandeza de Dios?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · Sumar y restar fracciones</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Suma y resta de fracciones y decimales; cálculo mental con racionales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 192-193 · Matetubers 7, págs. 94-95</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corintios 12:27 · Romanos 12:4-5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para <strong>sumar o restar fracciones</strong> con el mismo denominador, se suman o restan los numeradores: 2/7 + 3/7 = 5/7. Si tienen distinto denominador, primero se buscan <strong>fracciones equivalentes</strong> con un denominador común (el mcm de los denominadores): 1/4 + 1/6 = 3/12 + 2/12 = 5/12.</p>
+<p>Para sumar o restar <strong>decimales</strong>, se encolumnan las comas: 3,5 + 0,75 = 4,25. Conviene completar con ceros para que tengan la misma cantidad de cifras decimales.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Igual denominador: se suman los numeradores.</li>
+<li>Distinto denominador: se busca un denominador común (mcm).</li>
+<li>Decimales: encolumnar las comas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=195" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 192-193 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=96" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 94-95 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Usá una <strong>receta</strong> con medidas en fracciones (1/2 taza, 1/4 taza) y calculá cuánto de cada ingrediente usás en total.</li>
+<li>Resolvé las páginas de suma y resta de racionales.</li>
+<li>Jugá al dominó de fracciones de Matetubers (pág. 98).</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Resolvé: 2/3 + 1/4.</li>
+<li>Resolvé: 5/6 − 1/2.</li>
+<li>Resolvé: 3,8 − 1,25 + 0,5.</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=qJtoI1ipxs8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/qJtoI1ipxs8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=qJtoI1ipxs8"><small>Daniel Carreón</small>SUMA Y RESTA DE FRACCIONES CON DIFERENTE DENOMINADOR Super facil - Para principiantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=4L9IdXSc2dE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4L9IdXSc2dE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4L9IdXSc2dE"><small>Aprendiendo Matemática</small>SUMA y RESTA de FRACCIONES con DIFERENTE DENOMINADOR | Método 1 (Fracciones equivalentes)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Miembros cada uno en particular</strong></p>
+<p>“Vosotros, pues, sois el cuerpo de Cristo, y miembros cada uno en particular” (1 Corintios 12:27).</p>
+<p>Como las fracciones que se suman para formar un entero, “siendo muchos, somos un cuerpo en Cristo” (Romanos 12:5).</p>
+<p><strong>Para conversar:</strong> ¿Qué «parte» aportás vos a tu familia y a tu iglesia?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · Multiplicar y dividir fracciones</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Multiplicación y división de fracciones; fracción de una fracción</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 194-195 · Matetubers 7, págs. 100-103</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 6:9-13 · Efesios 3:20</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para <strong>multiplicar fracciones</strong>, se multiplican los numeradores entre sí y los denominadores entre sí: 2/3 × 4/5 = 8/15. Calcular «la mitad de 3/4» es multiplicar 1/2 × 3/4 = 3/8: es una <strong>fracción de una fracción</strong>.</p>
+<p>Para <strong>dividir fracciones</strong>, se multiplica la primera por la <strong>inversa</strong> de la segunda: 3/4 ÷ 1/2 = 3/4 × 2/1 = 6/4 = 3/2. Esto responde a la pregunta «¿cuántas veces entra 1/2 en 3/4?». Antes de multiplicar conviene <strong>simplificar</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Multiplicar: numerador × numerador, denominador × denominador.</li>
+<li>Fracción de una fracción = multiplicación.</li>
+<li>Dividir: multiplicar por la inversa.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=197" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 194-195 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=102" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 100-103 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Dibujá en una hoja cuadriculada un rectángulo para mostrar 2/3 × 3/4.</li>
+<li>Si tenés 3/4 kg de yerba y usás 1/8 kg por semana, ¿cuántas semanas te alcanza?</li>
+<li>Resolvé las páginas de multiplicación y división de fracciones.</li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Resolvé: 3/5 × 10/9 (simplificá).</li>
+<li>Resolvé: 5/6 ÷ 2/3.</li>
+<li>¿Cuánto es la tercera parte de 3/7?</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=-ytm1uOGOXk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-ytm1uOGOXk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-ytm1uOGOXk"><small>Daniel Carreón</small>MULTIPLICACIÓN DE FRACCIONES Super fácil - Para principiantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=4Q2lLy3pzrI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4Q2lLy3pzrI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4Q2lLy3pzrI"><small>Daniel Carreón</small>DIVISIÓN DE FRACCIONES Super facil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Cinco panes y dos peces</strong></p>
+<p>Un muchacho tenía cinco panes y dos peces. Jesús los dividió entre cinco mil hombres, y sobraron doce cestas (Juan 6:9-13). En las manos de Jesús, al dividir, se multiplica.</p>
+<p>Dios “es poderoso para hacer todas las cosas mucho más abundantemente de lo que pedimos o entendemos” (Efesios 3:20).</p>
+<p><strong>Para conversar:</strong> ¿Qué podés poner en las manos de Jesús para que Él lo multiplique?</p>
+</div>
+</section>
+</section>
+<section id="s24" class="level2">
+<h2>Semana 24 · Operar con decimales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Multiplicación y división de números decimales; problemas con dinero y medidas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 196-197 · Matetubers 7, págs. 104-105</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 20:10 · Levítico 19:35-36</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para <strong>multiplicar decimales</strong>, se multiplica como si fueran naturales y el resultado lleva tantas cifras decimales como la suma de las de los factores: 2,5 × 1,2 = 3,00. Multiplicar por 10, 100 o 1.000 corre la coma hacia la derecha; dividir, hacia la izquierda.</p>
+<p>Para <strong>dividir</strong> por un decimal, se multiplica el dividendo y el divisor por 10, 100… hasta que el divisor sea natural: 4,5 ÷ 0,3 = 45 ÷ 3 = 15. Estas operaciones aparecen todo el tiempo con el dinero y las medidas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>× decimales: contar las cifras decimales de los factores.</li>
+<li>× 10, 100, 1.000: la coma va a la derecha.</li>
+<li>÷ por decimal: convertir el divisor en natural.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=199" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 196-197 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=106" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 104-105 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con un ticket de supermercado, calculá el precio por kilo de tres productos y compará cuál conviene.</li>
+<li>Resolvé las páginas de multiplicación y división de decimales.</li>
+<li>Repasá las semanas 13 a 24 para la integradora del trimestre.</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Resolvé: 3,4 × 2,5.</li>
+<li>Resolvé: 7,2 ÷ 0,6.</li>
+<li>Si 1,5 kg de queso cuesta $18.000, ¿cuánto cuesta 1 kg?</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=shXj-YCWWeM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/shXj-YCWWeM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=shXj-YCWWeM"><small>Daniel Carreón</small>MULTIPLICACION CON DECIMALES Super facil</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=vDViUZEqxW4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/vDViUZEqxW4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=vDViUZEqxW4"><small>silvina czapski</small>Operaciones con decimales, cómo sumar, restar, multiplicar y dividir con decimales.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Balanzas justas</strong></p>
+<p>“Pesa falsa y medida falsa, Ambas cosas son abominación a Jehová” (Proverbios 20:10).</p>
+<p>“No hagáis injusticia en juicio, en medida de tierra, en peso ni en otra medida. Balanzas justas, pesas justas y medidas justas tendréis” (Levítico 19:35-36).</p>
+<p><strong>Para conversar:</strong> ¿Por qué a Dios le importa la honestidad en los precios y las medidas?</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Matemática · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Proporcionalidad:</strong> completá una tabla directa (1, 2, 5, 10 kg a $3.200 el kg) y decí cómo es su gráfico.</li>
+<li><strong>Porcentaje:</strong> un producto aumentó 20 % y ahora cuesta $6.000. ¿Cuánto costaba antes?</li>
+<li><strong>Estadística:</strong> encuestá a 10 personas sobre su fruta favorita, armá la tabla y un gráfico circular.</li>
+<li><strong>Ordenar:</strong> de menor a mayor: 0,45; 2/5; 1/2; 0,405.</li>
+<li><strong>Fracciones:</strong> resolvé 3/4 + 2/3 − 1/6.</li>
+<li><strong>Fracciones:</strong> resolvé 4/5 × 15/8 y 7/3 ÷ 14/9.</li>
+<li><strong>Decimales:</strong> resolvé 2,4 × 1,5 y 9,6 ÷ 0,4.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña Levítico 19:35-36?</li>
+</ol>
+</section>
+<section id="s25" class="level2">
+<h2>Semana 25 · Aproximar y estimar</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Redondeo y truncamiento; estrategias de cálculo y problemas con racionales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Matetubers 7, págs. 96-99 · Matetubers 7, págs. 106-108</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 5:37 · Efesios 4:25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<p>No siempre necesitamos un resultado exacto. <strong>Redondear</strong> es reemplazar un número por otro cercano más fácil: 3,476 redondeado a los décimos es 3,5 (porque la cifra siguiente, 7, es mayor o igual que 5). <strong>Truncar</strong> es cortar las cifras sin mirar las siguientes: 3,476 truncado a los décimos es 3,4.</p>
+<p>Las expresiones periódicas se aproximan: 2/3 ≈ 0,67. Estimar antes de calcular nos ayuda a detectar errores: si 4,8 × 5,1 da 244, algo anda mal, porque 5 × 5 = 25.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Redondear: mirar la cifra siguiente (≥ 5 sube).</li>
+<li>Truncar: cortar sin mirar.</li>
+<li>Estimar para detectar errores.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=98" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 96-99 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=108" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 106-108 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Redondeá los precios de una lista de compras al entero más cercano y estimá el total antes de sumar.</li>
+<li>Resolvé las páginas de aproximación, estrategias y problemas de Matetubers.</li>
+<li>Explicá a un familiar la diferencia entre redondear y truncar con ejemplos.</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Redondeá a los centésimos: 4,567; 0,333…; 12,995.</li>
+<li>Truncá a los décimos: 7,89.</li>
+<li>Estimá: 19,8 × 4,1.</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=shXj-YCWWeM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/shXj-YCWWeM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=shXj-YCWWeM"><small>Daniel Carreón</small>MULTIPLICACION CON DECIMALES Super facil</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Sea vuestro hablar: Sí, sí; no, no</strong></p>
+<p>En matemática a veces aproximamos, pero en la verdad no: “Pero sea vuestro hablar: Sí, sí; no, no” (Mateo 5:37).</p>
+<p>“Por lo cual, desechando la mentira, hablad verdad cada uno con su prójimo” (Efesios 4:25).</p>
+<p><strong>Para conversar:</strong> ¿Hay «medias verdades»? ¿Por qué no agradan a Dios?</p>
+</div>
+</section>
+</section>
+<section id="s26" class="level2">
+<h2>Semana 26 · Medir con el SIMELA</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El Sistema Métrico Legal Argentino: longitud, masa, capacidad; equivalencias y conversiones</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 170-174</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Deuteronomio 25:15 · Génesis 6:15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<p>El <strong>SIMELA</strong> (Sistema Métrico Legal Argentino) establece las unidades de medida oficiales. Las unidades básicas son el <strong>metro</strong> (longitud), el <strong>kilogramo</strong> (masa) y el <strong>litro</strong> (capacidad). Sus múltiplos y submúltiplos se relacionan de 10 en 10: kilo (×1.000), hecto (×100), deca (×10), deci (÷10), centi (÷100), mili (÷1.000).</p>
+<p>Para <strong>convertir</strong> unidades, multiplicamos o dividimos por 10, 100, 1.000: 2,5 km = 2.500 m; 750 g = 0,75 kg; 1,5 l = 1.500 ml. Además, 1 litro de agua ocupa 1 dm<sup>3</sup> y pesa aproximadamente 1 kg.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Metro, kilogramo, litro.</li>
+<li>kilo, hecto, deca, (unidad), deci, centi, mili.</li>
+<li>1 l de agua = 1 dm<sup>3</sup> ≈ 1 kg.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=173" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 170-174 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Medí con cinta métrica cinco objetos de tu casa y expresá cada medida en m, cm y mm.</li>
+<li>Revisá envases de la cocina y anotá las unidades de masa y capacidad. Pasalas a otras unidades.</li>
+<li>Resolvé las páginas del libro sobre el SIMELA.</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Convertí: 3,2 km a m; 450 cm a m; 2.300 g a kg; 0,25 l a ml.</li>
+<li>¿Cuántos vasos de 250 ml se llenan con una botella de 2,25 l?</li>
+<li>¿Qué relación hay entre litro y decímetro cúbico?</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=mT0fnVkBghc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/mT0fnVkBghc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=mT0fnVkBghc"><small>El Profe de Matemática</small>SIMELA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Peso cabal y justo</strong></p>
+<p>Dios le dio a Noé medidas exactas para el arca: “de trescientos codos la longitud del arca, de cincuenta codos su anchura, y de treinta codos su altura” (Génesis 6:15).</p>
+<p>“Peso cabal y justo tendrás; efa cabal y justo tendrás, para que tus días sean prolongados” (Deuteronomio 25:15).</p>
+<p><strong>Para conversar:</strong> ¿Cuántos metros medía el arca si un codo es aproximadamente 45 cm?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u5" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Unidad 5 · Geometría: figuras, cuerpos y áreas</h1>
+<blockquote>
+<p><em>Circunferencia, mediatriz y bisectriz, cuadriláteros, cuerpos geométricos, sistema sexagesimal, perímetros y áreas.</em> <strong>Semanas 27 a 32.</strong> <strong>Versículo de la unidad:</strong> “Cuando trazaba el círculo sobre la faz del abismo… con él estaba yo ordenándolo todo” (Proverbios 8:27, 30).</p>
+</blockquote>
+<section id="s27" class="level2">
+<h2>Semana 27 · Circunferencias y construcciones</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Circunferencia y círculo; mediatriz, bisectriz y construcciones con regla y compás</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Matetubers 7, págs. 35-48</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 8:27-30 · Isaías 40:22</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>circunferencia</strong> es el conjunto de puntos que están a la misma distancia (el <strong>radio</strong>) de un punto llamado centro; el <strong>círculo</strong> es la superficie que encierra. El <strong>diámetro</strong> mide el doble del radio. Un <strong>sector circular</strong> es la parte del círculo entre dos radios.</p>
+<p>La <strong>mediatriz</strong> de un segmento es la recta perpendicular que pasa por su punto medio: todos sus puntos están a la misma distancia de los extremos. La <strong>bisectriz</strong> de un ángulo lo divide en dos ángulos iguales. Las dos se construyen con <strong>regla y compás</strong>, y también con GeoGebra.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Circunferencia: línea · círculo: superficie.</li>
+<li>Diámetro = 2 × radio.</li>
+<li>Mediatriz: perpendicular por el punto medio · bisectriz: divide el ángulo en dos iguales.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=37" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 35-48 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Construí con regla y compás la mediatriz de un segmento y la bisectriz de un ángulo. Explicá los pasos por escrito.</li>
+<li>Usá <strong>GeoGebra</strong> para construir un rombo a partir de sus diagonales (Matetubers, pág. 44).</li>
+<li>Resolvé el capítulo 3 de Matetubers y el repaso de la página 48.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre circunferencia y círculo?</li>
+<li>¿Qué propiedad tienen los puntos de la mediatriz?</li>
+<li>Escribí los pasos para construir una bisectriz con compás.</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=LKsylMVkBJc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/LKsylMVkBJc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=LKsylMVkBJc"><small>Dibujo Técnico paso a paso</small>💪 MEDIATRIZ y BISECTRIZ 📐 La mediatriz de un segmento y la bisectriz de un ángulo para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=XMLiuKjnuOI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/XMLiuKjnuOI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=XMLiuKjnuOI"><small>Aprendo</small>Aprendo - Mediatriz y Bisectriz - Dibujo.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Cuando trazaba el círculo</strong></p>
+<p>La Sabiduría dice: “Cuando formaba los cielos, allí estaba yo; Cuando trazaba el círculo sobre la faz del abismo… con él estaba yo ordenándolo todo” (Proverbios 8:27, 30).</p>
+<p>“Él está sentado sobre el círculo de la tierra” (Isaías 40:22).</p>
+<p><strong>Para conversar:</strong> ¿Qué figuras geométricas ves en la creación (flores, panales, planetas)?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · Cuerpos geométricos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Poliedros y cuerpos redondos; prismas y pirámides; desarrollos planos; fórmula de Euler</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 175-178 · Matetubers 7, págs. 80-92</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Apocalipsis 21:16 · 1 Reyes 6:20</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Leonhard_Euler_-_Jakob_Emanuel_Handmann_%28Kunstmuseum_Basel%29.jpg?width=900" alt="Retrato de Euler por Handmann" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Retrato%20de%20Euler%20por%20Handmann" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Leonhard Euler</strong> (1707-1783), matemático suizo y cristiano de fe firme, descubrió la fórmula de los poliedros: caras + vértices − aristas = 2. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los <strong>cuerpos geométricos</strong> ocupan un lugar en el espacio. Los <strong>poliedros</strong> tienen todas sus caras planas: prismas (dos bases iguales y caras laterales rectangulares) y pirámides (una base y caras laterales triangulares que se unen en un vértice). Los <strong>cuerpos redondos</strong> tienen superficies curvas: cilindro, cono y esfera.</p>
+<p>Hay solo cinco <strong>poliedros regulares</strong> (todas sus caras son polígonos regulares iguales): tetraedro, cubo, octaedro, dodecaedro e icosaedro. En todo poliedro convexo se cumple la <strong>fórmula de Euler</strong>: caras + vértices − aristas = 2.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Poliedros: prismas y pirámides · redondos: cilindro, cono, esfera.</li>
+<li>Cinco poliedros regulares.</li>
+<li>Euler: C + V − A = 2.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=178" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 175-178 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=82" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>págs. 80-92 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá con cartulina el <strong>desarrollo plano</strong> de un cubo, un prisma triangular y una pirámide cuadrada.</li>
+<li>Construí poliedros con escarbadientes y bolitas de plastilina y comprobá la fórmula de Euler.</li>
+<li>Repasá las semanas 25 a 28 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre un prisma y una pirámide?</li>
+<li>Nombrá los cinco poliedros regulares.</li>
+<li>Comprobá la fórmula de Euler en un cubo.</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Nj4q5RXGYMU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Nj4q5RXGYMU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Nj4q5RXGYMU"><small>Aprendiendo con Profe Joel</small>📐CLASIFICACIÓN DE CUERPOS GEOMÉTRICOS según su SUPERFICIE en dos minutos | SÚPER FÁCIL | Aprendiendo</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=3wniQ7NA3Io" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3wniQ7NA3Io/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3wniQ7NA3Io"><small>Happy Learning Español</small>LOS POLIEDROS | Vídeos Educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La ciudad se halla establecida en cuadro</strong></p>
+<p>La nueva Jerusalén “se halla establecida en cuadro, y su longitud es igual a su anchura… la longitud, la altura y la anchura de ella son iguales” (Apocalipsis 21:16): ¡un cubo perfecto!</p>
+<p>El lugar santísimo del templo de Salomón también era un cubo de veinte codos (1 Reyes 6:20).</p>
+<p><strong>Para conversar:</strong> ¿Por qué crees que la Biblia usa una forma perfecta para describir la ciudad de Dios?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Matemática · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Redondeo:</strong> redondeá a los décimos 5,46 y 2,96; truncá 5,46.</li>
+<li><strong>SIMELA:</strong> convertí 4,5 km a m; 380 g a kg; 2,5 l a ml.</li>
+<li><strong>Circunferencia:</strong> ¿qué diferencia hay entre radio y diámetro? Si el radio mide 7 cm, ¿cuánto mide el diámetro?</li>
+<li><strong>Construcción:</strong> explicá cómo trazar la mediatriz de un segmento.</li>
+<li><strong>Cuerpos:</strong> completá caras, vértices y aristas de un prisma triangular y verificá la fórmula de Euler.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Apocalipsis 21:16 sobre la forma de la nueva Jerusalén?</li>
+</ol>
+</section>
+<section id="s29" class="level2">
+<h2>Semana 29 · Grados, minutos y segundos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El sistema sexagesimal: medición de ángulos y del tiempo; operaciones</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 179-181</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 90:4 · Efesios 5:15-16</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<p>El <strong>sistema sexagesimal</strong> agrupa de 60 en 60. Lo inventaron los babilonios hace más de 4.000 años y todavía lo usamos para medir el <strong>tiempo</strong> (1 hora = 60 minutos; 1 minuto = 60 segundos) y los <strong>ángulos</strong> (1 grado = 60 minutos; 1 minuto = 60 segundos).</p>
+<p>Para sumar o restar en el sistema sexagesimal se encolumnan grados con grados, minutos con minutos y segundos con segundos; si los minutos o segundos pasan de 60, se convierten en la unidad siguiente. Por ejemplo, 35° 40' + 20° 30' = 55° 70' = 56° 10'.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Sistema sexagesimal: base 60.</li>
+<li>1° = 60' · 1' = 60''.</li>
+<li>1 h = 60 min · 1 min = 60 s.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=182" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 179-181 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con un transportador, medí los ángulos de distintos objetos de tu casa.</li>
+<li>Calculá cuánto tiempo pasa tu familia en distintas actividades en una semana y sumalo en horas, minutos y segundos.</li>
+<li>Resolvé las páginas del libro sobre el sistema sexagesimal.</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Resolvé: 45° 50' + 30° 25'.</li>
+<li>Resolvé: 90° − 37° 45'.</li>
+<li>¿Cuántos segundos tiene una hora?</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=WGu8-C-mwhU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/WGu8-C-mwhU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=WGu8-C-mwhU"><small>Matemáticas profe Alex</small>Suma de ángulos | Sistema sexagesimal | Grados minutos y segundos</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=3dSPWfadWR4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3dSPWfadWR4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3dSPWfadWR4"><small>ProfeMat Gonzalo</small>División en el sistema sexagesimal</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Aprovechando bien el tiempo</strong></p>
+<p>“Porque mil años delante de tus ojos Son como el día de ayer, que pasó” (Salmo 90:4).</p>
+<p>“Mirad, pues, con diligencia cómo andéis, no como necios sino como sabios, aprovechando bien el tiempo” (Efesios 5:15-16).</p>
+<p><strong>Para conversar:</strong> ¿En qué usás la mayor parte de tu tiempo? ¿Te gustaría cambiar algo?</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · Perímetros y áreas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Perímetro y área de triángulos, cuadriláteros y trapecios; unidades de superficie</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 198-207</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 13:14-17 · Josué 1:3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<p>El <strong>perímetro</strong> es la medida del contorno de una figura; el <strong>área</strong> es la medida de su superficie. El área se mide en unidades cuadradas: cm<sup>2</sup>, m<sup>2</sup>, km<sup>2</sup>. Dos figuras pueden tener el mismo perímetro y distinta área, o al revés.</p>
+<p>Fórmulas: rectángulo = base × altura; cuadrado = lado × lado; triángulo = base × altura ÷ 2; <strong>trapecio</strong> = (base mayor + base menor) × altura ÷ 2. Para deducirlas, se descomponen las figuras en otras conocidas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Perímetro: contorno · área: superficie.</li>
+<li>Triángulo: b × h ÷ 2.</li>
+<li>Trapecio: (B + b) × h ÷ 2.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=201" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 198-207 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Medí una habitación de tu casa y calculá su perímetro y su área. ¿Cuántas cerámicas de 30 cm × 30 cm harían falta?</li>
+<li>Dibujá en papel cuadriculado tres figuras de perímetro 20 cm y distinta área.</li>
+<li>Resolvé las páginas del libro sobre perímetro y área.</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Calculá el área de un triángulo de base 12 cm y altura 7 cm.</li>
+<li>Calculá el área de un trapecio de bases 10 m y 6 m y altura 4 m.</li>
+<li>¿Puede haber dos figuras con igual perímetro y distinta área? Dá un ejemplo.</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=P3jLLjDBm6w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/P3jLLjDBm6w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=P3jLLjDBm6w"><small>Daniel Carreón</small>ÁREA  DEL TRAPECIO Super facil -  Tipos de trapecios</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Levántate, ve por la tierra a lo largo de ella</strong></p>
+<p>Dios le dijo a Abraham: “Alza ahora tus ojos, y mira… porque toda la tierra que ves, la daré a ti y a tu descendencia… Levántate, ve por la tierra a lo largo de ella y a su ancho” (Génesis 13:14-17).</p>
+<p>“Yo os he entregado, como lo había dicho a Moisés, todo lugar que pisare la planta de vuestro pie” (Josué 1:3).</p>
+<p><strong>Para conversar:</strong> ¿Qué lugares te gustaría recorrer para servir a Dios?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · Romboides y círculos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Área del rombo y el romboide; longitud de la circunferencia y área del círculo; el número π</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 208-211</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Reyes 7:23 · Eclesiastés 3:11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pi-unrolled-720.gif?width=900" alt="Animación que desenrolla una circunferencia" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Animaci%C3%B3n%20que%20desenrolla%20una%20circunferencia" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Si «desenrollamos» una circunferencia de diámetro 1, mide <strong>π</strong>, un poco más de 3. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El área del <strong>rombo</strong> es diagonal mayor × diagonal menor ÷ 2, y la del <strong>romboide</strong>, base × altura. En toda circunferencia, si dividimos su longitud por su diámetro, obtenemos siempre el mismo número: <strong>π (pi)</strong>, que vale aproximadamente 3,14.</p>
+<p>Por eso, la <strong>longitud de la circunferencia</strong> es π × diámetro (o 2 × π × radio), y el <strong>área del círculo</strong> es π × radio<sup>2</sup>. Arquímedes, hace más de 2.200 años, calculó π con polígonos de 96 lados.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Rombo: D × d ÷ 2 · romboide: b × h.</li>
+<li>π ≈ 3,14 = longitud ÷ diámetro.</li>
+<li>Longitud = π × d · área = π × r<sup>2</sup>.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=211" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 208-211 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> medí con un hilo el contorno de cinco objetos circulares (tapas, platos, latas) y su diámetro. Dividí y comprobá que da cerca de 3,14.</li>
+<li>Calculá el área de una pizza de 30 cm de diámetro y comparala con dos pizzas de 20 cm. ¿Qué conviene?</li>
+<li>Resolvé las páginas del libro sobre el círculo.</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Calculá la longitud de una circunferencia de 10 cm de radio.</li>
+<li>Calculá el área de un círculo de 6 m de diámetro.</li>
+<li>Calculá el área de un rombo de diagonales 8 cm y 5 cm.</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=5Ifbq_EQSxU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/5Ifbq_EQSxU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=5Ifbq_EQSxU"><small>Daniel Carreón</small>PERÍMETRO Y ÁREA DEL CÍRCULO Super facil - Para principiantes.</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=OaZoSlIcSGI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OaZoSlIcSGI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OaZoSlIcSGI"><small>Smile and Learn - Español</small>El círculo, la circunferencia y el número pi - Recopilación</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Oxso--KKA_c" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Oxso--KKA_c/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Oxso--KKA_c"><small>Daniel Carreón</small>ÁREA DE UN ROMBOIDE Super facil - Para principiantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Un mar de fundición</strong></p>
+<p>El templo de Salomón tenía un enorme recipiente redondo: “de diez codos de un lado al otro… y lo ceñía alrededor un cordón de treinta codos” (1 Reyes 7:23). ¡Una relación cercana a π!</p>
+<p>“Todo lo hizo hermoso en su tiempo” (Eclesiastés 3:11). La belleza de la matemática refleja la del Creador.</p>
+<p><strong>Para conversar:</strong> ¿Por qué π es igual en todos los círculos del universo?</p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · Matemática para la vida</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Integradora anual: números, operaciones, proporcionalidad, racionales y geometría</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Matetubers 7, pág. 108 · Yo amo aprender 7, págs. 106-211</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Colosenses 3:23 · Proverbios 3:5-6</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<p>Este año ampliaste mucho tus herramientas: números enormes y notación científica, cálculos combinados, potencias y raíces, combinatoria, múltiplos y divisores, proporcionalidad, porcentajes, estadística y probabilidad, fracciones y decimales, medidas, cuerpos y áreas.</p>
+<p>En la secundaria vas a usar todo esto para estudiar álgebra, funciones y geometría. Pero también lo usás todos los días: para administrar el dinero, cocinar, construir, medir y planificar. La matemática, bien usada, es una herramienta para servir con honestidad y excelencia.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Números, operaciones y divisibilidad.</li>
+<li>Proporcionalidad, datos y azar.</li>
+<li>Racionales, medidas y geometría.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf#page=110" target="_blank" rel="noopener"><b>Libro</b> · Matetubers 7<small>pág. 108 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=109" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 106-211 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Organizá con tu familia un <strong>proyecto real</strong>: planificar un viaje, una huerta o una fiesta con presupuesto, porcentajes, medidas y un plano a escala.</li>
+<li>Armá un <strong>formulario</strong> con todas las fórmulas y propiedades del año.</li>
+<li>Resolvé la integradora anual.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué tema de Matemática te resultó más útil para la vida diaria?</li>
+<li>¿Cuál te costó más y cómo lo superaste?</li>
+<li>¿Qué aprendiste de Dios al estudiar matemática?</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=w016sdtyv1w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/w016sdtyv1w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=w016sdtyv1w"><small>Daniel Carreón</small>OPERACIONES COMBINADAS Super facil - Para principiantes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=RE3XoDORMys" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/RE3XoDORMys/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=RE3XoDORMys"><small>Daniel Carreón</small>CÓMO CALCULAR UN PORCENTAJE | Superfácil - Para principiantes 😎</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Hacedlo de corazón, como para el Señor</strong></p>
+<p>“Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres” (Colosenses 3:23). Hasta un ejercicio de matemática puede ser una ofrenda.</p>
+<p>“Fíate de Jehová de todo tu corazón, Y no te apoyes en tu propia prudencia. Reconócelo en todos tus caminos, Y él enderezará tus veredas” (Proverbios 3:5-6).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés usar la matemática para servir a otros?</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Matemática · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Números y operaciones:</strong> resolvé 5<sup>2</sup> − √49 + 3 × (8 − 2<sup>2</sup>).</li>
+<li><strong>Combinatoria:</strong> ¿cuántas patentes de 2 letras (de 5 posibles) y 2 números (de 0 a 9) se pueden formar si se pueden repetir?</li>
+<li><strong>Divisibilidad:</strong> calculá el mcm y el mcd de 24 y 36.</li>
+<li><strong>Proporcionalidad y porcentaje:</strong> si 6 cuadernos cuestan $18.000, ¿cuánto cuestan 9? ¿Y con un 10 % de descuento?</li>
+<li><strong>Probabilidad:</strong> ¿cuál es la probabilidad de sacar un número primo al tirar un dado?</li>
+<li><strong>Racionales:</strong> resolvé 2/3 × 9/4 + 0,5.</li>
+<li><strong>Geometría:</strong> calculá el área de un trapecio de bases 8 cm y 4 cm y altura 5 cm, y el área de un círculo de 10 cm de radio.</li>
+<li><strong>Mirada bíblica:</strong> elegí un tema del año y explicá qué te enseñó sobre Dios, con un versículo.</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>2.300.000.015.000.</li>
+<li>6 × 10<sup>9</sup> · 3,8 × 10<sup>5</sup>.</li>
+<li>Por ejemplo, con escala de 250.000 en 250.000.</li>
+<li>9 + 15 − 2 = 22.</li>
+<li>12 × 2 + 40 ÷ 8 = 24 + 5 = 29.</li>
+<li>Que todo se haga decentemente y con orden.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>15.000 − (4 × 1.300 + 2 × 2.100) = 15.000 − 9.400 = 5.600.</li>
+<li>64 · 10.000 · 11 · 3.</li>
+<li>9 + 8 × 2 − 1 = 24.</li>
+<li>5 × 4 × 3 × 2 × 1 = 120.</li>
+<li>15 × 100 + 15 × 2 = 1.530.</li>
+<li>Que antes de construir hay que calcular los gastos.</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>1,5 × 10<sup>8</sup> km.</li>
+<li>16 − 9 + 2 = 9.</li>
+<li>6 cucuruchos.</li>
+<li>2<sup>2</sup> × 3<sup>2</sup> × 7.</li>
+<li>mcm(12, 18) = 36 → a las 8:36.</li>
+<li>mcd(48, 60) = 12 cm.</li>
+<li>3n + 1 · 151.</li>
+<li>Que Dios da sabiduría a quien se la pide.</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>$12.500 · constante 2.500 ($ por kg).</li>
+<li>2.800.</li>
+<li>$36.000.</li>
+<li>600 cm = 6 m.</li>
+<li>4 × 15 = 60 → 60 ÷ 6 = 10 días.</li>
+<li>Que Dios ama al dador alegre.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>Gráfico de líneas, porque muestra cambios en el tiempo.</li>
+<li>Moda 6 · media 42 ÷ 6 = 7 · mediana (6 + 7) ÷ 2 = 6,5.</li>
+<li>4/10 = 2/5.</li>
+<li>Imposible · seguro · posible.</li>
+<li>0,375 (finito) · 0,555… (periódico).</li>
+<li>Que la decisión es de Jehová.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>$3.200, $6.400, $16.000, $32.000 · una recta que pasa por el origen.</li>
+<li>$5.000.</li>
+<li>Se valoran tabla, porcentajes y gráfico.</li>
+<li>0,4 = 2/5 < 0,405 < 0,45 < 1/2.</li>
+<li>9/12 + 8/12 − 2/12 = 15/12 = 5/4.</li>
+<li>3/2 · 3/2.</li>
+<li>3,6 · 24.</li>
+<li>Que hay que usar medidas y pesas justas.</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>5,5 y 3,0 · 5,4.</li>
+<li>4.500 m · 0,38 kg · 2.500 ml.</li>
+<li>El diámetro es el doble del radio · 14 cm.</li>
+<li>Con el compás, desde cada extremo, se trazan arcos de igual radio que se cortan en dos puntos; se unen esos puntos.</li>
+<li>C = 5, V = 6, A = 9 → 5 + 6 − 9 = 2.</li>
+<li>Que es un cubo: longitud, anchura y altura iguales.</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>25 − 7 + 12 = 30.</li>
+<li>5 × 5 × 10 × 10 = 2.500.</li>
+<li>mcm 72 · mcd 12.</li>
+<li>$27.000 · $24.300.</li>
+<li>3/6 = 1/2 (2, 3 y 5).</li>
+<li>3/2 + 1/2 = 2.</li>
+<li>30 cm<sup>2</sup> · aproximadamente 314 cm<sup>2</sup>.</li>
+<li>Respuesta personal con un versículo pertinente.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,3007 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="../../acceso.js"></script>
+<title>Ciencias Sociales 7 · 7.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#9775fa; --u1s:#f3f0ff;
+  --u2:#ff6b6b; --u2s:#ffe3e3;
+  --u3:#4dabf7; --u3s:#e7f5ff;
+  --u4:#40c057; --u4s:#ebfbee;
+  --u5:#ff922b; --u5s:#fff4e6;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">🌎 Ciencias Sociales 7</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>🌎</span><div><b>Ciencias Sociales</b><small>7.º grado · Primaria</small></div></div>
+  <a href="index.html">🎒 Materias de 7.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> Un mundo en guerra</a>
+<a class="nav-s" href="#s1"><i>1</i>Después de la Gran Guerra</a>
+<a class="nav-s" href="#s2"><i>2</i>Dos dictaduras totalitarias</a>
+<a class="nav-s" href="#s3"><i>3</i>La Segunda Guerra Mundial</a>
+<a class="nav-s" href="#s4"><i>4</i>El Holocausto y los justos</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-s" href="#s5"><i>5</i>Un mundo dividido en dos</a>
+<a class="nav-s" href="#s6"><i>6</i>Cae el Muro</a>
+<a class="nav-s" href="#s7"><i>7</i>La Década Infame</a>
+<a class="nav-u" href="#u2"><b>U2</b> 1943-1983</a>
+<a class="nav-s" href="#s8"><i>8</i>El peronismo</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-s" href="#s9"><i>9</i>Proscripción y desarrollo</a>
+<a class="nav-s" href="#s10"><i>10</i>Illia y la Revolución Argentina</a>
+<a class="nav-s" href="#s11"><i>11</i>Años de cambio y de violencia</a>
+<a class="nav-s" href="#s12"><i>12</i>La última dictadura</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-s" href="#s13"><i>13</i>Malvinas</a>
+<a class="nav-u" href="#u3"><b>U3</b> Democracia</a>
+<a class="nav-s" href="#s14"><i>14</i>Vuelve la democracia</a>
+<a class="nav-s" href="#s15"><i>15</i>Los años noventa</a>
+<a class="nav-s" href="#s16"><i>16</i>La crisis de 2001</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-s" href="#s17"><i>17</i>Cuarenta años de democracia</a>
+<a class="nav-s" href="#s18"><i>18</i>Nuestra Ciudad</a>
+<a class="nav-s" href="#s19"><i>19</i>Un mundo globalizado</a>
+<a class="nav-u" href="#u4"><b>U4</b> Producción y consumo</a>
+<a class="nav-s" href="#s20"><i>20</i>Bloques y comercio</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-s" href="#s21"><i>21</i>Un auto, muchos países</a>
+<a class="nav-s" href="#s22"><i>22</i>Autos argentinos</a>
+<a class="nav-s" href="#s23"><i>23</i>Circuitos productivos</a>
+<a class="nav-s" href="#s24"><i>24</i>Productores y consumidores</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-s" href="#s25"><i>25</i>Consumir con responsabilidad</a>
+<a class="nav-s" href="#s26"><i>26</i>Un mundo de servicios</a>
+<a class="nav-s" href="#s27"><i>27</i>La producción industrial</a>
+<a class="nav-s" href="#s28"><i>28</i>¿Dónde se instalan las fábricas?</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-u" href="#u5"><b>U5</b> Ciudadanía</a>
+<a class="nav-s" href="#s29"><i>29</i>Los derechos humanos</a>
+<a class="nav-s" href="#s30"><i>30</i>La Constitución y los poderes</a>
+<a class="nav-s" href="#s31"><i>31</i>Ciudadanos que participan</a>
+<a class="nav-s" href="#s32"><i>32</i>Un siglo en perspectiva</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">🌍🏛️🚢</div>
+    <div class="wrap">
+      <span class="chip">7.º grado · Primaria</span>
+      <h1>Un siglo que cambió el mundo</h1>
+      <p>Las guerras mundiales y la Guerra Fría, la Argentina de 1930 a 2001, Malvinas, la recuperación de la democracia, la globalización y los circuitos productivos: un año para entender el mundo en que vivimos y aprender a servirlo.</p>
+      <div class="stats">
+        <div><b>5</b>unidades</div><div><b>32</b>semanas</div><div><b>56</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Ciencias Sociales!</h2>
+<p>Este año recorremos el siglo XX: los regímenes totalitarios, la Segunda Guerra Mundial, el Holocausto y la Guerra Fría. Después estudiamos la historia argentina desde 1930 hasta comienzos del siglo XXI: los golpes de Estado, el peronismo, la última dictadura, Malvinas y la recuperación de la democracia. Por último miramos la economía del mundo globalizado: el comercio internacional, las cadenas de producción, los servicios y las industrias.</p><p>Son temas difíciles: hay guerras, persecuciones y gobiernos que abusaron del poder. La Biblia no esconde el mal que hace el ser humano, pero tampoco termina ahí: muestra a un Dios que gobierna la historia, que defiende al débil y que en Cristo ofrece perdón y reconciliación. Por eso estudiamos con verdad, con compasión y con esperanza, y conviene que un adulto acompañe las lecturas y los videos.</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. Una buena rutina es trabajar la materia <strong>tres veces por semana</strong>:</p>
+<ol>
+<li><strong>Primer día:</strong> leer «📖 Para leer» y las páginas del libro; mirar el video con un adulto.</li>
+<li><strong>Segundo día:</strong> hacer las «✏️ Actividades» (cuadros, líneas de tiempo, mapas, entrevistas).</li>
+<li><strong>Tercer día:</strong> responder «📝 Para escribir en la carpeta» y conversar la «🕊️ Mirada bíblica».</li>
+</ol>
+<p>Armá desde el principio una <strong>línea de tiempo del siglo XX</strong> en una tira larga de papel y sumale los hechos semana a semana: al final del año vas a tener todo el siglo a la vista.</p>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>La valentía de quienes protegieron a los perseguidos, la democracia, el trabajo y el intercambio entre pueblos</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>El odio racial, la violencia política, los golpes de Estado, la guerra y la injusticia en la economía</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Dios, que derriba a los soberbios, defiende al huérfano y a la viuda, y en Cristo reconcilia a los enemigos</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Defender la dignidad de toda persona, orar por las autoridades, participar como ciudadanos y consumir con justicia</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>Después de la Gran Guerra</td>
+<td>Un mundo en guerra: la crisis de entreguerras y el fascismo italiano</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>Dos dictaduras totalitarias</td>
+<td>El estalinismo en la Unión Soviética y el nazismo en Alemania</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>La Segunda Guerra Mundial</td>
+<td>Causas, bandos y desarrollo de la Segunda Guerra Mundial (1939-1945)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>El Holocausto y los justos</td>
+<td>El Holocausto: la persecución y el exterminio del pueblo judío; los que arriesgaron su vida para salvar</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>Un mundo dividido en dos</td>
+<td>La Guerra Fría: Estados Unidos y la Unión Soviética, capitalismo y comunismo</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>Cae el Muro</td>
+<td>El fin de la Guerra Fría: la caída del Muro de Berlín (1989) y la disolución de la URSS (1991)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>La Década Infame</td>
+<td>La Argentina de 1930 a 1943: el golpe de 1930, el fraude patriótico y los gobiernos conservadores</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>El peronismo</td>
+<td>El golpe de 1943, el 17 de octubre de 1945 y los gobiernos de Juan Domingo Perón (1946-1955)</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>Proscripción y desarrollo</td>
+<td>La Revolución Libertadora (1955) y el gobierno de Arturo Frondizi (1958-1962)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>Illia y la Revolución Argentina</td>
+<td>El gobierno de Arturo Illia (1963-1966) y la dictadura de Juan Carlos Onganía</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>Años de cambio y de violencia</td>
+<td>La juventud de los años sesenta, la violencia política y el regreso de Perón (1973-1976)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>La última dictadura</td>
+<td>El autodenominado Proceso de Reorganización Nacional (1976-1983): terrorismo de Estado y desaparecidos</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>Malvinas</td>
+<td>La guerra de Malvinas (1982): la soberanía, los soldados y los veteranos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>Vuelve la democracia</td>
+<td>La recuperación de la democracia: Raúl Alfonsín (1983-1989), la CONADEP y el Juicio a las Juntas</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>Los años noventa</td>
+<td>Carlos Menem (1989-1999): privatizaciones, convertibilidad y los atentados a la Embajada de Israel y a la AMIA</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>La crisis de 2001</td>
+<td>El gobierno de la Alianza, el corralito, la crisis de diciembre de 2001 y la salida de la crisis</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>Cuarenta años de democracia</td>
+<td>Las décadas de democracia: continuidad institucional, nuevos derechos y desafíos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>Nuestra Ciudad</td>
+<td>La Ciudad Autónoma de Buenos Aires: autonomía, Jefatura de Gobierno, Legislatura, comunas y participación</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>Un mundo globalizado</td>
+<td>La globalización: comunicaciones, comercio, empresas transnacionales y desigualdades</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>Bloques y comercio</td>
+<td>Los bloques regionales (Mercosur, Unión Europea) y el comercio internacional</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>Un auto, muchos países</td>
+<td>El automóvil global: cadenas globales de valor y deslocalización de la producción</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>Autos argentinos</td>
+<td>La industria automotriz en la Argentina y el desafío de los autos eléctricos</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>Circuitos productivos</td>
+<td>Los circuitos productivos: etapas agraria, industrial y comercial; actores y mercados</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>Productores y consumidores</td>
+<td>Productores y consumidores en un mundo globalizado: publicidad, marcas y derechos del consumidor</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>Consumir con responsabilidad</td>
+<td>El consumo responsable: residuos, reciclaje y huella ambiental</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>Un mundo de servicios</td>
+<td>El sector terciario: comercio, transporte, salud, educación, turismo y servicios digitales</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>La producción industrial</td>
+<td>La industria: tipos de industrias, tecnología y trabajo; la industria en la Argentina</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>¿Dónde se instalan las fábricas?</td>
+<td>La localización industrial: factores, parques industriales y concentración en la Argentina</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>Los derechos humanos</td>
+<td>Los derechos humanos: la Declaración Universal (1948) y su protección en la Argentina</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>La Constitución y los poderes</td>
+<td>La Constitución Nacional: forma de gobierno representativa, republicana y federal; los tres poderes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>Ciudadanos que participan</td>
+<td>La participación ciudadana: el voto desde los 16 años, partidos, organizaciones y servicio a la comunidad</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>Un siglo en perspectiva</td>
+<td>Integradora anual: el siglo XX en el mundo y en la Argentina, la economía global y la ciudadanía</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>Yo amo aprender 7</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Libro principal, de distribución gratuita. Se citan las páginas del libro impreso; el enlace abre el PDF en esa página.</li>
+<li><strong>Biciencias 7</strong> · Santillana. Complemento para los gobiernos de 1930 a 1983, las décadas de democracia, el Estado, la Ciudad de Buenos Aires y la economía. El escaneo tiene las páginas desordenadas: se cita la página del PDF.</li>
+<li><strong>Diseño Curricular · 7.º grado</strong> y <strong>NAP</strong> de Ciencias Sociales: los temas de esta planificación siguen los dos documentos.</li>
+<li><strong>Temas sensibles</strong> · La Segunda Guerra, el Holocausto y la última dictadura se presentan con cuidado, sin imágenes crueles. Conviene que un adulto lea y mire los videos antes y acompañe la conversación.</li>
+<li><strong>Biblia</strong> · Las citas siguen la versión Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube (Canal Encuentro, Paka Paka y otros canales educativos). <strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons. Si alguna no carga, el recuadro ofrece buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros que usamos en Lengua, Matemática, Ciencias Sociales y Ciencias Naturales de 7.º grado. Podés bajarlos de a uno o todos juntos. Si el navegador pregunta si
+permitís <strong>descargar varios archivos</strong>, respondé que sí.</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf" download><b>Libro</b> · Yo amo aprender 7 (Ministerio de Educación de la Ciudad)<small>Libro principal de las cuatro áreas · PDF · 45,7 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_ensenar_7.pdf" download><b>Guía</b> · Yo amo enseñar 7<small>Orientaciones para el adulto que acompaña · PDF · 1,9 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Ronda_de_palabras_7.pdf" download><b>Libro</b> · Ronda de palabras 7 (Kapelusz)<small>Complemento de Lengua · PDF · 58,7 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Matetubers_7.pdf" download><b>Libro</b> · Matetubers 7 (Tinta Fresca)<small>Complemento de Matemática · PDF · 23,0 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf" download><b>Libro</b> · Biciencias 7 · Ciencias Sociales y Naturales (Santillana)<small>Complemento de Sociales y Naturales · PDF · 48,0 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Diseno_curricular_7.pdf" download><b>Diseño</b> · Diseño Curricular · Nivel Primario · 7.º grado<small>Ministerio de Educación de la Ciudad · PDF · 24,5 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/NAP_septimo.pdf" download><b>NAP</b> · Núcleos de Aprendizajes Prioritarios · 7.º año<small>Ministerio de Educación de la Nación · PDF · 1,2 MB</small></a></li>
+</ul>
+<button type="button" class="btn-descargas" id="btn-descargas">📥 Descargar todo (7 archivos · 203 MB)</button>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · Un mundo en guerra</h1>
+<blockquote>
+<p><em>Los totalitarismos, la Segunda Guerra Mundial, el Holocausto, la Guerra Fría, la caída del Muro y la Argentina de los años treinta.</em> <strong>Semanas 1 a 7.</strong> <strong>Versículo de la unidad:</strong> “Y volverán sus espadas en rejas de arado, y sus lanzas en hoces; no alzará espada nación contra nación” (Isaías 2:4).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · Después de la Gran Guerra</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Un mundo en guerra: la crisis de entreguerras y el fascismo italiano</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 212-214</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 5:29 · Mateo 22:21</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Benito_Mussolini_1930s.jpg?width=900" alt="Benito Mussolini en los años treinta" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Benito%20Mussolini%20en%20los%20a%C3%B1os%20treinta" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Benito Mussolini</strong>, fundador del fascismo italiano, en los años treinta. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Después de la Primera Guerra Mundial (1914-1918), Europa quedó destruida y endeudada. La crisis económica de 1929 dejó millones de desocupados. En ese clima de miedo y enojo, muchas personas dejaron de confiar en la democracia y aparecieron líderes que prometían orden y grandeza a cambio de obediencia total.</p>
+<p>En Italia, <strong>Benito Mussolini</strong> fundó el <strong>fascismo</strong> y tomó el poder en 1922. El fascismo era un régimen <strong>totalitario</strong>: un solo partido, un líder al que había que obedecer, propaganda en todas partes, persecución de los opositores y la idea de que el Estado está por encima de las personas. Los chicos eran organizados en grupos juveniles para aprender a obedecer al jefe.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Totalitarismo: el Estado controla todo, hasta lo que se piensa.</li>
+<li>Fascismo: partido único, líder, propaganda y violencia contra opositores.</li>
+<li>La crisis de 1929 debilitó la confianza en la democracia.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=215" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 212-214 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Empezá tu <strong>línea de tiempo del siglo XX</strong>: marcá 1914, 1918, 1922 y 1929.</li>
+<li>Armá un <strong>cuadro</strong> de dos columnas: democracia y totalitarismo (quién gobierna, libertad de expresión, partidos, derechos).</li>
+<li>Observá un afiche de propaganda de la época con un adulto y explicá qué quiere hacer sentir.</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué problemas dejó la Primera Guerra Mundial en Europa?</li>
+<li>¿Qué es un régimen totalitario?</li>
+<li>¿Por qué muchas personas apoyaron a líderes como Mussolini?</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=CTiMudKnzLc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/CTiMudKnzLc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=CTiMudKnzLc"><small>Clases Particulares en Ávila</small>🍕 ¿Qué fue el FASCISMO ITALIANO? | Historia</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=wkZAr1_Ly5U" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/wkZAr1_Ly5U/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=wkZAr1_Ly5U"><small>En Minutos • Educación</small>¿Qué es el fascismo? Historia/ Explicación Facil</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Obedecer a Dios antes que a los hombres</strong></p>
+<p>El totalitarismo pretende que el Estado ocupe el lugar de Dios. Jesús puso un límite claro: “Dad, pues, a César lo que es de César, y a Dios lo que es de Dios” (Mateo 22:21).</p>
+<p>Cuando las autoridades prohibieron a los apóstoles hablar de Jesús, respondieron: “Es necesario obedecer a Dios antes que a los hombres” (Hechos 5:29).</p>
+<p><strong>Para conversar:</strong> ¿Por qué ningún gobierno puede pedirnos lo que solo le debemos a Dios?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · Dos dictaduras totalitarias</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El estalinismo en la Unión Soviética y el nazismo en Alemania</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 215-217</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:27 · Hechos 17:26</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<p>En la <strong>Unión Soviética</strong>, después de la revolución de 1917, <strong>Iósif Stalin</strong> concentró todo el poder. El Estado se adueñó de los campos y las fábricas, persiguió a los creyentes, cerró iglesias y envió a millones de personas a campos de trabajo forzado en Siberia, llamados <em>gulags</em>.</p>
+<p>En <strong>Alemania</strong>, <strong>Adolf Hitler</strong> y el partido nazi llegaron al gobierno en 1933. El nazismo sumó al totalitarismo una idea falsa y terrible: que existía una «raza superior» y otras inferiores. Persiguió a los judíos, a los gitanos, a las personas con discapacidad y a los opositores. Algunos cristianos, como el pastor <strong>Dietrich Bonhoeffer</strong>, se opusieron y pagaron con su vida.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Stalin: comunismo totalitario, gulags, persecución religiosa.</li>
+<li>Hitler: nazismo, racismo, antisemitismo.</li>
+<li>La Iglesia Confesante y Bonhoeffer se opusieron al nazismo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=218" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 215-217 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro comparativo</strong> entre fascismo, estalinismo y nazismo: país, líder, año, ideas, a quiénes perseguían.</li>
+<li>Leé con un adulto una breve biografía de Dietrich Bonhoeffer y escribí una <strong>ficha biográfica</strong>.</li>
+<li>Sumá 1917 y 1933 a tu línea de tiempo.</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué tenían en común los tres regímenes totalitarios?</li>
+<li>¿Qué idea falsa defendía el nazismo?</li>
+<li>¿Por qué Bonhoeffer se opuso a Hitler?</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=GVmgiVwi4ZI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/GVmgiVwi4ZI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=GVmgiVwi4ZI"><small>PROFESOR ANGARITA</small>NAZI O NAZISMO: QUÉ ES</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=JqAaZZDcB78" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/JqAaZZDcB78/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=JqAaZZDcB78"><small>Clases Particulares en Ávila</small>⛓ La DICTADURA de STALIN (1929-1953) DICTADURA ESTALINISTA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>No hay razas superiores</strong></p>
+<p>La Biblia derriba el racismo desde la primera página: “Y creó Dios al hombre a su imagen, a imagen de Dios lo creó; varón y hembra los creó” (Génesis 1:27).</p>
+<p>Pablo enseñó en Atenas que Dios “de una sangre ha hecho todo el linaje de los hombres” (Hechos 17:26). Todos somos una sola familia humana.</p>
+<p><strong>Para conversar:</strong> ¿Qué le dirías a alguien que desprecia a otra persona por su origen?</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · La Segunda Guerra Mundial</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Causas, bandos y desarrollo de la Segunda Guerra Mundial (1939-1945)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 218-221</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Santiago 4:1-2 · Mateo 5:9</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<p>En 1939 Alemania invadió Polonia, y Francia y Gran Bretaña le declararon la guerra. Así empezó la <strong>Segunda Guerra Mundial</strong>. Se enfrentaron dos bandos: el <strong>Eje</strong> (Alemania, Italia y Japón) y los <strong>Aliados</strong> (Gran Bretaña, Francia y, desde 1941, la Unión Soviética y los Estados Unidos).</p>
+<p>Fue la guerra más destructiva de la historia: murieron entre 60 y 70 millones de personas, la mayoría civiles. Hubo bombardeos sobre ciudades, batallas enormes como Stalingrado y el desembarco de Normandía (1944), y terminó en 1945 con la derrota de Alemania y las bombas atómicas sobre Hiroshima y Nagasaki. La Argentina se mantuvo neutral casi hasta el final.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1939: invasión de Polonia · 1945: fin de la guerra.</li>
+<li>Eje: Alemania, Italia, Japón · Aliados: Gran Bretaña, Francia, URSS, EE.UU.</li>
+<li>En 1945 se creó la ONU para mantener la paz.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=221" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 218-221 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>En un <strong>mapa de Europa</strong>, pintá con dos colores los países del Eje y de los Aliados.</li>
+<li><strong>Entrevista:</strong> preguntale a un abuelo o adulto mayor si en su familia alguien vivió o escuchó historias de la guerra o de la inmigración de posguerra.</li>
+<li>Sumá 1939, 1941, 1944 y 1945 a tu línea de tiempo.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué hecho inició la Segunda Guerra Mundial?</li>
+<li>¿Qué países formaban cada bando?</li>
+<li>¿Por qué decimos que fue la guerra más destructiva de la historia?</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=AYQ8hT8cVTE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/AYQ8hT8cVTE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=AYQ8hT8cVTE"><small>Academia Play</small>La Segunda Guerra Mundial en 17 minutos</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Sh0mGok25O8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Sh0mGok25O8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Sh0mGok25O8"><small>Infonimados</small>LA SEGUNDA GUERRA MUNDIAL EN 20 MINUTOS | INFONIMADOS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>¿De dónde vienen las guerras?</strong></p>
+<p>Santiago pregunta: “¿De dónde vienen las guerras y los pleitos entre vosotros? ¿No es de vuestras pasiones?” (Santiago 4:1). Las guerras grandes empiezan con el orgullo y la codicia del corazón.</p>
+<p>Jesús dijo: “Bienaventurados los pacificadores, porque ellos serán llamados hijos de Dios” (Mateo 5:9).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés ser pacificador en tu casa esta semana?</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · El Holocausto y los justos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El Holocausto: la persecución y el exterminio del pueblo judío; los que arriesgaron su vida para salvar</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 222-225</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 24:11 · Mateo 25:40</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/CorrieTenBoom.jpg?width=900" alt="Retrato de Corrie ten Boom" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Retrato%20de%20Corrie%20ten%20Boom" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Corrie ten Boom</strong> (1892-1983), cristiana holandesa que escondió a judíos perseguidos durante la guerra. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>Holocausto</strong> (en hebreo, <em>Shoá</em>) fue el asesinato planificado de unos seis millones de judíos por el régimen nazi. Primero les quitaron sus derechos, después los encerraron en <strong>guetos</strong> y finalmente los llevaron a campos de concentración y exterminio. También murieron gitanos, personas con discapacidad y opositores.</p>
+<p>En medio de tanta oscuridad hubo personas que arriesgaron su vida para esconder a los perseguidos. Se los llama <strong>Justos entre las Naciones</strong>. Una de ellas fue la holandesa <strong>Corrie ten Boom</strong>, una cristiana que con su familia escondió judíos en su casa de Haarlem. Fueron descubiertos y enviados a un campo; su padre y su hermana Betsie murieron. Corrie sobrevivió y dedicó su vida a hablar del perdón de Dios.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Holocausto o Shoá: seis millones de judíos asesinados.</li>
+<li>Guetos y campos de concentración.</li>
+<li>Justos entre las Naciones: Corrie ten Boom, Oskar Schindler y muchos otros.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=225" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 222-225 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé con un adulto fragmentos del <em>Diario de Ana Frank</em> o de <em>El refugio secreto</em> de Corrie ten Boom y escribí qué te enseñaron.</li>
+<li>Hacé una <strong>ficha biográfica</strong> de Corrie ten Boom.</li>
+<li>Repasá las semanas 1 a 4 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué fue el Holocausto?</li>
+<li>¿Quiénes fueron los Justos entre las Naciones?</li>
+<li>¿Qué hizo la familia ten Boom? ¿Por qué lo hizo?</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=zQSTgilxgTs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/zQSTgilxgTs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=zQSTgilxgTs"><small>Los Informantes</small>100 años de vida y memoria: Samuel Gutman, último sobreviviente del Holocausto que vive en Colombia</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=zV2fkOtgy8w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/zV2fkOtgy8w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=zV2fkOtgy8w"><small>Contramoldes Podcast</small>Corrie Ten Boom - Un testimonio de Fé</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Libra a los que son llevados a la muerte</strong></p>
+<p>“Libra a los que son llevados a la muerte; Salva a los que están en peligro de muerte” (Proverbios 24:11). La familia ten Boom obedeció este mandato.</p>
+<p>Jesús dijo: “En cuanto lo hicisteis a uno de estos mis hermanos más pequeños, a mí lo hicisteis” (Mateo 25:40). Corrie decía: «No hay pozo tan profundo que el amor de Dios no sea más profundo todavía».</p>
+<p><strong>Para conversar:</strong> ¿Qué hace falta para defender a alguien que está siendo maltratado?</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Ciencias Sociales · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Definí</strong> régimen totalitario y nombrá tres de sus características.</li>
+<li><strong>Cuadro:</strong> completá país y líder de fascismo, estalinismo y nazismo.</li>
+<li><strong>Completá:</strong> La Segunda Guerra Mundial comenzó en ______ con la invasión de ______ y terminó en ______.</li>
+<li><strong>Bandos:</strong> nombrá los países del Eje y de los Aliados.</li>
+<li><strong>Respondé:</strong> ¿qué fue el Holocausto? ¿Quiénes fueron los Justos entre las Naciones?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña Hechos 5:29 cuando un gobierno pide algo contrario a Dios?</li>
+</ol>
+</section>
+<section id="s5" class="level2">
+<h2>Semana 5 · Un mundo dividido en dos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Guerra Fría: Estados Unidos y la Unión Soviética, capitalismo y comunismo</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 226-228</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 20:7 · Salmo 2:1-4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<p>Después de 1945 quedaron dos <strong>superpotencias</strong>: los <strong>Estados Unidos</strong>, con una economía capitalista y gobiernos elegidos por el voto, y la <strong>Unión Soviética</strong>, comunista y con partido único. Las dos se disputaron la influencia sobre el resto del mundo, pero nunca se enfrentaron directamente: por eso se llamó <strong>Guerra Fría</strong>.</p>
+<p>Fue una competencia en todo: armas nucleares, carrera espacial (el satélite Sputnik en 1957, el hombre en la Luna en 1969), deporte y propaganda. Alemania quedó dividida en dos y en 1961 se levantó el <strong>Muro de Berlín</strong>. Hubo guerras «calientes» en otros países, como Corea y Vietnam, y en 1962 la crisis de los misiles en Cuba casi provocó una guerra nuclear.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Guerra Fría (1947-1991): EE.UU. contra URSS, sin guerra directa.</li>
+<li>Capitalismo y propiedad privada vs. comunismo y propiedad estatal.</li>
+<li>Carrera espacial, armas nucleares y el Muro de Berlín (1961).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=229" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 226-228 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro comparativo</strong> entre los dos bloques: país líder, economía, gobierno, aliados, libertad religiosa.</li>
+<li>Investigá la carrera espacial y armá una <strong>línea de tiempo ilustrada</strong> (Sputnik, Gagarin, Apolo 11).</li>
+<li><strong>Lección oral:</strong> explicá en dos minutos por qué se llamó «Guerra Fría».</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué potencias se enfrentaron en la Guerra Fría?</li>
+<li>¿Por qué se la llama «fría»?</li>
+<li>¿Qué fue la carrera espacial?</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=EXijvhBQ-u8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/EXijvhBQ-u8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=EXijvhBQ-u8"><small>Academia Play</small>La Guerra Fría en 7 minutos</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Pt8_vXC9DEM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Pt8_vXC9DEM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Pt8_vXC9DEM"><small>Infonimados</small>LA GUERRA FRÍA EN 26 MINUTOS | INFONIMADOS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Unos confían en carros</strong></p>
+<p>Durante la Guerra Fría las naciones confiaban en sus armas. “Estos confían en carros, y aquéllos en caballos; Mas nosotros del nombre de Jehová nuestro Dios tendremos memoria” (Salmo 20:7).</p>
+<p>“¿Por qué se amotinan las gentes, Y los pueblos piensan cosas vanas?… El que mora en los cielos se reirá” (Salmo 2:1, 4). Dios está por encima de todas las potencias.</p>
+<p><strong>Para conversar:</strong> ¿En qué cosas confían hoy las personas para sentirse seguras?</p>
+</div>
+</section>
+</section>
+<section id="s6" class="level2">
+<h2>Semana 6 · Cae el Muro</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El fin de la Guerra Fría: la caída del Muro de Berlín (1989) y la disolución de la URSS (1991)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 229-231</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Josué 6:20 · Zacarías 4:6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?width=900" alt="Alemanes sobre el Muro de Berlín frente a la Puerta de Brandeburgo en 1989" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Alemanes%20sobre%20el%20Muro%20de%20Berl%C3%ADn%20frente%20a%20la%20Puerta%20de%20Brandeburgo%20en%201989" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Alemanes del Este y del Oeste juntos sobre el Muro, frente a la Puerta de Brandeburgo, en noviembre de 1989. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En los años ochenta la economía soviética estaba en crisis y los pueblos de Europa del Este reclamaban libertad. En Polonia, el sindicato Solidaridad, apoyado por muchos creyentes, desafió al gobierno comunista. En muchas iglesias de Alemania Oriental se hacían reuniones de oración por la paz, que se convirtieron en marchas pacíficas.</p>
+<p>El 9 de noviembre de 1989 cayó el <strong>Muro de Berlín</strong>: miles de personas cruzaron y lo derribaron con martillos. Alemania se reunificó en 1990 y en 1991 la Unión Soviética se disolvió en quince países. Terminó la Guerra Fría y los Estados Unidos quedaron como única superpotencia.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>9 de noviembre de 1989: caída del Muro de Berlín.</li>
+<li>1990: reunificación alemana · 1991: fin de la URSS.</li>
+<li>Las oraciones por la paz en iglesias de Leipzig ayudaron a un cambio sin violencia.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=232" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 229-231 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Observá fotos de la caída del Muro y escribí un <strong>epígrafe</strong> para cada una.</li>
+<li>Escribí una <strong>noticia</strong> como si fueras periodista en Berlín la noche del 9 de noviembre de 1989.</li>
+<li>Completá tu línea de tiempo con 1957, 1961, 1962, 1969, 1989 y 1991.</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué cayó el Muro de Berlín?</li>
+<li>¿Qué pasó con la Unión Soviética en 1991?</li>
+<li>¿Qué papel tuvieron las iglesias en los cambios?</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=sQxT-oKkuko" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/sQxT-oKkuko/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=sQxT-oKkuko"><small>BBC News Mundo</small>Por qué se construyó el Muro de Berlín y qué provocó su caída | BBC Mundo</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=z7NiHTh1T20" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/z7NiHTh1T20/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=z7NiHTh1T20"><small>FRANCE 24 Español</small>Así se vivió la caída del Muro de Berlín</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>No con ejército, sino con mi Espíritu</strong></p>
+<p>El muro de Jericó cayó por el poder de Dios, no por las armas (Josué 6:20). El Muro de Berlín cayó sin guerra, después de años de oraciones y marchas pacíficas.</p>
+<p>“No con ejército, ni con fuerza, sino con mi Espíritu, ha dicho Jehová de los ejércitos” (Zacarías 4:6).</p>
+<p><strong>Para conversar:</strong> ¿Hay algún «muro» entre personas que te gustaría que Dios derribara?</p>
+</div>
+</section>
+</section>
+<section id="s7" class="level2">
+<h2>Semana 7 · La Década Infame</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Argentina de 1930 a 1943: el golpe de 1930, el fraude patriótico y los gobiernos conservadores</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 232-237 · Biciencias 7, pág. 40 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 11:1 · Proverbios 29:2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<p>El 6 de septiembre de 1930, el general José Félix Uriburu derrocó al presidente Hipólito Yrigoyen: fue el <strong>primer golpe de Estado</strong> del siglo XX en la Argentina. A partir de 1932 gobernaron los conservadores, con presidentes como Agustín P. Justo, que ganaban las elecciones con el llamado «<strong>fraude patriótico</strong>»: votos robados, urnas cambiadas y personas amenazadas.</p>
+<p>Por eso esos años se conocen como la <strong>Década Infame</strong>. Para enfrentar la crisis de 1929, el Estado empezó a intervenir en la economía (Junta de Granos, Banco Central) y comenzó la <strong>industrialización por sustitución de importaciones</strong>: fabricar en el país lo que antes se compraba afuera. Miles de personas del interior migraron a las ciudades para trabajar en las fábricas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1930: primer golpe de Estado (Uriburu contra Yrigoyen).</li>
+<li>Fraude patriótico: elecciones manipuladas.</li>
+<li>Sustitución de importaciones y migraciones internas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=235" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 232-237 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=40" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 40 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en Biciencias el capítulo «Primer golpe de Estado y regreso de los conservadores» y armá un <strong>esquema</strong>.</li>
+<li>Explicá con un <strong>dibujo en historieta</strong> cómo era el fraude patriótico.</li>
+<li>Hacé un <strong>cuadro</strong>: productos que la Argentina empezó a fabricar y por qué.</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué fue el golpe de 1930?</li>
+<li>¿Por qué se habla de Década Infame?</li>
+<li>¿Qué es la sustitución de importaciones?</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=NV27szHlKQ8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NV27szHlKQ8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NV27szHlKQ8"><small>En Minutos • Educación</small>La Década Infame 1930-1943/ Explicacion Facil</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=RX9yBpJp9dw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/RX9yBpJp9dw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=RX9yBpJp9dw"><small>Canal Encuentro</small>Ver la historia: 1930-1943. ¿Qué fue realmente la Década Infame? | Encuentro</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El peso falso</strong></p>
+<p>“El peso falso es abominación a Jehová; Mas la pesa cabal le agrada” (Proverbios 11:1). El fraude electoral es una forma de mentira y de robo.</p>
+<p>“Cuando los justos dominan, el pueblo se alegra; Mas cuando domina el impío, el pueblo gime” (Proverbios 29:2).</p>
+<p><strong>Para conversar:</strong> ¿Por qué la honestidad es importante en las cosas grandes y también en las pequeñas?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · La Argentina entre 1943 y 1983</h1>
+<blockquote>
+<p><em>El peronismo, la Revolución Libertadora, Frondizi e Illia, la Revolución Argentina, los años setenta, la última dictadura y Malvinas.</em> <strong>Semanas 8 a 13.</strong> <strong>Versículo de la unidad:</strong> “Abre tu boca por el mudo en el juicio de todos los desvalidos” (Proverbios 31:8).</p>
+</blockquote>
+<section id="s8" class="level2">
+<h2>Semana 8 · El peronismo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El golpe de 1943, el 17 de octubre de 1945 y los gobiernos de Juan Domingo Perón (1946-1955)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 238-240 · Biciencias 7, pág. 46 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Santiago 5:4 · Levítico 19:13</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Per%C3%B3n_1946.jpg?width=900" alt="Juan Domingo Perón en 1946" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Juan%20Domingo%20Per%C3%B3n%20en%201946" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Juan Domingo Perón</strong> en 1946, el año en que asumió su primera presidencia. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En 1943 otro golpe militar terminó con los gobiernos conservadores. Uno de los militares, el coronel <strong>Juan Domingo Perón</strong>, se hizo cargo de la Secretaría de Trabajo y consiguió leyes que mejoraron la vida de los trabajadores: aguinaldo, vacaciones pagas, indemnización. Cuando lo detuvieron, el <strong>17 de octubre de 1945</strong> una multitud de trabajadores llenó la Plaza de Mayo y pidió su libertad.</p>
+<p>Perón ganó las elecciones de 1946 y de 1951. Su gobierno nacionalizó los ferrocarriles, impulsó la industria y amplió los derechos sociales; en 1947 se aprobó el <strong>voto femenino</strong>, impulsado por <strong>Eva Perón</strong>. Al mismo tiempo, el gobierno persiguió a opositores, controló los diarios y la radio, y en sus últimos años se enfrentó con la Iglesia.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>17 de octubre de 1945: movilización obrera.</li>
+<li>Derechos de los trabajadores y voto femenino (1947).</li>
+<li>Industria nacional, nacionalizaciones y también persecución de opositores.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=241" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 238-240 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=46" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 46 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro de dos columnas</strong>: logros del gobierno peronista y aspectos críticos (con datos del libro).</li>
+<li><strong>Entrevista:</strong> preguntale a una abuela o mujer mayor de tu familia cuándo votó por primera vez y qué significó.</li>
+<li>Leé Biciencias, «Peronismo en el gobierno», y respondé las preguntas de la página.</li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué pasó el 17 de octubre de 1945?</li>
+<li>Nombrá tres derechos laborales de la época.</li>
+<li>¿Qué cambió con la ley de voto femenino?</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=8T-BwEzCMqo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8T-BwEzCMqo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8T-BwEzCMqo"><small>Alumnos Te Explican</small>PERONISMO (Bien Explicado) | Pre-Peronismo, Primer y Segunda Presidencia.</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=AmRao-ySvXU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/AmRao-ySvXU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=AmRao-ySvXU"><small>Canal Encuentro</small>Cuenta la historia que...: El voto femenino en Argentina - Canal Encuentro</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El jornal de los obreros</strong></p>
+<p>Dios defiende al trabajador: “No retendrás el salario del jornalero en tu casa hasta la mañana” (Levítico 19:13).</p>
+<p>“He aquí, clama el jornal de los obreros que han cosechado vuestras tierras, el cual por engaño no les ha sido pagado por vosotros” (Santiago 5:4).</p>
+<p><strong>Para conversar:</strong> ¿Por qué a Dios le importa que los trabajadores reciban un pago justo?</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Ciencias Sociales · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Guerra Fría:</strong> ¿quiénes se enfrentaron y por qué se llamó «fría»?</li>
+<li><strong>Cuadro comparativo:</strong> capitalismo y comunismo (propiedad, gobierno, libertades).</li>
+<li><strong>Respondé:</strong> ¿qué pasó el 9 de noviembre de 1989?</li>
+<li><strong>Década Infame:</strong> explicá qué fue el fraude patriótico.</li>
+<li><strong>Peronismo:</strong> nombrá dos logros y un aspecto crítico de los gobiernos de Perón.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Levítico 19:13 sobre el salario?</li>
+</ol>
+</section>
+<section id="s9" class="level2">
+<h2>Semana 9 · Proscripción y desarrollo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Revolución Libertadora (1955) y el gobierno de Arturo Frondizi (1958-1962)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 241-242 · Biciencias 7, pág. 72 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romanos 12:18 · Efesios 4:31-32</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Arturo_Frondizi_1958.jpg?width=900" alt="Arturo Frondizi en 1958" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Arturo%20Frondizi%20en%201958" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Arturo Frondizi</strong>, presidente desarrollista, en 1958. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En septiembre de 1955 un nuevo golpe militar, la llamada <strong>Revolución Libertadora</strong>, derrocó a Perón, que se exilió. El peronismo fue <strong>proscripto</strong>: se prohibió el partido y hasta nombrar a Perón. Muchos trabajadores resistieron y el país quedó dividido entre peronistas y antiperonistas.</p>
+<p>En 1958 ganó las elecciones <strong>Arturo Frondizi</strong>, con un programa llamado <strong>desarrollismo</strong>: atraer inversiones para producir petróleo, acero, automóviles y energía. Se instalaron fábricas de autos y el país casi se autoabasteció de petróleo. Pero los militares lo presionaron constantemente y, en 1962, lo derrocaron.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1955: golpe contra Perón y proscripción del peronismo.</li>
+<li>Frondizi: desarrollismo (petróleo, acero, autos).</li>
+<li>Los militares tutelaban a los gobiernos civiles.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=244" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 241-242 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=72" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 72 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Explicá con tus palabras qué significa <strong>proscripción</strong> y por qué es injusta en una democracia.</li>
+<li>Armá una <strong>línea de tiempo</strong> de presidentes de 1930 a 1962, con colores distintos para gobiernos elegidos y militares.</li>
+<li>Buscá en tu casa o barrio un objeto de fabricación nacional de aquellos años (o preguntá a un abuelo qué auto tenía la familia).</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué fue la Revolución Libertadora?</li>
+<li>¿Qué proponía el desarrollismo?</li>
+<li>¿Por qué cayó Frondizi?</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=lIxs0_0tq14" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/lIxs0_0tq14/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=lIxs0_0tq14"><small>En Minutos • Educación</small>La Revolución Libertadora de 1955: El Golpe que Derrocó a Perón/ Explicacion Facil</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Z_o010LxReE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Z_o010LxReE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Z_o010LxReE"><small>Fernando Perez</small>Clase 10 - De Frondizi a Illia (1958-1966)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>En paz con todos</strong></p>
+<p>La Argentina quedó dividida por el odio político. Pablo aconseja: “Si es posible, en cuanto dependa de vosotros, estad en paz con todos los hombres” (Romanos 12:18).</p>
+<p>“Quítense de vosotros toda amargura, enojo, ira, gritería y maledicencia… Antes sed benignos unos con otros, misericordiosos, perdonándoos unos a otros” (Efesios 4:31-32).</p>
+<p><strong>Para conversar:</strong> ¿Cómo se puede conversar con alguien que piensa distinto sin pelear?</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · Illia y la Revolución Argentina</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El gobierno de Arturo Illia (1963-1966) y la dictadura de Juan Carlos Onganía</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 243-245 · Biciencias 7, pág. 75 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 22:1 · Lucas 16:10</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/PP_Illia.jpg?width=900" alt="Retrato de Arturo Illia" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Retrato%20de%20Arturo%20Illia" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Arturo Illia</strong>, médico rural de Córdoba y presidente entre 1963 y 1966. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En 1963 fue elegido <strong>Arturo Illia</strong>, un médico rural de Córdoba conocido por su honestidad y su vida sencilla. Su gobierno destinó un gran presupuesto a la educación, promovió una ley de medicamentos para bajar sus precios y respetó las libertades. Sin embargo, el peronismo seguía proscripto y en 1966 los militares lo derrocaron.</p>
+<p>El general <strong>Juan Carlos Onganía</strong> encabezó la llamada <strong>Revolución Argentina</strong>, una dictadura que pensaba quedarse mucho tiempo. Cerró el Congreso, prohibió los partidos e intervino las universidades (la «Noche de los Bastones Largos»). En 1969, obreros y estudiantes protagonizaron en Córdoba una gran protesta, el <strong>Cordobazo</strong>, que debilitó al régimen.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Illia: honestidad, educación y ley de medicamentos.</li>
+<li>1966: golpe de Onganía, la Revolución Argentina.</li>
+<li>1969: el Cordobazo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=246" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 243-245 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=75" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 75 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escribí una <strong>ficha biográfica</strong> de Arturo Illia.</li>
+<li>Armá un <strong>cuadro comparativo</strong> entre un gobierno democrático y uno de facto: cómo llega, Congreso, partidos, libertades.</li>
+<li><strong>Lección oral:</strong> explicá qué fue el Cordobazo.</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué se recuerda a Illia como un presidente honesto?</li>
+<li>¿Qué medidas tomó Onganía?</li>
+<li>¿Qué fue el Cordobazo?</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=cj0tQXw1Ne8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/cj0tQXw1Ne8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=cj0tQXw1Ne8"><small>Geografia Historia (Ciencias Sociales)</small>Capitulo IX. Arturo Frondizi y Arturo Illia.</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Z7SNWyX9aME" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Z7SNWyX9aME/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Z7SNWyX9aME"><small>profeLBB</small>66  - La Revolución Argentina - De Onganía al Cordobazo (1966 - 1969)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Más vale el buen nombre</strong></p>
+<p>“De más estima es el buen nombre que las muchas riquezas, Y la buena fama más que la plata y el oro” (Proverbios 22:1). Illia murió sin riquezas, pero con buen nombre.</p>
+<p>Jesús dijo: “El que es fiel en lo muy poco, también en lo más es fiel” (Lucas 16:10).</p>
+<p><strong>Para conversar:</strong> ¿Qué significa tener «buen nombre»? ¿Cómo se construye?</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · Años de cambio y de violencia</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La juventud de los años sesenta, la violencia política y el regreso de Perón (1973-1976)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 246-247</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 26:52 · Romanos 12:21</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<p>En los años sesenta los jóvenes de todo el mundo cuestionaban a sus padres y a las autoridades: nuevas músicas, nuevas modas y nuevas ideas. En la Argentina, parte de esa juventud se volcó a la política y algunos grupos eligieron la <strong>violencia armada</strong>. También aparecieron grupos de la derecha que usaban la violencia. El país vivía con miedo.</p>
+<p>En 1973 se levantó la proscripción y Perón volvió de su exilio y fue elegido presidente por tercera vez. Murió en 1974 y lo reemplazó su esposa, <strong>María Estela Martínez de Perón</strong>. La crisis económica y la violencia crecieron. El 24 de marzo de 1976 las Fuerzas Armadas dieron un nuevo golpe de Estado.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Años sesenta: juventud, nuevas ideas y movimientos sociales.</li>
+<li>Violencia política de distintos grupos.</li>
+<li>1973: regreso de Perón · 1976: golpe de Estado.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=249" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 246-247 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Escuchá con un adulto una canción argentina de fines de los sesenta (por ejemplo, del rock nacional) y conversá sobre lo que expresa.</li>
+<li>Armá una <strong>línea de tiempo</strong> de 1966 a 1976.</li>
+<li>Escribí un párrafo: ¿por qué la violencia nunca es el camino para cambiar una sociedad?</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué cuestionaban los jóvenes en los años sesenta?</li>
+<li>¿Qué pasó en 1973 y en 1974?</li>
+<li>¿Qué ocurrió el 24 de marzo de 1976?</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Z7SNWyX9aME" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Z7SNWyX9aME/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Z7SNWyX9aME"><small>profeLBB</small>66  - La Revolución Argentina - De Onganía al Cordobazo (1966 - 1969)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Vencé con el bien el mal</strong></p>
+<p>Cuando Pedro sacó la espada para defender a Jesús, el Señor le dijo: “Vuelve tu espada a su lugar; porque todos los que tomen espada, a espada perecerán” (Mateo 26:52).</p>
+<p>“No seas vencido de lo malo, sino vence con el bien el mal” (Romanos 12:21).</p>
+<p><strong>Para conversar:</strong> ¿Por qué Jesús no quiso que lo defendieran con violencia?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · La última dictadura</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El autodenominado Proceso de Reorganización Nacional (1976-1983): terrorismo de Estado y desaparecidos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 248-251 · Biciencias 7, pág. 78 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 10:17-18 · Isaías 1:17</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<p>La dictadura que comenzó en 1976, encabezada por Jorge Rafael Videla y otros jefes militares, se llamó a sí misma «Proceso de Reorganización Nacional». Cerró el Congreso, prohibió los partidos, censuró libros, canciones y diarios. Aplicó el <strong>terrorismo de Estado</strong>: secuestró, torturó y asesinó a miles de personas, que hasta hoy son <strong>desaparecidos</strong>. También se apropió de bebés, hijos de detenidos.</p>
+<p>Las <strong>Madres de Plaza de Mayo</strong> empezaron a reunirse en 1977 para preguntar por sus hijos, y las Abuelas buscaron a sus nietos; ya encontraron a más de un centenar. En lo económico, la dictadura abrió las importaciones, muchas fábricas cerraron y la deuda externa creció enormemente. El 24 de marzo es el <strong>Día Nacional de la Memoria por la Verdad y la Justicia</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1976-1983: última dictadura militar.</li>
+<li>Terrorismo de Estado: el Estado usó el terror contra su propio pueblo.</li>
+<li>Madres y Abuelas de Plaza de Mayo; 24 de marzo, Día de la Memoria.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=251" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 248-251 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=78" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 78 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé Biciencias, «Última dictadura militar», y armá un <strong>esquema</strong> con política, economía y sociedad.</li>
+<li>Con un adulto, buscá la historia de un nieto restituido por las Abuelas y conversá sobre la importancia de conocer la propia identidad.</li>
+<li>Repasá las semanas 1 a 12 para la integradora del trimestre.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué fue el terrorismo de Estado?</li>
+<li>¿Quiénes son las Madres y las Abuelas de Plaza de Mayo?</li>
+<li>¿Qué consecuencias económicas tuvo la dictadura?</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=8U5-5LakPes" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8U5-5LakPes/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8U5-5LakPes"><small>En Minutos • Educación</small>La Dictadura Militar Argentina (1976-1983) Explicacion Facil</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=ufzoqg3lIkY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ufzoqg3lIkY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ufzoqg3lIkY"><small>Canal Encuentro</small>Dictaduras Latinoamericanas: Argentina 1976 | Canal Encuentro</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dios oye a los afligidos</strong></p>
+<p>“El deseo de los humildes oíste, oh Jehová; Tú dispones su corazón, y haces atento tu oído, Para juzgar al huérfano y al oprimido” (Salmo 10:17-18).</p>
+<p>“Aprended a hacer el bien; buscad el juicio, restituid al agraviado, haced justicia al huérfano, amparad a la viuda” (Isaías 1:17). Dios no olvida a ninguna persona.</p>
+<p><strong>Para conversar:</strong> ¿Por qué es importante recordar con verdad lo que pasó?</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Ciencias Sociales · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Línea de tiempo:</strong> ubicá 1922, 1933, 1939, 1945, 1961, 1989, 1930, 1946, 1955, 1966 y 1976.</li>
+<li><strong>Mundo:</strong> explicá en un párrafo la relación entre la crisis de 1929 y el surgimiento de los totalitarismos.</li>
+<li><strong>Argentina:</strong> armá un cuadro con los golpes de Estado de 1930, 1955, 1966 y 1976 (a quién derrocaron).</li>
+<li><strong>Gobiernos:</strong> ¿qué proponía el desarrollismo de Frondizi? ¿Por qué se recuerda a Illia?</li>
+<li><strong>Dictadura:</strong> ¿qué fue el terrorismo de Estado? ¿Qué hicieron las Madres y Abuelas de Plaza de Mayo?</li>
+<li><strong>Producción:</strong> escribí una carta imaginaria de un joven alemán en 1989 contando la caída del Muro.</li>
+<li><strong>Mirada bíblica:</strong> elegí un versículo del trimestre y explicá cómo se relaciona con un tema.</li>
+</ol>
+</section>
+<section id="s13" class="level2">
+<h2>Semana 13 · Malvinas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La guerra de Malvinas (1982): la soberanía, los soldados y los veteranos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 252-253</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 15:13 · Salmo 46:1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Islas_Malvinas-es.png?width=900" alt="Mapa de las islas Malvinas" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Mapa%20de%20las%20islas%20Malvinas" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Las <strong>islas Malvinas</strong>, parte del territorio argentino en el Atlántico Sur. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Las <strong>islas Malvinas</strong> forman parte del territorio argentino, pero Gran Bretaña las ocupa por la fuerza desde 1833. La Argentina siempre reclamó su soberanía por vía diplomática. El 2 de abril de 1982, la dictadura, debilitada por la crisis, envió tropas a recuperarlas.</p>
+<p>Gran Bretaña respondió con una gran flota. La guerra duró 74 días y terminó el 14 de junio con la rendición argentina. Murieron 649 argentinos, muchos de ellos jóvenes conscriptos de 18 a 20 años, mal equipados, que pelearon con valentía en medio del frío. El hundimiento del crucero <strong>General Belgrano</strong> costó 323 vidas. La derrota aceleró el fin de la dictadura. Cada 2 de abril honramos a los veteranos y caídos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1833: ocupación británica · 2 de abril de 1982: desembarco argentino.</li>
+<li>14 de junio de 1982: fin de la guerra; 649 caídos argentinos.</li>
+<li>La Argentina reclama la soberanía por vías pacíficas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=255" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 252-253 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>En un mapa, ubicá las islas Malvinas, Georgias y Sandwich del Sur y medí la distancia al continente.</li>
+<li><strong>Entrevista:</strong> si conocés a un veterano de Malvinas, preguntale con respeto qué recuerda; si no, mirá un testimonio con un adulto.</li>
+<li>Escribí una <strong>carta de agradecimiento</strong> a los veteranos.</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Desde cuándo Gran Bretaña ocupa las Malvinas?</li>
+<li>¿Qué pasó entre el 2 de abril y el 14 de junio de 1982?</li>
+<li>¿Cómo honramos hoy a los veteranos y caídos?</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=IayQZD2zVyU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/IayQZD2zVyU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=IayQZD2zVyU"><small>Paka Paka</small>🎒 ¿Por qué las Malvinas son Argentinas? ¡Zamba te lo explica todo! | PakaPaka</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=gLpNJNMYohs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/gLpNJNMYohs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=gLpNJNMYohs"><small>Memorias de Pez</small>💥La GUERRA de las MALVINAS en 7 minutos💥 | Guerra ARGENTINA VS UK</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Nuestro amparo y fortaleza</strong></p>
+<p>Muchos soldados contaron que en las trincheras oraban y leían la Biblia. “Dios es nuestro amparo y fortaleza, Nuestro pronto auxilio en las tribulaciones” (Salmo 46:1).</p>
+<p>“Nadie tiene mayor amor que este, que uno ponga su vida por sus amigos” (Juan 15:13).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos orar por los veteranos y sus familias?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · Democracia y siglo XXI</h1>
+<blockquote>
+<p><em>Alfonsín y la recuperación de la democracia, los años noventa, la crisis de 2001, las décadas de democracia, la Ciudad de Buenos Aires y la globalización.</em> <strong>Semanas 14 a 19.</strong> <strong>Versículo de la unidad:</strong> “Exhorto ante todo, a que se hagan rogativas, oraciones, peticiones y acciones de gracias, por todos los hombres; por los reyes y por todos los que están en eminencia” (1 Timoteo 2:1-2).</p>
+</blockquote>
+<section id="s14" class="level2">
+<h2>Semana 14 · Vuelve la democracia</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La recuperación de la democracia: Raúl Alfonsín (1983-1989), la CONADEP y el Juicio a las Juntas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 254-255 · Biciencias 7, pág. 84 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Amós 5:24 · Salmo 89:14</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Asume_Alfons%C3%ADn_2.jpg?width=900" alt="Asunción de Raúl Alfonsín" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Asunci%C3%B3n%20de%20Ra%C3%BAl%20Alfons%C3%ADn" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Raúl Alfonsín</strong> asume la presidencia el 10 de diciembre de 1983: vuelve la democracia. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El 30 de octubre de 1983 los argentinos volvieron a votar y eligieron a <strong>Raúl Alfonsín</strong>. El 10 de diciembre asumió y comenzó el período democrático más largo de nuestra historia. Alfonsín cerraba sus discursos recitando el Preámbulo de la Constitución.</p>
+<p>Su gobierno creó la <strong>CONADEP</strong>, que investigó las desapariciones y publicó el informe <em>Nunca más</em>. En 1985 se hizo el <strong>Juicio a las Juntas</strong>: los jefes de la dictadura fueron juzgados por tribunales civiles y condenados, algo único en el mundo. Pero la economía siguió en crisis y en 1989 la <strong>hiperinflación</strong> hizo que los precios subieran varias veces por día.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>10 de diciembre de 1983: vuelve la democracia.</li>
+<li>CONADEP, informe Nunca más y Juicio a las Juntas (1985).</li>
+<li>Crisis económica e hiperinflación de 1989.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=257" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 254-255 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=84" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 84 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en voz alta el <strong>Preámbulo</strong> de la Constitución Nacional y explicá cada parte.</li>
+<li>Explicá con un ejemplo qué es la inflación: ¿qué pasa si el precio del pan se duplica cada semana?</li>
+<li>Leé Biciencias, «Décadas de democracia», y armá un <strong>cuadro</strong> de presidentes desde 1983.</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué pasó el 10 de diciembre de 1983?</li>
+<li>¿Qué fue el Juicio a las Juntas?</li>
+<li>¿Qué es la hiperinflación?</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=4Y1obTLM2EI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4Y1obTLM2EI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4Y1obTLM2EI"><small>Cadena 3 Argentina</small>ALFONSÍN y el REGRESO a la DEMOCRACIA | EL PRESIDENTE | Capítulo 1</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=NqGTeIt_KP4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NqGTeIt_KP4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NqGTeIt_KP4"><small>Fernando Perez</small>Clase 14 - El Retorno a la Democracia - La Presidencia de Alfonsín (1983-1989)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Corra el juicio como las aguas</strong></p>
+<p>“Pero corra el juicio como las aguas, y la justicia como impetuoso arroyo” (Amós 5:24). La justicia es una manera de reparar y de prevenir.</p>
+<p>“Justicia y juicio son el cimiento de tu trono; Misericordia y verdad van delante de tu rostro” (Salmo 89:14).</p>
+<p><strong>Para conversar:</strong> ¿Por qué es importante que haya justicia después de un gran daño?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · Los años noventa</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Carlos Menem (1989-1999): privatizaciones, convertibilidad y los atentados a la Embajada de Israel y a la AMIA</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 256-258</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romanos 12:15 · Salmo 34:18</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/2015_Marcha_conmemorando_el_Atentado_a_la_AMIA_03.JPG?width=900" alt="Marcha en memoria de las víctimas del atentado a la AMIA" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Marcha%20en%20memoria%20de%20las%20v%C3%ADctimas%20del%20atentado%20a%20la%20AMIA" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Acto de 2015 en memoria de las 85 víctimas del atentado a la AMIA. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En 1989 asumió <strong>Carlos Menem</strong>. Para frenar la hiperinflación aplicó la <strong>convertibilidad</strong>: un peso valía un dólar. Los precios se estabilizaron. El Estado <strong>privatizó</strong> empresas públicas (teléfonos, trenes, petróleo, aerolíneas) y abrió la economía. Llegaron productos importados, pero muchas fábricas cerraron y creció el desempleo. En 1994 se reformó la Constitución.</p>
+<p>La Argentina sufrió dos atentados terroristas: contra la <strong>Embajada de Israel</strong> (1992) y contra la <strong>AMIA</strong> (Asociación Mutual Israelita Argentina), el 18 de julio de 1994, con 85 muertos. Fue el peor atentado de nuestra historia. Las familias de las víctimas todavía reclaman justicia.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Convertibilidad: un peso = un dólar.</li>
+<li>Privatizaciones, apertura y aumento del desempleo.</li>
+<li>1992 y 1994: atentados a la Embajada de Israel y a la AMIA.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=259" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 256-258 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro</strong> con ventajas y desventajas de la convertibilidad.</li>
+<li><strong>Entrevista:</strong> preguntale a un adulto cómo vivió los años noventa (trabajo, precios, viajes).</li>
+<li>Investigá qué es la AMIA y escribí un <strong>texto de homenaje</strong> a las víctimas.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué fue la convertibilidad?</li>
+<li>¿Qué es una privatización? Dá dos ejemplos.</li>
+<li>¿Qué pasó el 18 de julio de 1994?</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=3rE-rrcffjw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3rE-rrcffjw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3rE-rrcffjw"><small>Canal Siete</small>Informe: Atentado a la AMIA - 40 Años de Democracia</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Llorar con los que lloran</strong></p>
+<p>“Gozaos con los que se gozan; llorad con los que lloran” (Romanos 12:15). Acompañar el dolor de otros es una forma de amar.</p>
+<p>“Cercano está Jehová a los quebrantados de corazón; Y salva a los contritos de espíritu” (Salmo 34:18).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos acompañar a alguien que sufre una gran pérdida?</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · La crisis de 2001</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El gobierno de la Alianza, el corralito, la crisis de diciembre de 2001 y la salida de la crisis</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 259-261 · Biciencias 7, pág. 87 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 2:44-45 · Isaías 58:10</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<p>En 1999 ganó <strong>Fernando de la Rúa</strong>, de la Alianza. La convertibilidad ya no se podía sostener: había recesión, mucha deuda y desocupación. En diciembre de 2001 el gobierno limitó el retiro de dinero de los bancos, el <strong>corralito</strong>. Hubo protestas, saqueos y cacerolazos; murieron más de treinta personas y De la Rúa renunció.</p>
+<p>En pocos días hubo cinco presidentes. En 2002 terminó la convertibilidad y la pobreza llegó a más de la mitad de la población. Aparecieron los clubes de trueque, los comedores comunitarios y las fábricas recuperadas. Muchas iglesias abrieron sus puertas para dar de comer. Con los años la economía se recuperó, aunque con nuevos problemas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Corralito: límite para sacar dinero de los bancos.</li>
+<li>19 y 20 de diciembre de 2001: protestas y renuncia de De la Rúa.</li>
+<li>Solidaridad: comedores, trueque, iglesias que ayudaron.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=262" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 259-261 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=87" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 87 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Entrevista:</strong> preguntale a tus padres o abuelos qué recuerdan de 2001 y cómo se ayudaban las familias.</li>
+<li>Escribí una <strong>crónica</strong> imaginaria de un día en un comedor comunitario.</li>
+<li>Repasá las semanas 13 a 16 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué fue el corralito?</li>
+<li>¿Qué pasó en diciembre de 2001?</li>
+<li>¿Qué formas de solidaridad surgieron con la crisis?</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=V97o4zHhB6Q" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/V97o4zHhB6Q/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=V97o4zHhB6Q"><small>History Latinoamérica</small>1 PESO=1 DÓLAR? La burbuja de los &#x27;90 y el derrumbe de la convertibilidad-2001: EL AÑO DEL CORRALITO</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Si dieres tu pan al hambriento</strong></p>
+<p>La primera iglesia compartía todo: “vendían sus propiedades y sus bienes, y lo repartían a todos según la necesidad de cada uno” (Hechos 2:45).</p>
+<p>“Si dieres tu pan al hambriento, y saciares al alma afligida, en las tinieblas nacerá tu luz” (Isaías 58:10).</p>
+<p><strong>Para conversar:</strong> ¿Qué podría hacer tu familia para ayudar a quien está pasando necesidad?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Ciencias Sociales · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Malvinas:</strong> ¿desde cuándo Gran Bretaña ocupa las islas? ¿Qué pasó en 1982?</li>
+<li><strong>Respondé:</strong> ¿qué fue el Juicio a las Juntas?</li>
+<li><strong>Economía:</strong> explicá qué es la hiperinflación y qué fue la convertibilidad.</li>
+<li><strong>Completá:</strong> El atentado a la AMIA fue el ______ de ______ de 1994.</li>
+<li><strong>2001:</strong> ¿qué fue el corralito? Nombrá dos formas de solidaridad que surgieron.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué promete Isaías 58:10 al que da su pan al hambriento?</li>
+</ol>
+</section>
+<section id="s17" class="level2">
+<h2>Semana 17 · Cuarenta años de democracia</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las décadas de democracia: continuidad institucional, nuevos derechos y desafíos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Biciencias 7, pág. 84 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Jeremías 29:7 · Proverbios 14:34</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Casa_Rosada%2C_Plaza_de_Mayo_%289515728023%29.jpg?width=900" alt="La Casa Rosada desde la Plaza de Mayo" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=La%20Casa%20Rosada%20desde%20la%20Plaza%20de%20Mayo" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La <strong>Casa Rosada</strong>, sede del Poder Ejecutivo, frente a la Plaza de Mayo. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Desde 1983 la Argentina vive el período democrático más largo de su historia: los presidentes se eligen por el voto y se transmiten el mando en paz, aun después de crisis muy graves. Se ampliaron derechos, se fortalecieron los organismos de control y los ciudadanos aprendieron a reclamar por vías pacíficas.</p>
+<p>La democracia también tiene <strong>desafíos</strong>: la pobreza, la inflación, la corrupción, la inseguridad y la desconfianza en los políticos. La democracia no es solo votar cada dos años: es participar, informarse, respetar la ley y cuidar al prójimo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Desde 1983: el período democrático más largo.</li>
+<li>Transmisión pacífica del mando.</li>
+<li>Desafíos: pobreza, inflación, corrupción, participación.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=84" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 84 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Completá en Biciencias la línea de tiempo de los presidentes desde 1983.</li>
+<li>Armá un <strong>collage</strong> con recortes de diarios o revistas sobre la democracia hoy.</li>
+<li><strong>Lección oral:</strong> «Tres cosas que puedo hacer para cuidar la democracia».</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué es importante que el mando se transmita en paz?</li>
+<li>Nombrá tres desafíos de la democracia argentina.</li>
+<li>¿Qué significa participar en una democracia?</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=4Y1obTLM2EI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4Y1obTLM2EI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4Y1obTLM2EI"><small>Cadena 3 Argentina</small>ALFONSÍN y el REGRESO a la DEMOCRACIA | EL PRESIDENTE | Capítulo 1</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Procurad la paz de la ciudad</strong></p>
+<p>Dios le pidió a su pueblo, que vivía en Babilonia: “Y procurad la paz de la ciudad a la cual os hice transportar, y rogad por ella a Jehová” (Jeremías 29:7).</p>
+<p>“La justicia engrandece a la nación; Mas el pecado es afrenta de las naciones” (Proverbios 14:34).</p>
+<p><strong>Para conversar:</strong> ¿Cómo puede un cristiano buscar el bien de su país?</p>
+</div>
+</section>
+</section>
+<section id="s18" class="level2">
+<h2>Semana 18 · Nuestra Ciudad</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Ciudad Autónoma de Buenos Aires: autonomía, Jefatura de Gobierno, Legislatura, comunas y participación</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Biciencias 7, pág. 96 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Nehemías 2:17-18 · Nehemías 4:6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Legislatura_de_la_Ciudad_de_Buenos_Aires_-_Vista_nocturna.jpg?width=900" alt="Edificio de la Legislatura porteña de noche" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Edificio%20de%20la%20Legislatura%20porte%C3%B1a%20de%20noche" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El edificio de la <strong>Legislatura de la Ciudad de Buenos Aires</strong>, iluminado de noche. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Con la reforma constitucional de 1994, la <strong>Ciudad de Buenos Aires</strong> se convirtió en autónoma: desde 1996 elige a su <strong>Jefe de Gobierno</strong> y tiene su propia Constitución. El poder legislativo es la <strong>Legislatura porteña</strong>, con 60 legisladores, y el poder judicial tiene sus propios tribunales.</p>
+<p>La Ciudad se divide en <strong>15 comunas</strong>, cada una con una junta comunal elegida por los vecinos, que se ocupa de plazas, arbolado y veredas. Los vecinos pueden participar en audiencias públicas, consejos consultivos e iniciativas populares. Si vivís en otro lugar del país, investigá cómo se organiza tu provincia y tu municipio.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>CABA: autónoma desde 1994-1996.</li>
+<li>Jefe de Gobierno, Legislatura y Poder Judicial porteño.</li>
+<li>15 comunas con juntas comunales.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=96" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 96 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>En un mapa de la Ciudad, pintá las 15 comunas y marcá la tuya (o investigá los municipios de tu provincia).</li>
+<li>Armá un <strong>organigrama</strong> del gobierno de la Ciudad o de tu provincia.</li>
+<li>Escribí una <strong>carta a la junta comunal</strong> (o al municipio) proponiendo una mejora para tu barrio.</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Desde cuándo la Ciudad de Buenos Aires es autónoma?</li>
+<li>¿Qué hace la Legislatura?</li>
+<li>¿Qué son las comunas?</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=cjW_UvRgQwU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/cjW_UvRgQwU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=cjW_UvRgQwU"><small>Mati en la Ciudad</small>BARRIOS DE BUENOS AIRES ► ¿Cuáles EXISTEN y cuáles NO? | Mati en la Ciudad</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=QsO6RBPAIxE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/QsO6RBPAIxE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=QsO6RBPAIxE"><small>TICMAS Educación</small>AMBA vs. CABA vs. Gran Buenos Aires [DIFERENCIAS Y DEFINICIÓN]</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Levantémonos y edifiquemos</strong></p>
+<p>Nehemías vio a Jerusalén en ruinas y animó a los vecinos: “Venid, y edifiquemos el muro de Jerusalén… Levantémonos y edifiquemos” (Nehemías 2:17-18).</p>
+<p>Cada familia reconstruyó la parte del muro frente a su casa, “porque el pueblo tuvo ánimo para trabajar” (Nehemías 4:6).</p>
+<p><strong>Para conversar:</strong> ¿Qué podés hacer vos para mejorar tu barrio?</p>
+</div>
+</section>
+</section>
+<section id="s19" class="level2">
+<h2>Semana 19 · Un mundo globalizado</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La globalización: comunicaciones, comercio, empresas transnacionales y desigualdades</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 262-265</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 28:19 · Apocalipsis 7:9</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>globalización</strong> es el proceso por el cual los países del mundo están cada vez más conectados: productos, dinero, personas, noticias e ideas circulan rápidamente gracias a los transportes y a internet. Una zapatilla puede diseñarse en un país, fabricarse en otro y venderse en todo el mundo.</p>
+<p>Las <strong>empresas transnacionales</strong> tienen fábricas y oficinas en muchos países. La globalización trajo oportunidades (más productos, más información, más contacto entre culturas), pero también desigualdades: no todos los países ni todas las personas se benefician igual. También permite que el Evangelio llegue a lugares lejanos por internet y la radio.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Globalización: circulan productos, dinero, personas e información.</li>
+<li>Empresas transnacionales: presentes en muchos países.</li>
+<li>Oportunidades y desigualdades.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=265" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 262-265 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Revisá cinco productos de tu casa y anotá en qué país se fabricaron; marcá esos países en un <strong>planisferio</strong>.</li>
+<li>Armá un <strong>cuadro</strong>: ventajas y desventajas de la globalización.</li>
+<li>Investigá cómo la tecnología ayuda hoy a traducir la Biblia a nuevas lenguas.</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la globalización?</li>
+<li>¿Qué es una empresa transnacional?</li>
+<li>Nombrá una ventaja y una desventaja de la globalización.</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=2-9wuGlZdq8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/2-9wuGlZdq8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=2-9wuGlZdq8"><small>FlexFlix Kids en Español</small>¿Qué es la Globalización? | Videos Educativos Aula365</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=fpkn6Eagl58" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fpkn6Eagl58/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fpkn6Eagl58"><small>Cuaderno de Historia</small>La GLOBALIZACIÓN - Resumen | La Globalización Económica, Política y Cultural.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Id y haced discípulos a todas las naciones</strong></p>
+<p>Jesús dio una misión global mucho antes de internet: “Por tanto, id, y haced discípulos a todas las naciones” (Mateo 28:19).</p>
+<p>Juan vio en el cielo “una gran multitud, la cual nadie podía contar, de todas naciones y tribus y pueblos y lenguas” (Apocalipsis 7:9).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos usar la tecnología para bendecir a personas de otros países?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · Producir y consumir en un mundo global</h1>
+<blockquote>
+<p><em>Los bloques regionales, el automóvil global, las cadenas de valor, los circuitos productivos, el consumo, los servicios y la industria.</em> <strong>Semanas 20 a 28.</strong> <strong>Versículo de la unidad:</strong> “Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres” (Colosenses 3:23).</p>
+</blockquote>
+<section id="s20" class="level2">
+<h2>Semana 20 · Bloques y comercio</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los bloques regionales (Mercosur, Unión Europea) y el comercio internacional</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 266-267 · Biciencias 7, pág. 106 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 31:13-14 · 1 Reyes 10:22</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg?width=900" alt="Barco portacontenedores en un puerto" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Barco%20portacontenedores%20en%20un%20puerto" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un <strong>barco portacontenedores</strong>: así viajan la mayoría de las mercaderías del comercio internacional. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Para comerciar mejor, muchos países se agrupan en <strong>bloques regionales</strong>: bajan los impuestos a los productos que intercambian y acuerdan reglas comunes. El <strong>Mercosur</strong> (1991) reúne a la Argentina, el Brasil, el Paraguay, el Uruguay y Bolivia; la <strong>Unión Europea</strong> tiene incluso una moneda común, el euro.</p>
+<p>El <strong>comercio internacional</strong> es la compra y venta entre países: las <strong>exportaciones</strong> (lo que se vende afuera) y las <strong>importaciones</strong> (lo que se compra afuera). La Argentina exporta sobre todo soja, maíz, trigo, carne, autos y energía, e importa maquinarias, tecnología y combustibles.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Bloques: Mercosur, Unión Europea, otros.</li>
+<li>Exportar: vender afuera · Importar: comprar afuera.</li>
+<li>Balanza comercial: diferencia entre exportaciones e importaciones.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=269" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 266-267 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=106" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 106 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>En un mapa, pintá los países del Mercosur y de la Unión Europea.</li>
+<li>Hacé un <strong>gráfico de barras</strong> con los cinco productos que más exporta la Argentina (buscá datos con un adulto).</li>
+<li>Repasá las semanas 17 a 20 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un bloque regional? Dá dos ejemplos.</li>
+<li>¿Qué diferencia hay entre exportar e importar?</li>
+<li>¿Qué productos exporta la Argentina?</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=9p5977Y_YSE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9p5977Y_YSE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9p5977Y_YSE"><small>Un Mundo por Descubrir </small>¿Qué es la INTEGRACIÓN REGIONAL? La UNIÓN EUROPEA y el MERCOSUR explicados.</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=IGJJimFYfF4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/IGJJimFYfF4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=IGJJimFYfF4"><small>Páez Romairone Comex</small>Acuerdo MERCOSUR – Unión Europea: te lo explicamos en simples pasos</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Trae su pan de lejos</strong></p>
+<p>La mujer virtuosa de Proverbios comerciaba: “Es como nave de mercader; Trae su pan de lejos” (Proverbios 31:14).</p>
+<p>El rey Salomón tenía naves que comerciaban con países lejanos (1 Reyes 10:22). El comercio honesto es parte del buen uso de la creación.</p>
+<p><strong>Para conversar:</strong> ¿Qué productos de tu casa vienen de otros países?</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Ciencias Sociales · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Democracia:</strong> nombrá dos logros y dos desafíos desde 1983.</li>
+<li><strong>Ciudad:</strong> ¿qué órganos gobiernan la Ciudad de Buenos Aires? ¿Qué son las comunas?</li>
+<li><strong>Globalización:</strong> definila y dá dos ejemplos de tu vida cotidiana.</li>
+<li><strong>Bloques:</strong> ¿qué países forman el Mercosur?</li>
+<li><strong>Exportar e importar:</strong> dá dos ejemplos de cada uno para la Argentina.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué pidió Dios en Jeremías 29:7?</li>
+</ol>
+</section>
+<section id="s21" class="level2">
+<h2>Semana 21 · Un auto, muchos países</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El automóvil global: cadenas globales de valor y deslocalización de la producción</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 268-271</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corintios 12:12, 21 · Eclesiastés 4:9</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Hyundai_car_assembly_line.jpg?width=900" alt="Línea de montaje de automóviles" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=L%C3%ADnea%20de%20montaje%20de%20autom%C3%B3viles" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una <strong>línea de montaje</strong> de automóviles: las piezas llegan de muchos países. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Un automóvil tiene unas 30.000 piezas. Hoy casi ningún auto se fabrica entero en un solo país: el motor puede venir de México, la caja de cambios del Brasil, los chips de Taiwán, los asientos de la Argentina, y el montaje final hacerse en otro lugar. Esto se llama <strong>cadena global de valor</strong>: cada país agrega una parte del valor del producto.</p>
+<p>Las empresas llevan cada etapa adonde les resulta más barata o eficiente: eso es la <strong>deslocalización</strong>. Cuando una fábrica se va de un país, muchas personas pierden su trabajo; cuando llega, se crean empleos. La pandemia de 2020 mostró que si un eslabón falla (por ejemplo, la falta de chips), toda la cadena se detiene.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Cadena global de valor: un producto se arma en muchos países.</li>
+<li>Deslocalización: llevar la producción a otro lugar.</li>
+<li>Si un eslabón falla, se detiene toda la cadena.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=271" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 268-271 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Elegí un objeto de tu casa (celular, bicicleta, zapatillas) e investigá sus partes y de dónde vienen. Hacé un <strong>mapa con flechas</strong>.</li>
+<li>Dibujá la <strong>cadena de valor</strong> de un auto, del diseño a la venta.</li>
+<li>Conversá en familia: ¿qué pasa en una ciudad cuando cierra una fábrica?</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es una cadena global de valor?</li>
+<li>¿Qué es la deslocalización?</li>
+<li>¿Qué pasó con las cadenas de producción en la pandemia?</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=QoPGL05BDOY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/QoPGL05BDOY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=QoPGL05BDOY"><small>Metasoft SPA</small>MODULO 4a QUE SON LAS CADENAS GLOBALES DE VALOR H 264 para Apple TV</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Ur2tufGsUwg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Ur2tufGsUwg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Ur2tufGsUwg"><small>Wadhwani Advantage Latam</small>Cadena global de valor</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Un cuerpo con muchos miembros</strong></p>
+<p>Pablo compara a la iglesia con un cuerpo: “así como el cuerpo es uno, y tiene muchos miembros… Ni el ojo puede decir a la mano: No te necesito” (1 Corintios 12:12, 21). Como en una cadena de producción, cada parte es necesaria.</p>
+<p>“Mejores son dos que uno; porque tienen mejor paga de su trabajo” (Eclesiastés 4:9).</p>
+<p><strong>Para conversar:</strong> ¿Qué tareas de tu casa dependen de que todos colaboren?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · Autos argentinos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La industria automotriz en la Argentina y el desafío de los autos eléctricos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 272-275</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 2:15 · Salmo 24:1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<p>La industria automotriz argentina empezó a crecer con el desarrollismo de Frondizi. Hoy hay terminales en Córdoba, Santa Fe y Buenos Aires, y muchas fábricas de autopartes. Gran parte de los autos y camionetas se exporta al Brasil y a otros países.</p>
+<p>El mundo empieza a cambiar hacia los <strong>autos eléctricos</strong>, que no queman combustible. Sus baterías usan <strong>litio</strong>, y la Argentina tiene grandes reservas en la Puna (Catamarca, Jujuy y Salta), en el llamado «triángulo del litio». Esto trae oportunidades, pero también el desafío de cuidar el agua y a las comunidades de la Puna.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Terminales automotrices: Córdoba, Santa Fe, Buenos Aires.</li>
+<li>Autos eléctricos: baterías de litio.</li>
+<li>Triángulo del litio: Argentina, Bolivia y Chile.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=275" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 272-275 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>En un mapa de la Argentina, marcá las terminales automotrices y los salares de litio.</li>
+<li>Armá un <strong>cuadro comparativo</strong>: auto a nafta y auto eléctrico (energía, contaminación, costo).</li>
+<li><strong>Debate en familia:</strong> ¿cómo explotar el litio cuidando el agua y a las comunidades?</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Dónde se ubican las fábricas de autos en la Argentina?</li>
+<li>¿Qué es el litio y para qué se usa?</li>
+<li>¿Qué desafíos trae su explotación?</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Ur2tufGsUwg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Ur2tufGsUwg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Ur2tufGsUwg"><small>Wadhwani Advantage Latam</small>Cadena global de valor</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Para que lo labrase y lo guardase</strong></p>
+<p>Dios puso al hombre en el huerto “para que lo labrase y lo guardase” (Génesis 2:15): trabajar la tierra y también cuidarla.</p>
+<p>“De Jehová es la tierra y su plenitud; El mundo, y los que en él habitan” (Salmo 24:1). Los recursos son de Dios; nosotros somos administradores.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos usar los recursos sin dañar a otros?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · Circuitos productivos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los circuitos productivos: etapas agraria, industrial y comercial; actores y mercados</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Biciencias 7, pág. 102 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaías 28:24-26 · Proverbios 12:11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<p>Un <strong>circuito productivo</strong> es el recorrido de un producto desde la materia prima hasta el consumidor. Tiene tres etapas: la <strong>primaria</strong> (obtener la materia prima: cultivar, criar, extraer), la <strong>industrial</strong> (transformarla) y la <strong>comercial</strong> (transportar, distribuir y vender).</p>
+<p>En cada etapa intervienen distintos <strong>actores</strong>: productores, trabajadores, empresas, transportistas, comerciantes, el Estado y los consumidores. Por ejemplo, el circuito de la yerba mate: se cultiva en Misiones y Corrientes, se seca y muele en los secaderos y molinos, se envasa y llega a los almacenes de todo el país.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Etapas: primaria, industrial y comercial.</li>
+<li>Actores: productores, trabajadores, empresas, Estado, consumidores.</li>
+<li>Ejemplos: yerba, vino, azúcar, lácteos, algodón.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=102" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 102 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Elegí un circuito productivo (yerba, leche, vino o azúcar) y dibujalo en un <strong>esquema</strong> con sus etapas y actores.</li>
+<li>Leé Biciencias, «Mercados y circuitos productivos», y respondé las preguntas.</li>
+<li>Si podés, visitá con tu familia una feria o un productor local y hacé una <strong>entrevista</strong>.</li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un circuito productivo?</li>
+<li>¿Cuáles son sus etapas?</li>
+<li>¿Qué actores intervienen? Dá ejemplos.</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=45OCsTtUtEE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/45OCsTtUtEE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=45OCsTtUtEE"><small>Educación Inicial. Primaria. META. Ayuda Docente</small>CIRCUITOS PRODUCTIVOS.</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=bdi6YpLTFtE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/bdi6YpLTFtE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=bdi6YpLTFtE"><small>Videos educativos</small>Circuito productivo</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Su Dios le instruye</strong></p>
+<p>Isaías describe al agricultor que ara, siembra y cosecha en orden, y dice: “su Dios le instruye, y le enseña lo recto” (Isaías 28:26). La sabiduría para producir viene de Dios.</p>
+<p>“El que labra su tierra se saciará de pan” (Proverbios 12:11).</p>
+<p><strong>Para conversar:</strong> ¿Cuántas personas trabajaron para que llegue el pan a tu mesa?</p>
+</div>
+</section>
+</section>
+<section id="s24" class="level2">
+<h2>Semana 24 · Productores y consumidores</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Productores y consumidores en un mundo globalizado: publicidad, marcas y derechos del consumidor</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Biciencias 7, pág. 111 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 12:15 · Hebreos 13:5</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<p>En el mundo globalizado los consumidores pueden elegir entre miles de productos. Las empresas usan la <strong>publicidad</strong> y las <strong>marcas</strong> para convencernos de que necesitamos algo, aunque no lo necesitemos. Por eso es importante pensar antes de comprar.</p>
+<p>La ley protege a los consumidores con la <strong>Ley de Defensa del Consumidor</strong>: derecho a información clara, a productos seguros, a la garantía y a reclamar. También hay pequeños productores, cooperativas y ferias que ofrecen productos locales y de comercio justo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Publicidad: busca persuadir.</li>
+<li>Derechos del consumidor: información, seguridad, garantía, reclamo.</li>
+<li>Comercio justo y productores locales.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=111" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 111 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Analizá tres publicidades: ¿qué venden?, ¿qué prometen?, ¿qué emociones usan?</li>
+<li>Leé la etiqueta de un alimento de tu casa y anotá qué información obligatoria tiene.</li>
+<li>Repasá las semanas 13 a 24 para la integradora del trimestre.</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué busca la publicidad?</li>
+<li>Nombrá tres derechos del consumidor.</li>
+<li>¿Qué es el comercio justo?</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=NsJfgkBl9Xo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NsJfgkBl9Xo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NsJfgkBl9Xo"><small>Smile and Learn - Español</small>Sector PRIMARIO, SECUNDARIO y TERCIARIO 🥕🏭🩺 La ACTIVIDAD ECONÓMICA para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La vida no consiste en la abundancia de bienes</strong></p>
+<p>Jesús advirtió: “Mirad, y guardaos de toda avaricia; porque la vida del hombre no consiste en la abundancia de los bienes que posee” (Lucas 12:15).</p>
+<p>“Sean vuestras costumbres sin avaricia, contentos con lo que tenéis ahora; porque él dijo: No te desampararé, ni te dejaré” (Hebreos 13:5).</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas te hacen feliz que no se pueden comprar?</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Ciencias Sociales · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Línea de tiempo:</strong> 1982, 1983, 1985, 1989, 1991, 1994 y 2001, con lo que pasó en cada año.</li>
+<li><strong>Cuadro comparativo:</strong> los gobiernos de Alfonsín, Menem y De la Rúa (logros y problemas).</li>
+<li><strong>Cadena global:</strong> explicá con un ejemplo cómo se fabrica un auto en varios países.</li>
+<li><strong>Litio:</strong> ¿dónde está y por qué es importante hoy?</li>
+<li><strong>Circuito productivo:</strong> dibujá el de la yerba mate o la leche con sus tres etapas.</li>
+<li><strong>Consumo:</strong> ¿qué derechos tiene el consumidor? ¿Qué busca la publicidad?</li>
+<li><strong>Producción:</strong> escribí un texto de opinión: «¿Por qué vale la pena cuidar la democracia?».</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña Lucas 12:15 sobre los bienes?</li>
+</ol>
+</section>
+<section id="s25" class="level2">
+<h2>Semana 25 · Consumir con responsabilidad</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El consumo responsable: residuos, reciclaje y huella ambiental</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Biciencias 7, pág. 113 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 6:12 · Proverbios 21:20</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<p>Cada producto que compramos usó agua, energía y materias primas, y genera <strong>residuos</strong>. Una ciudad como Buenos Aires produce miles de toneladas de basura por día. El <strong>consumo responsable</strong> propone comprar lo necesario, elegir productos duraderos y locales, y aplicar las <strong>tres R</strong>: reducir, reutilizar y reciclar.</p>
+<p>Los <strong>recuperadores urbanos</strong> y las cooperativas de reciclado cumplen una tarea muy importante: separan cartón, plástico, vidrio y metal para que vuelvan a usarse. Separar los residuos en casa es una manera sencilla de cuidar la creación y de ayudar a quienes trabajan con ellos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Tres R: reducir, reutilizar, reciclar.</li>
+<li>Huella ambiental: el impacto de lo que consumimos.</li>
+<li>Recuperadores urbanos y cooperativas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=113" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 113 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Durante una semana, pesá o contá los residuos de tu casa y separalos: orgánicos, reciclables y otros. Hacé un <strong>gráfico</strong>.</li>
+<li>Proponé a tu familia tres cambios de consumo responsable y escribilos en un afiche.</li>
+<li>Armá un objeto útil reutilizando materiales (macetas, organizadores).</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es el consumo responsable?</li>
+<li>¿Qué significan las tres R?</li>
+<li>¿Qué tarea cumplen los recuperadores urbanos?</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=yM0SeWPybu8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/yM0SeWPybu8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=yM0SeWPybu8"><small>Smile and Learn - Español</small>Consumo responsable para niños - Las tres erres: Reducir, Reutilizar y Reciclar</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=cvakvfXj0KE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/cvakvfXj0KE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=cvakvfXj0KE"><small>Happy Learning Español</small>Reducir, Reutilizar y Reciclar. Para mejorar el mundo | Videos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Recoged los pedazos</strong></p>
+<p>Después de multiplicar los panes, Jesús dijo: “Recoged los pedazos que sobraron, para que no se pierda nada” (Juan 6:12). Jesús no desperdiciaba.</p>
+<p>“Tesoro precioso y aceite hay en la casa del sabio; Mas el hombre insensato todo lo disipa” (Proverbios 21:20).</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas se desperdician en tu casa y cómo podrían aprovecharse?</p>
+</div>
+</section>
+</section>
+<section id="s26" class="level2">
+<h2>Semana 26 · Un mundo de servicios</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El sector terciario: comercio, transporte, salud, educación, turismo y servicios digitales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Biciencias 7, pág. 116 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Marcos 10:45 · Gálatas 5:13</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las actividades económicas se clasifican en tres sectores: <strong>primario</strong> (agricultura, ganadería, pesca, minería), <strong>secundario</strong> (industria y construcción) y <strong>terciario</strong> (servicios). Los <strong>servicios</strong> no producen objetos, sino que satisfacen necesidades: comercio, transporte, salud, educación, bancos, turismo, comunicaciones.</p>
+<p>Hoy la mayoría de los trabajadores del mundo están en el sector servicios, sobre todo en las ciudades. Crecen los <strong>servicios digitales</strong>: programación, diseño, venta por internet, clases a distancia. La Argentina exporta servicios de software a muchos países.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Primario: obtener recursos · Secundario: transformarlos · Terciario: servicios.</li>
+<li>Los servicios satisfacen necesidades sin producir objetos.</li>
+<li>Servicios digitales: un sector en crecimiento.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=116" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 116 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé una lista de los trabajos de las personas de tu familia y clasificalos en los tres sectores.</li>
+<li><strong>Entrevista:</strong> preguntale a alguien que trabaja en servicios qué hace y qué estudió.</li>
+<li>Armá un <strong>collage</strong> de los servicios que usa tu familia en una semana.</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre los tres sectores de la economía?</li>
+<li>Nombrá cinco servicios.</li>
+<li>¿Qué son los servicios digitales?</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ufk9Y3hjFws" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ufk9Y3hjFws/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ufk9Y3hjFws"><small>Happy Learning Español</small>EL SECTOR TERCIARIO. El trabajo y su clasificación  | Vídeos Educativos para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=e7NKzFCM8XU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/e7NKzFCM8XU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=e7NKzFCM8XU"><small>Aula chachi</small>El Sector Terciario - Educación Primaria | Aula chachi - Vídeos educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>No vino para ser servido</strong></p>
+<p>Jesús dijo: “el Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos” (Marcos 10:45).</p>
+<p>“Servíos por amor los unos a los otros” (Gálatas 5:13). Todo trabajo puede ser una forma de servir a Dios y al prójimo.</p>
+<p><strong>Para conversar:</strong> ¿A qué servicio te gustaría dedicarte cuando seas grande?</p>
+</div>
+</section>
+</section>
+<section id="s27" class="level2">
+<h2>Semana 27 · La producción industrial</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La industria: tipos de industrias, tecnología y trabajo; la industria en la Argentina</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Biciencias 7, pág. 121 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Éxodo 31:2-5 · Proverbios 22:29</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>industria</strong> transforma materias primas en productos elaborados. Hay industrias <strong>de base</strong> (acero, petroquímica, que producen insumos para otras industrias) e industrias <strong>de bienes de consumo</strong> (alimentos, ropa, electrodomésticos). Las <strong>agroindustrias</strong> transforman productos del campo: aceites, harinas, lácteos, vinos.</p>
+<p>La tecnología cambió la industria: hoy hay robots, computadoras y nuevos materiales. Esto aumenta la producción, pero también cambia los trabajos: se necesitan trabajadores cada vez más capacitados. En la Argentina, las industrias más importantes son la alimenticia, la automotriz, la química y la siderúrgica.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Industria de base y de bienes de consumo.</li>
+<li>Agroindustria: transforma productos agropecuarios.</li>
+<li>Tecnología y nuevos trabajos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=121" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 121 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Elegí tres productos de tu casa e investigá qué industria los fabricó y con qué materia prima.</li>
+<li>Armá un <strong>cuadro</strong> de tipos de industria con ejemplos.</li>
+<li>Mirá con un adulto un video de una fábrica (de galletitas, por ejemplo) y describí sus etapas.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué hace la industria?</li>
+<li>¿Qué diferencia hay entre industria de base y de bienes de consumo?</li>
+<li>¿Qué es una agroindustria?</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=NsJfgkBl9Xo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NsJfgkBl9Xo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NsJfgkBl9Xo"><small>Smile and Learn - Español</small>Sector PRIMARIO, SECUNDARIO y TERCIARIO 🥕🏭🩺 La ACTIVIDAD ECONÓMICA para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Lleno del Espíritu para toda obra</strong></p>
+<p>Dios llenó a Bezaleel “de sabiduría y en inteligencia, en ciencia y en todo arte, para inventar diseños, para trabajar en oro, en plata y en bronce” (Éxodo 31:3-4). La habilidad técnica es un don de Dios.</p>
+<p>“¿Has visto hombre solícito en su trabajo? Delante de los reyes estará” (Proverbios 22:29).</p>
+<p><strong>Para conversar:</strong> ¿Qué habilidad para fabricar o construir te gustaría desarrollar?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · ¿Dónde se instalan las fábricas?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La localización industrial: factores, parques industriales y concentración en la Argentina</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Biciencias 7, pág. 126 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 14:28-30 · Proverbios 21:5</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las empresas eligen dónde instalar una fábrica según varios <strong>factores de localización</strong>: cercanía de las materias primas, del mercado consumidor, de los puertos y rutas, disponibilidad de energía, agua y trabajadores capacitados, y beneficios que ofrece el Estado (impuestos más bajos).</p>
+<p>En la Argentina las industrias se concentran en el eje fluvial industrial que va de Rosario a La Plata, y en Córdoba. Para distribuirlas mejor se crearon <strong>parques industriales</strong> en muchas ciudades del interior. Algunas industrias se ubican cerca de la materia prima, como los ingenios azucareros de Tucumán o las bodegas de Mendoza.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Factores: materia prima, mercado, transporte, energía, trabajadores, Estado.</li>
+<li>Eje Rosario-La Plata y Córdoba.</li>
+<li>Parques industriales.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=126" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 126 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>En un mapa, marcá el eje fluvial industrial, Córdoba y tres agroindustrias del interior.</li>
+<li>Imaginá que vas a abrir una fábrica de dulce de leche: escribí dónde la instalarías y por qué (factores de localización).</li>
+<li>Repasá las semanas 25 a 28 para la evaluación.</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué son los factores de localización?</li>
+<li>¿Dónde se concentran las industrias argentinas? ¿Por qué?</li>
+<li>¿Qué es un parque industrial?</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=QI1eqjxb-9I" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/QI1eqjxb-9I/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=QI1eqjxb-9I"><small>Economia Desde Casa</small>FACTORES de LOCALIZACION INDUSTRIAL 🏭 | Economía de la empresa selectividad 30#</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=c1x3DwC1ALA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/c1x3DwC1ALA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=c1x3DwC1ALA"><small>Geografia Historia (Ciencias Sociales)</small>Localizacion de la industria. Serie Geografias</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Calcular los gastos</strong></p>
+<p>Jesús enseñó: “¿quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los gastos, a ver si tiene lo que necesita para acabarla?” (Lucas 14:28).</p>
+<p>“Los pensamientos del diligente ciertamente tienden a la abundancia” (Proverbios 21:5). Planificar es parte de la sabiduría.</p>
+<p><strong>Para conversar:</strong> ¿Qué proyecto familiar requiere planificar con cuidado?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Ciencias Sociales · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Tres R:</strong> explicá cada una con un ejemplo de tu casa.</li>
+<li><strong>Sectores:</strong> clasificá: maestra, minero, panadero industrial, médico, tambero, programador.</li>
+<li><strong>Industria:</strong> diferenciá industria de base y de bienes de consumo con ejemplos.</li>
+<li><strong>Localización:</strong> nombrá cuatro factores que se tienen en cuenta para ubicar una fábrica.</li>
+<li><strong>Mapa:</strong> ¿dónde se concentran las industrias argentinas?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseñó Jesús en Marcos 10:45?</li>
+</ol>
+</section>
+</section>
+<section id="u5" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Unidad 5 · Ciudadanos de dos reinos</h1>
+<blockquote>
+<p><em>Los derechos humanos, la Constitución y los poderes del Estado, la participación ciudadana y la integradora anual.</em> <strong>Semanas 29 a 32.</strong> <strong>Versículo de la unidad:</strong> “Mas nuestra ciudadanía está en los cielos” (Filipenses 3:20).</p>
+</blockquote>
+<section id="s29" class="level2">
+<h2>Semana 29 · Los derechos humanos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los derechos humanos: la Declaración Universal (1948) y su protección en la Argentina</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Biciencias 7, pág. 90 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 9:6 · Salmo 139:13-14</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<p>Después de los horrores de la Segunda Guerra Mundial, la ONU aprobó en 1948 la <strong>Declaración Universal de los Derechos Humanos</strong>. Dice que todas las personas nacen libres e iguales en dignidad y derechos: derecho a la vida, a la libertad, a la libertad de conciencia y de religión, a la educación, al trabajo, a formar una familia.</p>
+<p>En la Argentina, la reforma de 1994 dio <strong>jerarquía constitucional</strong> a los tratados de derechos humanos, como la Convención sobre los Derechos del Niño. Los derechos humanos se basan en algo que la Biblia enseña desde el principio: cada persona fue creada a imagen de Dios y tiene un valor que nadie le puede quitar.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>1948: Declaración Universal de los Derechos Humanos.</li>
+<li>Derechos: vida, libertad, religión, educación, trabajo, familia.</li>
+<li>1994: los tratados de derechos humanos tienen rango constitucional.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=90" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 90 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé con un adulto cinco artículos de la Declaración Universal y explicalos con dibujos.</li>
+<li>Armá un <strong>cuadro</strong>: un derecho, una responsabilidad que lo acompaña y un versículo bíblico relacionado.</li>
+<li>Investigá el artículo sobre la <strong>libertad religiosa</strong> y el derecho de los padres a elegir la educación de sus hijos (art. 26.3).</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué se aprobó la Declaración en 1948?</li>
+<li>Nombrá cinco derechos humanos.</li>
+<li>¿Qué dice la Biblia sobre la dignidad humana?</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=1xi3P5jr7eo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/1xi3P5jr7eo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=1xi3P5jr7eo"><small>Aprende con Tía Viviana</small>¿Qué son los derechos humanos? [Características y clasificación] Video educativo para niños.</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=dgfX_6noLnY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/dgfX_6noLnY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=dgfX_6noLnY"><small>Tribuna Constitucional</small>La Declaración Universal de Derechos Humanos en un minuto - DE1M # 28</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Formidables, maravillosas son tus obras</strong></p>
+<p>La dignidad humana se basa en la creación: “porque a imagen de Dios es hecho el hombre” (Génesis 9:6).</p>
+<p>“Porque tú formaste mis entrañas; Tú me hiciste en el vientre de mi madre. Te alabaré; porque formidables, maravillosas son tus obras” (Salmo 139:13-14).</p>
+<p><strong>Para conversar:</strong> ¿Por qué toda persona merece respeto, aunque no piense como nosotros?</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · La Constitución y los poderes</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Constitución Nacional: forma de gobierno representativa, republicana y federal; los tres poderes</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Biciencias 7, pág. 92 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaías 33:22 · Jeremías 17:9</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>Constitución Nacional</strong> (1853, reformada por última vez en 1994) es la ley más importante del país. Establece que la Argentina adopta la forma <strong>representativa</strong> (el pueblo gobierna por medio de sus representantes), <strong>republicana</strong> (división de poderes, elecciones periódicas, publicidad de los actos de gobierno) y <strong>federal</strong> (las provincias son autónomas).</p>
+<p>El poder se divide en tres: el <strong>Ejecutivo</strong> (presidente y vicepresidente, elegidos por cuatro años), el <strong>Legislativo</strong> (el Congreso: Cámara de Diputados y Senado, que hacen las leyes) y el <strong>Judicial</strong> (la Corte Suprema y los tribunales, que aplican las leyes). Así ningún poder puede abusar de los otros.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Forma de gobierno: representativa, republicana y federal.</li>
+<li>Ejecutivo, Legislativo y Judicial.</li>
+<li>La división de poderes evita el abuso.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=92" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 92 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>organigrama</strong> de los tres poderes con sus funciones.</li>
+<li>Buscá en la Constitución los artículos 14 y 19 y explicá qué derechos garantizan.</li>
+<li><strong>Lección oral:</strong> ¿por qué la división de poderes protege a los ciudadanos?</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué significa que el gobierno sea representativo, republicano y federal?</li>
+<li>¿Qué hace cada poder?</li>
+<li>¿Por qué es importante dividir el poder?</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=d-wzTDP8I9o" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/d-wzTDP8I9o/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=d-wzTDP8I9o"><small>Mundo Zamba</small>Zamba pregunta: ¿Qué son los tres poderes?</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=nmAInd35wZA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/nmAInd35wZA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=nmAInd35wZA"><small>TICMAS Educación</small>DIVISION DE PODERES Argentina ¿Cuáles son los tres poderes del Estado?</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Jehová es nuestro juez</strong></p>
+<p>Isaías dice: “Porque Jehová es nuestro juez, Jehová es nuestro legislador, Jehová es nuestro Rey” (Isaías 33:22). Solo Dios reúne todo el poder con perfecta justicia.</p>
+<p>Como el corazón humano es engañoso (Jeremías 17:9), conviene que el poder de los hombres esté dividido y controlado.</p>
+<p><strong>Para conversar:</strong> ¿Por qué no es bueno que una sola persona tenga todo el poder?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · Ciudadanos que participan</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La participación ciudadana: el voto desde los 16 años, partidos, organizaciones y servicio a la comunidad</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Biciencias 7, pág. 90 del PDF</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Filipenses 3:20 · Mateo 5:14-16</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<p>En la Argentina el voto es <strong>universal, secreto y obligatorio</strong> desde los 18 años, y <strong>optativo</strong> para los jóvenes de 16 y 17. Votar es un derecho y una responsabilidad: conviene informarse, comparar propuestas y pensar en el bien común.</p>
+<p>Pero la participación no termina en el voto: los ciudadanos forman partidos políticos, asociaciones vecinales, cooperativas, clubes, ONG e iglesias que sirven a la comunidad. También pueden presentar proyectos (iniciativa popular) o ser consultados (consulta popular). Los cristianos somos <strong>ciudadanos de dos reinos</strong>: servimos a nuestro país sabiendo que nuestra ciudadanía definitiva está en los cielos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Voto universal, secreto y obligatorio; optativo a los 16 y 17.</li>
+<li>Partidos, organizaciones, cooperativas e iglesias.</li>
+<li>Iniciativa y consulta popular.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Biciencias_7.pdf#page=90" target="_blank" rel="noopener"><b>Libro</b> · Biciencias 7<small>pág. 90 del PDF · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Investigá con tu familia una organización de tu barrio que sirve a la comunidad y hacé una <strong>entrevista</strong> a alguien que participa.</li>
+<li>Escribí una <strong>propuesta</strong> para mejorar tu barrio como si fueras candidato a la junta comunal.</li>
+<li>Proyecto familiar: hagan juntos un servicio concreto a un vecino (visitar, ayudar, cocinar).</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué características tiene el voto en la Argentina?</li>
+<li>Nombrá tres formas de participar además de votar.</li>
+<li>¿Qué significa ser «ciudadanos de dos reinos»?</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=10iozOZpoYo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/10iozOZpoYo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=10iozOZpoYo"><small>Canal Siete</small>Informe: La reforma constitucional de 1994 - 40 Años de Democracia</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La luz del mundo</strong></p>
+<p>“Mas nuestra ciudadanía está en los cielos, de donde también esperamos al Salvador, al Señor Jesucristo” (Filipenses 3:20).</p>
+<p>Mientras tanto, Jesús nos llama a ser luz en la ciudad: “Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos” (Mateo 5:16).</p>
+<p><strong>Para conversar:</strong> ¿Cómo puede tu familia ser luz en tu barrio?</p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · Un siglo en perspectiva</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Integradora anual: el siglo XX en el mundo y en la Argentina, la economía global y la ciudadanía</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 7, págs. 212-275</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Daniel 2:20-21 · Apocalipsis 21:5</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<p>Recorrimos un siglo intenso: los totalitarismos y la Segunda Guerra Mundial, el Holocausto, la Guerra Fría y la caída del Muro; en la Argentina, los golpes de Estado, el peronismo, la última dictadura, Malvinas y la recuperación de la democracia; y el mundo globalizado de hoy, con sus cadenas de producción, sus servicios y sus industrias.</p>
+<p>La historia enseña que el poder sin límites termina en abuso, que el odio destruye pueblos enteros y que la libertad es frágil. También muestra a hombres y mujeres valientes que defendieron la verdad, protegieron al débil y construyeron la paz. Detrás de todo, la Biblia nos recuerda que Dios gobierna la historia y la conduce hacia el día en que Cristo hará nuevas todas las cosas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Mundo: totalitarismos, Segunda Guerra, Guerra Fría, globalización.</li>
+<li>Argentina: 1930, 1946, 1955, 1976, 1982, 1983, 2001.</li>
+<li>Ciudadanía: derechos, Constitución y participación.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/septimo/Yo_amo_aprender_7.pdf#page=215" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 7<small>págs. 212-275 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Terminá tu <strong>línea de tiempo del siglo XX</strong> y presentala en una exposición oral de cinco minutos.</li>
+<li>Elegí el personaje del año que más te enseñó (Bonhoeffer, Corrie ten Boom, Illia, un veterano, una Abuela…) y escribí por qué.</li>
+<li>Resolvé la integradora anual.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué tema del año te pareció más importante? ¿Por qué?</li>
+<li>¿Qué aprendiste sobre la democracia?</li>
+<li>¿Qué aprendiste de Dios al estudiar la historia?</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=4Y1obTLM2EI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/4Y1obTLM2EI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=4Y1obTLM2EI"><small>Cadena 3 Argentina</small>ALFONSÍN y el REGRESO a la DEMOCRACIA | EL PRESIDENTE | Capítulo 1</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=2-9wuGlZdq8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/2-9wuGlZdq8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=2-9wuGlZdq8"><small>FlexFlix Kids en Español</small>¿Qué es la Globalización? | Videos Educativos Aula365</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Él quita reyes, y pone reyes</strong></p>
+<p>“Sea bendito el nombre de Dios de siglos en siglos, porque suyos son el poder y la sabiduría. Él muda los tiempos y las edades; quita reyes, y pone reyes” (Daniel 2:20-21).</p>
+<p>La historia tiene un final lleno de esperanza: “Y el que estaba sentado en el trono dijo: He aquí, yo hago nuevas todas las cosas” (Apocalipsis 21:5).</p>
+<p><strong>Para conversar:</strong> ¿Cómo te ayuda saber que Dios gobierna la historia?</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Ciencias Sociales · 7.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Línea de tiempo general:</strong> 1939, 1945, 1989, 1930, 1946, 1955, 1976, 1982, 1983, 2001.</li>
+<li><strong>Mundo:</strong> elegí los totalitarismos, la Segunda Guerra o la Guerra Fría y explicá causas y consecuencias.</li>
+<li><strong>Argentina:</strong> ¿por qué decimos que entre 1930 y 1983 hubo inestabilidad política?</li>
+<li><strong>Democracia:</strong> ¿qué cambió desde 1983? Nombrá dos hechos importantes.</li>
+<li><strong>Economía global:</strong> explicá qué es la globalización y qué es un circuito productivo.</li>
+<li><strong>Ciudadanía:</strong> ¿qué significa que nuestro gobierno sea representativo, republicano y federal? Nombrá los tres poderes.</li>
+<li><strong>Derechos humanos:</strong> ¿cuándo se proclamaron y en qué se basa la dignidad de toda persona?</li>
+<li><strong>Mirada bíblica:</strong> elegí un tema del año y explicá qué te enseñó sobre Dios, con un versículo.</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>El Estado controla todo: partido único, líder, propaganda, persecución de opositores.</li>
+<li>Fascismo: Italia, Mussolini · estalinismo: URSS, Stalin · nazismo: Alemania, Hitler.</li>
+<li>1939 · Polonia · 1945.</li>
+<li>Eje: Alemania, Italia, Japón · Aliados: Gran Bretaña, Francia, URSS, EE.UU.</li>
+<li>El asesinato planificado de seis millones de judíos; personas que arriesgaron su vida para salvarlos, como Corrie ten Boom.</li>
+<li>Que es necesario obedecer a Dios antes que a los hombres.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>EE.UU. y la URSS; nunca pelearon directamente entre ellos.</li>
+<li>Capitalismo: propiedad privada, elecciones · comunismo: propiedad estatal, partido único.</li>
+<li>Cayó el Muro de Berlín.</li>
+<li>Elecciones manipuladas por los conservadores: votos robados, urnas cambiadas, amenazas.</li>
+<li>Derechos laborales, voto femenino, industria · persecución de opositores y control de la prensa.</li>
+<li>Que no hay que retener el pago del trabajador.</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>1922 Mussolini · 1933 Hitler · 1939 y 1945 Segunda Guerra · 1961 Muro · 1989 caída · 1930 golpe · 1946 Perón · 1955 Libertadora · 1966 Onganía · 1976 dictadura.</li>
+<li>La crisis provocó desempleo y miedo; muchos dejaron de confiar en la democracia y apoyaron a líderes autoritarios.</li>
+<li>1930: Yrigoyen · 1955: Perón · 1966: Illia · 1976: María Estela Martínez de Perón.</li>
+<li>Atraer inversiones para petróleo, acero y autos · por su honestidad, la inversión en educación y la ley de medicamentos.</li>
+<li>El Estado usó el terror contra su pueblo: secuestros y desapariciones · reclamaron por sus hijos y buscaron a sus nietos.</li>
+<li>Se valoran datos históricos y la forma de la carta.</li>
+<li>Respuesta personal fundamentada.</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>Desde 1833 · el 2 de abril la Argentina desembarcó; el 14 de junio terminó la guerra con 649 caídos.</li>
+<li>El juicio civil a los jefes de la dictadura (1985), que fueron condenados.</li>
+<li>Suba descontrolada de precios · un peso valía un dólar.</li>
+<li>18 de julio.</li>
+<li>Límite para sacar dinero de los bancos · comedores, trueque, ayuda de iglesias.</li>
+<li>Que en las tinieblas nacerá su luz.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>Elecciones y transmisión pacífica del mando, nuevos derechos · pobreza, inflación, corrupción.</li>
+<li>Jefe de Gobierno, Legislatura y Poder Judicial · 15 divisiones con juntas elegidas por los vecinos.</li>
+<li>Mayor conexión entre países; productos importados, internet, noticias del mundo.</li>
+<li>Argentina, Brasil, Paraguay, Uruguay y Bolivia.</li>
+<li>Exporta soja, carne, autos · importa maquinarias, tecnología.</li>
+<li>Procurar la paz de la ciudad y orar por ella.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>1982 Malvinas · 1983 democracia · 1985 Juicio a las Juntas · 1989 hiperinflación y Menem · 1991 convertibilidad · 1994 reforma y AMIA · 2001 crisis.</li>
+<li>Alfonsín: democracia y juicio, crisis económica · Menem: estabilidad, privatizaciones, desempleo · De la Rúa: recesión y crisis de 2001.</li>
+<li>Motor, caja, chips y montaje en distintos países: cadena global de valor.</li>
+<li>En la Puna (triángulo del litio); se usa en baterías de autos eléctricos y celulares.</li>
+<li>Primaria (cultivo o tambo) → industrial (secado, molienda o pasteurización) → comercial (distribución y venta).</li>
+<li>Información, seguridad, garantía y reclamo · persuadir para comprar.</li>
+<li>Se valoran argumentos y ejemplos.</li>
+<li>Que la vida no consiste en la abundancia de bienes.</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>Reducir (comprar menos), reutilizar (frascos), reciclar (separar plástico y cartón).</li>
+<li>Terciario: maestra, médico, programador · primario: minero, tambero · secundario: panadero industrial.</li>
+<li>De base: acero, petroquímica · de consumo: alimentos, ropa.</li>
+<li>Materias primas, mercado, transporte, energía, trabajadores, beneficios del Estado.</li>
+<li>En el eje Rosario-La Plata y en Córdoba.</li>
+<li>Que vino a servir y a dar su vida en rescate por muchos.</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>1939-1945 Segunda Guerra · 1989 caída del Muro · 1930 golpe · 1946 Perón · 1955 Libertadora · 1976 dictadura · 1982 Malvinas · 1983 democracia · 2001 crisis.</li>
+<li>Se evalúan causas, desarrollo y consecuencias con datos.</li>
+<li>Se alternaron gobiernos elegidos y golpes militares (1930, 1943, 1955, 1962, 1966, 1976).</li>
+<li>Elecciones periódicas y transmisión pacífica; Juicio a las Juntas, reforma de 1994, crisis de 2001.</li>
+<li>Mayor conexión entre países · recorrido de un producto en etapas primaria, industrial y comercial.</li>
+<li>El pueblo gobierna por representantes, división de poderes, provincias autónomas · Ejecutivo, Legislativo y Judicial.</li>
+<li>En 1948; en que fue creada a imagen de Dios.</li>
+<li>Respuesta personal con un versículo pertinente.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>
