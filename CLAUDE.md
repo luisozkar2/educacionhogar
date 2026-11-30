@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Qué es este repositorio
 
-Sitio estático «Educación en el Hogar» (www.educacionhogar.com.ar) con planificaciones anuales para familias que educan en casa, con mirada cristiana. Hoy tiene **5.º y 6.º grado de primaria** y **8.º grado (1.º año de la NES, CABA)**. Se publica con GitHub Pages desde la rama `master`.
+Sitio estático «Educación en el Hogar» (www.educacionhogar.com.ar) con planificaciones anuales para familias que educan en casa, con mirada cristiana. Hoy tiene **5.º, 6.º y 7.º grado de primaria** y **8.º grado (1.º año de la NES, CABA)**. Se publica con GitHub Pages desde la rama `master`.
 
 No hay paso de compilación, gestor de paquetes, linter ni tests. Para ver una página, abrí el `.html` en el navegador. Para revisar un cambio visual, se puede sacar una captura con Edge sin ventana: `msedge.exe --headless=new --screenshot=... --window-size=1280,900 file:///...`. A veces el primer intento con un perfil nuevo no genera la imagen; repetirlo con el mismo `--user-data-dir` suele funcionar.
 
@@ -73,7 +73,7 @@ Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), ta
   - 5.º: *Yo amo aprender 5* (principal) y *Yo amo enseñar 5*, con Siempre Aprendo 5 (Manual y Carpeta) y Triárea 5.
   - 6.º: *Polimanual Miniaturas 6* (libro de estudio y carpeta de actividades de Lengua, Matemática, Ciencias Sociales y Ciencias Naturales) como libros principales, con *Yo amo aprender 6* y *Yo amo enseñar 6* como complemento. Las actividades de cada semana remiten a la carpeta, y las evaluaciones suman sus evaluaciones por capítulo o bimestrales y sus «Repasando, ando…». Cada materia descarga solo su libro y su carpeta (`descargas_area()` en `sexto/grado.py`).
   - 7.º: *Yo amo aprender 7* y *Yo amo enseñar 7*, con *Ronda de palabras 7* (Lengua), *Matetubers 7* (Matemática) y *Biciencias 7* (Sociales y Naturales).
-- **Se generan** con `python -I generar.py <grado> lengua matematica sociales naturales ingles`, en `C:\wks_planificacion\herramientas\generador_primaria\` (`<grado>` es `quinto`, `sexto` o `septimo`). El generador crea la carpeta del grado si no existe.
+- **Se generan** con `python -I generar.py <grado> lengua matematica sociales naturales ingles`, en `C:\wks_homeschool\educacionhogar\herramientas\generador_primaria\` (`<grado>` es `quinto`, `sexto` o `septimo`). El generador crea la carpeta del grado si no existe.
   - Cada grado es una carpeta con `grado.py` (`GRADO`, `CARPETA`, `PAGINA`, `BIB`, `LIBROS`, `DESCARGAS`, `NOTAS_DEF`, `MATERIAS`) y un módulo por materia (`MATERIA`, `SEMANAS` y `EVALUACIONES`).
   - Se edita el `.py` y se regenera, **no** el HTML.
   - Antes de generar, `python -I verificar.py <grado> <materia>` comprueba las imágenes de Commons y los videos (oEmbed) y llena `videos_cache.json`. `buscar_videos.py` y `buscar_imagenes.py` ayudan a buscar.
@@ -105,7 +105,7 @@ Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), ta
 
 Así se sumó 7.º (`septimo`):
 
-1. Copiar el material original a `C:\wks_planificacion\material_original\primaria\<grado>\`.
+1. Copiar el material original a `C:\wks_homeschool\educacionhogar\material_original\primaria\<grado>\`.
 2. Copiar los PDF que se publican a `bibliografia/primaria/<grado>/`, con nombres sin espacios (menos de 100 MB cada uno).
 3. En el generador, crear la carpeta `<grado>/` con su `grado.py` (tomando `septimo/grado.py` de modelo): `GRADO`, `CARPETA = "primaria/<grado>"`, `BIB`, `LIBROS` (archivo, nombre y desfase de página), `DESCARGAS`, `NOTAS_DEF` y `MATERIAS`.
 4. Escribir los cinco módulos de materia, verificar y generar.
@@ -226,9 +226,12 @@ Criterios de los textos:
 
 ## Carpeta de trabajo (fuera del repo)
 
+`C:\wks_homeschool\educacionhogar\` es otro repositorio git (`github.com/luisozkar2/educacionhogar`), con su propio `CLAUDE.md` sobre las herramientas y el generador. Este repositorio está adentro, pero no es un submódulo: no se agrega desde el de afuera.
+
 ```
-C:\wks_planificacion\
-  planificaciones-8vo\          este repositorio
+C:\wks_homeschool\educacionhogar\
+  CLAUDE.md                     guía de la carpeta de trabajo y del generador de primaria
+  planificaciones\              este repositorio
   herramientas\
     generador_primaria\         generar.py, verificar.py, buscar_*.py, quinto\, sexto\, septimo\, videos_cache.json
     video_tutorial\             generador del video tutorial (ver su LEEME.txt) y el .mp4 armado
@@ -246,10 +249,10 @@ Otros originales de 8.º (Lengua, Matemática, Biología, Música, Arte) están 
 - **Archivos:** `recursos/video/Como_usar_la_plataforma.mp4` (3:35, 1920×1080, unos 14 MB) y `recursos/video/portada_video.jpg`.
 - **Es viejo:** es anterior a Lengua, Matemática, Biología, Música y Arte, y a la reorganización. Conviene regenerarlo.
 
-Se genera con `C:\wks_planificacion\herramientas\video_tutorial\generador\` (ver su `LEEME.txt`):
+Se genera con `C:\wks_homeschool\educacionhogar\herramientas\video_tutorial\generador\` (ver su `LEEME.txt`):
 
 1. **`escenas.json`:** una entrada por escena, con `texto`, `voz`, `url` (ruta relativa al repo, por ejemplo `secundaria/octavo/historia.html`) y opciones de resaltado.
-2. **`node capturar.mjs C:/wks_planificacion/planificaciones-8vo frames`:** saca una captura por escena con Edge (CDP).
+2. **`node capturar.mjs C:/wks_homeschool/educacionhogar/planificaciones frames`:** saca una captura por escena con Edge (CDP).
 3. **`python narrar_neural.py [voz] [velocidad]`:** narración con `edge-tts`. La voz es `es-AR-TomasNeural` a `-4%`.
 4. **`bash armar.sh <salida.mp4>`:** une imágenes y audio con ffmpeg (instalado con winget en `%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg_*`, no está en el PATH).
 
