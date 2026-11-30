@@ -39,7 +39,7 @@ recursos/
 - Para mover o renombrar archivos usá `git mv`: así se conserva el historial y los PDF no se vuelven a subir.
 - `.gitignore` excluye `recursos/tutoras/*.jpeg` y `recursos/tutoras/nuevas fotos/`, las fotos originales de las tutoras. No hay que subirlas: algunas son capturas del celular con la interfaz de WhatsApp.
 - Las advertencias de git sobre LF/CRLF son normales y no requieren acción. El aviso «Large files detected» de GitHub también: es solo una advertencia mientras cada archivo pese menos de 100 MB.
-- GitHub no acepta archivos de más de 100 MB. Si un PDF los pasa, se comprime con PyMuPDF (`doc.rewrite_images(dpi_threshold=160, dpi_target=150, quality=70)` y `save(garbage=3, deflate=True)`), como se hizo con *Mandioca Nacional 6*.
+- GitHub no acepta archivos de más de 100 MB. Si un PDF los pasa, se comprime con PyMuPDF (`doc.rewrite_images(dpi_threshold=160, dpi_target=150, quality=70)` y `save(garbage=3, deflate=True)`), como se hizo con los libros de Polimanual de 6.º (de 68 a 16 MB, sin perder legibilidad).
 
 ## Enlaces viejos (`404.html`)
 
@@ -71,7 +71,7 @@ Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), ta
 - **Guía:** los NAP y el Diseño Curricular de cada grado.
 - **Libros:**
   - 5.º: *Yo amo aprender 5* (principal) y *Yo amo enseñar 5*, con Siempre Aprendo 5 (Manual y Carpeta) y Triárea 5.
-  - 6.º: *Yo amo aprender 6* y *Yo amo enseñar 6*, con *Mandioca Nacional 6*.
+  - 6.º: *Polimanual Miniaturas 6* (libro de estudio y carpeta de actividades de Lengua, Matemática, Ciencias Sociales y Ciencias Naturales) como libros principales, con *Yo amo aprender 6* y *Yo amo enseñar 6* como complemento. Las actividades de cada semana remiten a la carpeta, y las evaluaciones suman sus evaluaciones por capítulo o bimestrales y sus «Repasando, ando…». Cada materia descarga solo su libro y su carpeta (`descargas_area()` en `sexto/grado.py`).
   - 7.º: *Yo amo aprender 7* y *Yo amo enseñar 7*, con *Ronda de palabras 7* (Lengua), *Matetubers 7* (Matemática) y *Biciencias 7* (Sociales y Naturales).
 - **Se generan** con `python -I generar.py <grado> lengua matematica sociales naturales ingles`, en `C:\wks_planificacion\herramientas\generador_primaria\` (`<grado>` es `quinto`, `sexto` o `septimo`). El generador crea la carpeta del grado si no existe.
   - Cada grado es una carpeta con `grado.py` (`GRADO`, `CARPETA`, `PAGINA`, `BIB`, `LIBROS`, `DESCARGAS`, `NOTAS_DEF`, `MATERIAS`) y un módulo por materia (`MATERIA`, `SEMANAS` y `EVALUACIONES`).
@@ -86,7 +86,8 @@ Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), ta
 - **Desfase de páginas** (página del PDF respecto de la impresa):
   - *Yo amo aprender*: + 3.
   - Siempre Aprendo Manual: + 2.
-  - Triárea y *Mandioca*: la misma página del PDF.
+  - Triárea: la misma página del PDF.
+  - *Polimanual 6*: Lengua y carpeta de Matemática, la misma página; libros de Matemática, Sociales y Naturales y carpetas de Lengua, Sociales y Naturales, + 2. El índice de la carpeta de Matemática no coincide con sus páginas: se citan las páginas reales.
   - *Ronda de palabras 7*: − 4. *Matetubers 7*: + 2.
   - *Biciencias 7*: el escaneo tiene las páginas desordenadas, así que se cita directamente la página del PDF (la etiqueta dice «pág. N del PDF»).
   - *Way to Go! 2*: la página impresa coincide con la del PDF.
@@ -97,7 +98,7 @@ Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), ta
   - 7.º usa *Way to Go! 2* (Student's Book y Workbook), la serie oficial y gratuita de 7.º grado del Ministerio de Educación de Colombia. **No se aloja**: los PDF pesan entre 58 y 260 MB, así que `LIBROS` y `descargas` usan la URL oficial de Colombia Aprende (`generar.py` reconoce las rutas que empiezan con `https://` y las enlaza en una pestaña nueva). El módulo 2 (bullying escolar) se adaptó a la familia, el barrio, el club y la iglesia.
   - Los audios son los enlaces bit.ly oficiales. Los versículos van en inglés (King James, dominio público) y en español (RVR1960).
 - **Circuito de lectura (Lengua):** solo se enlazan textos de dominio público en Wikisource. Narnia y las biografías de misioneros tienen derechos vigentes: se recomiendan, sin PDF.
-- **Contenido excluido por pedido de las familias:** los capítulos de reproducción y sexualidad (ESI; en 7.º, los capítulos 7 a 9 de *Biciencias*) y los relatos de terror: «La pata de mono» (*Yo amo aprender 6*), el capítulo 6 de *Yo amo aprender 7* («De monstruos y sombras»), la Ronda 2 de *Ronda de palabras 7* y «La procesión de los cien fantasmas» (Ronda 1). *El fantasma de Canterville* sí se usa: es una parodia humorística con un final de compasión y oración.
+- **Contenido excluido por pedido de las familias:** los capítulos de reproducción y sexualidad (ESI; en 6.º, el capítulo 4 de *Polimanual · Naturales*, su experiencia 4 y las consignas 4 a 7 de su evaluación del segundo bimestre; en 7.º, los capítulos 7 a 9 de *Biciencias*) y los relatos de terror: «La pata de mono» (*Yo amo aprender 6*), el capítulo 6 de *Yo amo aprender 7* («De monstruos y sombras»), la Ronda 2 de *Ronda de palabras 7* y «La procesión de los cien fantasmas» (Ronda 1). *El fantasma de Canterville* sí se usa: es una parodia humorística con un final de compasión y oración.
 - Las páginas de primaria no tienen tutoras ni WhatsApp.
 
 ### Sumar un grado
