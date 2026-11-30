@@ -90,6 +90,15 @@ section.bloque{padding:70px 0 0}
 .paso b{display:block;font-family:Fredoka;font-weight:600;font-size:19px}
 .paso span{font-size:15px;color:var(--muted)}
 
+/* video tutorial (dentro de «Cómo trabajamos») */
+.tutorial{background:var(--card);border-radius:var(--radius);border-top:8px solid var(--gold);padding:8px 34px 28px;margin-top:28px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);scroll-margin-top:80px}
+.tutorial h3{font-family:Fredoka;font-weight:600;font-size:26px;margin:22px 0 4px}
+.tutorial p{margin:0 0 16px;color:var(--muted)}
+.tutorial video{display:block;width:100%;border-radius:14px;background:var(--dark);aspect-ratio:16/9}
+.tutorial .bajar{display:inline-block;margin-top:14px;font-weight:800;font-size:15px;color:var(--acc);text-decoration:none}
+.tutorial .bajar:hover{text-decoration:underline}
+@media (max-width:640px){.tutorial{padding:4px 16px 20px}}
+
 /* mirada bíblica */
 .biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:var(--radius);padding:28px 30px;position:relative}
 .biblia:before{content:"🕊️";position:absolute;top:-20px;left:22px;font-size:28px;background:var(--biblia);border-radius:50%;padding:0 6px}
@@ -169,6 +178,7 @@ footer a{color:var(--acc);font-weight:700}
     <div class="botones">
       <a class="btn oro" href="#niveles">Elegí el grado →</a>
       <a class="btn claro" href="#semana">¿Cómo trabajamos?</a>
+      <a class="btn claro" href="#como-usar">▶ Mirá cómo se usa (3 min)</a>
     </div>
   </div>
 </header>
@@ -269,6 +279,15 @@ footer a{color:var(--acc);font-weight:700}
       <div class="paso"><span class="ico">🕊️</span><div><b>Mirada bíblica</b><span>Un texto breve y una pregunta para conversar en familia.</span></div></div>
       <div class="paso"><span class="ico">📝</span><div><b>Evaluaciones</b><span>Pruebas periódicas y una integradora, con claves de corrección para el adulto.</span></div></div>
       <div class="paso"><span class="ico">📥</span><div><b>Bibliografía</b><span>Libros y fichas en PDF para descargar o imprimir.</span></div></div>
+    </div>
+    <div class="tutorial" id="como-usar">
+      <h3>🎬 Cómo usar la plataforma</h3>
+      <p>En 3 minutos: cómo elegir el grado, qué hay en cada materia, cómo descargar los libros y cómo se recorre cada semana.</p>
+      <video controls preload="metadata" poster="recursos/video/portada_video.jpg">
+        <source src="recursos/video/Como_usar_la_plataforma.mp4" type="video/mp4">
+        Tu navegador no puede reproducir el video. <a href="recursos/video/Como_usar_la_plataforma.mp4">Descargalo acá</a>.
+      </video>
+      <a class="bajar" href="recursos/video/Como_usar_la_plataforma.mp4" download>📥 Descargar el video (10 MB)</a>
     </div>
   </section>
 

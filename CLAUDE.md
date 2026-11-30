@@ -123,7 +123,7 @@ Así se sumó 7.º (`septimo`):
   - Cada materia dice en `tutoras` qué claves la atienden, y en `materia` cómo se nombra en el mensaje: «Hola, necesito ayuda para la materia: {materia}, me podes ayudar?» (texto pedido así, sin tilde en «podes»).
   - Los números van solo con dígitos: 54 + 9 + característica sin 0 + número sin el 15.
   - Si dos tutoras con el mismo nombre corto atienden la misma materia, hay que distinguirlas.
-- **Video y enlaces:** la sección `#como-usar` muestra el video tutorial (`../../recursos/video/`); el botón y la descripción indican su duración y tamaño. Al final está el enlace `.staff-link` a `tutoras.html`, y «← Elegir otro grado» vuelve a la portada.
+- **Video y enlaces:** el botón «▶ ¿Primera vez? Mirá cómo se usa» del encabezado lleva al video tutorial de la portada (`../../index.html#como-usar`). Al final está el enlace `.staff-link` a `tutoras.html`, y «← Elegir otro grado» vuelve a la portada.
 
 ### Staff de tutoras (`secundaria/octavo/tutoras.html`)
 
@@ -244,20 +244,21 @@ C:\wks_homeschool\educacionhogar\
 
 Otros originales de 8.º (Lengua, Matemática, Biología, Música, Arte) están en `Escritorio\PLANIFICACION 8tvo\`.
 
-## Video tutorial (8.º)
+## Video tutorial (portada)
 
-- **Archivos:** `recursos/video/Como_usar_la_plataforma.mp4` (3:35, 1920×1080, unos 14 MB) y `recursos/video/portada_video.jpg`.
-- **Es viejo:** es anterior a Lengua, Matemática, Biología, Música y Arte, y a la reorganización. Conviene regenerarlo.
+- **Archivos:** `recursos/video/Como_usar_la_plataforma.mp4` (2:44, 1920×1080, unos 10 MB) y `recursos/video/portada_video.jpg` (la escena del título, a 1280×720).
+- **Dónde está:** en la portada, dentro de «Cómo trabajamos» (`div.tutorial#como-usar`), con un botón en el encabezado. El inicio de 8.º enlaza ahí.
+- **Qué muestra:** es general. Recorre la portada, el inicio de 5.º y la plataforma de Ciencias Sociales de 5.º, y termina con los botones de WhatsApp de las tutoras de 8.º. Si cambia el recorrido de las semanas o los selectores de esas páginas, conviene regenerarlo.
 
 Se genera con `C:\wks_homeschool\educacionhogar\herramientas\video_tutorial\generador\` (ver su `LEEME.txt`):
 
-1. **`escenas.json`:** una entrada por escena, con `texto`, `voz`, `url` (ruta relativa al repo, por ejemplo `secundaria/octavo/historia.html`) y opciones de resaltado.
-2. **`node capturar.mjs C:/wks_homeschool/educacionhogar/planificaciones frames`:** saca una captura por escena con Edge (CDP).
+1. **`escenas.json`:** una entrada por escena, con `texto`, `voz`, `url` (ruta relativa al repo, por ejemplo `primaria/quinto/sociales.html`) y opciones de resaltado. Las escenas de título (`"tipo":"titulo"`) llevan `chip`, `titulo`, `sub`, `etiquetas` y `deco`.
+2. **`node capturar.mjs C:/wks_homeschool/educacionhogar/planificaciones frames`:** saca una captura por escena con Edge (CDP). Inicia la sesión sola: carga en `sessionStorage` el `HASH` de `acceso.js`, así que no hace falta la contraseña. Antes de correrlo, borrá `frames/*.png`, `audio/*.wav` y `seg/*`: `armar.sh` usa todas las capturas que encuentre.
 3. **`python narrar_neural.py [voz] [velocidad]`:** narración con `edge-tts`. La voz es `es-AR-TomasNeural` a `-4%`.
 4. **`bash armar.sh <salida.mp4>`:** une imágenes y audio con ffmpeg (instalado con winget en `%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg_*`, no está en el PATH).
 
 Después de armarlo:
 
-- copialo a `recursos/video/` y regenerá la portada;
-- actualizá la duración y el tamaño en `secundaria/octavo/index.html`;
+- copialo a `recursos/video/` y regenerá `portada_video.jpg` desde `frames/escena_01.png`;
+- actualizá la duración y el tamaño en `index.html` (el botón del encabezado y el bloque `#como-usar`) y la duración en el botón de `secundaria/octavo/index.html`;
 - en la narración, escribí las palabras como se pronuncian («uatsap»).
