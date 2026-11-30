@@ -4,20 +4,18 @@ Herramientas, material original y documentos del sitio **Educación en el Hogar*
 
 Hoy el sitio tiene **5.º, 6.º y 7.º grado de primaria** (Lengua, Matemática, Ciencias Sociales, Ciencias Naturales e Inglés) y **8.º grado** (1.º año de la NES, CABA, con nueve materias y un staff de tutoras).
 
-## Dos repositorios
+## Un solo repositorio
 
-| Carpeta | Repositorio | Qué tiene |
-|---|---|---|
-| `educacionhogar/` (este) | `luisozkar2/educacionhogar` (privado) | Generadores, PDF originales y documentos |
-| `planificaciones/` | `luisozkar2/planificaciones-8vo` | El sitio publicado con GitHub Pages desde `master` |
+Todo vive en este repositorio privado, en la rama `master`. La carpeta `planificaciones/` es el sitio. Su historial, que antes estaba en el repo `planificaciones-8vo` (hoy en desuso), se incorporó acá.
 
-`planificaciones/` está dentro de esta carpeta, pero es otro repositorio y no es un submódulo: `.gitignore` lo excluye. Los cambios del sitio se versionan y se suben desde esa carpeta.
+**Publicación:** cada push a `master` que cambia algo en `planificaciones/` dispara la Action [Publicar el sitio](.github/workflows/publicar-sitio.yml), que sube **solo esa carpeta** a GitHub Pages. Las herramientas, el material original y los documentos no se publican.
 
 ## Estructura
 
 ```
 educacionhogar/
-  planificaciones/          el sitio (otro repositorio, ver su CLAUDE.md)
+  .github/workflows/        publicar-sitio.yml: publica planificaciones/ en GitHub Pages
+  planificaciones/          el sitio (ver su CLAUDE.md)
   herramientas/
     generador_primaria/     genera las páginas de 5.º, 6.º y 7.º
     video_tutorial/         genera el video «Cómo usar la plataforma» de la portada

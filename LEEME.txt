@@ -1,7 +1,7 @@
 CARPETA DE TRABAJO · EDUCACIÓN EN EL HOGAR
 ==========================================
 
-planificaciones\           El sitio publicado (repositorio de GitHub). Ver su CLAUDE.md.
+planificaciones\           El sitio. Lo publica en GitHub Pages .github\workflows\publicar-sitio.yml. Ver su CLAUDE.md.
                            primaria\quinto, sexto, septimo, secundaria\octavo, bibliografia\, recursos\
 
 herramientas\

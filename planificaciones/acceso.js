@@ -4,7 +4,7 @@
    el usuario y la contraseña, lo manda a login.html.
 
    OJO: es solo una barrera visual. Los PDF, las fotos y el código siguen
-   accesibles con el enlace directo, y el repositorio de GitHub es público.
+   accesibles con el enlace directo (lo publicado en GitHub Pages es público).
 
    CAMBIAR LA CONTRASEÑA: reemplazar HASH por el SHA-256 (en hexadecimal) de
        usuario-en-minúsculas + ":" + contraseña + ":" + SAL

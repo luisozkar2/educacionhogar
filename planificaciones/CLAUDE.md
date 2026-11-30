@@ -2,9 +2,9 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Qué es este repositorio
+## Qué es esta carpeta
 
-Sitio estático «Educación en el Hogar» (www.educacionhogar.com.ar) con planificaciones anuales para familias que educan en casa, con mirada cristiana. Hoy tiene **5.º, 6.º y 7.º grado de primaria** y **8.º grado (1.º año de la NES, CABA)**. Se publica con GitHub Pages desde la rama `master`.
+Sitio estático «Educación en el Hogar» (www.educacionhogar.com.ar) con planificaciones anuales para familias que educan en casa, con mirada cristiana. Hoy tiene **5.º, 6.º y 7.º grado de primaria** y **8.º grado (1.º año de la NES, CABA)**. Es la carpeta `planificaciones/` del repositorio `educacionhogar` (ver el `CLAUDE.md` de la raíz) y se publica con GitHub Pages.
 
 No hay paso de compilación, gestor de paquetes, linter ni tests. Para ver una página, abrí el `.html` en el navegador. Para revisar un cambio visual, se puede sacar una captura con Edge sin ventana: `msedge.exe --headless=new --screenshot=... --window-size=1280,900 file:///...`. A veces el primer intento con un perfil nuevo no genera la imagen; repetirlo con el mismo `--user-data-dir` suele funcionar.
 
@@ -35,7 +35,8 @@ recursos/
 
 ## Publicación (git)
 
-- GitHub Pages publica lo que está en `master` (`origin` = `github.com/luisozkar2/planificaciones-8vo`). El usuario pide los commits y el push a `master`; hacé commit o push **solo cuando lo pida explícitamente** para ese cambio.
+- El repositorio es `C:\wks_homeschool\educacionhogar\` (`origin` = `github.com/luisozkar2/educacionhogar`, privado). Esta carpeta no tiene `.git` propio: los commits se hacen desde la raíz del repo.
+- Cada push a `master` que toca `planificaciones/` dispara la Action `.github/workflows/publicar-sitio.yml`, que publica solo esta carpeta en GitHub Pages. El usuario pide los commits y el push a `master`; hacé commit o push **solo cuando lo pida explícitamente** para ese cambio.
 - Para mover o renombrar archivos usá `git mv`: así se conserva el historial y los PDF no se vuelven a subir.
 - `.gitignore` excluye `recursos/tutoras/*.jpeg` y `recursos/tutoras/nuevas fotos/`, las fotos originales de las tutoras. No hay que subirlas: algunas son capturas del celular con la interfaz de WhatsApp.
 - Las advertencias de git sobre LF/CRLF son normales y no requieren acción. El aviso «Large files detected» de GitHub también: es solo una advertencia mientras cada archivo pese menos de 100 MB.
@@ -55,7 +56,7 @@ En noviembre de 2026 el sitio se reorganizó: antes todas las páginas estaban e
   - Para cambiarla, se reemplaza `HASH` en `acceso.js` (el comentario del archivo explica cómo calcularlo con Node).
   - Al cambiar el hash, todas las sesiones guardadas dejan de valer.
 - La sesión dura mientras el navegador está abierto (`sessionStorage`) o 30 días si se marca «Recordarme» (`localStorage`). «🔒 Cerrar sesión» llama a `cerrarSesion()`, que vuelve al `login.html` de la raíz.
-- **Es solo una barrera visual:** los PDF, las fotos y el HTML siguen accesibles con el enlace directo, y el repositorio de GitHub es público. Para seguridad real hay que mudar el sitio a un hosting con control en el servidor (por ejemplo, Cloudflare Pages con una función que pida las credenciales) y poner el repositorio en privado.
+- **Es solo una barrera visual:** los PDF, las fotos y el HTML siguen accesibles con el enlace directo (el repositorio es privado, pero lo publicado en Pages no). Para seguridad real hay que mudar el sitio a un hosting con control en el servidor (por ejemplo, Cloudflare Pages con una función que pida las credenciales).
 - `robots.txt` pide a los buscadores no indexar el sitio. `login.html` carga `acceso.js` con `window.ACCESO_LOGIN = true` para que no redirija; `404.html` no lo carga.
 - **Toda página nueva tiene que incluir** el `<script src=".../acceso.js">`. Las plataformas generadas lo heredan, porque el generador copia la cabecera de `secundaria/octavo/historia.html`.
 
@@ -224,14 +225,15 @@ Criterios de los textos:
   - Inglés: planificación y libros.
 - **Si agregás o quitás un PDF,** actualizá en la plataforma la lista `ul.descargas`, el tamaño de cada archivo y el texto del botón «Descargar todo (N archivos · X MB)». En primaria, se cambian `DESCARGAS` del `grado.py` y se regenera.
 
-## Carpeta de trabajo (fuera del repo)
+## El resto del repositorio (no se publica)
 
-`C:\wks_homeschool\educacionhogar\` es otro repositorio git (`github.com/luisozkar2/educacionhogar`), con su propio `CLAUDE.md` sobre las herramientas y el generador. Este repositorio está adentro, pero no es un submódulo: no se agrega desde el de afuera.
+`C:\wks_homeschool\educacionhogar\` es el repositorio completo, con su propio `CLAUDE.md` sobre las herramientas y el generador. Solo `planificaciones\` se publica.
 
 ```
 C:\wks_homeschool\educacionhogar\
-  CLAUDE.md                     guía de la carpeta de trabajo y del generador de primaria
-  planificaciones\              este repositorio
+  CLAUDE.md                     guía del repositorio y del generador de primaria
+  .github\workflows\            publicar-sitio.yml: publica planificaciones\ en GitHub Pages
+  planificaciones\              esta carpeta (el sitio)
   herramientas\
     generador_primaria\         generar.py, verificar.py, buscar_*.py, quinto\, sexto\, septimo\, videos_cache.json
     video_tutorial\             generador del video tutorial (ver su LEEME.txt) y el .mp4 armado

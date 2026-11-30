@@ -6,13 +6,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Carpeta de trabajo del proyecto «Educación en el Hogar» (www.educacionhogar.com.ar): planificaciones anuales para familias que educan en casa, con mirada cristiana. Todo el contenido está en español rioplatense con voseo («fijate», «armá»); mantené ese tono.
 
-Hay **dos repositorios git distintos**, uno dentro del otro:
+Es **un solo repositorio**: `C:\wks_homeschool\educacionhogar\` → `github.com/luisozkar2/educacionhogar` (privado), rama `master`.
 
-- `educacionhogar/` (esta carpeta) → `github.com/luisozkar2/educacionhogar` (privado). Versiona `herramientas/`, `material_original/` y `documentos/`. El `.gitignore` excluye `/planificaciones`, el perfil de Edge del video tutorial (`capturar.mjs` lo vuelve a crear) y `__pycache__/`. GitHub rechaza archivos de más de 100 MB: los PDF más pesados se comprimen con PyMuPDF (ver `planificaciones/CLAUDE.md`).
-- La carpeta vieja `C:\wks_planificacion\` es un backup: no se modifica.
-- `planificaciones/` → `github.com/luisozkar2/planificaciones-8vo`. Es **el sitio publicado** (GitHub Pages desde `master`). No es un submódulo: no hagas `git add planificaciones` desde esta carpeta.
+- `planificaciones/` es **una carpeta común** con el sitio, no un repositorio aparte (no tiene `.git` propio). Su historial anterior, del repo `planificaciones-8vo`, se incorporó con `git subtree`.
+- **Publicación:** la Action [.github/workflows/publicar-sitio.yml](.github/workflows/publicar-sitio.yml) publica en GitHub Pages **solo** `planificaciones/` cada vez que hay un push a `master` que la toca. `herramientas/`, `material_original/` y `documentos/` no se publican.
+- `.gitignore` excluye el perfil de Edge del video tutorial (`capturar.mjs` lo vuelve a crear) y `__pycache__/`; `planificaciones/.gitignore` excluye las fotos originales de las tutoras.
+- GitHub rechaza archivos de más de 100 MB: los PDF más pesados se comprimen con PyMuPDF (ver `planificaciones/CLAUDE.md`).
+- La carpeta vieja `C:\wks_planificacion\` es un backup: no se modifica. El repo `planificaciones-8vo` quedó en desuso.
 
-**Para cualquier cambio en el sitio, leé primero [planificaciones/CLAUDE.md](planificaciones/CLAUDE.md)**: tiene la estructura, las convenciones de rutas, el login, las plantillas de 8.º, el formato de primaria, los desfases de página de cada libro y el contenido excluido. Ese archivo se publica junto con el sitio (el repo es público).
+**Para cualquier cambio en el sitio, leé primero [planificaciones/CLAUDE.md](planificaciones/CLAUDE.md)**: tiene la estructura, las convenciones de rutas, el login, las plantillas de 8.º, el formato de primaria, los desfases de página de cada libro y el contenido excluido. Ese archivo se publica junto con el sitio.
 
 Hacé commit o push solo cuando el usuario lo pida explícitamente para ese cambio.
 
@@ -40,6 +42,6 @@ Se puede generar una sola materia (`python -I generar.py sexto sociales`); siemp
 ## Otras herramientas
 
 - `herramientas/octavo_historicos/`: scripts que armaron 8.º una sola vez. **No volver a correrlos**: pisan los cambios hechos a mano y escriben con rutas anteriores a la reorganización de noviembre de 2026. Sirven solo de referencia (textos de `mirada_biblica/`, lectura de PDF y Word).
-- `herramientas/video_tutorial/generador/`: video tutorial de 8.º (escenas → capturas con Edge → narración `edge-tts` → ffmpeg). Pasos en su `LEEME.txt` y en `planificaciones/CLAUDE.md`.
+- `herramientas/video_tutorial/generador/`: video tutorial de la portada (escenas → capturas con Edge → narración `edge-tts` → ffmpeg). Pasos en su `LEEME.txt` y en `planificaciones/CLAUDE.md`.
 - `material_original/`: los PDF tal como llegaron; no se modifican. Lo que se publica se copia a `planificaciones/bibliografia/` con nombres sin espacios ni tildes y de menos de 100 MB.
 - `documentos/Plan_escalar_plataforma.pdf`: plan para sumar todos los grados.
