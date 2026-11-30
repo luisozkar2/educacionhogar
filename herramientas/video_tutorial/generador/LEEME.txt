@@ -13,4 +13,9 @@ Todo se ejecuta dentro de esta carpeta (generador).
 
 Opciones de escenas.json: "ir" (selector al que bajar), "offset", "resaltar" (uno o varios selectores),
 "separado": true (un recuadro por elemento), "clic", "celular": true, "tipo": "titulo".
-Después de armar el video, copiarlo a planificaciones/recursos/video/ y actualizar duración y tamaño en secundaria/octavo/index.html.
+Antes de capturar, borrar frames/*.png, audio/*.wav y seg/* (armar.sh usa todas las capturas que encuentre).
+capturar.mjs inicia la sesión solo (usa el HASH de acceso.js); no hace falta la contraseña.
+Las escenas de título llevan "chip", "titulo", "sub", "etiquetas" y "deco".
+Después de armar el video, copiarlo a planificaciones/recursos/video/, regenerar portada_video.jpg desde
+frames/escena_01.png y actualizar duración y tamaño en planificaciones/index.html (#como-usar) y la duración
+en el botón de secundaria/octavo/index.html.

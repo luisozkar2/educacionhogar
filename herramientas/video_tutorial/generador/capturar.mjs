@@ -41,6 +41,12 @@ const evaluar = async expr => {
 };
 await cdp('Page.enable'); await cdp('Runtime.enable');
 
+// Sesión iniciada: acceso.js acepta en sessionStorage el mismo HASH que tiene guardado (no hace falta la contraseña)
+const HASH = readFileSync(join(SITIO, 'acceso.js'), 'utf8').match(/var HASH = "([0-9a-f]+)"/)[1];
+await cdp('Page.addScriptToEvaluateOnNewDocument', {
+  source: `try{sessionStorage.setItem('acceso8vo', JSON.stringify({h:'${HASH}'}))}catch(e){}`
+});
+
 async function ir(url, ancho, alto, escala, movil) {
   await cdp('Emulation.setDeviceMetricsOverride', { width: ancho, height: alto, deviceScaleFactor: escala, mobile: movil });
   eventos.length = 0;
@@ -94,8 +100,8 @@ for (const e of escenas) {
 .c{text-align:center;padding:0 60px}.chip{display:inline-block;background:#f2b632;color:#1d2233;font-weight:800;border-radius:99px;padding:6px 18px;font-size:18px;letter-spacing:.04em;text-transform:uppercase}
 h1{font-family:Fredoka,sans-serif;font-size:78px;margin:.3em 0 .15em;line-height:1.1}p{font-size:28px;color:#d6dcf0;margin:0}
 .mat{display:flex;gap:18px;justify-content:center;margin-top:44px}.mat span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:12px 22px;font-size:22px;font-weight:700}</style></head>
-<body><div class="deco">📚✏️🌎</div><div class="c"><span class="chip">8.º grado · 1.º año NES</span><h1>${e.titulo}</h1><p>${e.sub}</p>
-<div class="mat"><span>🏺 Historia 1</span><span>🌎 Geografía 1</span><span>⚖️ FEC 1</span></div></div></body></html>`);
+<body><div class="deco">${e.deco ?? '📚✏️🌎'}</div><div class="c"><span class="chip">${e.chip}</span><h1>${e.titulo}</h1><p>${e.sub}</p>
+<div class="mat">${(e.etiquetas || []).map(t => `<span>${t}</span>`).join('')}</div></div></body></html>`);
     await ir(pathToFileURL(html).href, 1280, 720, 1.5, false);
   } else if (e.celular) {
     // captura del celular y luego composición dentro de un marco de teléfono
