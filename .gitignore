@@ -4,9 +4,6 @@
 # Ada Library Information
 *.ali
 
-# El sitio es otro repositorio (planificaciones-8vo), anidado acá adentro
-/planificaciones
-
 # Perfil de Edge que usa capturar.mjs (caché del navegador, se regenera solo)
 herramientas/video_tutorial/generador/perfil-edge/
 
