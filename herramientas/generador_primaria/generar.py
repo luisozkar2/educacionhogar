@@ -18,6 +18,7 @@ e = lambda s: html.escape(s, quote=True)
 PRE = "../../"  # de primaria/<grado>/ a la raíz del sitio
 CACHE = json.loads((AQUI / "videos_cache.json").read_text(encoding="utf-8"))
 
+CUADERNO = "carpeta"   # 1.º a 3.º escriben en el «cuaderno»: el grado lo cambia en su grado.py
 TIPO_EVAL = {"mensual": "📝", "trimestral": "🏅", "anual": "🏆"}
 
 # ---------------------------------------------------------------- plantilla (de Historia) + variante primaria
@@ -53,15 +54,25 @@ section.prueba{background:#fffdf5}
 
 
 def pdf_link(clave, desde, hasta):
-    arch, nombre, desfase = LIBROS[clave]
+    """LIBROS[clave] = (archivo, nombre, desfase[, modo]).
+    modo "pdf": se cita la página del PDF · modo "fichas": desde/hasta son números de ficha, dos por página
+    (la página del PDF es desfase + (ficha + 1) // 2), como en el fichero de Súper Árbol 2."""
+    arch, nombre, desfase, *modo = LIBROS[clave]
+    modo = modo[0] if modo else ""
     pags = f"pág. {desde}" if desde == hasta else f"págs. {desde}-{hasta}"
-    if clave in ("TR", "BC"):
-        pags = f"pág. {desde} del PDF"
+    if clave in ("TR", "BC") or modo == "pdf":
+        pags = f"pág. {desde} del PDF" if desde == hasta else f"págs. {desde}-{hasta} del PDF"
+    if modo == "fichas":
+        return arch, nombre, (f"ficha {desde}" if desde == hasta else f"fichas {desde} a {hasta}"), desfase + (desde + 1) // 2
     return arch, nombre, pags, desde + desfase
 
 
 def libro_texto(libro):
     return " · ".join(f"{LIBROS[c][1]}, {pdf_link(c, a, b)[2]}" for c, a, b in libro)
+
+
+def donde_escribir():
+    return "el cuaderno" if CUADERNO == "cuaderno" else "la carpeta"
 
 
 def externo(f):
@@ -77,9 +88,10 @@ def libro_lista(libro):
     items = ""
     for c, a, b in libro:
         arch, nombre, pags, pag = pdf_link(c, a, b)
-        tipo = "Carpeta" if "Carpeta de" in nombre else "Libro"   # carpetas de actividades (Polimanual 6)
+        tipo = ("Carpeta" if "Carpeta de" in nombre else "Fichero" if "Fichero" in nombre   # carpetas de actividades (Polimanual 6)
+                else "Guía" if "Guía" in nombre else "Libro")                                # y fichero de Súper Árbol 2
         items += (f'<li><a href="{url_libro(arch)}#page={pag}" target="_blank" rel="noopener"><b>{tipo}</b> · {e(nombre)}'
-                  f"<small>{pags} · se abre en esa página</small></a></li>\n")
+                  f"<small>{pags} · {'se descarga el PDF: buscá esa página' if '/download/' in arch else 'se abre en esa página'}</small></a></li>\n")
     return f'<ul class="descargas">\n{items}</ul>\n'
 
 
@@ -125,7 +137,7 @@ def semana(n, s, ev):
                    ('<div class="recordar">\n<p>💡 Para recordar</p>\n<ul>\n' + "".join(f"<li>{r}</li>\n" for r in s["recordar"]) + "</ul>\n</div>\n" if s.get("recordar") else "") +
                    "<p>Leé también en el libro:</p>\n" + libro_lista(s["libro"]))
     out += seccion(f"actividades-s{n}", "✏️ Actividades", "<ul>\n" + "".join(f"<li>{a}</li>\n" for a in s["actividades"]) + "</ul>\n")
-    out += seccion(f"carpeta-s{n}", "📝 Para escribir en la carpeta", "<ol>\n" + "".join(f"<li>{q}</li>\n" for q in s["carpeta"]) + "</ol>\n")
+    out += seccion(f"carpeta-s{n}", f"📝 Para escribir en {donde_escribir()}", "<ol>\n" + "".join(f"<li>{q}</li>\n" for q in s["carpeta"]) + "</ol>\n")
     if s.get("videos"):
         out += seccion(f"videos-s{n}", "🎬 Videos" if len(s["videos"]) > 1 else "🎬 Video",
                        "".join(video(v) for v in s["videos"]) + "<p><em>Conviene que un adulto mire el video antes.</em></p>\n")
@@ -143,7 +155,7 @@ def evaluacion(ev, materia):
     a, b = ev["semanas"]
     return (f'<section id="p{ev["n"]}" class="level2 prueba">\n<h2 class="prueba">{TIPO_EVAL[ev["tipo"]]} {e(ev["titulo"])} · Semanas {a} a {b}</h2>\n'
             f'<p class="hoja"><span>{e(materia)} · {GRADO}</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>\n'
-            "<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>\n<ol>\n" +
+            f"<p>Resolvé en {donde_escribir()}, con letra clara. Leé cada consigna dos veces antes de responder.</p>\n<ol>\n" +
             "".join(f"<li>{c}</li>\n" for c in ev["consignas"]) + "</ol>\n</section>\n")
 
 
@@ -204,7 +216,7 @@ permitís <strong>descargar varios archivos</strong>, respondé que sí.""" if l
     rutina = M.get("rutina") or ("<p>El año tiene <strong>32 semanas</strong>. Una buena rutina es trabajar la materia <strong>tres veces por semana</strong>:</p>\n<ol>\n"
         "<li><strong>Primer día:</strong> leer «📖 Para leer» y las páginas del libro, mirar la imagen y el video.</li>\n"
         "<li><strong>Segundo día:</strong> hacer las «✏️ Actividades»: cuadros, mapas, entrevistas, collages, maquetas, lecciones orales.</li>\n"
-        "<li><strong>Tercer día:</strong> responder «📝 Para escribir en la carpeta» y conversar en familia sobre la «🕊️ Mirada bíblica».</li>\n</ol>")
+        f"<li><strong>Tercer día:</strong> responder «📝 Para escribir en {donde_escribir()}» y conversar en familia sobre la «🕊️ Mirada bíblica».</li>\n</ol>")
     notas = "".join(f"<li>{x}</li>\n" for x in M["notas"]) if M.get("notas") else NOTAS_DEF
     n_vid = sum(len(s.get("videos", [])) for s in S.values())
     intro = f"""<section id="intro" class="level2">

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Qué es esta carpeta
 
-Sitio estático «Educación en el Hogar» (www.educacionhogar.com.ar) con planificaciones anuales para familias que educan en casa, con mirada cristiana. Hoy tiene **5.º, 6.º y 7.º grado de primaria** y **8.º grado (1.º año de la NES, CABA)**. Es la carpeta `planificaciones/` del repositorio `educacionhogar` (ver el `CLAUDE.md` de la raíz) y se publica con GitHub Pages.
+Sitio estático «Educación en el Hogar» (www.educacionhogar.com.ar) con planificaciones anuales para familias que educan en casa, con mirada cristiana. Hoy tiene **2.º, 5.º, 6.º y 7.º grado de primaria** y **8.º grado (1.º año de la NES, CABA)**. Es la carpeta `planificaciones/` del repositorio `educacionhogar` (ver el `CLAUDE.md` de la raíz) y se publica con GitHub Pages.
 
 No hay paso de compilación, gestor de paquetes, linter ni tests. Para ver una página, abrí el `.html` en el navegador. Para revisar un cambio visual, se puede sacar una captura con Edge sin ventana: `msedge.exe --headless=new --screenshot=... --window-size=1280,900 file:///...`. A veces el primer intento con un perfil nuevo no genera la imagen; repetirlo con el mismo `--user-data-dir` suele funcionar.
 
@@ -15,6 +15,7 @@ Todo el contenido está en español rioplatense con voseo («fijate», «armá»
 ```
 index.html  login.html  404.html  acceso.js  robots.txt  CLAUDE.md  .gitignore
 primaria/
+  segundo/  index.html lengua.html matematica.html conocimiento.html ingles.html
   quinto/  index.html (inicio del grado) lengua.html matematica.html sociales.html naturales.html ingles.html
   sexto/  septimo/   (igual)                         ← GENERADAS: no se editan a mano
 secundaria/
@@ -22,8 +23,8 @@ secundaria/
            biologia.html musica.html arte.html ingles.html tutoras.html   ← se editan a mano
 bibliografia/
   comun/                        HM y VS (los usan varios grados)
-  primaria/comun/               NAP segundo ciclo, I Love Learning/Teaching 6 (5.º y 6.º)
-  primaria/quinto/  primaria/sexto/  primaria/septimo/
+  primaria/comun/               NAP primer y segundo ciclo, I Love Learning/Teaching 6 (5.º y 6.º)
+  primaria/segundo/  primaria/quinto/  primaria/sexto/  primaria/septimo/
   secundaria/octavo/<materia>/  historia, geografia, fec, lengua, matematica, biologia, musica, arte, ingles
 recursos/
   tutoras/web/                  fotos recortadas de las tutoras
@@ -31,7 +32,7 @@ recursos/
 ```
 
 - **Rutas relativas:** las páginas de `primaria/<grado>/` y `secundaria/octavo/` están dos niveles abajo: cargan `../../acceso.js` y enlazan `../../index.html`, `../../login.html` y `../../bibliografia/…`. Usá siempre rutas relativas con `index.html` explícito, para que funcionen en GitHub Pages, con el dominio propio y abriendo el archivo local.
-- **Nombres:** carpetas y archivos en minúscula, sin tildes ni espacios. Los grados por su nombre (`quinto`, `sexto`, `septimo`, `octavo`); las materias por su nombre corto (`lengua`, `sociales`…).
+- **Nombres:** carpetas y archivos en minúscula, sin tildes ni espacios. Los grados por su nombre (`segundo`, `quinto`, `sexto`, `septimo`, `octavo`); las materias por su nombre corto (`lengua`, `sociales`…).
 
 ## Publicación (git)
 
@@ -62,7 +63,7 @@ En noviembre de 2026 el sitio se reorganizó: antes todas las páginas estaban e
 
 ## Portada (`index.html`)
 
-Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), tarjetas de grado en `#niveles` (grilla de 2 × 2: enlazan a `primaria/quinto/index.html`, `primaria/sexto/index.html`, `primaria/septimo/index.html` y `secundaria/octavo/index.html`), cómo es una semana, mirada bíblica, acompañamiento (enlaza a `secundaria/octavo/tutoras.html`) y preguntas frecuentes. Si se suma un grado o una materia, actualizá su tarjeta y el contador de materias de la franja de números.
+Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), tarjetas de grado en `#niveles` (grilla de dos columnas: enlazan a `primaria/segundo/index.html`, `primaria/quinto/index.html`, `primaria/sexto/index.html`, `primaria/septimo/index.html` y `secundaria/octavo/index.html`), cómo es una semana, mirada bíblica, acompañamiento (enlaza a `secundaria/octavo/tutoras.html`) y preguntas frecuentes. Si se suma un grado o una materia, actualizá su tarjeta y el contador de materias de la franja de números.
 
 **Contador de visitas:** al final del `<body>`, la portada carga GoatCounter (sin cookies; panel privado en `https://educacionhogar.goatcounter.com`). Solo se cuenta la portada, y solo de quien ya ingresó (`acceso.js` redirige antes). No cuenta las visitas desde `localhost` ni desde archivos locales. Para contar otra página, copiale el mismo `<script data-goatcounter=…>`.
 
@@ -71,10 +72,11 @@ Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), ta
 - **Público:** familias que educan en casa (homeschool). Sin ejemplos escolares ni referencias a ESI; cristocéntrico, con citas de la Reina-Valera 1960.
 - **Guía:** los NAP y el Diseño Curricular de cada grado.
 - **Libros:**
+  - 2.º: *Yo amo aprender 2* (Lengua, Matemática y Conocimiento del Mundo), con *Súper Árbol verde limón 2* (Kapelusz; no trae Matemática) y su fichero, e *Iniciando la vida cristiana* (Cuaderno N.º 1) como guía para la familia. Las materias son cuatro: Lengua, Matemática, Conocimiento del Mundo (`conocimiento.html`) e Inglés. En `grado.py`, `CUADERNO = "cuaderno"` cambia «carpeta» por «cuaderno» en las páginas.
   - 5.º: *Yo amo aprender 5* (principal) y *Yo amo enseñar 5*, con Siempre Aprendo 5 (Manual y Carpeta) y Triárea 5.
   - 6.º: *Polimanual Miniaturas 6* (libro de estudio y carpeta de actividades de Lengua, Matemática, Ciencias Sociales y Ciencias Naturales) como libros principales, con *Yo amo aprender 6* y *Yo amo enseñar 6* como complemento. Las actividades de cada semana remiten a la carpeta, y las evaluaciones suman sus evaluaciones por capítulo o bimestrales y sus «Repasando, ando…». Cada materia descarga solo su libro y su carpeta (`descargas_area()` en `sexto/grado.py`).
   - 7.º: *Yo amo aprender 7* y *Yo amo enseñar 7*, con *Ronda de palabras 7* (Lengua), *Matetubers 7* (Matemática) y *Biciencias 7* (Sociales y Naturales).
-- **Se generan** con `python -I generar.py <grado> lengua matematica sociales naturales ingles`, en `C:\wks_homeschool\educacionhogar\herramientas\generador_primaria\` (`<grado>` es `quinto`, `sexto` o `septimo`). El generador crea la carpeta del grado si no existe.
+- **Se generan** con `python -I generar.py <grado> lengua matematica sociales naturales ingles`, en `C:\wks_homeschool\educacionhogar\herramientas\generador_primaria\` (`<grado>` es `segundo`, `quinto`, `sexto` o `septimo`; 2.º usa `lengua matematica conocimiento ingles`). El generador crea la carpeta del grado si no existe.
   - Cada grado es una carpeta con `grado.py` (`GRADO`, `CARPETA`, `PAGINA`, `BIB`, `LIBROS`, `DESCARGAS`, `NOTAS_DEF`, `MATERIAS`) y un módulo por materia (`MATERIA`, `SEMANAS` y `EVALUACIONES`).
   - Se edita el `.py` y se regenera, **no** el HTML.
   - Antes de generar, `python -I verificar.py <grado> <materia>` comprueba las imágenes de Commons y los videos (oEmbed) y llena `videos_cache.json`. `buscar_videos.py` y `buscar_imagenes.py` ayudan a buscar.
@@ -86,6 +88,7 @@ Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), ta
   - de cada semana: `imagen`, `recordar`, `audios`.
 - **Desfase de páginas** (página del PDF respecto de la impresa):
   - *Yo amo aprender*: + 3.
+  - *Súper Árbol verde limón 2*: + 2. Su **fichero** se cita por número de ficha (modo `"fichas"` en `LIBROS`: dos fichas por página, PDF = base + (ficha + 1) // 2; bases: Lengua 34, Matemática 74, Naturales 114, Sociales 126). *Iniciando la vida cristiana*: − 2.
   - Siempre Aprendo Manual: + 2.
   - Triárea: la misma página del PDF.
   - *Polimanual 6*: Lengua y carpeta de Matemática, la misma página; libros de Matemática, Sociales y Naturales y carpetas de Lengua, Sociales y Naturales, + 2. El índice de la carpeta de Matemática no coincide con sus páginas: se citan las páginas reales.
@@ -93,13 +96,14 @@ Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), ta
   - *Biciencias 7*: el escaneo tiene las páginas desordenadas, así que se cita directamente la página del PDF (la etiqueta dice «pág. N del PDF»).
   - *Way to Go! 2*: la página impresa coincide con la del PDF.
   - *I Love Learning 6* y *Leer y escuchar en Inglés*: + 3.
-- **Inglés:** la Ciudad no publicó libro de Inglés de 5.º.
+- **Inglés:** la Ciudad no publicó libro de Inglés de 2.º ni de 5.º.
+  - 2.º usa *Bunny Bonita* (guía del docente, con cada lección explicada en español: el «libro de teoría») y *Animales locos* del My ABC English Kit (juegos y actividades), material oficial y gratuito de Colombia Aprende (Ministerio de Educación de Colombia y British Council). **No se aloja**: sus derechos de reproducción están reservados. Se cita la página del PDF (modo `"pdf"`). La guía se enlaza por su ruta `wp-content/…`, que abre en el navegador; *Animales locos* y las flashcards solo tienen la ruta `download/…`, que descarga el archivo, y `generar.py` lo avisa en el enlace («se descarga el PDF: buscá esa página»). La explicación de cada semana está en español, con la pronunciación aproximada; las consignas, en inglés con la traducción al lado (función `h()` de `segundo/ingles.py`). Las cápsulas 4 a 6 (en el aula) se adaptan a la casa.
   - 5.º usa partes de *I Love Learning 6* y el cuadernillo *Leer y escuchar en Inglés 4.º*.
   - 6.º sigue *I Love Learning 6* completo, con *Leer y escuchar en Inglés 7.º*.
   - 7.º usa *Way to Go! 2* (Student's Book y Workbook), la serie oficial y gratuita de 7.º grado del Ministerio de Educación de Colombia. **No se aloja**: los PDF pesan entre 58 y 260 MB, así que `LIBROS` y `descargas` usan la URL oficial de Colombia Aprende (`generar.py` reconoce las rutas que empiezan con `https://` y las enlaza en una pestaña nueva). El módulo 2 (bullying escolar) se adaptó a la familia, el barrio, el club y la iglesia.
   - Los audios son los enlaces bit.ly oficiales. Los versículos van en inglés (King James, dominio público) y en español (RVR1960).
-- **Circuito de lectura (Lengua):** solo se enlazan textos de dominio público en Wikisource. Narnia y las biografías de misioneros tienen derechos vigentes: se recomiendan, sin PDF.
-- **Contenido excluido por pedido de las familias:** los capítulos de reproducción y sexualidad (ESI; en 6.º, el capítulo 4 de *Polimanual · Naturales*, su experiencia 4 y las consignas 4 a 7 de su evaluación del segundo bimestre; en 7.º, los capítulos 7 a 9 de *Biciencias*) y los relatos de terror: «La pata de mono» (*Yo amo aprender 6*), el capítulo 6 de *Yo amo aprender 7* («De monstruos y sombras»), la Ronda 2 de *Ronda de palabras 7* y «La procesión de los cien fantasmas» (Ronda 1). *El fantasma de Canterville* sí se usa: es una parodia humorística con un final de compasión y oración.
+- **Circuito de lectura (Lengua):** solo se enlazan textos de dominio público en Wikisource (en 2.º, Esopo y Andersen). Narnia y las biografías de misioneros tienen derechos vigentes: se recomiendan, sin PDF.
+- **Contenido excluido por pedido de las familias:** los capítulos de reproducción y sexualidad (ESI; en 6.º, el capítulo 4 de *Polimanual · Naturales*, su experiencia 4 y las consignas 4 a 7 de su evaluación del segundo bimestre; en 7.º, los capítulos 7 a 9 de *Biciencias*) y los relatos de terror: «La pata de mono» (*Yo amo aprender 6*), el capítulo 6 de *Yo amo aprender 7* («De monstruos y sombras»), la Ronda 2 de *Ronda de palabras 7* y «La procesión de los cien fantasmas» (Ronda 1). En 2.º: las historias que transcurren en la escuela (*Yo amo aprender 2 · Lengua*, págs. 36-39 y 59-61; fichas 19, 25-26 y 53-54 del fichero), la cápsula 11 de *Bunny Bonita* (Halloween) y la actividad 47 de *Animales locos* (la manzana envenenada); las leyendas con dioses (el mate, el Rey Mono) se leen como relatos de otra cultura, con una nota cristiana. *El fantasma de Canterville* sí se usa: es una parodia humorística con un final de compasión y oración.
 - Las páginas de primaria no tienen tutoras ni WhatsApp.
 
 ### Sumar un grado
@@ -213,8 +217,8 @@ Criterios de los textos:
 
 - Nombres sin espacios ni tildes. En 8.º, con el prefijo de su abreviatura (`VS_`, `HM_`, `NES_`).
 - **`comun/`:** VS y los 4 capítulos de HM. Cada archivo está una sola vez.
-- **`primaria/comun/`:** el NAP del segundo ciclo y los libros de Inglés *I Love Learning/Teaching 6*. En los `grado.py` se citan como `../comun/…`.
-- **`primaria/quinto/`, `primaria/sexto/` y `primaria/septimo/`:** libros, diseño curricular, NAP y cuadernillos de Inglés de cada grado.
+- **`primaria/comun/`:** los NAP del primer y del segundo ciclo y los libros de Inglés *I Love Learning/Teaching 6*. En los `grado.py` se citan como `../comun/…`.
+- **`primaria/segundo/`, `primaria/quinto/`, `primaria/sexto/` y `primaria/septimo/`:** libros, diseño curricular, NAP y cuadernillos de Inglés de cada grado.
 - **`secundaria/octavo/<materia>/`:**
   - Historia, Geografía y FEC: programa NES y libros complementarios.
   - Lengua: planificación, 16 capítulos del libro, 32 fichas, 6 diagnósticos y sus claves.
@@ -235,11 +239,11 @@ C:\wks_homeschool\educacionhogar\
   .github\workflows\            publicar-sitio.yml: publica planificaciones\ en GitHub Pages
   planificaciones\              esta carpeta (el sitio)
   herramientas\
-    generador_primaria\         generar.py, verificar.py, buscar_*.py, quinto\, sexto\, septimo\, videos_cache.json
+    generador_primaria\         generar.py, verificar.py, buscar_*.py, segundo\, quinto\, sexto\, septimo\, videos_cache.json
     video_tutorial\             generador del video tutorial (ver su LEEME.txt) y el .mp4 armado
     octavo_historicos\          generadores que armaron 8.º una sola vez: NO volver a correrlos (ver su LEEME.txt)
   material_original\
-    primaria\quinto, sexto, septimo           PDF tal como llegaron (libros, NAP, diseño curricular, HM)
+    primaria\segundo, quinto, sexto, septimo  PDF tal como llegaron (libros, NAP, diseño curricular, HM)
     secundaria\octavo\historia, geografia, fec, ingles
   documentos\                   Plan_escalar_plataforma.pdf (plan para sumar todos los grados)
 ```

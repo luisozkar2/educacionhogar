@@ -1,0 +1,3077 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="../../acceso.js"></script>
+<title>Conocimiento del Mundo 2 · 2.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#40c057; --u1s:#ebfbee;
+  --u2:#ff922b; --u2s:#fff4e6;
+  --u3:#4dabf7; --u3s:#e7f5ff;
+  --u4:#9775fa; --u4s:#f3f0ff;
+  --u5:#ff6b6b; --u5s:#ffe3e3;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">🌎 Conocimiento del Mundo 2</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>🌎</span><div><b>Conocimiento del Mundo</b><small>2.º grado · Primaria</small></div></div>
+  <a href="index.html">🎒 Materias de 2.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> Mi cuerpo y mi salud</a>
+<a class="nav-s" href="#s1"><i>1</i>¡Cómo crecí!</a>
+<a class="nav-s" href="#s2"><i>2</i>Huesos, músculos y dientes</a>
+<a class="nav-s" href="#s3"><i>3</i>Comer rico y sano</a>
+<a class="nav-s" href="#s4"><i>4</i>Me cuido y cuido el lugar donde vivo</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-s" href="#s5"><i>5</i>Cuando nos enfermamos</a>
+<a class="nav-s" href="#s6"><i>6</i>Las vacunas y el cuidado de todos</a>
+<a class="nav-u" href="#u2"><b>U2</b> La colonia y la luz</a>
+<a class="nav-s" href="#s7"><i>7</i>¿Quiénes vivían en la colonia?</a>
+<a class="nav-s" href="#s8"><i>8</i>La vida de todos los días en la colonia</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-s" href="#s9"><i>9</i>Faroles, velas y carretas</a>
+<a class="nav-s" href="#s10"><i>10</i>¡El pueblo quiere saber de qué se trata!</a>
+<a class="nav-s" href="#s11"><i>11</i>¿De dónde viene la luz?</a>
+<a class="nav-s" href="#s12"><i>12</i>Transparente, translúcido u opaco</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-u" href="#u3"><b>U3</b> Trabajos y servicios</a>
+<a class="nav-s" href="#s13"><i>13</i>Servicios que usamos todos los días</a>
+<a class="nav-s" href="#s14"><i>14</i>Gente que trabaja para todos</a>
+<a class="nav-s" href="#s15"><i>15</i>Viajar seguros y la bandera</a>
+<a class="nav-s" href="#s16"><i>16</i>Agua y energía</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-s" href="#s17"><i>17</i>¡Independientes!</a>
+<a class="nav-s" href="#s18"><i>18</i>¿De qué están hechas las cosas?</a>
+<a class="nav-s" href="#s19"><i>19</i>Hecho a mano</a>
+<a class="nav-u" href="#u4"><b>U4</b> Ayer y hoy</a>
+<a class="nav-s" href="#s20"><i>20</i>En la fábrica</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-s" href="#s21"><i>21</i>San Martín cruza los Andes</a>
+<a class="nav-s" href="#s22"><i>22</i>Juegos de ayer y de hoy</a>
+<a class="nav-s" href="#s23"><i>23</i>Nos comunicamos</a>
+<a class="nav-s" href="#s24"><i>24</i>Muchas formas de vivir</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-u" href="#u5"><b>U5</b> La creación</a>
+<a class="nav-s" href="#s25"><i>25</i>Ambientes y áreas protegidas</a>
+<a class="nav-s" href="#s26"><i>26</i>Montañas, llanuras y mesetas</a>
+<a class="nav-s" href="#s27"><i>27</i>Nadan, caminan, vuelan</a>
+<a class="nav-s" href="#s28"><i>28</i>¿Qué comen los animales?</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-s" href="#s29"><i>29</i>Las plantas y sus partes</a>
+<a class="nav-s" href="#s30"><i>30</i>De la semilla a la huerta</a>
+<a class="nav-s" href="#s31"><i>31</i>Cuidar la creación</a>
+<a class="nav-s" href="#s32"><i>32</i>El Sol, la Tierra y las fuerzas</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">🌎🔍🌱</div>
+    <div class="wrap">
+      <span class="chip">2.º grado · Primaria</span>
+      <h1>Exploradores del mundo que Dios creó</h1>
+      <p>Mi cuerpo y mi salud, cómo se vivía en Buenos Aires en tiempos de la colonia, la luz, los trabajos y los servicios, las fechas patrias, cómo se fabrican las cosas, los paisajes, los animales, las plantas y el cielo: un año para mirar, preguntar, experimentar y agradecer.</p>
+      <div class="stats">
+        <div><b>5</b>unidades</div><div><b>32</b>semanas</div><div><b>40</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Conocimiento del Mundo!</h2>
+<p>Conocimiento del Mundo junta las Ciencias Sociales, las Ciencias Naturales y la Tecnología. Este año vamos a conocer nuestro cuerpo y cómo cuidarlo, viajar al Buenos Aires de hace doscientos años, descubrir quiénes trabajan para que tengamos agua, luz y transporte, celebrar las fechas patrias, ver cómo se fabrica un dulce o una remera, y explorar los paisajes, los animales, las plantas y el cielo de nuestro país.</p><p>Todo lo que vamos a estudiar tiene un autor: “En el principio creó Dios los cielos y la tierra” (Génesis 1:1). Y Dios nos dio una tarea: cuidar su creación y servir a los demás con nuestro trabajo. Por eso miramos el mundo con ojos curiosos y con un corazón agradecido.</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. En Conocimiento del Mundo conviene trabajar <strong>tres veces por semana</strong> (40 minutos):</p>
+<ol>
+<li><strong>Primer día:</strong> leer juntos «📖 Para leer» y las páginas del libro, mirar la imagen y el video.</li>
+<li><strong>Segundo día:</strong> hacer las «✏️ Actividades»: experimentos, entrevistas, collages, maquetas, salidas al barrio y lecciones orales.</li>
+<li><strong>Tercer día:</strong> responder «📝 Para escribir en el cuaderno» y conversar la «🕊️ Mirada bíblica».</li>
+</ol>
+<p>En 2.º grado se aprende <strong>mirando, tocando y preguntando</strong>: aprovechá las salidas (la plaza, el almacén, la verdulería, un museo, el campo) para observar y conversar. El adulto puede escribir lo que el chico dicta cuando la respuesta es larga.</p>
+<p><strong>Sobre los libros:</strong> el capítulo de los servicios está pensado desde la escuela; lo hacemos mirando nuestra casa y nuestro barrio. Cuando una consigna dice «tus compañeros», hacela con tu familia.</p>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>La creación ordenada y hermosa, el cuerpo humano, el trabajo y la vida en comunidad</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>El descuido de la creación y de la salud, la injusticia y la esclavitud</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Jesús, el Creador hecho hombre, que sanaba enfermos y servía a todos</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Cuidar mi cuerpo y la naturaleza, trabajar con alegría y servir al prójimo</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>¡Cómo crecí!</td>
+<td>Los cambios del cuerpo al crecer: antes y ahora</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>Huesos, músculos y dientes</td>
+<td>Cambios que se sienten: los dientes de leche, los huesos y los músculos</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>Comer rico y sano</td>
+<td>La alimentación saludable: grupos de alimentos, comidas del día y agua</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>Me cuido y cuido el lugar donde vivo</td>
+<td>La higiene del cuerpo; el ambiente sano en casa</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>Cuando nos enfermamos</td>
+<td>Enfermedades contagiosas y no contagiosas; cómo prevenirlas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>Las vacunas y el cuidado de todos</td>
+<td>La vacunación y las campañas de salud; los que cuidan nuestra salud; integración</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>¿Quiénes vivían en la colonia?</td>
+<td>La sociedad colonial: españoles, criollos, pueblos originarios, africanos esclavizados, mestizos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>La vida de todos los días en la colonia</td>
+<td>Cómo celebraban, qué comían y en qué trabajaban; los vendedores ambulantes</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>Faroles, velas y carretas</td>
+<td>El transporte y la iluminación en la colonia</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>¡El pueblo quiere saber de qué se trata!</td>
+<td>La Revolución de Mayo de 1810 y el primer gobierno patrio</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>¿De dónde viene la luz?</td>
+<td>Fuentes de luz naturales y artificiales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>Transparente, translúcido u opaco</td>
+<td>Los materiales frente a la luz; las sombras; integración de la unidad</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>Servicios que usamos todos los días</td>
+<td>Los servicios de la ciudad: agua, luz, gas, transporte, salud, recolección de residuos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>Gente que trabaja para todos</td>
+<td>Oficios y profesiones; trabajadores de los servicios; mujeres y hombres en el trabajo</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>Viajar seguros y la bandera</td>
+<td>El transporte en la ciudad y la seguridad vial; Manuel Belgrano y el Día de la Bandera (20 de junio)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>Agua y energía</td>
+<td>Cómo llegan el agua potable y la electricidad a casa; cuidarlas; problemas y soluciones</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>¡Independientes!</td>
+<td>La declaración de la Independencia: 9 de julio de 1816 en Tucumán</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>¿De qué están hechas las cosas?</td>
+<td>Trabajos y productos; materias primas de origen animal, vegetal y mineral; productos elaborados</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>Hecho a mano</td>
+<td>La producción artesanal: dulces caseros; entrevistar a un artesano</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>En la fábrica</td>
+<td>La producción industrial; el circuito del algodón: del campo a la remera</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>San Martín cruza los Andes</td>
+<td>José de San Martín, el Libertador; el cruce de los Andes (17 de agosto)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>Juegos de ayer y de hoy</td>
+<td>Juegos y juguetes de antes y de ahora; entrevista a los abuelos</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>Nos comunicamos</td>
+<td>Los medios de comunicación de ayer y de hoy; Domingo F. Sarmiento (11 de septiembre)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>Muchas formas de vivir</td>
+<td>Diferentes modos de vivir en el país y en el mundo; pueblos originarios; familias que llegaron de otros países</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>Ambientes y áreas protegidas</td>
+<td>Ambientes naturales y modificados por las personas; parques nacionales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>Montañas, llanuras y mesetas</td>
+<td>Las geoformas: montaña, llanura, meseta, valle; paisajes de la Argentina</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>Nadan, caminan, vuelan</td>
+<td>Animales acuáticos y aeroterrestres; cómo se desplazan; sostén y movimiento</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>¿Qué comen los animales?</td>
+<td>Clasificar animales; herbívoros, carnívoros y omnívoros; crecimiento de los animales</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>Las plantas y sus partes</td>
+<td>Características de las plantas; raíz, tallo, hojas, flores, frutos y semillas; cambios a lo largo del año</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>De la semilla a la huerta</td>
+<td>Qué necesitan las plantas; germinación y dispersión de semillas; la huerta familiar</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>Cuidar la creación</td>
+<td>Usos de las plantas; normas para cuidar los ambientes; los guardaparques</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>El Sol, la Tierra y las fuerzas</td>
+<td>El Sistema Solar; la rotación (día y noche) y la traslación (el año y las estaciones); las fuerzas</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>Yo amo aprender 2 · Conocimiento del Mundo</strong> · Ministerio de Educación de la Ciudad de Buenos Aires. Libro principal, de distribución gratuita, alineado con el Diseño Curricular. Se citan las páginas del libro impreso; el enlace abre el PDF en esa página.</li>
+<li><strong>Súper Árbol verde limón 2</strong> (Kapelusz), hojas de Ciencias Sociales y Naturales, y su <strong>fichero</strong> (se citan los números de ficha). Las fichas de efemérides están al final del fichero (págs. 139 a 141 del PDF).</li>
+<li><strong>Iniciando la vida cristiana</strong> · Cuaderno N.º 1. Guía para los padres: algunas semanas proponen leer una lección para conversar el Evangelio con los chicos.</li>
+<li><strong>Diseño Curricular · 2.º grado</strong> (Conocimiento del Mundo) y <strong>NAP</strong> de Ciencias Sociales, Ciencias Naturales y Educación Tecnológica para el primer ciclo. Los contenidos de Educación Sexual Integral no se incluyen: el cuidado del cuerpo se trabaja en familia desde la mirada cristiana.</li>
+<li><strong>Biblia</strong> · Las citas siguen la versión Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube (Paka Paka, Canal Encuentro, Happy Learning, Smile and Learn y otros). <strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons. Si alguna no carga, el recuadro ofrece buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros que usamos en Conocimiento del Mundo de 2.º grado. Podés bajarlos de a uno o todos juntos. Si el navegador pregunta si
+permitís <strong>descargar varios archivos</strong>, respondé que sí.</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf" download><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo (Ministerio de Educación de la Ciudad)<small>Libro principal · PDF · 26,5 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf" download><b>Libro</b> · Súper Árbol verde limón 2 (Kapelusz)<small>Complemento: hojas de Ciencias Sociales y Naturales · 93 MB · PDF · 88,7 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf" download><b>Fichero</b> · Fichero Súper Árbol verde limón 2<small>Fichas de Naturales, Sociales y efemérides · PDF · 16,8 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Iniciando_la_vida_cristiana.pdf" download><b>Guía</b> · Iniciando la vida cristiana · Cuaderno N.º 1<small>Para la familia · PDF · 26,5 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Diseno_curricular_2.pdf" download><b>Diseño</b> · Diseño Curricular · Nivel Primario · 2.º grado<small>Ministerio de Educación de la Ciudad · PDF · 25,7 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/../comun/NAP_primer_ciclo.pdf" download><b>NAP</b> · Núcleos de Aprendizajes Prioritarios · Primer ciclo<small>Sociales de 2.º año: pág. 34 del PDF · Naturales: pág. 38 · PDF · 583 KB</small></a></li>
+</ul>
+<button type="button" class="btn-descargas" id="btn-descargas">📥 Descargar todo (6 archivos · 185 MB)</button>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · Dios me creó y me cuida</h1>
+<blockquote>
+<p><em>Los cambios al crecer, los huesos y los dientes, la alimentación, la higiene, las enfermedades y las vacunas.</em> <strong>Semanas 1 a 6.</strong> <strong>Versículo de la unidad:</strong> “Te alabaré; porque formidable, maravillosas son tus obras” (Salmo 139:14).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · ¡Cómo crecí!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los cambios del cuerpo al crecer: antes y ahora</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 4-7 · Fichero Súper Árbol 2 · Naturales, ficha 13 · Guía para la familia · Iniciando la vida cristiana, págs. 21-28</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 2:52 · Marcos 10:14</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<p>Cuando naciste eras un bebé chiquito: no caminabas, no hablabas y tus papás te daban de comer. Ahora sos más alto, te cambiaron los dientes, corrés, leés y ayudás en casa. <strong>Crecer</strong> es cambiar: cambia el cuerpo y también lo que podemos hacer.</p>
+<p>Cada persona crece a su ritmo. Algunos son más altos y otros más bajos, a algunos se les caen los dientes antes y a otros después. Todos somos distintos, y todos fuimos hechos por Dios con amor.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Crecer es cambiar: el cuerpo y lo que sabemos hacer.</li>
+<li>Cada uno crece a su ritmo.</li>
+<li>Cambiamos de bebés a chicos, a jóvenes, a adultos y a ancianos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=7" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 4-7 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=121" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>ficha 13 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Iniciando_la_vida_cristiana.pdf#page=19" target="_blank" rel="noopener"><b>Guía</b> · Guía para la familia · Iniciando la vida cristiana<small>págs. 21-28 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Buscá fotos tuyas de bebé, de los 3 años y de ahora. Armá un <strong>afiche «Así crecí»</strong> con las fotos y lo que podías hacer en cada edad.</li>
+<li><strong>Entrevista:</strong> preguntale a tu mamá o a tu papá cuánto pesabas y medías al nacer, cuál fue tu primera palabra y cuándo caminaste.</li>
+<li>Medite contra la pared y marcá tu altura con la fecha. Repetilo al final del año.</li>
+<li>Armá un <strong>cuadro comparativo</strong>: cuando era bebé | ahora.</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué cosas podés hacer ahora que no podías hacer de bebé?</li>
+<li>¿Cuánto medías al nacer? ¿Y ahora?</li>
+<li>¿Por qué no todos crecemos igual?</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=3QTnO-nO_fc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3QTnO-nO_fc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3QTnO-nO_fc"><small>123 Andrés</small>Estoy creciendo y aprendiendo - CANCIÓN PREESCOLAR - ¡Ya soy niño grande! - Música infantil</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Jesús también creció</strong></p>
+<p>Jesús fue un bebé y después un niño. La Biblia dice: “Jesús crecía en sabiduría y en estatura, y en gracia para con Dios y los hombres” (Lucas 2:52).</p>
+<p>Jesús quería mucho a los chicos: “Dejad a los niños venir a mí, y no se lo impidáis; porque de los tales es el reino de Dios” (Marcos 10:14). <em>Para la familia:</em> la lección 1 de <em>Iniciando la vida cristiana</em> explica qué es el reino de Dios.</p>
+<p><strong>Para conversar:</strong> ¿En qué querés crecer este año: en estatura, en sabiduría o en amistad con Dios?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · Huesos, músculos y dientes</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cambios que se sienten: los dientes de leche, los huesos y los músculos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, pág. 8 · Súper Árbol verde limón 2, pág. 166 · Fichero Súper Árbol 2 · Naturales, fichas 11 a 12</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Job 10:11 · Salmo 139:15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<p>Dentro del cuerpo tenemos un <strong>esqueleto</strong> formado por más de 200 <strong>huesos</strong>. Los huesos nos sostienen y protegen partes delicadas: el cráneo protege el cerebro y las costillas, el corazón y los pulmones. Los <strong>músculos</strong>, unidos a los huesos, nos permiten movernos.</p>
+<p>A tu edad se caen los <strong>dientes de leche</strong> y salen los <strong>dientes permanentes</strong>, que tienen que durar toda la vida. Por eso es tan importante cepillarlos después de comer.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Los huesos sostienen y protegen.</li>
+<li>Los músculos nos permiten movernos.</li>
+<li>Dientes de leche → dientes permanentes.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=11" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>pág. 8 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=168" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 166 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=120" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>fichas 11 a 12 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Tocá tu cuerpo y encontrá huesos: el codo, la rodilla, las costillas, el cráneo. Dibujá dónde están.</li>
+<li>Armá un <strong>esqueleto</strong> con hisopos o fideos pegados sobre cartulina negra.</li>
+<li>Hacé un <strong>registro de dientes</strong>: dibujá tu boca y marcá los dientes que se te cayeron.</li>
+<li>Hacé las fichas 11 y 12 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Para qué sirven los huesos?</li>
+<li>¿Qué pasa con los dientes de leche?</li>
+<li>Nombrá tres huesos de tu cuerpo.</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=w8PnlLptHXE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/w8PnlLptHXE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=w8PnlLptHXE"><small>CNTV Infantil</small>Cuerpo humano: Huesos y músculos | Camaleón</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Rooj4rxw3vQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Rooj4rxw3vQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Rooj4rxw3vQ"><small>Mundo Zamba</small>¡Los dientes! 🦷Aprende todo sobre el cuerpo humano junto a Zamba 🩻</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Tejido con huesos y nervios</strong></p>
+<p>Job le dijo a Dios: “Me vestiste de piel y carne, Y me tejiste con huesos y nervios” (Job 10:11).</p>
+<p>“No fue encubierto de ti mi cuerpo, Bien que en oculto fui formado” (Salmo 139:15). Antes de que nacieras, Dios ya estaba armando cada hueso tuyo.</p>
+<p><strong>Para conversar:</strong> ¿Qué parte de tu cuerpo te parece más asombrosa?</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · Comer rico y sano</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La alimentación saludable: grupos de alimentos, comidas del día y agua</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Súper Árbol verde limón 2, pág. 168 · Fichero Súper Árbol 2 · Naturales, fichas 14 a 15</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:29 · 1 Corintios 10:31</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Fruits_et_l%C3%A9gumes_sur_un_%C3%A9tal_07.jpg?width=900" alt="Puesto de frutas y verduras" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Puesto%20de%20frutas%20y%20verduras" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Frutas y verduras de muchos colores: cuanto más variado el plato, mejor. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Para crecer sanos necesitamos <strong>comer variado</strong>: frutas y verduras (vitaminas), cereales, pan y legumbres (energía), leche, yogur y queso (calcio para los huesos), carnes y huevos (para formar músculos). Y tomar mucha <strong>agua</strong>.</p>
+<p>Las golosinas, las gaseosas y las comidas con mucha grasa o azúcar se pueden comer <strong>de vez en cuando</strong>, no todos los días. También es importante hacer las cuatro comidas: desayuno, almuerzo, merienda y cena.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Comer variado: un poco de cada grupo.</li>
+<li>Tomar agua todos los días.</li>
+<li>Golosinas: de vez en cuando.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=170" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 168 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=121" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>fichas 14 a 15 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>collage del plato saludable</strong> con recortes de folletos de supermercado.</li>
+<li>Anotá durante una semana lo que comés y marcá con verde las frutas y verduras.</li>
+<li><strong>Trabajo práctico:</strong> prepará con un adulto una merienda saludable para la familia.</li>
+<li>Hacé las fichas 14 y 15 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>Nombrá cuatro grupos de alimentos y un ejemplo de cada uno.</li>
+<li>¿Por qué es importante tomar agua?</li>
+<li>Escribí tu menú saludable de un día.</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=OkjtI6Umevk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OkjtI6Umevk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OkjtI6Umevk"><small>Bichikids</small>Comer Sano ¡Me Gusta!🥦🥘🍎 Alimentación Saludable | Bichikids Canciones Infantiles</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Comer para la gloria de Dios</strong></p>
+<p>Dios dijo: “He aquí que os he dado toda planta que da semilla… y todo árbol en que hay fruto… os serán para comer” (Génesis 1:29). Los alimentos son un regalo de Dios.</p>
+<p>“Si, pues, coméis o bebéis, o hacéis otra cosa, hacedlo todo para la gloria de Dios” (1 Corintios 10:31). Por eso agradecemos antes de comer y cuidamos nuestro cuerpo.</p>
+<p><strong>Para conversar:</strong> Inventá una oración corta para agradecer antes de comer.</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · Me cuido y cuido el lugar donde vivo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La higiene del cuerpo; el ambiente sano en casa</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 9-10 · Súper Árbol verde limón 2, pág. 169 · Fichero Súper Árbol 2 · Naturales, fichas 16 a 17</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corintios 6:19-20 · Salmo 51:10</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Boy_washing_hands.jpg?width=900" alt="Chico lavándose las manos" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Chico%20lav%C3%A1ndose%20las%20manos" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Lavarse las manos con agua y jabón es una de las mejores formas de cuidarse. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Cuidar la <strong>higiene</strong> es mantener el cuerpo limpio: bañarse, lavarse las manos antes de comer y después de ir al baño, cepillarse los dientes, cortarse las uñas y usar ropa limpia. Así evitamos muchas enfermedades.</p>
+<p>También hay que cuidar el <strong>ambiente</strong> donde vivimos: ventilar la casa, tirar la basura en su lugar, no dejar agua estancada (porque ahí crecen los mosquitos) y mantener ordenado. Un ambiente sano nos ayuda a estar sanos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Lavarse las manos con agua y jabón.</li>
+<li>Cepillarse los dientes después de comer.</li>
+<li>Ventilar, ordenar y no dejar agua estancada.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=12" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 9-10 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=171" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 169 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=122" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>fichas 16 a 17 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Aprendé los pasos para <strong>lavarse bien las manos</strong> y hacé un cartel para el baño.</li>
+<li>Armá un <strong>cuadro</strong> de hábitos de higiene con casilleros para marcar cada día de la semana.</li>
+<li>Recorré tu casa y tu patio buscando lugares con agua estancada.</li>
+<li>Hacé las fichas 16 y 17 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Cuándo hay que lavarse las manos?</li>
+<li>Escribí tres hábitos de higiene.</li>
+<li>¿Qué podemos hacer para tener un ambiente sano en casa?</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=PSw6wj2ppGk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/PSw6wj2ppGk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=PSw6wj2ppGk"><small>Smile and Learn - Español</small>Higiene corporal para niños - Hábitos de higiene - La ducha, lavado de manos, dientes y cara</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Un templo limpio</strong></p>
+<p>“¿O ignoráis que vuestro cuerpo es templo del Espíritu Santo…? Glorificad, pues, a Dios en vuestro cuerpo” (1 Corintios 6:19-20). Cuidar el cuerpo es una forma de honrar a Dios.</p>
+<p>David pidió también un corazón limpio: “Crea en mí, oh Dios, un corazón limpio” (Salmo 51:10). Jesús limpia lo de adentro cuando le pedimos perdón.</p>
+<p><strong>Para conversar:</strong> ¿Cómo limpiamos el cuerpo? ¿Y cómo limpia Jesús el corazón?</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Conocimiento del Mundo · 2.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en el cuaderno, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Escribí</strong> tres cosas que podés hacer ahora y no podías hacer de bebé.</li>
+<li><strong>Escribí</strong> para qué sirven los huesos.</li>
+<li><strong>Dibujá</strong> un plato saludable y escribí los grupos de alimentos que tiene.</li>
+<li><strong>Ordená</strong> los pasos para lavarse las manos: secarse · mojarse · enjabonarse · enjuagarse · frotar.</li>
+<li><strong>Escribí</strong> dos cosas para tener un ambiente sano en casa.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Lucas 2:52 sobre cómo creció Jesús?</li>
+</ol>
+</section>
+<section id="s5" class="level2">
+<h2>Semana 5 · Cuando nos enfermamos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Enfermedades contagiosas y no contagiosas; cómo prevenirlas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 11-12</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 4:23 · Santiago 5:14-15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<p>Algunas enfermedades son <strong>contagiosas</strong>: pasan de una persona a otra, como la gripe, el resfrío o la varicela. Las causan microbios muy pequeños que no se ven a simple vista. Para no contagiar, nos tapamos la boca con el codo al toser y nos lavamos las manos.</p>
+<p>Otras enfermedades <strong>no son contagiosas</strong>, como la diabetes, el asma o las caries. No se pasan de una persona a otra. Para prevenirlas ayudan la buena alimentación, el ejercicio y los controles con el médico.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Contagiosas: se pasan (gripe, varicela).</li>
+<li>No contagiosas: no se pasan (caries, asma).</li>
+<li>Prevenir: higiene, buena comida, ejercicio y controles.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=14" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 11-12 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro comparativo</strong>: enfermedades contagiosas | no contagiosas | cómo prevenirlas.</li>
+<li><strong>Entrevista:</strong> preguntale a un adulto qué enfermedades tuvo de chico y cómo se curó.</li>
+<li>Hacé un <strong>experimento con brillantina:</strong> poné brillantina en las manos y saludá a alguien. ¡Así viajan los microbios!</li>
+<li>Practicá cómo toser y estornudar en el codo.</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué es una enfermedad contagiosa? Dá un ejemplo.</li>
+<li>Nombrá una enfermedad que no se contagia.</li>
+<li>¿Qué podemos hacer para no contagiar a otros?</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=lzYPRbJzZA8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/lzYPRbJzZA8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=lzYPRbJzZA8"><small>Happy Learning Español</small>¿Qué son las enfermedades🩺? Tipos de enfermedades explicadas para niños | @HappyLearningES</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Jesús sanaba a los enfermos</strong></p>
+<p>“Recorrió Jesús toda Galilea, enseñando… y predicando el evangelio del reino, y sanando toda enfermedad y toda dolencia en el pueblo” (Mateo 4:23).</p>
+<p>Cuando alguien está enfermo, podemos llevarlo al médico y también orar por él: “la oración de fe salvará al enfermo, y el Señor lo levantará” (Santiago 5:15).</p>
+<p><strong>Para conversar:</strong> ¿Por quién que esté enfermo podés orar esta semana?</p>
+</div>
+</section>
+</section>
+<section id="s6" class="level2">
+<h2>Semana 6 · Las vacunas y el cuidado de todos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La vacunación y las campañas de salud; los que cuidan nuestra salud; integración</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 13-15</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Lucas 10:33-35</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las <strong>vacunas</strong> ayudan al cuerpo a defenderse de algunas enfermedades contagiosas antes de que nos enfermemos. Cada persona tiene un <strong>carnet de vacunas</strong> donde se anotan las que recibió.</p>
+<p>Las <strong>campañas de salud</strong> son avisos para que toda la población se cuide: vacunarse, lavarse las manos, evitar el dengue. Médicos, enfermeros y agentes sanitarios trabajan para cuidar la salud de todos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Las vacunas ayudan al cuerpo a defenderse.</li>
+<li>El carnet de vacunas guarda la historia de cada uno.</li>
+<li>Las campañas de salud nos cuidan a todos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=16" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 13-15 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Mirá con tus papás tu <strong>carnet de vacunas</strong>: ¿cuántas te pusieron?</li>
+<li><strong>Entrevista:</strong> preguntale a un médico, enfermero o farmacéutico conocido cómo es su trabajo.</li>
+<li>Diseñá un <strong>afiche de campaña de salud</strong> (contra el dengue, o para lavarse las manos).</li>
+<li>Resolvé la integración de la pág. 15.</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Para qué sirven las vacunas?</li>
+<li>¿Qué es una campaña de salud?</li>
+<li>Escribí tres cosas que aprendiste en esta unidad sobre cómo cuidarte.</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=hRj5D0ctQm8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/hRj5D0ctQm8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=hRj5D0ctQm8"><small>Pizarrón de la Ciencia</small>¿Qué son las vacunas? ¿Cómo funcionan? | Explicación fácil para niños | Pizarrón de la Ciencia</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El buen samaritano</strong></p>
+<p>Un hombre fue asaltado y quedó herido en el camino. Pasaron dos personas y siguieron de largo. Pero un samaritano “fue movido a misericordia; y acercándose, vendó sus heridas, echándoles aceite y vino” y lo llevó a un lugar donde lo cuidaran (Lucas 10:33-34).</p>
+<p>Jesús terminó diciendo: “Ve, y haz tú lo mismo” (Lucas 10:37). Médicos y enfermeros nos recuerdan al buen samaritano.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés cuidar a alguien que está enfermo en tu familia?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · Buenos Aires colonial y la luz</h1>
+<blockquote>
+<p><em>Quiénes vivían en la Buenos Aires colonial, cómo trabajaban, celebraban, viajaban y se iluminaban; la Revolución de Mayo; fuentes de luz y materiales frente a la luz.</em> <strong>Semanas 7 a 12.</strong> <strong>Versículo de la unidad:</strong> “Yo soy la luz del mundo” (Juan 8:12).</p>
+</blockquote>
+<section id="s7" class="level2">
+<h2>Semana 7 · ¿Quiénes vivían en la colonia?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La sociedad colonial: españoles, criollos, pueblos originarios, africanos esclavizados, mestizos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 16-17 · Súper Árbol verde limón 2, pág. 146 · Fichero Súper Árbol 2 · Sociales, ficha 17</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:27 · Gálatas 3:28</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<p>Hace más de doscientos años, nuestro territorio era una <strong>colonia</strong> de España. Buenos Aires era una ciudad pequeña, con casas bajas, calles de tierra y una plaza principal donde estaban el Cabildo y la Catedral.</p>
+<p>Allí vivían <strong>españoles</strong> llegados de Europa, <strong>criollos</strong> (sus hijos nacidos aquí), personas de <strong>pueblos originarios</strong>, <strong>mestizos</strong> y personas <strong>africanas esclavizadas</strong>, a quienes habían traído a la fuerza para trabajar sin pago. No todos tenían los mismos derechos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Colonia: territorio gobernado por España.</li>
+<li>Grupos: españoles, criollos, originarios, mestizos, africanos esclavizados.</li>
+<li>No todos tenían los mismos derechos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=19" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 16-17 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=148" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 146 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=135" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>ficha 17 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Mirá láminas de la época colonial (por ejemplo, las de Carlos Pellegrini) y describí cómo vestían las personas.</li>
+<li>Armá un <strong>cuadro comparativo</strong>: Buenos Aires antes | Buenos Aires hoy (casas, calles, ropa).</li>
+<li>Hacé la ficha 17 del fichero.</li>
+<li>Dibujá la plaza principal de la colonia con el Cabildo.</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué era una colonia?</li>
+<li>Nombrá tres grupos de personas que vivían en la Buenos Aires colonial.</li>
+<li>¿Te parece justo que algunas personas fueran esclavizadas? ¿Por qué?</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=mdTvNREokYo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/mdTvNREokYo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=mdTvNREokYo"><small>SEÑO EUGE LUNA</small>La vida en la Época Colonial para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Todos creados a imagen de Dios</strong></p>
+<p>“Creó Dios al hombre a su imagen, a imagen de Dios lo creó; varón y hembra los creó” (Génesis 1:27). Todas las personas, de cualquier color o pueblo, tienen el mismo valor.</p>
+<p>“Ya no hay judío ni griego; no hay esclavo ni libre… porque todos vosotros sois uno en Cristo Jesús” (Gálatas 3:28). Muchos cristianos lucharon para terminar con la esclavitud.</p>
+<p><strong>Para conversar:</strong> ¿Por qué la esclavitud está mal según la Biblia?</p>
+</div>
+</section>
+</section>
+<section id="s8" class="level2">
+<h2>Semana 8 · La vida de todos los días en la colonia</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cómo celebraban, qué comían y en qué trabajaban; los vendedores ambulantes</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 18-19</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 4:13-14</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Aguatero_en_buenos_aires.jpg?width=900" alt="Aguatero de la Buenos Aires colonial" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Aguatero%20de%20la%20Buenos%20Aires%20colonial" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un <strong>aguatero</strong>: llevaba agua del río a las casas en un carro tirado por bueyes. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En la colonia no había supermercados ni heladeras. Por las calles pasaban los <strong>vendedores ambulantes</strong>: el <strong>aguatero</strong> llevaba agua del río en un carro tirado por bueyes, el <strong>lechero</strong> iba a caballo con tarros, y había vendedores de velas, de pasteles y de empanadas.</p>
+<p>Las familias comían puchero, empanadas, carne asada y mazamorra. Celebraban fiestas religiosas y patrias con bailes, como el minué y el cielito, y juegos en la plaza.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Vendedores ambulantes: aguatero, lechero, velero, pastelero.</li>
+<li>Comidas: puchero, empanadas, mazamorra.</li>
+<li>Fiestas con bailes como el minué.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=21" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 18-19 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Lección oral:</strong> disfrazate de vendedor ambulante y ofrecé tu producto con un pregón («¡Agua fresca, agua del río!»).</li>
+<li>Prepará con un adulto una receta colonial sencilla (mazamorra o pastelitos).</li>
+<li>Armá un <strong>cuadro</strong>: oficio colonial | qué vendía | quién lo hace hoy.</li>
+<li><strong>Collage</strong> de la vida colonial con dibujos y recortes.</li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué hacía el aguatero?</li>
+<li>Nombrá dos comidas de la época colonial.</li>
+<li>¿Quién nos trae hoy el agua, la leche y las velas?</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=g1uplyacVRo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/g1uplyacVRo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=g1uplyacVRo"><small>SER DOCENTE nivel inicial</small>Vendedores ambulantes de la época colonial</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El agua que da Jesús</strong></p>
+<p>Una mujer fue a buscar agua a un pozo y allí estaba Jesús. Él le dijo: “Cualquiera que bebiere de esta agua, volverá a tener sed; mas el que bebiere del agua que yo le daré, no tendrá sed jamás” (Juan 4:13-14).</p>
+<p>Jesús hablaba de la vida eterna que Él da: una vida con Dios que llena el corazón.</p>
+<p><strong>Para conversar:</strong> ¿Qué tenía de especial el agua que ofrecía Jesús?</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Conocimiento del Mundo · 2.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en el cuaderno, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Clasificá</strong> en contagiosas y no contagiosas: gripe, caries, varicela, resfrío.</li>
+<li><strong>Escribí</strong> para qué sirven las vacunas.</li>
+<li><strong>Nombrá</strong> tres grupos de personas que vivían en la Buenos Aires colonial.</li>
+<li><strong>Escribí</strong> qué hacía el aguatero.</li>
+<li><strong>Dibujá</strong> un vendedor ambulante de la colonia y escribí qué vendía.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué hizo el buen samaritano?</li>
+</ol>
+</section>
+<section id="s9" class="level2">
+<h2>Semana 9 · Faroles, velas y carretas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El transporte y la iluminación en la colonia</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 20-22</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 5:14-16</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Candle_flame_closeup.jpg?width=900" alt="Llama de una vela" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Llama%20de%20una%20vela" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La llama de una vela. En la colonia, las casas se iluminaban con velas de sebo. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En la colonia se viajaba a <strong>caballo</strong>, en <strong>carretas</strong> tiradas por bueyes o en <strong>carruajes</strong>. Un viaje de Buenos Aires a Córdoba podía durar ¡un mes! Los barcos de vela cruzaban el océano desde España en varios meses.</p>
+<p>No había electricidad. De noche, las casas se iluminaban con <strong>velas de sebo</strong> (grasa de vaca) y lámparas de aceite. En algunas calles había <strong>faroles</strong> que un empleado, el farolero, encendía cada noche.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Transporte: caballo, carreta, carruaje, barco de vela.</li>
+<li>Iluminación: velas de sebo, lámparas de aceite, faroles.</li>
+<li>El farolero encendía los faroles de la calle.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=23" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 20-22 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Trabajo práctico:</strong> armá un farol con un frasco de vidrio, papel celofán y una vela LED o linterna.</li>
+<li>Armá un <strong>cuadro comparativo</strong>: transporte e iluminación en la colonia | hoy.</li>
+<li>Hacé una noche sin luz eléctrica en familia (con linternas o velas, siempre con un adulto) y conversen cómo se vivía antes.</li>
+<li>Dibujá una carreta con bueyes.</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Cómo se iluminaban las casas en la colonia?</li>
+<li>¿Qué hacía el farolero?</li>
+<li>¿En qué viajarías hoy de Buenos Aires a Córdoba? ¿Cuánto tardarías?</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=pFEGOJbFCYg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/pFEGOJbFCYg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=pFEGOJbFCYg"><small>Argenchiquis</small>¿Cómo se iluminaban las casas en 1810 en la epoca colonial? 🕯️ Historia argentina para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Una luz en la noche</strong></p>
+<p>Jesús dijo: “Vosotros sois la luz del mundo… Ni se enciende una luz y se pone debajo de un almud, sino sobre el candelero, y alumbra a todos los que están en casa” (Mateo 5:14-15).</p>
+<p>“Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos” (Mateo 5:16).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés ser una luz en tu casa esta semana?</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · ¡El pueblo quiere saber de qué se trata!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Revolución de Mayo de 1810 y el primer gobierno patrio</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Súper Árbol verde limón 2, pág. 147 · Fichero Súper Árbol 2 · Sociales, ficha 18</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Timoteo 2:1-2 · Romanos 13:1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cabildo_Abierto_-_Pedro_Subercaseaux.jpg?width=900" alt="Pintura del Cabildo Abierto de 1810" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Pintura%20del%20Cabildo%20Abierto%20de%201810" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El Cabildo Abierto del 22 de mayo de 1810, pintado por Pedro Subercaseaux. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En mayo de <strong>1810</strong>, en Buenos Aires, los vecinos se reunieron en el <strong>Cabildo</strong> para decidir quién iba a gobernar, porque el rey de España estaba preso. La gente se juntó en la plaza para saber qué pasaba.</p>
+<p>El <strong>25 de mayo</strong> se formó la <strong>Primera Junta</strong>, el primer gobierno elegido aquí, presidido por Cornelio Saavedra. Fue el primer paso hacia la independencia. Ese día usamos la <strong>escarapela</strong> celeste y blanca.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>25 de mayo de 1810: Primera Junta de gobierno.</li>
+<li>Se reunieron en el Cabildo.</li>
+<li>Usamos la escarapela celeste y blanca.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=149" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 147 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=135" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>ficha 18 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá tu <strong>escarapela</strong> con cintas o papel crepé.</li>
+<li><strong>Maqueta del Cabildo</strong> con una caja de zapatos y palitos.</li>
+<li>Prepará con tu familia empanadas o pastelitos para festejar el 25 de mayo.</li>
+<li>Hacé la ficha 18 del fichero y las fichas de efemérides de mayo.</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué pasó el 25 de mayo de 1810?</li>
+<li>¿Dónde se reunieron los vecinos?</li>
+<li>¿Qué colores tiene la escarapela?</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Zf4WoFUBXRc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Zf4WoFUBXRc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Zf4WoFUBXRc"><small>Paka Paka</small>Enseñas: 25 de mayo - Canal Pakapaka</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=I6hfv-lIMf4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/I6hfv-lIMf4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=I6hfv-lIMf4"><small>Paka Paka</small>Zamba: 25 de Mayo - Canal Pakapaka</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Orar por nuestra patria</strong></p>
+<p>Pablo pide que se hagan “rogativas, oraciones, peticiones y acciones de gracias, por todos los hombres; por los reyes y por todos los que están en eminencia, para que vivamos quieta y reposadamente” (1 Timoteo 2:1-2).</p>
+<p>Amar a nuestra patria incluye orar por los que gobiernan y por todos los que viven en ella.</p>
+<p><strong>Para conversar:</strong> Oren en familia por la Argentina y por sus gobernantes.</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · ¿De dónde viene la luz?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Fuentes de luz naturales y artificiales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, pág. 23 · Súper Árbol verde limón 2, pág. 173 · Fichero Súper Árbol 2 · Naturales, ficha 22</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:3 · Santiago 1:17</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<p>Una <strong>fuente de luz</strong> es algo que produce luz propia. Hay fuentes <strong>naturales</strong>, que no hizo el hombre: el Sol, las estrellas, el fuego, los rayos, las luciérnagas. Y hay fuentes <strong>artificiales</strong>, inventadas por las personas: la lámpara, la linterna, la vela, el farol.</p>
+<p>La <strong>Luna</strong> no es una fuente de luz: brilla porque refleja la luz del Sol, como un espejo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Naturales: Sol, estrellas, fuego, luciérnagas.</li>
+<li>Artificiales: lámpara, vela, linterna.</li>
+<li>La Luna refleja la luz del Sol.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=26" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>pág. 23 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=175" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 173 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=125" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>ficha 22 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé una <strong>lista</strong> de fuentes de luz de tu casa y clasificalas.</li>
+<li>Armá un <strong>collage</strong> dividido en dos: fuentes naturales y artificiales.</li>
+<li>Hacé la ficha 22 del fichero.</li>
+<li>Con una linterna y una pelota, mostrá cómo la Luna refleja la luz del Sol.</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué es una fuente de luz?</li>
+<li>Escribí tres fuentes naturales y tres artificiales.</li>
+<li>¿Por qué brilla la Luna?</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Vra-iZ1XP2k" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Vra-iZ1XP2k/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Vra-iZ1XP2k"><small>Happy Learning Español</small>LA LUZ | Videos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El Padre de las luces</strong></p>
+<p>Lo primero que hizo Dios fue la luz: “Y dijo Dios: Sea la luz; y fue la luz” (Génesis 1:3).</p>
+<p>“Toda buena dádiva y todo don perfecto desciende de lo alto, del Padre de las luces” (Santiago 1:17). Dios es la fuente de toda luz y de todo lo bueno.</p>
+<p><strong>Para conversar:</strong> Así como la Luna refleja al Sol, ¿cómo podemos reflejar a Jesús?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · Transparente, translúcido u opaco</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los materiales frente a la luz; las sombras; integración de la unidad</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 24-25 · Súper Árbol verde limón 2, pág. 174 · Fichero Súper Árbol 2 · Naturales, ficha 23</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 91:1 · Salmo 17:8</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los materiales se comportan distinto cuando les llega la luz. Los <strong>transparentes</strong> dejan pasar toda la luz y se ve a través de ellos (el vidrio de la ventana). Los <strong>translúcidos</strong> dejan pasar un poco de luz, pero no se ve bien (el papel manteca). Los <strong>opacos</strong> no dejan pasar la luz (la madera, el cartón).</p>
+<p>Cuando un objeto opaco tapa la luz, se forma una <strong>sombra</strong>. ¡Así funciona el teatro de sombras!</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Transparente: pasa toda la luz.</li>
+<li>Translúcido: pasa un poco.</li>
+<li>Opaco: no pasa la luz y hace sombra.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=27" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 24-25 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=176" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 174 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=126" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>ficha 23 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> con una linterna, probá distintos materiales (vidrio, papel, tela, cartón, bolsa) y clasificalos en un <strong>cuadro</strong>.</li>
+<li>Jugá a hacer sombras con las manos en la pared.</li>
+<li>Hacé la ficha 23 del fichero.</li>
+<li>Resolvé la integración de la pág. 25.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué es un material opaco? Dá un ejemplo.</li>
+<li>Clasificá: vidrio, cartón, papel manteca, madera.</li>
+<li>¿Cuándo se forma una sombra?</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=BEQ-Cf3yuiI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/BEQ-Cf3yuiI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=BEQ-Cf3yuiI"><small>ElShowDelNerd</small>Opaco, translúcido y transparente | Canción para niños | Ciencias 3°</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Bajo la sombra del Omnipotente</strong></p>
+<p>“El que habita al abrigo del Altísimo Morará bajo la sombra del Omnipotente” (Salmo 91:1).</p>
+<p>En la Biblia, la sombra muchas veces significa protección, como la de un árbol en un día de calor: “Escóndeme bajo la sombra de tus alas” (Salmo 17:8).</p>
+<p><strong>Para conversar:</strong> ¿Qué te hace sentir protegido? ¿Cómo te protege Dios?</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Conocimiento del Mundo · 2.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en el cuaderno, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Escribí</strong> tres hábitos para cuidar tu salud.</li>
+<li><strong>Compará</strong> en un cuadro: la colonia | hoy (transporte e iluminación).</li>
+<li><strong>Escribí</strong> qué pasó el 25 de mayo de 1810.</li>
+<li><strong>Clasificá</strong> las fuentes de luz en naturales y artificiales: Sol, vela, estrella, linterna, fuego, lámpara.</li>
+<li><strong>Clasificá</strong> en transparente, translúcido u opaco: vidrio, cartón, papel manteca.</li>
+<li><strong>Explicá</strong> por qué brilla la Luna.</li>
+<li><strong>Lección oral:</strong> contá cómo era un día en la Buenos Aires colonial.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dijo Jesús en Mateo 5:14?</li>
+</ol>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · Trabajos, servicios y producción</h1>
+<blockquote>
+<p><em>Los servicios de la ciudad y quiénes trabajan en ellos, el transporte y la seguridad vial, el agua y la energía, Belgrano y la bandera, la Independencia, materias primas y producción artesanal.</em> <strong>Semanas 13 a 19.</strong> <strong>Versículo de la unidad:</strong> “Y todo lo que hagáis, hacedlo de corazón, como para el Señor” (Colosenses 3:23).</p>
+</blockquote>
+<section id="s13" class="level2">
+<h2>Semana 13 · Servicios que usamos todos los días</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los servicios de la ciudad: agua, luz, gas, transporte, salud, recolección de residuos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 26-28 · Súper Árbol verde limón 2, pág. 137 · Fichero Súper Árbol 2 · Sociales, ficha 9</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Marcos 10:45 · Gálatas 5:13</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Hospital_de_Ni%C3%B1os_Dr._Ricardo_Guti%C3%A9rrez_en_Buenos_Aires_1.jpg?width=900" alt="Hospital de Niños Ricardo Gutiérrez" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Hospital%20de%20Ni%C3%B1os%20Ricardo%20Guti%C3%A9rrez" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El Hospital de Niños Ricardo Gutiérrez, en Buenos Aires: un servicio de salud para todos los chicos. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Cuando abrimos la canilla sale agua; cuando apretamos el interruptor se prende la luz; la basura que sacamos a la vereda desaparece por la noche. Todo eso funciona gracias a los <strong>servicios</strong>: el agua corriente, la electricidad, el gas, la recolección de residuos, el transporte, los hospitales.</p>
+<p>Algunos servicios llegan por <strong>cables</strong> y <strong>caños</strong> a cada casa; otros funcionan en edificios (hospitales, bomberos) o en las calles (colectivos, recolectores).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Servicios: agua, luz, gas, residuos, transporte, salud.</li>
+<li>Llegan por caños, cables o en vehículos.</li>
+<li>Hay personas que trabajan para que funcionen.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=29" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 26-28 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=139" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 137 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=131" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>ficha 9 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Recorré tu casa y anotá todos los servicios que usás en un día.</li>
+<li>Salí con un adulto por el barrio y buscá señales de servicios: medidores, tapas de cloacas, postes de luz, contenedores.</li>
+<li>Hacé un <strong>cuadro comparativo</strong>: servicio | para qué sirve | cómo llega a casa.</li>
+<li>Hacé la ficha 9 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué es un servicio?</li>
+<li>Nombrá cuatro servicios que usás en tu casa.</li>
+<li>¿Qué pasaría si un día no hubiera agua corriente?</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=nlhS2aJNfqY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/nlhS2aJNfqY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=nlhS2aJNfqY"><small>FlexFlix Kids en Español</small>¿Qué son los Servicios Públicos? | Videos Educativos Aula365</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Servir a los demás</strong></p>
+<p>Jesús dijo: “El Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos” (Marcos 10:45).</p>
+<p>“Servíos por amor los unos a los otros” (Gálatas 5:13). Los que trabajan en los servicios nos ayudan todos los días.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés servir a tu familia en casa?</p>
+</div>
+</section>
+</section>
+<section id="s14" class="level2">
+<h2>Semana 14 · Gente que trabaja para todos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Oficios y profesiones; trabajadores de los servicios; mujeres y hombres en el trabajo</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, pág. 29 · Súper Árbol verde limón 2, pág. 134 · Súper Árbol verde limón 2, pág. 136 · Fichero Súper Árbol 2 · Sociales, fichas 7 a 8</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Marcos 6:3 · Colosenses 3:23</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<p>Muchas personas trabajan para que los servicios funcionen: el <strong>recolector</strong> de residuos, el <strong>chofer</strong> de colectivo, el <strong>electricista</strong>, el <strong>plomero</strong>, el <strong>bombero</strong>, la <strong>enfermera</strong>, el <strong>médico</strong>. Algunos son <strong>oficios</strong> (se aprenden practicando) y otros <strong>profesiones</strong> (se estudian en la universidad).</p>
+<p>Hoy hombres y mujeres pueden hacer casi todos los trabajos. También es un trabajo muy valioso el que hacen mamá y papá en casa: cocinar, limpiar, cuidar y enseñar.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Oficio: se aprende practicando (plomero, carpintero).</li>
+<li>Profesión: se estudia (médica, ingeniero).</li>
+<li>Todo trabajo honesto es valioso.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=32" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>pág. 29 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=136" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 134 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=138" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 136 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=130" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>fichas 7 a 8 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Entrevista:</strong> preguntale a un adulto conocido en qué trabaja, qué herramientas usa y qué es lo que más le gusta.</li>
+<li><strong>Collage de oficios:</strong> recortá personas trabajando y escribí el nombre de cada oficio.</li>
+<li>Jugá a <strong>«¿Quién soy?»</strong>: imitá un oficio con mímica y que tu familia adivine.</li>
+<li>Hacé las fichas 7 y 8 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué diferencia hay entre un oficio y una profesión?</li>
+<li>Escribí lo que te contó la persona que entrevistaste.</li>
+<li>¿Qué te gustaría ser cuando seas grande? ¿Por qué?</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=9B8sod6w0lU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9B8sod6w0lU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9B8sod6w0lU"><small>Escuela de Aprendices</small>Oficios y profesiones | Ejemplos de Profesiones y oficios</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Jesús, el carpintero</strong></p>
+<p>Jesús trabajó como <strong>carpintero</strong> antes de empezar a predicar: “¿No es este el carpintero, hijo de María?” (Marcos 6:3). Hacía mesas, puertas y herramientas con sus manos.</p>
+<p>“Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres” (Colosenses 3:23).</p>
+<p><strong>Para conversar:</strong> ¿Qué tarea de la casa podés hacer «como para el Señor» esta semana?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · Viajar seguros y la bandera</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El transporte en la ciudad y la seguridad vial; Manuel Belgrano y el Día de la Bandera (20 de junio)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 30-31 · Súper Árbol verde limón 2, pág. 132 · Súper Árbol verde limón 2, pág. 149 · Fichero Súper Árbol 2 · Sociales, ficha 5 · Fichero Súper Árbol 2 · Sociales, ficha 20</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 20:5 · Romanos 13:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Monumento_a_la_Bandera_24.JPG?width=900" alt="Monumento a la Bandera en Rosario" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Monumento%20a%20la%20Bandera%20en%20Rosario" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El Monumento a la Bandera, en Rosario, junto al río Paraná, donde Belgrano la izó por primera vez. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En la ciudad hay muchos <strong>medios de transporte</strong>: colectivos, trenes, subtes, taxis, autos y bicicletas. Para viajar seguros hay <strong>normas de tránsito</strong>: cruzar por la senda peatonal, respetar el semáforo, usar el cinturón de seguridad y el casco en la bici.</p>
+<p>El <strong>20 de junio</strong> recordamos a <strong>Manuel Belgrano</strong>, que creó la <strong>bandera</strong> celeste y blanca en 1812, a orillas del río Paraná, en Rosario. Belgrano era un hombre de fe que estudió, enseñó y donó su premio para construir escuelas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Semáforo: rojo, pará · amarillo, atención · verde, avanzá.</li>
+<li>Cinturón en el auto y casco en la bici.</li>
+<li>20 de junio: Día de la Bandera, Manuel Belgrano.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=33" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 30-31 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=134" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 132 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=151" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 149 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=129" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>ficha 5 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=136" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>ficha 20 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Salí con un adulto y observá un semáforo y una senda peatonal. Dibujalos.</li>
+<li>Armá un <strong>semáforo</strong> con una caja y círculos de colores.</li>
+<li>Pintá una <strong>bandera</strong> y aprendé el saludo «Saludo a la bandera».</li>
+<li>Hacé las fichas 5 y 20 del fichero y la efeméride del 20 de junio.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>Escribí tres normas para viajar seguros.</li>
+<li>¿Quién creó la bandera y dónde?</li>
+<li>¿Qué colores tiene la bandera argentina?</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=XyHdFT1OQr4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/XyHdFT1OQr4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=XyHdFT1OQr4"><small>Happy Learning Español</small>LA SEGURIDAD VIAL | Vídeos Educativos para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=LKLkVVlHfKY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/LKLkVVlHfKY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=LKLkVVlHfKY"><small>Paka Paka</small>Día de la Bandera para Niños: Manuel Belgrano  | Enseñas | Pakapaka</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Alzaremos bandera</strong></p>
+<p>“Nosotros nos alegraremos en tu salvación, Y alzaremos pendón en el nombre de nuestro Dios” (Salmo 20:5). Un pendón es una bandera.</p>
+<p>Dios nos enseña a respetar las autoridades y las normas: “Pagad a todos lo que debéis… al que respeto, respeto; al que honra, honra” (Romanos 13:7). Respetar las normas de tránsito también es obedecer a Dios.</p>
+<p><strong>Para conversar:</strong> ¿Por qué es importante obedecer las normas de tránsito?</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · Agua y energía</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cómo llegan el agua potable y la electricidad a casa; cuidarlas; problemas y soluciones</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 32-33 · Súper Árbol verde limón 2, págs. 128-129 · Fichero Súper Árbol 2 · Sociales, fichas 2 a 3</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Éxodo 17:5-6 · Isaías 55:1</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<p>El <strong>agua potable</strong> se toma del río, se limpia en una planta potabilizadora y viaja por caños hasta cada casa. El agua usada se va por las <strong>cloacas</strong>. La <strong>electricidad</strong> se produce en centrales y llega por cables.</p>
+<p>Muchas familias en el país todavía no tienen agua corriente o luz. Por eso es importante <strong>no desperdiciar</strong>: cerrar la canilla al cepillarse los dientes, apagar las luces que no usamos y avisar si hay una pérdida.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Agua: río → planta potabilizadora → caños → casa.</li>
+<li>Electricidad: central → cables → casa.</li>
+<li>Cuidar: cerrar canillas y apagar luces.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=35" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 32-33 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=130" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>págs. 128-129 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=127" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>fichas 2 a 3 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experimento:</strong> mirá cuánta agua se junta en una palangana si dejás la canilla abierta mientras te cepillás.</li>
+<li>Armá un <strong>afiche</strong> con consejos para cuidar el agua y la luz.</li>
+<li>Sé el <strong>«inspector de luces»</strong> de tu casa durante una semana.</li>
+<li>Hacé las fichas 2 y 3 del fichero y la integración de la pág. 33.</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Cómo llega el agua a tu casa?</li>
+<li>Escribí dos formas de cuidar el agua y dos de cuidar la luz.</li>
+<li>¿Qué pasa en los lugares que no tienen agua corriente?</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=fuo4tfzcGp4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fuo4tfzcGp4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fuo4tfzcGp4"><small>Mundo Divertido de Niños</small>El Agua y su Cuidado: Como Cuidar el Agua (Videos Educativos para Niños)</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Ad9dA9atU4Q" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Ad9dA9atU4Q/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Ad9dA9atU4Q"><small>Happy Learning Español</small>LA ELECTRICIDAD | Vídeos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Agua de la roca</strong></p>
+<p>En el desierto, el pueblo de Israel tenía sed. Dios le dijo a Moisés que golpeara una roca, “y saldrán de ella aguas, y beberá el pueblo” (Éxodo 17:6).</p>
+<p>Dios invita: “A todos los sedientos: Venid a las aguas” (Isaías 55:1). Cada vaso de agua es un regalo para agradecer y cuidar.</p>
+<p><strong>Para conversar:</strong> ¿Qué podés hacer esta semana para no desperdiciar agua?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Conocimiento del Mundo · 2.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en el cuaderno, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Nombrá</strong> cuatro servicios que llegan a tu casa.</li>
+<li><strong>Uní</strong> cada trabajador con su servicio: bombero, recolector, chofer, enfermera → salud, transporte, residuos, emergencias.</li>
+<li><strong>Escribí</strong> tres normas para viajar seguros.</li>
+<li><strong>Escribí</strong> quién creó la bandera y dónde.</li>
+<li><strong>Escribí</strong> dos formas de cuidar el agua.</li>
+<li><strong>Mirada bíblica:</strong> ¿en qué trabajó Jesús antes de predicar?</li>
+</ol>
+</section>
+<section id="s17" class="level2">
+<h2>Semana 17 · ¡Independientes!</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La declaración de la Independencia: 9 de julio de 1816 en Tucumán</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Súper Árbol verde limón 2, pág. 148 · Fichero Súper Árbol 2 · Sociales, ficha 19</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 8:36 · Gálatas 5:1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Casa_Hist%C3%B3rica_de_la_Independencia_%E2%80%A2_Casa_de_Tucum%C3%A1n_%2864931%29.jpg?width=900" alt="Casa Histórica de Tucumán" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Casa%20Hist%C3%B3rica%20de%20Tucum%C3%A1n" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La <strong>Casa Histórica de Tucumán</strong>, donde se declaró la Independencia en 1816. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Seis años después de la Revolución de Mayo, representantes de distintas provincias viajaron durante semanas hasta <strong>San Miguel de Tucumán</strong>. Allí, en una casa prestada por una familia, el <strong>9 de julio de 1816</strong> declararon que éramos un país <strong>libre e independiente</strong> de España y de cualquier otra nación.</p>
+<p>Esa casa hoy se llama la <strong>Casa Histórica de Tucumán</strong> y se puede visitar.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>9 de julio de 1816: Declaración de la Independencia.</li>
+<li>Fue en San Miguel de Tucumán.</li>
+<li>Independiente: que se gobierna a sí mismo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=150" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 148 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=136" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>ficha 19 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Hacé una <strong>maqueta</strong> de la fachada de la Casa de Tucumán con una caja y papel.</li>
+<li>Prepará con tu familia <strong>locro o pastelitos</strong> y conversen sobre la Independencia.</li>
+<li>Ubicá Tucumán en un mapa de la Argentina.</li>
+<li>Hacé la ficha 19 del fichero y la efeméride del 9 de julio.</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué pasó el 9 de julio de 1816?</li>
+<li>¿Dónde se declaró la Independencia?</li>
+<li>¿Qué significa ser independiente?</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=1KxMsvxl7I8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/1KxMsvxl7I8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=1KxMsvxl7I8"><small>Paka Paka</small>Llegó el Día de la Independencia y cantamos con Zamba y sus amigos 🎶| 9 de julio | Pakapaka</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Verdaderamente libres</strong></p>
+<p>Jesús dijo: “Así que, si el Hijo os libertare, seréis verdaderamente libres” (Juan 8:36).</p>
+<p>Un país puede ser independiente, pero la libertad más grande es la que da Jesús: libres del pecado para amar a Dios y a los demás (Gálatas 5:1, 13).</p>
+<p><strong>Para conversar:</strong> ¿De qué nos libera Jesús?</p>
+</div>
+</section>
+</section>
+<section id="s18" class="level2">
+<h2>Semana 18 · ¿De qué están hechas las cosas?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Trabajos y productos; materias primas de origen animal, vegetal y mineral; productos elaborados</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 34-36 · Súper Árbol verde limón 2, págs. 138-139 · Fichero Súper Árbol 2 · Sociales, fichas 10 a 11</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 2:15 · Salmo 104:14-15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Western_honey_bee_on_a_honeycomb.jpg?width=900" alt="Abeja sobre un panal" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Abeja%20sobre%20un%20panal" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Las abejas producen la miel y la cera: materias primas de origen animal. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Todo lo que usamos está hecho con <strong>materias primas</strong>: materiales que se sacan de la naturaleza. Pueden ser de origen <strong>vegetal</strong> (madera, algodón, trigo), <strong>animal</strong> (leche, lana, cuero) o <strong>mineral</strong> (arena, hierro, piedra).</p>
+<p>Las personas transforman las materias primas en <strong>productos elaborados</strong>: con trigo se hace harina y con harina, pan; con lana, un pulóver; con arena, vidrio.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Materia prima: viene de la naturaleza.</li>
+<li>Origen: vegetal, animal o mineral.</li>
+<li>Producto elaborado: hecho por las personas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=37" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 34-36 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=140" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>págs. 138-139 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=131" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>fichas 10 a 11 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Buscá en tu casa diez objetos y armá un <strong>cuadro</strong>: objeto | materia prima | origen.</li>
+<li>Armá una <strong>caja de materiales</strong> con muestras: algodón, lana, madera, piedra, arena.</li>
+<li>Hacé las fichas 10 y 11 del fichero.</li>
+<li>Dibujá el camino del trigo al pan.</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué es una materia prima?</li>
+<li>Escribí una materia prima vegetal, una animal y una mineral.</li>
+<li>¿Con qué materia prima se hace el pan?</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=XtWfILhDxlY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/XtWfILhDxlY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=XtWfILhDxlY"><small>Seño Jasmina</small>Materias primas y productos elaborados para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dios da y nosotros trabajamos</strong></p>
+<p>“Tomó, pues, Jehová Dios al hombre, y lo puso en el huerto de Edén, para que lo labrara y lo guardase” (Génesis 2:15). Dios nos dio la tarea de trabajar la creación.</p>
+<p>Él “hace producir el heno para las bestias, Y la hierba para el servicio del hombre, Sacando el pan de la tierra” (Salmo 104:14).</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas de tu casa vienen de las plantas, de los animales o de las rocas?</p>
+</div>
+</section>
+</section>
+<section id="s19" class="level2">
+<h2>Semana 19 · Hecho a mano</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La producción artesanal: dulces caseros; entrevistar a un artesano</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 37-39</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Éxodo 35:30-35 · Hechos 9:39</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/DulceDeLeche.jpg?width=900" alt="Dulce de leche en un frasco" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Dulce%20de%20leche%20en%20un%20frasco" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>dulce de leche</strong>, un dulce muy nuestro que también se puede hacer en casa. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En la <strong>producción artesanal</strong>, las personas hacen las cosas <strong>con sus manos</strong> y con herramientas sencillas, en poca cantidad. Cada producto sale un poco distinto. Así se hacen el dulce casero, el pan de la panadería del barrio, las artesanías de cerámica o de tejido.</p>
+<p>En el libro se cuenta cómo se hace <strong>dulce</strong> de manera artesanal: se eligen las frutas, se lavan, se cortan, se cocinan con azúcar y se envasan en frascos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Artesanal: hecho a mano, en poca cantidad.</li>
+<li>Usa herramientas sencillas.</li>
+<li>Cada producto es un poco distinto.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=40" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 37-39 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Trabajo práctico:</strong> hacé con un adulto un dulce casero (de leche, de frutas) o pan, y anotá los pasos.</li>
+<li><strong>Entrevista:</strong> visitá a un artesano (panadero, costurera, carpintero, tejedora) y preguntale qué materiales usa, qué herramientas y cuánto tarda.</li>
+<li>Armá un <strong>cuadro</strong> con los pasos de la producción del dulce.</li>
+<li>Diseñá la etiqueta de tu frasco de dulce.</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué es la producción artesanal?</li>
+<li>Escribí los pasos para hacer un dulce.</li>
+<li>¿Qué te contó el artesano que entrevistaste?</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=90kzMDGPujs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/90kzMDGPujs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=90kzMDGPujs"><small>Cocineros Argentinos</small>Dulce de leche clásico</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=ZUT_KuoeH7E" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ZUT_KuoeH7E/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ZUT_KuoeH7E"><small>Escuela 62 Leandro N Alem - Misiones</small>Producción Artesanal e Industrial</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Manos hábiles para Dios</strong></p>
+<p>Dios llenó a Bezaleel “del Espíritu de Dios, en sabiduría, en inteligencia, en ciencia y en todo arte” para trabajar el oro, la madera y las piedras del tabernáculo (Éxodo 35:31).</p>
+<p>Dorcas era una mujer que cosía túnicas y vestidos para las viudas pobres (Hechos 9:39). Las manos que trabajan pueden servir a Dios y a los demás.</p>
+<p><strong>Para conversar:</strong> ¿Qué te gusta hacer con tus manos? ¿Cómo podés usarlo para ayudar a alguien?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · Ayer, hoy y en todo el mundo</h1>
+<blockquote>
+<p><em>La producción industrial, San Martín, los juegos y las comunicaciones de antes y de ahora, Sarmiento y los diferentes modos de vivir en el país y en el mundo.</em> <strong>Semanas 20 a 24.</strong> <strong>Versículo de la unidad:</strong> “De una sangre ha hecho todo el linaje de los hombres, para que habiten sobre toda la faz de la tierra” (Hechos 17:26).</p>
+</blockquote>
+<section id="s20" class="level2">
+<h2>Semana 20 · En la fábrica</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La producción industrial; el circuito del algodón: del campo a la remera</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 40-43 · Súper Árbol verde limón 2, pág. 140 · Fichero Súper Árbol 2 · Sociales, ficha 12</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 31:13, 19, 21</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cotton_plant_1.jpg?width=900" alt="Planta de algodón con capullos abiertos" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Planta%20de%20algod%C3%B3n%20con%20capullos%20abiertos" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una planta de <strong>algodón</strong>: de esas motas blancas se hacen el hilo y la tela. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En la <strong>producción industrial</strong> se usan <strong>máquinas</strong> y trabajan muchas personas, cada una en una tarea. Se fabrican miles de productos iguales. Así se hacen las galletitas, los autos y la ropa que compramos.</p>
+<p>Un <strong>circuito productivo</strong> son todos los pasos desde la materia prima hasta el producto. El <strong>algodón</strong> se cultiva en el Chaco: se cosecha, se separa la fibra de la semilla, se hila, se teje la tela, se tiñe, se corta y se cose la remera, que llega al negocio.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Industrial: con máquinas, muchos productos iguales.</li>
+<li>Circuito productivo: del campo al negocio.</li>
+<li>Algodón → hilo → tela → remera.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=43" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 40-43 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=142" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 140 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=132" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>ficha 12 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Mirá las etiquetas de tu ropa: ¿de qué material son? ¿Dónde se fabricaron?</li>
+<li>Armá un <strong>cuadro comparativo</strong>: producción artesanal | producción industrial.</li>
+<li>Dibujá el <strong>circuito del algodón</strong> en una tira de papel, paso por paso.</li>
+<li>Hacé la ficha 12 del fichero y el recortable de la pág. 41.</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué diferencia hay entre la producción artesanal y la industrial?</li>
+<li>Ordená el circuito: tela, algodón, remera, hilo.</li>
+<li>¿Dónde se cultiva el algodón en la Argentina?</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=0UxU_IJLmMQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0UxU_IJLmMQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0UxU_IJLmMQ"><small>INTAChicos</small>Cadena productiva - Algodón</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La mujer que tejía</strong></p>
+<p>Proverbios describe a una mujer trabajadora: “Busca lana y lino, Y con voluntad trabaja con sus manos… Aplica su mano al huso, Y sus manos a la rueca” (Proverbios 31:13, 19).</p>
+<p>“No tiene temor de la nieve por su familia, Porque toda su familia está vestida de ropas dobles” (Proverbios 31:21). Su trabajo cuidaba a toda la familia.</p>
+<p><strong>Para conversar:</strong> ¿Quién trabaja en tu familia para que tengas ropa y comida? Agradecele hoy.</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Conocimiento del Mundo · 2.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en el cuaderno, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Escribí</strong> qué pasó el 9 de julio de 1816 y dónde.</li>
+<li><strong>Clasificá</strong> las materias primas según su origen: lana, madera, arena, leche, algodón, hierro.</li>
+<li><strong>Escribí</strong> los pasos para hacer un dulce casero.</li>
+<li><strong>Compará</strong>: producción artesanal | producción industrial.</li>
+<li><strong>Ordená</strong> el circuito del algodón: remera, tela, planta de algodón, hilo.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Juan 8:36 sobre la libertad?</li>
+</ol>
+</section>
+<section id="s21" class="level2">
+<h2>Semana 21 · San Martín cruza los Andes</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>José de San Martín, el Libertador; el cruce de los Andes (17 de agosto)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Súper Árbol verde limón 2, pág. 150 · Fichero Súper Árbol 2 · Sociales, fichas 21 a 22</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Josué 1:9</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/El_cruce_de_los_Andes_por_el_Gral._San_Mart%C3%ADn.JPG?width=900" alt="Pintura del cruce de los Andes" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Pintura%20del%20cruce%20de%20los%20Andes" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>El cruce de los Andes</strong>: San Martín y su ejército atraviesan la cordillera. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p><strong>José de San Martín</strong> nació en Yapeyú, Corrientes, en 1778. Fue militar en España y volvió para luchar por la libertad de América. En Mendoza formó el <strong>Ejército de los Andes</strong> con la ayuda de todo el pueblo: las mujeres cosían uniformes y bordaron la bandera.</p>
+<p>En 1817 cruzó la <strong>cordillera de los Andes</strong> con miles de soldados y mulas, con frío y sin oxígeno, y liberó Chile y después Perú. Lo recordamos el <strong>17 de agosto</strong>, el día que murió en Francia.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>San Martín nació en Yapeyú (Corrientes).</li>
+<li>Cruzó los Andes en 1817.</li>
+<li>Liberó Argentina, Chile y Perú: el Libertador.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=152" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 150 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=137" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>fichas 21 a 22 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Ubicá en un mapa Yapeyú, Mendoza, Chile y Perú, y marcá el recorrido de San Martín.</li>
+<li>Leé con tu familia las <strong>Máximas para Merceditas</strong>, los consejos que San Martín le escribió a su hija, y elegí una.</li>
+<li>Hacé una <strong>maqueta</strong> de la cordillera con plastilina o papel maché.</li>
+<li>Hacé las fichas 21 y 22 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Dónde nació San Martín?</li>
+<li>¿Qué montañas cruzó con su ejército?</li>
+<li>Copiá una de las Máximas para Merceditas.</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=YuSXZXpKl98" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/YuSXZXpKl98/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=YuSXZXpKl98"><small>Paka Paka</small>José de San Martín: Cuando era chico quería ser grande.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Esfuérzate y sé valiente</strong></p>
+<p>Josué tenía que guiar a Israel hacia la tierra prometida. Dios le dijo: “Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas” (Josué 1:9).</p>
+<p>Las grandes tareas necesitan esfuerzo y valentía. Y para los hijos de Dios, la valentía viene de saber que Él está con nosotros.</p>
+<p><strong>Para conversar:</strong> ¿Qué cosa difícil necesitás enfrentar con valentía?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · Juegos de ayer y de hoy</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Juegos y juguetes de antes y de ahora; entrevista a los abuelos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Súper Árbol verde limón 2, pág. 130 · Fichero Súper Árbol 2 · Sociales, ficha 4</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Zacarías 8:5 · Proverbios 17:22</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Yoyo%2C_trompo_y_balero.jpg?width=900" alt="Yoyó, trompo y balero" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Yoy%C3%B3%2C%20trompo%20y%20balero" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Yoyó, trompo y balero: juguetes con los que jugaban nuestros abuelos. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los chicos de todas las épocas jugaron. Hace muchos años no había videojuegos ni juguetes a pilas: se jugaba al <strong>trompo</strong>, al <strong>balero</strong>, al <strong>yoyó</strong>, a las <strong>bolitas</strong>, a la <strong>rayuela</strong>, a la mancha, a la soga y con muñecas de trapo.</p>
+<p>Algunos juegos <strong>cambiaron</strong> y otros <strong>siguen igual</strong>. Los juguetes también cambiaron de materiales: antes eran de madera, tela o lata; hoy muchos son de plástico.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Juegos de antes: trompo, balero, yoyó, bolitas, rayuela.</li>
+<li>Algunos juegos cambiaron y otros siguen.</li>
+<li>Los materiales cambiaron: madera, lata, plástico.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=132" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 130 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=128" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>ficha 4 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Entrevista:</strong> preguntale a tus abuelos a qué jugaban, con qué juguetes y dónde.</li>
+<li>Armá un <strong>cuadro comparativo</strong>: juegos de mis abuelos | mis juegos.</li>
+<li><strong>Trabajo práctico:</strong> fabricá un balero con una botella y un hilo, o un trompo con un CD.</li>
+<li>Organizá una <strong>tarde de juegos de antes</strong> con tu familia. Hacé la ficha 4 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>Nombrá tres juegos de antes.</li>
+<li>¿A qué jugaban tus abuelos?</li>
+<li>¿Qué juego de antes te gustó más?</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=IIMd_t-ZwUs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/IIMd_t-ZwUs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=IIMd_t-ZwUs"><small>DETODOCURIOSO</small>LOS JUGUETES DE AYER Y HOY / Para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Calles llenas de chicos que juegan</strong></p>
+<p>Dios prometió que en Jerusalén “las calles de la ciudad estarán llenas de muchachos y muchachas que jugarán en ellas” (Zacarías 8:5). ¡Jugar es parte de la vida que Dios bendice!</p>
+<p>“El corazón alegre constituye buen remedio” (Proverbios 17:22).</p>
+<p><strong>Para conversar:</strong> ¿Qué juego te gustaría jugar con tu familia este fin de semana?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · Nos comunicamos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los medios de comunicación de ayer y de hoy; Domingo F. Sarmiento (11 de septiembre)</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Súper Árbol verde limón 2, pág. 133 · Súper Árbol verde limón 2, pág. 152 · Fichero Súper Árbol 2 · Sociales, ficha 6 · Fichero Súper Árbol 2 · Sociales, ficha 23</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Jeremías 33:3 · Filipenses 4:6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Old_rotary_telephone.jpg?width=900" alt="Teléfono antiguo de disco" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Tel%C3%A9fono%20antiguo%20de%20disco" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un teléfono de disco: así llamaban por teléfono nuestros abuelos. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Para comunicarse a la distancia, hace mucho se usaban las <strong>cartas</strong>, que viajaban a caballo o en barco durante semanas. Después llegaron el <strong>telégrafo</strong>, el <strong>teléfono</strong> fijo, la <strong>radio</strong> y la <strong>televisión</strong>. Hoy usamos celulares e internet, y los mensajes llegan en segundos.</p>
+<p><strong>Domingo Faustino Sarmiento</strong> fue presidente y trabajó para que todos los chicos aprendieran a leer. Durante su gobierno se instaló el telégrafo. Lo recordamos el <strong>11 de septiembre</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Antes: cartas, telégrafo, teléfono fijo.</li>
+<li>Hoy: celular, internet, videollamada.</li>
+<li>11 de septiembre: Sarmiento.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=135" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 133 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=154" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 152 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=129" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>ficha 6 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=138" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>ficha 23 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Entrevista:</strong> preguntale a un abuelo cómo se comunicaba con alguien que vivía lejos.</li>
+<li>Armá un <strong>teléfono de latas</strong> con dos latas y un hilo, y probalo.</li>
+<li>Hacé una <strong>línea de tiempo</strong> de los medios de comunicación con dibujos.</li>
+<li>Hacé las fichas 6 y 23 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>Nombrá dos medios de comunicación de antes y dos de ahora.</li>
+<li>¿Por qué recordamos a Sarmiento?</li>
+<li>¿Qué ventajas tiene hoy comunicarse?</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=rPE3hOeTXfE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/rPE3hOeTXfE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=rPE3hOeTXfE"><small>Pase de lista</small>📻¿QUÉ son los MEDIOS de COMUNICACIÓN y CUÁLES SON los de ANTES Y AHORA? 📺|Videos educativos🤓</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Comunicarnos con Dios</strong></p>
+<p>Para hablar con Dios no hace falta teléfono ni internet. Él dice: “Clama a mí, y yo te responderé, y te enseñaré cosas grandes y ocultas que tú no conoces” (Jeremías 33:3).</p>
+<p>“Sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias” (Filipenses 4:6). La oración es nuestra comunicación con Dios.</p>
+<p><strong>Para conversar:</strong> ¿A qué hora del día te gusta hablar con Dios?</p>
+</div>
+</section>
+</section>
+<section id="s24" class="level2">
+<h2>Semana 24 · Muchas formas de vivir</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Diferentes modos de vivir en el país y en el mundo; pueblos originarios; familias que llegaron de otros países</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Súper Árbol verde limón 2, págs. 142-145 · Fichero Súper Árbol 2 · Sociales, fichas 13 a 16 · Guía para la familia · Iniciando la vida cristiana, págs. 53-62</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 2:5-11 · Apocalipsis 7:9</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<p>En el mundo hay muchas formas de vivir: familias que viven en ciudades grandes, en pueblos o en el campo; que comen distintas comidas, hablan otros idiomas y celebran fiestas diferentes. En nuestro país viven familias de <strong>pueblos originarios</strong> (como los qom, los wichí o los mapuches) y familias que llegaron de <strong>otros países</strong>: Italia, España, Bolivia, Paraguay, Siria, Japón y muchos más.</p>
+<p>Antes de la llegada de los españoles, algunos pueblos originarios eran <strong>cazadores y recolectores</strong> y se trasladaban; otros eran <strong>agricultores</strong> y vivían en aldeas. Conocer otras culturas nos ayuda a respetar y a valorar a todos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Hay muchas formas de vivir: ciudad, campo, pueblo.</li>
+<li>Pueblos originarios: cazadores y agricultores.</li>
+<li>Muchas familias llegaron de otros países.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=144" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>págs. 142-145 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=133" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Sociales<small>fichas 13 a 16 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Iniciando_la_vida_cristiana.pdf#page=51" target="_blank" rel="noopener"><b>Guía</b> · Guía para la familia · Iniciando la vida cristiana<small>págs. 53-62 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Entrevista:</strong> averiguá de qué países o provincias vinieron tus bisabuelos y marcalo en un mapa.</li>
+<li>Armá un <strong>collage del mundo</strong> con comidas, ropas y casas de distintos países.</li>
+<li>Armá un <strong>cuadro comparativo</strong>: pueblos cazadores | pueblos agricultores.</li>
+<li>Hacé las fichas 13 a 16 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿De dónde vinieron las familias de tus abuelos?</li>
+<li>¿Qué diferencia había entre pueblos cazadores y agricultores?</li>
+<li>¿Por qué es importante respetar otras culturas?</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=hy4gocm1ZMs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/hy4gocm1ZMs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=hy4gocm1ZMs"><small>Mi Kinder Online</small>Diferentes culturas</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Todas las naciones</strong></p>
+<p>El día de Pentecostés, el Espíritu Santo vino sobre los discípulos y empezaron a hablar en otros idiomas. Gente de muchos países se asombró: “les oímos hablar en nuestras lenguas las maravillas de Dios” (Hechos 2:11). <em>Para la familia:</em> la lección 5 de <em>Iniciando la vida cristiana</em> trata del Espíritu Santo.</p>
+<p>Juan vio en el cielo “una gran multitud, la cual nadie podía contar, de todas naciones y tribus y pueblos y lenguas” adorando a Jesús (Apocalipsis 7:9).</p>
+<p><strong>Para conversar:</strong> Oren en familia por un país del mundo para que conozca a Jesús.</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Conocimiento del Mundo · 2.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en el cuaderno, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Escribí</strong> qué es un servicio y nombrá tres.</li>
+<li><strong>Nombrá</strong> un oficio y una profesión.</li>
+<li><strong>Escribí</strong> dónde nació San Martín y qué cordillera cruzó.</li>
+<li><strong>Compará</strong> en un cuadro los juegos de tus abuelos y los tuyos.</li>
+<li><strong>Nombrá</strong> dos medios de comunicación de antes y dos de hoy.</li>
+<li><strong>Escribí</strong> qué diferencia había entre los pueblos cazadores y los agricultores.</li>
+<li><strong>Lección oral:</strong> contá lo que te dijeron en una de las entrevistas que hiciste.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué vio Juan en Apocalipsis 7:9?</li>
+</ol>
+</section>
+</section>
+<section id="u5" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Unidad 5 · El cuidado de la creación</h1>
+<blockquote>
+<p><em>Ambientes y áreas protegidas, geoformas, animales que nadan, caminan y vuelan, cómo se alimentan, las plantas y la huerta, normas de cuidado, el Sol, la Tierra y las fuerzas.</em> <strong>Semanas 25 a 32.</strong> <strong>Versículo de la unidad:</strong> “De Jehová es la tierra y su plenitud; El mundo, y los que en él habitan” (Salmo 24:1).</p>
+</blockquote>
+<section id="s25" class="level2">
+<h2>Semana 25 · Ambientes y áreas protegidas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Ambientes naturales y modificados por las personas; parques nacionales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 44-45 · Súper Árbol verde limón 2, págs. 154-155 · Fichero Súper Árbol 2 · Naturales, fichas 1 a 2 · Guía para la familia · Iniciando la vida cristiana, págs. 63-70</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:31 · Génesis 2:15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/017_Iguazu_Falls_Argentina_side_-_Iguaz%C3%BA_National_Park_landscape.jpg?width=900" alt="Cataratas del Iguazú" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Cataratas%20del%20Iguaz%C3%BA" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Las <strong>Cataratas del Iguazú</strong>, en un parque nacional de Misiones. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Un <strong>ambiente</strong> es un lugar con sus seres vivos (plantas, animales) y lo que no tiene vida (agua, suelo, aire, rocas). Hay ambientes <strong>naturales</strong>, como la selva o la montaña, y ambientes <strong>modificados</strong> por las personas, como una ciudad o un campo sembrado.</p>
+<p>Las <strong>áreas protegidas</strong>, como los <strong>parques nacionales</strong>, son lugares donde se cuida la naturaleza para que no se dañe: el Parque Nacional Iguazú, Nahuel Huapi, Los Glaciares y muchos más.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Ambiente: seres vivos + agua, suelo, aire.</li>
+<li>Naturales y modificados por las personas.</li>
+<li>Áreas protegidas: lugares para cuidar la naturaleza.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=47" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 44-45 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=156" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>págs. 154-155 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=115" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>fichas 1 a 2 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Iniciando_la_vida_cristiana.pdf#page=61" target="_blank" rel="noopener"><b>Guía</b> · Guía para la familia · Iniciando la vida cristiana<small>págs. 63-70 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Mirá fotos de parques nacionales y armá un <strong>collage</strong> con su nombre y provincia.</li>
+<li>Clasificá fotos o dibujos en ambientes naturales y modificados.</li>
+<li>Hacé las fichas 1 y 2 del fichero.</li>
+<li><strong>Lección oral:</strong> presentá a tu familia un parque nacional que te guste.</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué es un ambiente?</li>
+<li>Dá un ejemplo de ambiente natural y uno modificado.</li>
+<li>¿Para qué sirven los parques nacionales?</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=y3qfVhIDcx8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/y3qfVhIDcx8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=y3qfVhIDcx8"><small>La profe Nuria</small>Los paisajes: naturales y artificiales</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=UyhaSyl4e9M" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/UyhaSyl4e9M/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=UyhaSyl4e9M"><small>Mundo Zamba</small>Las Asombrosas misiones de Zamba y Yazy por el cuidado del ambiente: Parques nacionales</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Era bueno en gran manera</strong></p>
+<p>Cuando Dios terminó la creación, “vio Dios todo lo que había hecho, y he aquí que era bueno en gran manera” (Génesis 1:31).</p>
+<p>Dios puso al hombre en el huerto “para que lo labrara y lo guardase” (Génesis 2:15). Cuidar la creación es una tarea que Dios nos dio. <em>Para la familia:</em> la lección 6 de <em>Iniciando la vida cristiana</em> habla del propósito eterno de Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué lugar de la naturaleza te parece más hermoso? Agradecé a Dios por él.</p>
+</div>
+</section>
+</section>
+<section id="s26" class="level2">
+<h2>Semana 26 · Montañas, llanuras y mesetas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las geoformas: montaña, llanura, meseta, valle; paisajes de la Argentina</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 46-47</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 121:1-2 · Salmo 90:2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Quebrada_de_Humahuaca_01.jpg?width=900" alt="Quebrada de Humahuaca" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Quebrada%20de%20Humahuaca" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La <strong>Quebrada de Humahuaca</strong>, en Jujuy: un valle rodeado de montañas de colores. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La superficie de la Tierra no es plana: tiene distintas formas llamadas <strong>geoformas</strong> o formas del relieve. Las <strong>montañas</strong> son elevaciones altas con laderas y cumbres; las <strong>llanuras</strong> son terrenos planos y bajos; las <strong>mesetas</strong> son altas pero planas arriba; los <strong>valles</strong> son terrenos bajos entre montañas.</p>
+<p>En la Argentina tenemos la <strong>cordillera de los Andes</strong> al oeste, la gran <strong>llanura pampeana</strong>, las <strong>mesetas</strong> de la Patagonia y valles como la Quebrada de Humahuaca.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Montaña: alta, con cumbre.</li>
+<li>Llanura: plana y baja · meseta: alta y plana.</li>
+<li>Valle: bajo, entre montañas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=49" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 46-47 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Maqueta del relieve:</strong> armá con plastilina o masa de sal una montaña, una llanura, una meseta y un valle, con carteles.</li>
+<li>Mirá fotos de la Quebrada de Humahuaca, la Pampa y la Patagonia y describí qué geoforma ves.</li>
+<li>Armá un <strong>cuadro</strong>: geoforma | cómo es | un lugar de la Argentina.</li>
+<li>Ubicá en un mapa físico la cordillera de los Andes.</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué es una geoforma?</li>
+<li>¿Qué diferencia hay entre una llanura y una meseta?</li>
+<li>¿Qué geoforma hay donde vivís?</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=N6G4GjrmPlM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/N6G4GjrmPlM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=N6G4GjrmPlM"><small>Happy Learning Español</small>🏔️ El Relieve y sus formas | Vídeos Educativos para Niños de PRIMARIA | GEOGRAFÍA @HappyLearningES</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Alzaré mis ojos a los montes</strong></p>
+<p>“Alzaré mis ojos a los montes; ¿De dónde vendrá mi socorro? Mi socorro viene de Jehová, Que hizo los cielos y la tierra” (Salmo 121:1-2).</p>
+<p>“Antes que naciesen los montes Y formases la tierra y el mundo, Desde el siglo y hasta el siglo, tú eres Dios” (Salmo 90:2). Las montañas son antiguas, pero Dios es eterno.</p>
+<p><strong>Para conversar:</strong> Si las montañas son tan grandes, ¿cuán grande es Dios que las hizo?</p>
+</div>
+</section>
+</section>
+<section id="s27" class="level2">
+<h2>Semana 27 · Nadan, caminan, vuelan</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Animales acuáticos y aeroterrestres; cómo se desplazan; sostén y movimiento</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 48-49 · Súper Árbol verde limón 2, págs. 162-163 · Fichero Súper Árbol 2 · Naturales, fichas 7 a 8</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:20-25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rufous_hornero_%28Furnarius_rufus%29_at_nest_Colonia.jpg?width=900" alt="Hornero junto a su nido" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Hornero%20junto%20a%20su%20nido" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>hornero</strong>, nuestra ave nacional, junto a su nido de barro. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los animales viven en distintos ambientes y se mueven de distintas formas. Los <strong>acuáticos</strong> viven en el agua y <strong>nadan</strong> con aletas o patas palmeadas (peces, delfines, pingüinos). Los <strong>aeroterrestres</strong> viven en la tierra y en el aire: <strong>caminan, corren, saltan, reptan</strong> o <strong>vuelan</strong>.</p>
+<p>El cuerpo de cada animal está preparado para su forma de moverse: las aves tienen alas y plumas; los peces, cuerpo alargado y aletas; los caballos, patas largas y fuertes.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Acuáticos: nadan (aletas).</li>
+<li>Aeroterrestres: caminan, saltan, reptan o vuelan.</li>
+<li>El cuerpo de cada animal está adaptado a su forma de moverse.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=51" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 48-49 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=164" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>págs. 162-163 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=118" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>fichas 7 a 8 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Collage de animales</strong> dividido en tres: nadan, caminan y vuelan.</li>
+<li>Jugá a <strong>imitar</strong> cómo se mueven distintos animales y que tu familia adivine.</li>
+<li>Observá animales en la plaza o el patio (pájaros, hormigas, caracoles) y dibujá cómo se mueven.</li>
+<li>Hacé las fichas 7 y 8 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué diferencia hay entre un animal acuático y uno aeroterrestre?</li>
+<li>Nombrá dos animales que vuelan, dos que nadan y dos que reptan.</li>
+<li>¿Qué parte del cuerpo usa el pez para nadar?</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=QE_34PIztZs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/QE_34PIztZs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=QE_34PIztZs"><small>EnFoco</small>Desplazamiento de los animales</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Aves, peces y animales del campo</strong></p>
+<p>“Dijo Dios: Produzcan las aguas seres vivientes, y aves que vuelen sobre la tierra… Y creó Dios los grandes monstruos marinos, y todo ser viviente que se mueve… y toda ave alada según su especie” (Génesis 1:20-21).</p>
+<p>Después hizo “bestias y serpientes y animales de la tierra según su especie. Y vio Dios que era bueno” (Génesis 1:24-25).</p>
+<p><strong>Para conversar:</strong> Si pudieras moverte como un animal por un día, ¿cuál elegirías?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · ¿Qué comen los animales?</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Clasificar animales; herbívoros, carnívoros y omnívoros; crecimiento de los animales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 50-51 · Súper Árbol verde limón 2, págs. 164-165 · Súper Árbol verde limón 2, pág. 167 · Fichero Súper Árbol 2 · Naturales, fichas 9 a 10</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 104:21, 27-28 · Mateo 6:26</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<p>Podemos <strong>clasificar</strong> a los animales de muchas maneras: por cómo se mueven, por cómo es su cuerpo (pelos, plumas, escamas) o por lo que comen. Los <strong>herbívoros</strong> comen plantas (vaca, conejo); los <strong>carnívoros</strong>, otros animales (león, puma); los <strong>omnívoros</strong>, de todo (cerdo, oso, ¡y las personas!).</p>
+<p>Los animales también <strong>crecen y cambian</strong>: algunos nacen parecidos a sus padres (perro) y otros cambian mucho (la mariposa: huevo, oruga, crisálida, mariposa).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Herbívoro: come plantas.</li>
+<li>Carnívoro: come animales · Omnívoro: come de todo.</li>
+<li>Algunos animales cambian mucho al crecer (mariposa, rana).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=53" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 50-51 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=166" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>págs. 164-165 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=169" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 167 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=119" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>fichas 9 a 10 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro comparativo</strong>: animal | cubierta del cuerpo | cómo se mueve | qué come.</li>
+<li>Hacé un <strong>juego de cartas</strong> de animales para clasificar de distintas formas.</li>
+<li>Dibujá el ciclo de vida de la mariposa.</li>
+<li>Hacé las fichas 9 y 10 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué come un animal herbívoro? Dá dos ejemplos.</li>
+<li>Clasificá: león, vaca, oso, conejo, puma.</li>
+<li>¿Cómo cambia la mariposa al crecer?</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=fOYM6mZjIrc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fOYM6mZjIrc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fOYM6mZjIrc"><small>FlexFlix Kids en Español</small>Animales Herbívoros, Carnívoros y Omnívoros | Videos Educativos Aula365</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dios alimenta a los animales</strong></p>
+<p>“Los leoncillos rugen tras la presa, Y para buscar de Dios su comida… Todos ellos esperan en ti, Para que les des su comida a su tiempo” (Salmo 104:21, 27).</p>
+<p>Jesús dijo: “Mirad las aves del cielo, que no siembran, ni siegan… y vuestro Padre celestial las alimenta. ¿No valéis vosotros mucho más que ellas?” (Mateo 6:26).</p>
+<p><strong>Para conversar:</strong> Si Dios cuida a los pajaritos, ¿qué nos dice sobre cómo te cuida a vos?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Conocimiento del Mundo · 2.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en el cuaderno, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Escribí</strong> un ejemplo de ambiente natural y uno modificado por las personas.</li>
+<li><strong>Escribí</strong> para qué sirven los parques nacionales y nombrá uno.</li>
+<li><strong>Dibujá</strong> una montaña, una llanura y una meseta.</li>
+<li><strong>Clasificá</strong> según cómo se mueven: pez, águila, caballo, serpiente, delfín, canguro.</li>
+<li><strong>Clasificá</strong> según lo que comen: vaca, león, oso, conejo.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dijo Jesús de las aves del cielo?</li>
+</ol>
+</section>
+<section id="s29" class="level2">
+<h2>Semana 29 · Las plantas y sus partes</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Características de las plantas; raíz, tallo, hojas, flores, frutos y semillas; cambios a lo largo del año</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, pág. 52 · Súper Árbol verde limón 2, págs. 156-158 · Fichero Súper Árbol 2 · Naturales, fichas 3 a 5</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 6:28-30 · Lucas 6:44</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sunflower_and_a_bee.jpg?width=900" alt="Girasol con una abeja" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Girasol%20con%20una%20abeja" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un <strong>girasol</strong> con una abeja: flor, hojas, tallo… y una visita que ayuda a formar las semillas. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Las plantas son seres vivos: nacen, crecen, se alimentan, se reproducen y mueren. Tienen <strong>raíz</strong> (las sujeta al suelo y toma agua), <strong>tallo</strong> (las sostiene y lleva el agua), <strong>hojas</strong> (fabrican su alimento con la luz del sol), <strong>flores</strong>, <strong>frutos</strong> y <strong>semillas</strong>.</p>
+<p>Hay plantas muy distintas: <strong>árboles</strong> (tronco grueso y alto), <strong>arbustos</strong> (varios tallos leñosos) y <strong>hierbas</strong> (tallo blando y verde). Muchos árboles pierden sus hojas en otoño y vuelven a brotar en primavera.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Partes: raíz, tallo, hojas, flor, fruto y semilla.</li>
+<li>Las hojas fabrican el alimento con la luz.</li>
+<li>Árbol, arbusto y hierba.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=55" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>pág. 52 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=158" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>págs. 156-158 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=116" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>fichas 3 a 5 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Desenterrá con cuidado una planta pequeña (un yuyo) y dibujá todas sus partes con carteles.</li>
+<li><strong>Herbario:</strong> juntá hojas de distintas formas, secalas entre hojas de diario y pegalas en el cuaderno.</li>
+<li><strong>Experimento:</strong> poné un tallo de apio en agua con colorante y observá cómo sube el agua.</li>
+<li>Hacé las fichas 3 a 5 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>Nombrá las partes de una planta.</li>
+<li>¿Para qué sirve la raíz?</li>
+<li>¿Qué diferencia hay entre un árbol y una hierba?</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=wBjaQuyMr18" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/wBjaQuyMr18/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=wBjaQuyMr18"><small>Smile and Learn - Español</small>La planta y sus partes para niños - Ciencias naturales para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Los lirios del campo</strong></p>
+<p>Jesús dijo: “Considerad los lirios del campo, cómo crecen: no trabajan ni hilan; pero os digo, que ni aun Salomón con toda su gloria se vistió así como uno de ellos” (Mateo 6:28-29).</p>
+<p>También enseñó que “cada árbol se conoce por su fruto” (Lucas 6:44): por lo que hacemos se ve lo que hay en el corazón.</p>
+<p><strong>Para conversar:</strong> ¿Qué «frutos» buenos querés que se vean en tu vida?</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · De la semilla a la huerta</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Qué necesitan las plantas; germinación y dispersión de semillas; la huerta familiar</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 53-54 · Súper Árbol verde limón 2, págs. 159-161 · Fichero Súper Árbol 2 · Naturales, ficha 6</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Marcos 4:26-29 · 1 Corintios 3:6-7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Navy_Bean_Seed_to_Seedling_Germination.jpg?width=900" alt="Germinación de un poroto" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Germinaci%C3%B3n%20de%20un%20poroto" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Del poroto a la plantita: así germina una semilla. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Para crecer, las plantas necesitan <strong>agua</strong>, <strong>luz</strong>, <strong>aire</strong> y un <strong>suelo</strong> con nutrientes. Dentro de cada <strong>semilla</strong> hay una plantita dormida: cuando recibe agua y calor, se despierta y <strong>germina</strong>.</p>
+<p>Las semillas viajan de muchas formas: con el viento (el panadero), pegadas al pelo de los animales, en los frutos que comen las aves o flotando en el agua. En una <strong>huerta</strong> sembramos semillas para cosechar verduras.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Las plantas necesitan agua, luz, aire y suelo.</li>
+<li>Germinar: la semilla se despierta y brota.</li>
+<li>Las semillas viajan con el viento, el agua y los animales.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=56" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 53-54 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=161" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>págs. 159-161 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=117" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>ficha 6 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Germinador:</strong> poné porotos sobre algodón húmedo en un frasco y anotá cada día lo que ves en un <strong>registro</strong> con dibujos.</li>
+<li><strong>Trabajo práctico:</strong> armá una huerta en el patio o en macetas (lechuga, rabanito, perejil) y cuidala.</li>
+<li><strong>Experimento:</strong> poné una planta en la oscuridad y otra al sol durante una semana. ¿Qué pasó?</li>
+<li>Hacé la ficha 6 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Qué necesitan las plantas para vivir?</li>
+<li>Contá qué le pasó a tu poroto día por día.</li>
+<li>¿Cómo viajan las semillas?</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=HUKkF8jVYmY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/HUKkF8jVYmY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=HUKkF8jVYmY"><small>GuerrerosPlanet</small>La Germinación | ¿Cómo  Crece Una Planta? | Videos Educativos Para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=_4TY3ylkHls" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/_4TY3ylkHls/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=_4TY3ylkHls"><small>Paka Paka</small>Por más aventuras: Trabajando en la huerta - Canal Pakapaka</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La semilla que crece sola</strong></p>
+<p>Jesús contó que un hombre echa semilla en la tierra, “y duerme y se levanta, de noche y de día, y la semilla brota y crece sin que él sepa cómo” (Marcos 4:27).</p>
+<p>Pablo dijo: “Yo planté, Apolos regó; pero el crecimiento lo ha dado Dios” (1 Corintios 3:6). Nosotros sembramos y regamos; Dios hace crecer.</p>
+<p><strong>Para conversar:</strong> ¿Qué semilla buena (una palabra, una ayuda) podés sembrar en alguien esta semana?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · Cuidar la creación</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Usos de las plantas; normas para cuidar los ambientes; los guardaparques</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 2 · Conocimiento del Mundo, págs. 55-57</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 24:1 · Apocalipsis 4:11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Parque_Nacional_Nahuel_Huapi_mirador.jpg?width=900" alt="Paisaje del Parque Nacional Nahuel Huapi" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Paisaje%20del%20Parque%20Nacional%20Nahuel%20Huapi" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>Parque Nacional Nahuel Huapi</strong>, el más antiguo de la Argentina. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Las plantas nos dan muchísimo: <strong>alimentos</strong> (frutas, verduras, cereales), <strong>madera</strong>, <strong>telas</strong> (algodón), <strong>remedios</strong>, sombra y el oxígeno que respiramos.</p>
+<p>En las áreas protegidas hay <strong>normas</strong> para cuidar los ambientes: no arrancar plantas, no alimentar a los animales, no dejar basura, no hacer fuego. Los <strong>guardaparques</strong> cuidan los parques, enseñan a los visitantes y protegen a los animales.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Las plantas nos dan alimento, madera, telas, remedios y oxígeno.</li>
+<li>Normas: no arrancar, no alimentar animales, no dejar basura.</li>
+<li>Los guardaparques cuidan los parques nacionales.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Yo_amo_aprender_2_Conocimiento.pdf#page=58" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 2 · Conocimiento del Mundo<small>págs. 55-57 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Armá un <strong>cuadro</strong>: planta | qué nos da.</li>
+<li>Diseñá un <strong>cartel de normas</strong> para cuidar una plaza o un parque.</li>
+<li>Hacé una <strong>salida a una plaza</strong> o a un parque y juntá la basura que encuentres (con guantes y un adulto).</li>
+<li><strong>Lección oral:</strong> contá cómo es el trabajo de un guardaparque. Resolvé la integración de la pág. 57.</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>Escribí cuatro cosas que nos dan las plantas.</li>
+<li>Escribí tres normas para cuidar un parque.</li>
+<li>¿Qué hace un guardaparque?</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=-TkAHNfHgVQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-TkAHNfHgVQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-TkAHNfHgVQ"><small>Mundo Zamba</small>👀¿Qué hace un GUARDAPARQUE? 🏞️ | Mundo Zamba explica</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>De Jehová es la tierra</strong></p>
+<p>“De Jehová es la tierra y su plenitud; El mundo, y los que en él habitan” (Salmo 24:1). La creación no es nuestra: es de Dios, y nosotros la cuidamos como mayordomos.</p>
+<p>“Señor, digno eres de recibir la gloria y la honra y el poder; porque tú creaste todas las cosas” (Apocalipsis 4:11).</p>
+<p><strong>Para conversar:</strong> ¿Qué podés hacer en tu casa para cuidar la creación de Dios?</p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · El Sol, la Tierra y las fuerzas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El Sistema Solar; la rotación (día y noche) y la traslación (el año y las estaciones); las fuerzas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Súper Árbol verde limón 2, págs. 170-172 · Súper Árbol verde limón 2, pág. 175 · Fichero Súper Árbol 2 · Naturales, fichas 18 a 21 · Fichero Súper Árbol 2 · Naturales, ficha 24</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 8:22 · Salmo 19:1</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Earth_seen_from_Apollo_17.jpg?width=900" alt="La Tierra vista desde el espacio" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=La%20Tierra%20vista%20desde%20el%20espacio" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La Tierra vista desde el espacio por los astronautas del Apolo 17, en 1972. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La Tierra es uno de los ocho <strong>planetas</strong> que giran alrededor del <strong>Sol</strong>: ese grupo es el <strong>Sistema Solar</strong>. La Tierra gira sobre sí misma (<strong>rotación</strong>) y por eso hay día y noche. También da una vuelta completa alrededor del Sol en un año (<strong>traslación</strong>), y por eso tenemos las <strong>estaciones</strong>.</p>
+<p>Para mover las cosas hacemos <strong>fuerza</strong>: empujamos, tiramos, levantamos. Las fuerzas pueden mover un objeto, frenarlo o cambiarle la forma (como al apretar plastilina).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Rotación: día y noche.</li>
+<li>Traslación: un año y las estaciones.</li>
+<li>Fuerza: empujar, tirar; mueve, frena o deforma.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=172" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>págs. 170-172 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2.pdf#page=177" target="_blank" rel="noopener"><b>Libro</b> · Súper Árbol verde limón 2<small>pág. 175 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=123" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>fichas 18 a 21 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/segundo/Super_arbol_2_fichero.pdf#page=126" target="_blank" rel="noopener"><b>Fichero</b> · Fichero Súper Árbol 2 · Naturales<small>ficha 24 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Con una linterna (el Sol) y una pelota (la Tierra), mostrá cómo se forman el día y la noche.</li>
+<li>Armá un <strong>móvil del Sistema Solar</strong> con pelotitas de telgopor pintadas.</li>
+<li><strong>Experimento de fuerzas:</strong> empujá, tirá y apretá distintos objetos y anotá qué pasa en un cuadro.</li>
+<li>Hacé las fichas 18 a 21 y 24 del fichero.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en el cuaderno</h3>
+<ol>
+<li>¿Por qué hay día y noche?</li>
+<li>¿Cuánto tarda la Tierra en dar la vuelta al Sol?</li>
+<li>¿Qué puede hacer una fuerza con un objeto?</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ZykXgSqet6A" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ZykXgSqet6A/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ZykXgSqet6A"><small>Happy Learning Español</small>El Sistema Solar | Videos Educativos para Niños  | Happy Learning</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=6kBlgCozIQc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6kBlgCozIQc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6kBlgCozIQc"><small>Smile and Learn - Español</small>Rotación y Traslación de la Tierra - Los movimientos del planeta Tierra</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Mientras la tierra permanezca</strong></p>
+<p>Después del diluvio, Dios prometió: “Mientras la tierra permanezca, no cesarán la sementera y la siega, el frío y el calor, el verano y el invierno, y el día y la noche” (Génesis 8:22). ¡Las estaciones son una promesa de Dios!</p>
+<p>“Los cielos cuentan la gloria de Dios, Y el firmamento anuncia la obra de sus manos” (Salmo 19:1).</p>
+<p><strong>Para conversar:</strong> Esta noche miren el cielo en familia y agradezcan a Dios por todo lo que aprendieron este año.</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Conocimiento del Mundo · 2.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en el cuaderno, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Escribí</strong> tres formas de cuidar tu cuerpo.</li>
+<li><strong>Ordená</strong> en el tiempo: Independencia (1816) · Revolución de Mayo (1810) · cruce de los Andes (1817).</li>
+<li><strong>Escribí</strong> qué es una materia prima y dá un ejemplo.</li>
+<li><strong>Dibujá</strong> una planta con sus partes.</li>
+<li><strong>Escribí</strong> qué necesita una semilla para germinar.</li>
+<li><strong>Explicá</strong> por qué hay día y noche.</li>
+<li><strong>Escribí</strong> tres normas para cuidar la naturaleza.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué promesa hizo Dios en Génesis 8:22?</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>Respuesta personal: caminar, hablar, leer, vestirse solo.</li>
+<li>Sostienen el cuerpo y protegen partes delicadas.</li>
+<li>Se valora que incluya frutas y verduras, cereales, lácteos y carnes.</li>
+<li>Mojarse · enjabonarse · frotar · enjuagarse · secarse.</li>
+<li>Ventilar, ordenar, tirar la basura en su lugar, no dejar agua estancada.</li>
+<li>Crecía en sabiduría, en estatura y en gracia para con Dios y los hombres.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>Contagiosas: gripe, varicela, resfrío · no contagiosa: caries.</li>
+<li>Ayudan al cuerpo a defenderse de enfermedades.</li>
+<li>Españoles, criollos, pueblos originarios, mestizos, africanos esclavizados.</li>
+<li>Llevaba agua del río a las casas.</li>
+<li>Por ejemplo: lechero (leche), velero (velas), pastelero (pasteles).</li>
+<li>Ayudó al herido, le vendó las heridas y lo llevó a un lugar donde lo cuidaran.</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>Por ejemplo: lavarse las manos, comer variado, cepillarse los dientes, vacunarse.</li>
+<li>Colonia: carreta, caballo, velas, faroles · hoy: colectivo, auto, subte, luz eléctrica.</li>
+<li>Se formó la Primera Junta, el primer gobierno patrio.</li>
+<li>Naturales: Sol, estrella, fuego · artificiales: vela, linterna, lámpara.</li>
+<li>Vidrio: transparente · cartón: opaco · papel manteca: translúcido.</li>
+<li>Porque refleja la luz del Sol.</li>
+<li>Se valora que mencione personas, oficios, transporte, iluminación y comidas.</li>
+<li>«Vosotros sois la luz del mundo».</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>Agua, luz, gas, recolección de residuos.</li>
+<li>Bombero → emergencias · recolector → residuos · chofer → transporte · enfermera → salud.</li>
+<li>Cruzar por la senda peatonal, respetar el semáforo, usar el cinturón y el casco.</li>
+<li>Manuel Belgrano, a orillas del río Paraná, en Rosario.</li>
+<li>Cerrar la canilla al cepillarse, no dejar pérdidas, bañarse más rápido.</li>
+<li>Fue carpintero.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>Se declaró la Independencia en San Miguel de Tucumán.</li>
+<li>Animal: lana, leche · vegetal: madera, algodón · mineral: arena, hierro.</li>
+<li>Elegir y lavar las frutas, cortarlas, cocinarlas con azúcar y envasar.</li>
+<li>Artesanal: a mano, pocos productos · industrial: con máquinas, muchos productos iguales.</li>
+<li>Planta de algodón → hilo → tela → remera.</li>
+<li>Si el Hijo nos liberta, seremos verdaderamente libres.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>Algo que funciona para todos (agua, luz, gas, transporte, salud).</li>
+<li>Por ejemplo: plomero (oficio), médica (profesión).</li>
+<li>En Yapeyú, Corrientes · cruzó los Andes.</li>
+<li>Respuesta personal.</li>
+<li>Antes: cartas, telégrafo, teléfono fijo · hoy: celular, internet.</li>
+<li>Los cazadores se trasladaban; los agricultores vivían en aldeas y cultivaban.</li>
+<li>Se valora el orden y la claridad.</li>
+<li>Una gran multitud de todas las naciones, tribus, pueblos y lenguas adorando a Jesús.</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>Natural: selva, montaña · modificado: ciudad, campo sembrado.</li>
+<li>Para cuidar la naturaleza · Iguazú, Nahuel Huapi, Los Glaciares.</li>
+<li>Montaña: alta con cumbre · llanura: plana y baja · meseta: alta y plana arriba.</li>
+<li>Nadan: pez, delfín · vuela: águila · caminan o saltan: caballo, canguro · repta: serpiente.</li>
+<li>Herbívoros: vaca, conejo · carnívoro: león · omnívoro: oso.</li>
+<li>Que no siembran ni siegan y el Padre las alimenta; nosotros valemos más.</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>Por ejemplo: comer variado, higiene, vacunas, ejercicio.</li>
+<li>1810 · 1816 · 1817.</li>
+<li>Material que se saca de la naturaleza; por ejemplo, madera.</li>
+<li>Raíz, tallo, hojas, flor, fruto y semilla.</li>
+<li>Agua, calor y aire.</li>
+<li>Porque la Tierra gira sobre sí misma (rotación).</li>
+<li>No arrancar plantas, no dejar basura, no alimentar a los animales, no hacer fuego.</li>
+<li>Que no cesarán la siembra y la cosecha, el frío y el calor, el verano y el invierno, el día y la noche.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>
