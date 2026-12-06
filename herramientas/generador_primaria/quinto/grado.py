@@ -5,6 +5,7 @@ CARPETA = "primaria/quinto"  # carpeta del grado dentro del sitio
 PAGINA = "index.html"
 BIB = "bibliografia/primaria/quinto/"
 DECO = "🎒✏️⭐"
+FUENTES = "Contenidos elaborados a partir del Diseño Curricular de 5.º grado (CABA) + Yo amo aprender 5 + Siempre Aprendo 5 y Triárea 5"  # línea de la portada de cada materia
 
 # libros citables: clave → (archivo, nombre corto, desfase de página del PDF)
 LIBROS = {

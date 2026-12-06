@@ -38,6 +38,7 @@ body{background:#fffaf2;font-size:18px}
 .hero .deco{opacity:.35}
 .hero .chip{background:#ffd43b}
 .hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+.hero p.fuentes{display:inline-block;margin:14px 0 0;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:8px 16px;font-size:16px;font-weight:700;color:#fff;max-width:760px}
 section.level1>h1{border-radius:28px 28px 0 0}
 section.level1>blockquote{border-radius:0 0 28px 28px}
 section.level2{border-radius:28px;border-top-width:12px}
@@ -270,6 +271,7 @@ semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con 
       <span class="chip">{GRADO} · Primaria</span>
       <h1>{e(M['hero_h1'])}</h1>
       <p>{e(M['hero_p'])}</p>
+      {'' if M['nombre'] == 'Inglés' else fuentes_html()}
       <div class="stats">
         <div><b>{len(M['unidades'])}</b>unidades</div><div><b>32</b>semanas</div><div><b>{n_vid}</b>videos</div><div><b>{n_ev}</b>evaluaciones</div>
       </div>
@@ -323,6 +325,7 @@ h1,h2{{font-family:Fredoka,Nunito,sans-serif;line-height:1.15}}
 .hero h1{{font-size:clamp(38px,6.5vw,66px);margin:.3em 0 .1em}}
 .hero p{{font-size:20px;color:#f1efff;max-width:680px;margin:0}}
 .hero .deco{{position:absolute;right:-10px;top:-10px;font-size:120px;opacity:.35;letter-spacing:-18px}}
+.hero p.fuentes{{display:inline-block;margin-top:14px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:8px 16px;font-size:16px;font-weight:700;color:#fff}}
 .materias{{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin:-70px 0 40px;position:relative}}
 .materia{{display:flex;flex-direction:column;background:#fff;border-radius:28px;border-top:12px solid var(--c);padding:22px 24px 24px;text-decoration:none;color:inherit;box-shadow:0 2px 0 #eee3d0,0 14px 30px -18px rgba(40,30,90,.45);transition:.15s}}
 a.materia:hover{{transform:translateY(-5px) rotate(-.4deg)}}
@@ -346,6 +349,7 @@ footer a{{color:#5f3dc4;font-weight:700}}
     <span class="chip">Primaria · Educación en casa</span>
     <h1>{GRADO}</h1>
     <p>Elegí la materia. Cada una tiene 32 semanas con lecturas, actividades, videos, evaluaciones y la mirada bíblica.</p>
+    {fuentes_html()}
   </div>
 </header>
 <main class="wrap">
@@ -360,6 +364,12 @@ footer a{{color:#5f3dc4;font-weight:700}}
 """
     (REPO / CARPETA / PAGINA).write_text(out, encoding="utf-8", newline="\n")
     print(CARPETA + "/" + PAGINA, len(out.encode()), "bytes")
+
+
+def fuentes_html():
+    """Línea «Contenidos elaborados a partir de…» de la portada (constante FUENTES de grado.py, opcional)."""
+    f = globals().get("FUENTES")
+    return f'<p class="fuentes">📚 {e(f)}</p>' if f else ""
 
 
 if __name__ == "__main__":

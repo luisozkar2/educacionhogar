@@ -5,6 +5,7 @@ CARPETA = "primaria/sexto"  # carpeta del grado dentro del sitio
 PAGINA = "index.html"
 BIB = "bibliografia/primaria/sexto/"
 DECO = "🎒🔭📐"
+FUENTES = "Contenidos elaborados a partir del Diseño Curricular de 6.º grado (CABA) + Yo amo aprender 6 + el Polimanual Miniaturas 6"  # línea de la portada de cada materia
 
 # libros citables: clave → (archivo, nombre corto, desfase de página del PDF)
 LIBROS = {

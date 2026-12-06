@@ -13,6 +13,7 @@ CARPETA = "primaria/segundo"  # carpeta del grado dentro del sitio
 PAGINA = "index.html"
 BIB = "bibliografia/primaria/segundo/"
 DECO = "🐣🖍️🌈"
+FUENTES = "Contenidos elaborados a partir del Diseño Curricular de 2.º grado (CABA) + Yo amo aprender 2 + el manual Súper Árbol verde limón 🍋 2"  # línea de la portada de cada materia
 CUADERNO = "cuaderno"
 
 CA = "https://eco.colombiaaprende.edu.co/"

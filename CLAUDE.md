@@ -38,6 +38,7 @@ Se puede generar una sola materia (`python -I generar.py sexto sociales`); siemp
 - Cada grado es una carpeta con `grado.py` (constantes en mayúscula: `GRADO`, `CARPETA`, `PAGINA`, `BIB`, `LIBROS`, `DESCARGAS`, `NOTAS_DEF`, `MATERIAS`, que `generar.py` vuelca a sus globales) y un módulo por materia (`MATERIA`, `SEMANAS`, `EVALUACIONES`). Todos los grados usan el nombre de módulo `grado`, así que cada ejecución procesa un solo grado.
 - Los títulos y canales de los videos salen de `videos_cache.json`: corré `verificar.py` antes de generar si agregaste videos. `buscar_videos.py` y `buscar_imagenes.py` ayudan a encontrar candidatos (las carpetas `busquedas*/` son resultados guardados).
 - Las rutas de libros que empiezan con `https://` se enlazan como externas (caso *Way to Go! 2* de 7.º, que no se aloja por su tamaño).
+- `grado.py` puede definir `FUENTES` (la línea «Contenidos elaborados a partir de…» que aparece en la portada del grado y de cada materia, salvo Inglés).
 - `grado.py` puede definir `CUADERNO` (`"carpeta"` por defecto, `"cuaderno"` en 2.º) para el texto «Para escribir en…». En `LIBROS`, un 4.º elemento fija el modo: `"fichas"` (página PDF = base + (ficha+1)//2, para el fichero de *Súper Árbol*) o `"pdf"` (se cita la página del PDF). Si la URL externa contiene `/download/`, el enlace avisa que el PDF se descarga y hay que buscar la página.
 
 ## Otras herramientas

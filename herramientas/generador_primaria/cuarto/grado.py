@@ -13,6 +13,7 @@ CARPETA = "primaria/cuarto"  # carpeta del grado dentro del sitio
 PAGINA = "index.html"
 BIB = "bibliografia/primaria/cuarto/"
 DECO = "🚀📒🧭"
+FUENTES = "Contenidos elaborados a partir del Diseño Curricular de 4.º grado (CABA) + Yo amo aprender 4 + el Polimanual Miniaturas 4"  # línea de la portada de cada materia
 
 EF_URL = "https://chubut.edu.ar/wp-content/uploads/2026/02/4th_grade_students_booklet_2nd_edition.pdf"
 
