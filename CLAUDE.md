@@ -43,6 +43,7 @@ Se puede generar una sola materia (`python -I generar.py sexto sociales`); siemp
 
 ## Otras herramientas
 
+- `herramientas/generador_primaria/quinto/libros_ingles.py`: arma los PDF de Inglés de 5.º (manual teórico y cuadernillo) desde `quinto/ingles.py`. Se corre con `python -E quinto/libros_ingles.py` (PyMuPDF está en el site del usuario).
 - `herramientas/octavo_historicos/`: scripts que armaron 8.º una sola vez. **No volver a correrlos**: pisan los cambios hechos a mano y escriben con rutas anteriores a la reorganización de noviembre de 2026. Sirven solo de referencia (textos de `mirada_biblica/`, lectura de PDF y Word).
 - `herramientas/video_tutorial/generador/`: video tutorial de la portada (escenas → capturas con Edge → narración `edge-tts` → ffmpeg). Pasos en su `LEEME.txt` y en `planificaciones/CLAUDE.md`.
 - `material_original/`: los PDF tal como llegaron; no se modifican. Lo que se publica se copia a `planificaciones/bibliografia/` con nombres sin espacios ni tildes y de menos de 100 MB.
