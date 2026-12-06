@@ -82,7 +82,19 @@ section.bloque{padding:70px 0 0}
 .grado .dato{font-size:14px;font-weight:700;color:var(--muted)}
 .grados .grado{padding:22px 22px 24px}
 .etapa{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:28px;margin:40px 0 18px;padding-bottom:10px;border-bottom:4px solid var(--c);color:var(--c)}
-.etapa:first-of-type{margin-top:10px}
+.etapa{margin-top:34px}
+.etapa-btn{display:flex;align-items:center;gap:18px;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:var(--card);border:0;border-radius:var(--radius);border-top:12px solid var(--c);padding:26px 28px;box-shadow:0 2px 0 var(--line),0 14px 30px -18px rgba(30,30,60,.5);transition:.15s}
+.etapa-btn:hover{transform:translateY(-4px)}
+.etapa-btn:focus-visible{outline:4px solid var(--c);outline-offset:3px}
+.etapa-btn .ico{font-size:56px;line-height:1}
+.etapa-btn .txt{flex:1;display:flex;flex-direction:column}
+.etapa-btn b{font-family:Fredoka,Nunito,sans-serif;font-size:34px;line-height:1.1;color:var(--c)}
+.etapa-btn small{font-size:16px;font-weight:700;color:var(--muted);margin-top:4px}
+.etapa-btn .flecha{background:var(--c);color:#fff;font-weight:800;border-radius:99px;width:46px;height:46px;display:grid;place-items:center;font-size:22px;transition:transform .2s}
+.etapa-btn[aria-expanded="true"]{background:var(--cs)}
+.etapa-btn[aria-expanded="true"] .flecha{transform:rotate(180deg)}
+.panel-etapa{scroll-margin-top:80px;animation:aparecer .25s ease-out}
+@keyframes aparecer{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
 .etapa span{font-size:34px}
 .etapa small{font-family:Nunito,system-ui,sans-serif;font-size:15px;font-weight:700;color:var(--muted)}
 .grado .ir{background:var(--c);color:#fff;font-weight:800;border-radius:99px;padding:10px 22px}
@@ -227,9 +239,22 @@ footer a{color:var(--acc);font-weight:700}
     <div class="titulo">
       <span class="eti">Plan de estudio</span>
       <h2>Elegí el grado</h2>
-      <p>Cada grado tiene sus materias, con la planificación completa del año y la bibliografía lista para descargar.</p>
+      <p>Tocá <strong>Primaria</strong> o <strong>Secundaria</strong> para ver los grados y sus materias. Cada materia tiene la planificación completa del año y la bibliografía lista para descargar.</p>
     </div>
-    <h3 class="etapa" style="--c:#e8590c"><span>🎒</span> Primaria <small>2.º, 4.º, 5.º, 6.º y 7.º grado</small></h3>
+    <div class="grilla g2 etapas">
+      <button type="button" class="etapa-btn" data-panel="panel-primaria" aria-expanded="false" aria-controls="panel-primaria" style="--c:#e8590c;--cs:#fff0e6">
+        <span class="ico">🎒</span>
+        <span class="txt"><b>Primaria</b><small>2.º, 4.º, 5.º, 6.º y 7.º grado</small></span>
+        <span class="flecha">▾</span>
+      </button>
+      <button type="button" class="etapa-btn" data-panel="panel-secundaria" aria-expanded="false" aria-controls="panel-secundaria" style="--c:#2f6fd6;--cs:#e7effd">
+        <span class="ico">🎓</span>
+        <span class="txt"><b>Secundaria</b><small>8.º grado · 1.º año NES</small></span>
+        <span class="flecha">▾</span>
+      </button>
+    </div>
+    <div class="panel-etapa" id="panel-primaria" hidden>
+    <h3 class="etapa" style="--c:#e8590c"><span>🎒</span> Primaria <small>Elegí el grado y entrá a sus materias</small></h3>
     <div class="grilla g2 grados">
       <a class="grado" href="primaria/segundo/index.html" style="--c:#e64980;--cs:#fff0f6">
         <div class="cab">
@@ -277,6 +302,8 @@ footer a{color:var(--acc);font-weight:700}
         <div class="pie"><span class="dato">32 semanas · 8 evaluaciones por materia</span><span class="ir">Entrar →</span></div>
       </a>
     </div>
+    </div>
+    <div class="panel-etapa" id="panel-secundaria" hidden>
     <h3 class="etapa" style="--c:#2f6fd6"><span>🎓</span> Secundaria <small>1.º año NES</small></h3>
     <div class="grilla g2 grados">
       <a class="grado" href="secundaria/octavo/index.html" style="--c:#2f6fd6;--cs:#e7effd">
@@ -288,6 +315,7 @@ footer a{color:var(--acc);font-weight:700}
         <ul><li>Historia</li><li>Geografía</li><li>FEC</li><li>Lengua</li><li>Matemática</li><li>Biología</li><li>Música</li><li>Arte</li><li>Inglés</li></ul>
         <div class="pie"><span class="dato">9 materias · staff de tutoras</span><span class="ir">Entrar →</span></div>
       </a>
+    </div>
     </div>
   </section>
 
@@ -394,5 +422,21 @@ footer a{color:var(--acc);font-weight:700}
 <footer><p style="margin:0 0 6px">Educación en el Hogar · www.educacionhogar.com.ar</p><a href="login.html" onclick="cerrarSesion();return false;">🔒 Cerrar sesión</a></footer>
 <!-- Contador de visitas (GoatCounter, sin cookies). Panel privado: https://educacionhogar.goatcounter.com -->
 <script data-goatcounter="https://educacionhogar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+/* Portada: Primaria y Secundaria se despliegan al tocarlas (también con #primaria o #secundaria en la URL) */
+(function(){
+  var btns=document.querySelectorAll('.etapa-btn');
+  function abrir(id,scroll){
+    btns.forEach(function(b){
+      var p=document.getElementById(b.dataset.panel), on=b.dataset.panel===id && p.hidden;
+      p.hidden=!on; b.setAttribute('aria-expanded',on);
+      if(on&&scroll) p.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){abrir(b.dataset.panel,true);});});
+  var h=location.hash.replace('#','');
+  if(h==='primaria'||h==='secundaria') abrir('panel-'+h,true);
+})();
+</script>
 </body>
 </html>
