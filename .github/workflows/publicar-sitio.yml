@@ -1,5 +1,14 @@
-# Publica la carpeta planificaciones/ en GitHub Pages (www.educacionhogar.com.ar).
+# Publica la carpeta planificaciones/ en Cloudflare Pages (www.educacionhogar.com.ar).
 # Solo se publica esa carpeta: herramientas/, material_original/ y documentos/ no salen del repositorio.
+#
+# Cloudflare Pages no acepta archivos de más de 25 MiB. Esos PDF se suben al bucket R2
+# «educacionhogar-archivos» con la misma ruta, y se genera un _redirects que manda cada URL
+# vieja a archivos.educacionhogar.com.ar. Así los enlaces (y el #page=N) siguen funcionando.
+#   - En un push se suben a R2 solo los PDF grandes que cambiaron.
+#   - Corriéndolo a mano (Actions → Publicar el sitio → Run workflow) se suben todos.
+#
+# Necesita los secrets CLOUDFLARE_API_TOKEN (permisos: Cloudflare Pages Edit y
+# Workers R2 Storage Edit) y CLOUDFLARE_ACCOUNT_ID.
 name: Publicar el sitio
 
 on:
@@ -10,26 +19,79 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: publicar
   cancel-in-progress: false
+
+env:
+  PROYECTO: educacionhogar
+  BUCKET: educacionhogar-archivos
+  URL_ARCHIVOS: https://archivos.educacionhogar.com.ar
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.despliegue.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: planificaciones
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+          fetch-depth: 0
+          filter: blob:none
+
+      - uses: actions/setup-node@v4
         with:
-          path: planificaciones
-      - id: despliegue
-        uses: actions/deploy-pages@v4
+          node-version: 22
+
+      - name: Instalar wrangler
+        run: npm install --global wrangler@4
+
+      - name: Subir los PDF grandes a R2 y armar _redirects
+        shell: bash
+        env:
+          ANTES: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          LIMITE=$((25 * 1024 * 1024 - 1024))
+
+          # Archivos que cambiaron en este push (vacío si se corre a mano: entonces se sube todo).
+          CAMBIOS=""
+          if [ "${{ github.event_name }}" = "push" ] && [ -n "${ANTES}" ] \
+             && ! [[ "${ANTES}" =~ ^0+$ ]] && git cat-file -e "${ANTES}^{commit}" 2>/dev/null; then
+            CAMBIOS=$(git diff --name-only "${ANTES}" "${GITHUB_SHA}" -- planificaciones)
+            MODO=push
+          else
+            MODO=todo
+          fi
+
+          : > /tmp/redirects
+          while IFS= read -r -d '' f; do
+            ruta="${f#planificaciones/}"
+            if [ "${MODO}" = "todo" ] || grep -qxF "${f}" <<< "${CAMBIOS}"; then
+              echo "Subiendo a R2: ${ruta} ($(du -m "${f}" | cut -f1) MB)"
+              wrangler r2 object put "${BUCKET}/${ruta}" --file "${f}" \
+                --content-type application/pdf --remote
+            else
+              echo "Sin cambios (ya está en R2): ${ruta}"
+            fi
+            echo "/${ruta} ${URL_ARCHIVOS}/${ruta} 302" >> /tmp/redirects
+            rm "${f}"
+          done < <(find planificaciones -type f -iname "*.pdf" -size +"${LIMITE}"c -print0 | sort -z)
+
+          # Si queda algún archivo grande que no sea PDF, cortar antes de publicar.
+          if find planificaciones -type f -size +"${LIMITE}"c | grep -q .; then
+            echo "Hay archivos de más de 25 MiB que no son PDF:"; find planificaciones -type f -size +"${LIMITE}"c
+            exit 1
+          fi
+
+          cat /tmp/redirects >> planificaciones/_redirects
+          echo "--- _redirects ---"; cat planificaciones/_redirects
+
+      - name: Publicar en Cloudflare Pages
+        run: |
+          # El proyecto «educacionhogar» ya existe en Cloudflare Pages (creado con
+          # `wrangler pages project create --force`, para que no se convierta en Worker).
+          wrangler pages deploy planificaciones --project-name="${PROYECTO}" \
+            --branch=master --commit-hash="${GITHUB_SHA}" --commit-dirty=true

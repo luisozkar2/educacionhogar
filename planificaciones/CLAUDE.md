@@ -37,7 +37,7 @@ recursos/
 ## Publicación (git)
 
 - El repositorio es `C:\wks_homeschool\educacionhogar\` (`origin` = `github.com/luisozkar2/educacionhogar`, privado). Esta carpeta no tiene `.git` propio: los commits se hacen desde la raíz del repo.
-- Cada push a `master` que toca `planificaciones/` dispara la Action `.github/workflows/publicar-sitio.yml`, que publica solo esta carpeta en GitHub Pages. El usuario pide los commits y el push a `master`; hacé commit o push **solo cuando lo pida explícitamente** para ese cambio.
+- Cada push a `master` que toca `planificaciones/` dispara la Action `.github/workflows/publicar-sitio.yml`, que publica solo esta carpeta en Cloudflare Pages. Cloudflare Pages no acepta archivos de más de 25 MiB: la Action sube esos PDF al bucket R2 `educacionhogar-archivos` (servido en `archivos.educacionhogar.com.ar`) y genera un `_redirects` que manda la URL vieja ahí, conservando el `#page=N`. En un push sube solo los PDF grandes que cambiaron; corrida a mano (Run workflow) los sube todos. Necesita los secrets `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`. No hace falta un `_redirects` en el repo: lo arma la Action. Cloudflare Pages redirige `pagina.html` a `pagina` (308); `acceso.js` y `404.html` funcionan igual. El usuario pide los commits y el push a `master`; hacé commit o push **solo cuando lo pida explícitamente** para ese cambio.
 - Para mover o renombrar archivos usá `git mv`: así se conserva el historial y los PDF no se vuelven a subir.
 - `.gitignore` excluye `recursos/tutoras/*.jpeg` y `recursos/tutoras/nuevas fotos/`, las fotos originales de las tutoras. No hay que subirlas: algunas son capturas del celular con la interfaz de WhatsApp.
 - Las advertencias de git sobre LF/CRLF son normales y no requieren acción. El aviso «Large files detected» de GitHub también: es solo una advertencia mientras cada archivo pese menos de 100 MB.
@@ -45,7 +45,7 @@ recursos/
 
 ## Enlaces viejos (`404.html`)
 
-En noviembre de 2026 el sitio se reorganizó: antes todas las páginas estaban en la raíz (`Historia1_Plataforma.html`, `Quinto_Lengua.html`, `octavo.html`, `bibliografia/historia/…`). GitHub Pages muestra `404.html` cuando una dirección no existe, y ese archivo redirige las direcciones viejas a las nuevas, conservando el `#ancla`. Usa dos tablas: `PAGINAS` (página vieja → nueva) y `CARPETAS` (prefijo viejo → nuevo, para los PDF, las fotos y el video). **Si movés o renombrás una página o una carpeta, agregá la equivalencia ahí.**
+En noviembre de 2026 el sitio se reorganizó: antes todas las páginas estaban en la raíz (`Historia1_Plataforma.html`, `Quinto_Lengua.html`, `octavo.html`, `bibliografia/historia/…`). El hosting muestra `404.html` cuando una dirección no existe, y ese archivo redirige las direcciones viejas a las nuevas, conservando el `#ancla`. Usa dos tablas: `PAGINAS` (página vieja → nueva) y `CARPETAS` (prefijo viejo → nuevo, para los PDF, las fotos y el video). **Si movés o renombrás una página o una carpeta, agregá la equivalencia ahí.**
 
 ## Ingreso al sitio (usuario y contraseña)
 
@@ -236,7 +236,7 @@ Criterios de los textos:
 ```
 C:\wks_homeschool\educacionhogar\
   CLAUDE.md                     guía del repositorio y del generador de primaria
-  .github\workflows\            publicar-sitio.yml: publica planificaciones\ en GitHub Pages
+  .github\workflows\            publicar-sitio.yml: publica planificaciones\ en Cloudflare Pages (PDF > 25 MiB en R2)
   planificaciones\              esta carpeta (el sitio)
   herramientas\
     generador_primaria\         generar.py, verificar.py, buscar_*.py, segundo\, quinto\, sexto\, septimo\, videos_cache.json

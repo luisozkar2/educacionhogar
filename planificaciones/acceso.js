@@ -4,7 +4,7 @@
    el usuario y la contraseña, lo manda a login.html.
 
    OJO: es solo una barrera visual. Los PDF, las fotos y el código siguen
-   accesibles con el enlace directo (lo publicado en GitHub Pages es público).
+   accesibles con el enlace directo (lo publicado en Cloudflare Pages y R2 es público).
 
    CAMBIAR LA CONTRASEÑA: reemplazar HASH por el SHA-256 (en hexadecimal) de
        usuario-en-minúsculas + ":" + contraseña + ":" + SAL
@@ -42,7 +42,7 @@
     return false;
   }
   /* Raíz del sitio: la carpeta donde está este archivo (las páginas de primaria/ y secundaria/
-     lo cargan con "../../acceso.js"). Funciona en GitHub Pages, con dominio propio y en local. */
+     lo cargan con "../../acceso.js"). Funciona en Cloudflare Pages, con dominio propio y en local. */
   var RAIZ = (function () {
     var s = document.currentScript && document.currentScript.src;
     return s ? s.slice(0, s.lastIndexOf("/") + 1) : location.href.replace(/[^\/]*([?#].*)?$/, "");

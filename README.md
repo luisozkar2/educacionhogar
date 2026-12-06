@@ -8,13 +8,13 @@ Hoy el sitio tiene **5.º, 6.º y 7.º grado de primaria** (Lengua, Matemática,
 
 Todo vive en este repositorio privado, en la rama `master`. La carpeta `planificaciones/` es el sitio. Su historial, que antes estaba en el repo `planificaciones-8vo` (hoy en desuso), se incorporó acá.
 
-**Publicación:** cada push a `master` que cambia algo en `planificaciones/` dispara la Action [Publicar el sitio](.github/workflows/publicar-sitio.yml), que sube **solo esa carpeta** a GitHub Pages. Las herramientas, el material original y los documentos no se publican.
+**Publicación:** cada push a `master` que cambia algo en `planificaciones/` dispara la Action [Publicar el sitio](.github/workflows/publicar-sitio.yml), que sube **solo esa carpeta** a Cloudflare Pages (los PDF de más de 25 MiB van al bucket R2 `educacionhogar-archivos`). Las herramientas, el material original y los documentos no se publican.
 
 ## Estructura
 
 ```
 educacionhogar/
-  .github/workflows/        publicar-sitio.yml: publica planificaciones/ en GitHub Pages
+  .github/workflows/        publicar-sitio.yml: publica planificaciones/ en Cloudflare Pages
   planificaciones/          el sitio (ver su CLAUDE.md)
   herramientas/
     generador_primaria/     genera las páginas de 5.º, 6.º y 7.º
