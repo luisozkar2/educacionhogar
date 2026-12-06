@@ -9,3 +9,6 @@ herramientas/video_tutorial/generador/perfil-edge/
 
 # Python
 __pycache__/
+
+# Caché local de wrangler (Cloudflare)
+.wrangler/
