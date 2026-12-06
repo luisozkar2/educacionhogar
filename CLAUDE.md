@@ -22,7 +22,7 @@ Hacé commit o push solo cuando el usuario lo pida explícitamente para ese camb
 
 No hay compilación, gestor de paquetes, linter ni tests. Las páginas se ven abriendo el `.html` en el navegador (o con captura de Edge headless, ver `planificaciones/CLAUDE.md`).
 
-Generador de primaria (desde `herramientas/generador_primaria/`; `<grado>` = `segundo`, `quinto`, `sexto` o `septimo`; 2.º tiene `lengua matematica conocimiento ingles`):
+Generador de primaria (desde `herramientas/generador_primaria/`; `<grado>` = `segundo`, `cuarto`, `quinto`, `sexto` o `septimo`; 2.º tiene `lengua matematica conocimiento ingles`):
 
 ```
 python -I verificar.py <grado> <materia>     # comprueba imágenes de Commons y videos (oEmbed), llena videos_cache.json

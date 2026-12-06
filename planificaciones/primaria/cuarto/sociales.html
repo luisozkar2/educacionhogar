@@ -1,0 +1,3072 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="../../acceso.js"></script>
+<title>Ciencias Sociales 4 · 4.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#9775fa; --u1s:#f3f0ff;
+  --u2:#ff922b; --u2s:#fff4e6;
+  --u3:#40c057; --u3s:#ebfbee;
+  --u4:#4dabf7; --u4s:#e7f5ff;
+  --u5:#ff6b6b; --u5s:#ffe3e3;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">🌎 Ciencias Sociales 4</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>🌎</span><div><b>Ciencias Sociales</b><small>4.º grado · Primaria</small></div></div>
+  <a href="index.html">🎒 Materias de 4.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> Territorio y gobierno</a>
+<a class="nav-s" href="#s1"><i>1</i>Orientarnos en el espacio</a>
+<a class="nav-s" href="#s2"><i>2</i>Un país bicontinental</a>
+<a class="nav-s" href="#s3"><i>3</i>La organización política: la Constitución</a>
+<a class="nav-s" href="#s4"><i>4</i>Los gobiernos provinciales y municipales</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-u" href="#u2"><b>U2</b> Ambientes y recursos</a>
+<a class="nav-s" href="#s5"><i>5</i>El relieve de la Argentina</a>
+<a class="nav-s" href="#s6"><i>6</i>El clima y los ríos</a>
+<a class="nav-s" href="#s7"><i>7</i>Los biomas de la Argentina</a>
+<a class="nav-s" href="#s8"><i>8</i>El derecho a un ambiente sano</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-s" href="#s9"><i>9</i>La sociedad y los recursos naturales</a>
+<a class="nav-s" href="#s10"><i>10</i>Ambientes naturales y construidos</a>
+<a class="nav-s" href="#s11"><i>11</i>Los problemas ambientales</a>
+<a class="nav-s" href="#s12"><i>12</i>Las áreas protegidas y el 25 de Mayo</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-u" href="#u3"><b>U3</b> Campo y ciudad</a>
+<a class="nav-s" href="#s13"><i>13</i>Los espacios rurales</a>
+<a class="nav-s" href="#s14"><i>14</i>La agricultura y la ganadería pampeanas</a>
+<a class="nav-s" href="#s15"><i>15</i>Las economías regionales y el Día de la Bandera</a>
+<a class="nav-s" href="#s16"><i>16</i>La vida en el campo y las fiestas regionales</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-s" href="#s17"><i>17</i>Los espacios urbanos</a>
+<a class="nav-s" href="#s18"><i>18</i>Las actividades urbanas y el 9 de Julio</a>
+<a class="nav-s" href="#s19"><i>19</i>Los usos del suelo urbano</a>
+<a class="nav-s" href="#s20"><i>20</i>Los problemas urbanos</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-u" href="#u4"><b>U4</b> Pueblos de América</a>
+<a class="nav-s" href="#s21"><i>21</i>Los primeros americanos</a>
+<a class="nav-s" href="#s22"><i>22</i>Los mayas</a>
+<a class="nav-s" href="#s23"><i>23</i>Los aztecas</a>
+<a class="nav-s" href="#s24"><i>24</i>Los incas y el 17 de Agosto</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-s" href="#s25"><i>25</i>El poblamiento del actual territorio argentino</a>
+<a class="nav-s" href="#s26"><i>26</i>Cazadores y recolectores</a>
+<a class="nav-s" href="#s27"><i>27</i>Los pueblos agricultores</a>
+<a class="nav-s" href="#s28"><i>28</i>Los pueblos originarios hoy</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-u" href="#u5"><b>U5</b> Conquista y colonia</a>
+<a class="nav-s" href="#s29"><i>29</i>Los europeos y los océanos</a>
+<a class="nav-s" href="#s30"><i>30</i>La conquista de América</a>
+<a class="nav-s" href="#s31"><i>31</i>El gobierno colonial y la plata de Potosí</a>
+<a class="nav-s" href="#s32"><i>32</i>La sociedad colonial</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">🌎🧭🏔️</div>
+    <div class="wrap">
+      <span class="chip">4.º grado · Primaria</span>
+      <h1>Exploradores de nuestra tierra</h1>
+      <p>La Argentina y sus provincias, cómo se gobierna, sus ambientes y recursos, la vida en el campo y en la ciudad, los pueblos que vivían en América, la llegada de los europeos y la vida en la colonia: un viaje por la tierra que Dios nos dio para habitar y cuidar.</p>
+      <div class="stats">
+        <div><b>5</b>unidades</div><div><b>32</b>semanas</div><div><b>66</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Ciencias Sociales!</h2>
+<p>Este año vamos a conocer la Argentina: dónde está, cómo se organiza y se gobierna, cómo son su relieve, su clima, sus ríos y sus ambientes, y cómo vive y trabaja la gente en el campo y en las ciudades. Después viajaremos al pasado: los pueblos originarios de América, los mayas, los aztecas y los incas, la llegada de los europeos, la conquista y la vida en la época colonial.</p><p>La Biblia dice que Dios «de una sangre ha hecho todo el linaje de los hombres, para que habiten sobre toda la faz de la tierra; y les ha prefijado el orden de los tiempos, y los límites de su habitación» (Hechos 17:26). Estudiar la historia y la geografía es descubrir cómo Dios gobierna los tiempos y los lugares, y aprender a amar a nuestro prójimo y a cuidar la tierra que nos confió.</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. En Ciencias Sociales alcanza con <strong>tres encuentros por semana</strong> (45 minutos):</p>
+<ol>
+<li><strong>Primer día:</strong> leer «📖 Para leer» y las páginas del <strong>libro de estudio</strong>; mirar el video y ubicar todo en el mapa.</li>
+<li><strong>Segundo día:</strong> hacer las «✏️ Actividades» y las páginas de la <strong>carpeta de Polimanual</strong> y de <em>Yo amo aprender 4</em>.</li>
+<li><strong>Tercer día:</strong> responder «📝 Para escribir en la carpeta», dar la <strong>lección oral</strong> y conversar la «🕊️ Mirada bíblica».</li>
+</ol>
+<p>Tené a mano un <strong>mapa político de la Argentina</strong>, un <strong>planisferio</strong> y un <strong>atlas</strong>. Armá una <strong>línea del tiempo</strong> en una tira larga de papel y sumale los hechos que estudies. Cuando el libro diga «tus compañeros» o «la escuela», hacelo con la familia.</p><p>De la carpeta de Polimanual no se usa el proyecto «PAIDEIA» (págs. 21 y 22), que propone investigar conversando con programas de inteligencia artificial. Si la familia lo desea, puede hacerse la misma investigación sobre la Antártida con libros y enciclopedias.</p>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>La tierra, sus paisajes y sus pueblos, creados por Dios con variedad y belleza</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>El egoísmo, la avaricia y la injusticia: guerras, esclavitud y abuso de la naturaleza</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Dios, que gobierna la historia y ama a personas de todos los pueblos</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Cuidar la creación, respetar las autoridades, servir al prójimo y llevar el evangelio a todos</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>Orientarnos en el espacio</td>
+<td>Puntos cardinales, rosa de los vientos, mapas, paralelos y meridianos; la Argentina en el mundo</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>Un país bicontinental</td>
+<td>La Argentina en América y en la Antártida; las islas Malvinas; los límites</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>La organización política: la Constitución</td>
+<td>La Constitución Nacional; la república representativa y federal; los tres poderes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>Los gobiernos provinciales y municipales</td>
+<td>Las 23 provincias y la Ciudad Autónoma de Buenos Aires; gobierno provincial y municipal</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>El relieve de la Argentina</td>
+<td>Montañas, mesetas y llanuras; la cordillera de los Andes; el Aconcagua</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>El clima y los ríos</td>
+<td>Tipos de clima en la Argentina; las cuencas y los grandes ríos</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>Los biomas de la Argentina</td>
+<td>Selva, monte, estepa, pastizal, bosques; flora y fauna de cada bioma</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>El derecho a un ambiente sano</td>
+<td>El artículo 41 de la Constitución; cuidar la creación</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>La sociedad y los recursos naturales</td>
+<td>Recursos renovables, no renovables y perpetuos; cómo la sociedad transforma la naturaleza</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>Ambientes naturales y construidos</td>
+<td>Ambientes poco y muy transformados; ambientes de la Argentina</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>Los problemas ambientales</td>
+<td>Contaminación del agua, del aire y del suelo; deforestación; residuos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>Las áreas protegidas y el 25 de Mayo</td>
+<td>Parques y reservas nacionales; la Revolución de Mayo de 1810</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>Los espacios rurales</td>
+<td>Qué es un espacio rural; actividades primarias; agricultura, ganadería, minería, pesca y forestación</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>La agricultura y la ganadería pampeanas</td>
+<td>La región pampeana; cereales, oleaginosas y ganado vacuno; el trabajo en el campo</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>Las economías regionales y el Día de la Bandera</td>
+<td>Producciones de cada región; Manuel Belgrano y la bandera</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>La vida en el campo y las fiestas regionales</td>
+<td>Cómo se vive en el campo: escuelas, transporte, servicios; fiestas populares</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>Los espacios urbanos</td>
+<td>Qué es una ciudad; ciudades grandes, medianas y pequeñas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>Las actividades urbanas y el 9 de Julio</td>
+<td>Industria, comercio y servicios; la Declaración de la Independencia</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>Los usos del suelo urbano</td>
+<td>Zonas residenciales, comerciales, industriales y verdes; los servicios urbanos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>Los problemas urbanos</td>
+<td>Tránsito, contaminación, residuos, falta de vivienda; ciudades más amables</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>Los primeros americanos</td>
+<td>Cómo llegaron las personas a América; cazadores y recolectores; la agricultura</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>Los mayas</td>
+<td>Ubicación, ciudades, escritura, matemática y calendario de los mayas</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>Los aztecas</td>
+<td>Tenochtitlan; organización, agricultura en chinampas, comercio y tributos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>Los incas y el 17 de Agosto</td>
+<td>El Tahuantinsuyo; Cusco; caminos, terrazas de cultivo y quipus; San Martín</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>El poblamiento del actual territorio argentino</td>
+<td>Los primeros pobladores de nuestro territorio; la megafauna; pinturas rupestres</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>Cazadores y recolectores</td>
+<td>Los pueblos cazadores-recolectores: tehuelches, onas, yámanas; vivienda, alimento, herramientas</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>Los pueblos agricultores</td>
+<td>Diaguitas y guaraníes; aldeas, cultivos, cerámica; Sarmiento</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>Los pueblos originarios hoy</td>
+<td>Comunidades actuales; lenguas, derechos y cultura; la Quebrada de Humahuaca</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>Los europeos y los océanos</td>
+<td>Los viajes de exploración; la brújula y las carabelas; Colón y el 12 de octubre</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>La conquista de América</td>
+<td>La conquista de los aztecas y los incas; la exploración del Río de la Plata; las primeras ciudades</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>El gobierno colonial y la plata de Potosí</td>
+<td>El virreinato; el Cabildo; el comercio y el monopolio; la minería y el trabajo indígena</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>La sociedad colonial</td>
+<td>Grupos sociales; la vida cotidiana en la colonia; las mujeres; repaso del año</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>Polimanual Miniaturas 4</strong> · Estación Mandioca, edición nacional, 2025. Libros principales de Lengua, Matemática,
+Ciencias Sociales y Ciencias Naturales: un <strong>libro de estudio</strong> y una <strong>carpeta de actividades</strong> por materia. Las actividades
+de cada semana y parte de cada evaluación se resuelven en la carpeta. Se citan las páginas impresas; el enlace abre el PDF en esa página.</li>
+<li><strong>Yo amo aprender 4</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Complemento de distribución gratuita,
+alineado con el Diseño Curricular.</li>
+<li><strong>Yo amo enseñar 4</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Orientaciones para quien enseña.</li>
+<li><strong>Diseño Curricular · Nivel Primario · 4.º grado</strong> · Ministerio de Educación de la Ciudad de Buenos Aires. Es la guía principal
+de los temas de esta planificación, junto con los NAP.</li>
+<li><strong>NAP</strong> · Núcleos de Aprendizajes Prioritarios, segundo ciclo, Ministerio de Educación de la Nación.</li>
+<li><strong>Biblia</strong> · Las citas siguen la versión Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube (Happy Learning, Smile and Learn, Paka Paka, Canal Encuentro y otros canales educativos).
+<strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons, un archivo de imágenes libres. Si alguna no carga, el recuadro ofrece
+buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros que usamos en Ciencias Sociales este año: el libro de estudio y la carpeta de actividades de Polimanual Miniaturas 4, y los complementos. Podés bajarlos de a uno o todos juntos. Si el navegador pregunta si
+permitís <strong>descargar varios archivos</strong>, respondé que sí.</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf" download><b>Libro</b> · Polimanual Miniaturas 4 · Ciencias Sociales · Libro de estudio<small>Libro principal de la materia · PDF · 35,5 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4_carpeta.pdf" download><b>Carpeta</b> · Polimanual Miniaturas 4 · Ciencias Sociales · Carpeta de actividades<small>Actividades y evaluaciones · PDF · 7,6 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf" download><b>Libro</b> · Yo amo aprender 4 (Ministerio de Educación de la Ciudad)<small>Complemento de las cuatro áreas · PDF · 68,8 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_ensenar_4.pdf" download><b>Guía</b> · Yo amo enseñar 4<small>Orientaciones para el adulto que acompaña · PDF · 1,8 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Diseno_curricular_4.pdf" download><b>Diseño</b> · Diseño Curricular · Nivel Primario · 4.º grado<small>Ministerio de Educación de la Ciudad · PDF · 10,8 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/../comun/NAP_segundo_ciclo.pdf" download><b>NAP</b> · Núcleos de Aprendizajes Prioritarios · Segundo ciclo<small>Ministerio de Educación de la Nación · PDF · 1,6 MB</small></a></li>
+</ul>
+<button type="button" class="btn-descargas" id="btn-descargas">📥 Descargar todo (6 archivos · 126 MB)</button>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · La Argentina: territorio y gobierno</h1>
+<blockquote>
+<p><em>Orientarse en el mapa, la Argentina en América y en el mundo, un país bicontinental, la Constitución, los tres poderes y los gobiernos provinciales y municipales.</em> <strong>Semanas 1 a 4.</strong> <strong>Versículo de la unidad:</strong> “De Jehová es la tierra y su plenitud; El mundo, y los que en él habitan” (Salmo 24:1).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · Orientarnos en el espacio</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Puntos cardinales, rosa de los vientos, mapas, paralelos y meridianos; la Argentina en el mundo</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 6-7 · Polimanual 4 · Carpeta de Ciencias Sociales, págs. 3-4</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaías 40:22 · Job 38:4-5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para orientarnos usamos los <strong>puntos cardinales</strong>: norte, sur, este y oeste. El Sol sale por el este y se pone por el oeste; a mediodía, en nuestro país, lo vemos hacia el norte. En los mapas, la <strong>rosa de los vientos</strong> indica las direcciones, y la <strong>brújula</strong> siempre señala el norte.</p>
+<p>Los <strong>mapas</strong> representan la Tierra en un papel. Tienen título, <strong>referencias</strong> (qué significa cada color o símbolo) y <strong>escala</strong>. Sobre ellos se dibujan líneas imaginarias: los <strong>paralelos</strong> (como el Ecuador) y los <strong>meridianos</strong>. Con ellos podemos ubicar cualquier lugar. La Argentina está en el sur de América del Sur.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Norte, sur, este y oeste; el Sol sale por el este.</li>
+<li>Mapa: título, referencias y escala.</li>
+<li>Paralelos y meridianos: líneas imaginarias para ubicarnos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=8" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 6-7 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4_carpeta.pdf#page=5" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Sociales<small>págs. 3-4 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> resolvé el «Mapa 1 · Orientación en la Argentina» (págs. 3 y 4).</li>
+<li><strong>Trabajo práctico:</strong> salí al patio a la mañana con un adulto, ubicá por dónde sale el Sol y armá con palitos una rosa de los vientos en el piso.</li>
+<li>Dibujá el plano de tu casa o de tu cuadra con referencias y una rosa de los vientos.</li>
+<li>En un planisferio, pintá América del Sur y marcá la Argentina, el Ecuador y el océano Atlántico.</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cuáles son los puntos cardinales? ¿Por dónde sale el Sol?</li>
+<li>¿Para qué sirven las referencias de un mapa?</li>
+<li>¿Qué son los paralelos y los meridianos?</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=hn8Sr1MAM3Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/hn8Sr1MAM3Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=hn8Sr1MAM3Y"><small>Rito Educa</small>Aprende los PUNTOS CARDINALES, Rosa de los Vientos, Brújulas y Coordenadas 🌍 | Geografía para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=490Yu-0c7oU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/490Yu-0c7oU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=490Yu-0c7oU"><small>Smile and Learn - Español</small>Formas de ORIENTARSE para niños 🧭🌍 Puntos cardinales, mapas, el sol, las estrellas, la brújula...</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El que trazó la Tierra</strong></p>
+<p>“Él está sentado sobre el círculo de la tierra, cuyos moradores son como langostas” (Isaías 40:22).</p>
+<p>Dios le preguntó a Job: “¿Dónde estabas tú cuando yo fundaba la tierra?… ¿Quién ordenó sus medidas, si lo sabes?” (Job 38:4-5). Los mapas los dibujamos nosotros, pero el mundo lo hizo Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué te asombra de la Tierra cuando la ves en un globo terráqueo?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · Un país bicontinental</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Argentina en América y en la Antártida; las islas Malvinas; los límites</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 8-9</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 139:9-10</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<p>La Argentina es un país <strong>bicontinental</strong>: tiene territorio en <strong>América del Sur</strong> (la parte continental americana, las islas Malvinas y otras islas del Atlántico Sur) y en la <strong>Antártida</strong>, el continente helado del sur. Por eso hoy se usa el <strong>mapa bicontinental</strong>, que muestra las dos partes en la misma escala.</p>
+<p>Nuestro país limita con <strong>Chile</strong> al oeste, con <strong>Bolivia</strong> y <strong>Paraguay</strong> al norte, con <strong>Brasil</strong> y <strong>Uruguay</strong> al noreste y este, y con el <strong>océano Atlántico</strong> al este. Las islas Malvinas son argentinas, pero hoy están ocupadas por el Reino Unido.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Bicontinental: territorio en América y en la Antártida.</li>
+<li>Países limítrofes: Chile, Bolivia, Paraguay, Brasil y Uruguay.</li>
+<li>Malvinas y las islas del Atlántico Sur son argentinas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=10" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 8-9 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Calcá un mapa bicontinental y pintá con colores distintos la parte americana, las islas y el sector antártico.</li>
+<li><strong>Cuadro:</strong> países limítrofes · punto cardinal en que están · capital · idioma.</li>
+<li>Buscá información sobre las bases argentinas en la Antártida: ¿quiénes viven allí? ¿Qué hacen?</li>
+<li><strong>Entrevista:</strong> preguntale a un familiar si conoció a alguien que haya estado en Malvinas o en la Antártida.</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué decimos que la Argentina es un país bicontinental?</li>
+<li>Nombrá los países limítrofes y dónde está cada uno.</li>
+<li>¿Qué océano baña las costas argentinas?</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=e6RTjYk_etU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/e6RTjYk_etU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=e6RTjYk_etU"><small>Canal Encuentro</small>Mapa bicontinental y Soberanía Nacional: El Verdadero Tamaño De Argentina | Encuentro</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=_eovsB4JlTY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/_eovsB4JlTY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=_eovsB4JlTY"><small>melani arias</small>Argentina, un país bicontinental.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Hasta el extremo del mar</strong></p>
+<p>“Si tomare las alas del alba Y habitare en el extremo del mar, Aun allí me guiará tu mano, Y me asirá tu diestra” (Salmo 139:9-10).</p>
+<p>No hay ningún lugar —ni la Antártida helada ni una isla lejana— donde Dios no esté.</p>
+<p><strong>Para conversar:</strong> Oren juntos por las familias que viven en lugares muy fríos y aislados, como las bases antárticas.</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · La organización política: la Constitución</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Constitución Nacional; la república representativa y federal; los tres poderes</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 10-11</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaías 33:22 · Romanos 13:1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Casa_Rosada%2C_Buenos_Aires%2C_Argentina.jpg?width=900" alt="La Casa Rosada" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=La%20Casa%20Rosada" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La <strong>Casa Rosada</strong>, en Buenos Aires: allí trabaja el presidente, que ejerce el Poder Ejecutivo. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>Constitución Nacional</strong> es la ley más importante del país: establece los <strong>derechos y deberes</strong> de los habitantes y cómo se organiza el gobierno. Se sancionó en <strong>1853</strong>.</p>
+<p>La Argentina adopta la forma de gobierno <strong>representativa</strong> (el pueblo elige a sus representantes con el voto), <strong>republicana</strong> (el poder se divide en tres) y <strong>federal</strong> (cada provincia tiene su propio gobierno). Los tres poderes son: el <strong>Legislativo</strong> (el Congreso, que hace las leyes), el <strong>Ejecutivo</strong> (el presidente, que gobierna y las hace cumplir) y el <strong>Judicial</strong> (los jueces, que juzgan según las leyes).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Constitución: la ley más importante (1853).</li>
+<li>Representativa, republicana y federal.</li>
+<li>Poderes: Legislativo, Ejecutivo y Judicial.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=12" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 10-11 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé con un adulto el Preámbulo de la Constitución. Buscá la frase «invocando la protección de Dios, fuente de toda razón y justicia» y conversá qué significa.</li>
+<li><strong>Cuadro comparativo de los tres poderes:</strong> quién lo ejerce · qué hace · dónde funciona (Casa Rosada, Congreso, Tribunales).</li>
+<li><strong>Collage:</strong> buscá imágenes de la Casa Rosada, el Congreso y el Palacio de Justicia y armá una lámina.</li>
+<li>Escribí las normas de tu casa como una pequeña «constitución familiar»: derechos y deberes de todos.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la Constitución Nacional? ¿Cuándo se sancionó?</li>
+<li>Explicá con tus palabras qué significa que el gobierno sea representativo, republicano y federal.</li>
+<li>¿Qué hace cada uno de los tres poderes?</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=cVfh4x0fTOQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/cVfh4x0fTOQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=cVfh4x0fTOQ"><small>Mundo Zamba</small>Zamba pregunta: ¿Qué es la constitución?</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=d-wzTDP8I9o" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/d-wzTDP8I9o/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=d-wzTDP8I9o"><small>Mundo Zamba</small>Zamba pregunta: ¿Qué son los tres poderes?</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El Juez, el Legislador y el Rey</strong></p>
+<p>En nuestro país, el poder se divide en tres para que nadie abuse de él. Solo Dios tiene todo el poder y lo usa con perfecta justicia: “Porque Jehová es nuestro juez, Jehová es nuestro legislador, Jehová es nuestro Rey; él mismo nos salvará” (Isaías 33:22).</p>
+<p>“Sea toda persona sometida a las autoridades superiores; porque no hay autoridad sino de parte de Dios” (Romanos 13:1).</p>
+<p><strong>Para conversar:</strong> ¿Por qué es bueno que el poder de los gobernantes esté dividido y controlado?</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · Los gobiernos provinciales y municipales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Las 23 provincias y la Ciudad Autónoma de Buenos Aires; gobierno provincial y municipal</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 12-15</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Timoteo 2:1-2 · Éxodo 18:21</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<p>La Argentina tiene <strong>23 provincias</strong> y la <strong>Ciudad Autónoma de Buenos Aires</strong>, que es la Capital Federal. Cada provincia tiene su propia constitución y sus tres poderes: un <strong>gobernador</strong> (Ejecutivo), una <strong>legislatura</strong> (Legislativo) y sus jueces (Judicial).</p>
+<p>Dentro de cada provincia están los <strong>municipios</strong>, gobernados por un <strong>intendente</strong> y un <strong>concejo deliberante</strong>. El municipio se ocupa de lo más cercano: las calles, la recolección de residuos, las plazas y el alumbrado.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>23 provincias + la Ciudad Autónoma de Buenos Aires.</li>
+<li>Provincia: gobernador y legislatura.</li>
+<li>Municipio: intendente y concejo deliberante.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=14" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 12-15 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Pintá en un mapa político las 23 provincias y escribí sus capitales.</li>
+<li><strong>Entrevista:</strong> preguntale a un adulto quién es el intendente de tu ciudad, quién es el gobernador y qué servicios da el municipio en tu barrio.</li>
+<li><strong>Juego de memoria:</strong> armá tarjetas con provincias y capitales y jugá en familia.</li>
+<li>Resolvé el caso y el «Repasando…» del capítulo 1 en el libro (págs. 14 y 15).</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cuántas provincias tiene la Argentina? ¿Cuál es la capital de tu provincia?</li>
+<li>¿Quién gobierna una provincia y quién un municipio?</li>
+<li>Nombrá tres servicios que da el municipio.</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=2CvAfKq0rt8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/2CvAfKq0rt8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=2CvAfKq0rt8"><small>Patricia Estevez</small>Argentina: gobierno nacional, provincial y municipal</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=-jSnpFcUWpA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-jSnpFcUWpA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-jSnpFcUWpA"><small>Lima Limón KIDS</small>Las Provincias y Regiones de Argentina 🌎 | Aprende Jugando con Lima Limón Kids</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Orar por los que gobiernan</strong></p>
+<p>“Exhorto ante todo, a que se hagan rogativas, oraciones, peticiones y acciones de gracias, por todos los hombres; por los reyes y por todos los que están en eminencia, para que vivamos quieta y reposadamente en toda piedad y honestidad” (1 Timoteo 2:1-2).</p>
+<p>Jetro le aconsejó a Moisés elegir “varones de virtud, temerosos de Dios, varones de verdad, que aborrezcan la avaricia” (Éxodo 18:21).</p>
+<p><strong>Para conversar:</strong> Escribí los nombres del presidente, el gobernador y el intendente, y oren por ellos esta semana.</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Ciencias Sociales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Orientación:</strong> dibujá una rosa de los vientos. ¿Por dónde sale el Sol?</li>
+<li><strong>Mapa:</strong> en un mapa de la Argentina, marcá los países limítrofes, el océano Atlántico, las islas Malvinas y tu provincia con su capital.</li>
+<li><strong>Bicontinental:</strong> explicá por qué la Argentina es un país bicontinental.</li>
+<li><strong>Gobierno:</strong> completá el cuadro de los tres poderes: quién lo ejerce y qué hace.</li>
+<li><strong>Niveles de gobierno:</strong> uní: presidente · gobernador · intendente → municipio · provincia · nación.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice 1 Timoteo 2:1-2 que debemos hacer por los gobernantes?</li>
+</ol>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · Ambientes y recursos naturales</h1>
+<blockquote>
+<p><em>El relieve, el clima, los ríos y los biomas de la Argentina; los recursos naturales, los ambientes que construye la sociedad, los problemas ambientales y las áreas protegidas.</em> <strong>Semanas 5 a 12.</strong> <strong>Versículo de la unidad:</strong> “Tomó, pues, Jehová Dios al hombre, y lo puso en el huerto de Edén, para que lo labrara y lo guardase” (Génesis 2:15).</p>
+</blockquote>
+<section id="s5" class="level2">
+<h2>Semana 5 · El relieve de la Argentina</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Montañas, mesetas y llanuras; la cordillera de los Andes; el Aconcagua</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 16-17</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 121:1-2 · Salmo 90:2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Aconcagua_13.JPG?width=900" alt="El cerro Aconcagua" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=El%20cerro%20Aconcagua" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>Aconcagua</strong>, en Mendoza: con 6.961 metros es la montaña más alta de América. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>relieve</strong> son las formas de la superficie terrestre. En la Argentina hay <strong>montañas</strong> (como la cordillera de los Andes, al oeste, con el <strong>Aconcagua</strong>, de 6.961 m, la montaña más alta de América), <strong>mesetas</strong> (terrenos altos y planos, como la meseta patagónica) y <strong>llanuras</strong> (terrenos bajos y planos, como la llanura pampeana y la chaqueña).</p>
+<p>También hay <strong>sierras</strong> (montañas más bajas y antiguas, como las de Córdoba y de Buenos Aires), <strong>valles</strong> y <strong>quebradas</strong> entre las montañas, y <strong>depresiones</strong>, como la laguna del Carbón, en Santa Cruz.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Montañas, sierras, mesetas, llanuras y valles.</li>
+<li>Los Andes, al oeste; el Aconcagua es la cumbre más alta de América.</li>
+<li>Llanuras al centro y al norte; mesetas en la Patagonia.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=18" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 16-17 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Maqueta del relieve:</strong> con plastilina o masa de sal, modelá el mapa de la Argentina con los Andes, las sierras, las mesetas y las llanuras. Pintá con colores de mapa físico (marrón, amarillo, verde).</li>
+<li>Buscá en un mapa físico las referencias de alturas por colores y explicalas.</li>
+<li>Investigá: ¿quién llegó primero a la cumbre del Aconcagua? ¿Cuántos días tarda una expedición?</li>
+<li><strong>Lección oral:</strong> presentá tu maqueta mostrando cada forma del relieve.</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es el relieve? Nombrá cuatro formas.</li>
+<li>¿Dónde están la cordillera de los Andes y las llanuras?</li>
+<li>¿Cuál es la montaña más alta de América? ¿Cuánto mide?</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=0wJghM0rcJ8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/0wJghM0rcJ8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=0wJghM0rcJ8"><small>Prof. Diego MedinaGEO</small>RELIEVES DE LA ARGENTINA</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=mq9M6qupMf4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/mq9M6qupMf4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=mq9M6qupMf4"><small>Un Mundo por Descubrir </small>RELIEVE de la ARGENTINA explicado 🇦🇷 ⛰️</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Alzaré mis ojos a los montes</strong></p>
+<p>“Alzaré mis ojos a los montes; ¿De dónde vendrá mi socorro? Mi socorro viene de Jehová, Que hizo los cielos y la tierra” (Salmo 121:1-2).</p>
+<p>“Antes que naciesen los montes Y formases la tierra y el mundo, Desde el siglo y hasta el siglo, tú eres Dios” (Salmo 90:2).</p>
+<p><strong>Para conversar:</strong> Las montañas parecen eternas, pero Dios es más grande. ¿En qué momentos necesitás pedirle ayuda?</p>
+</div>
+</section>
+</section>
+<section id="s6" class="level2">
+<h2>Semana 6 · El clima y los ríos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Tipos de clima en la Argentina; las cuencas y los grandes ríos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 18-19</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 8:22 · Eclesiastés 1:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cataratas027.jpg?width=900" alt="Las Cataratas del Iguazú" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Las%20Cataratas%20del%20Iguaz%C3%BA" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Las <strong>Cataratas del Iguazú</strong>, en Misiones: el río Iguazú cae en cientos de saltos antes de unirse al Paraná. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>El <strong>clima</strong> es el estado del tiempo (temperatura, lluvias, vientos) que se repite en un lugar a lo largo de los años. En la Argentina, por su gran extensión de norte a sur, hay climas <strong>cálidos</strong> (en el norte), <strong>templados</strong> (en el centro), <strong>fríos</strong> (en el sur y en la alta montaña) y <strong>áridos</strong> (secos, en el oeste).</p>
+<p>Los ríos forman <strong>cuencas</strong>. La más importante es la del <strong>Plata</strong>, formada por los ríos Paraná, Uruguay y Paraguay, que desembocan en el Río de la Plata. En el Paraná y el Iguazú, en Misiones, están las <strong>Cataratas del Iguazú</strong>, una de las maravillas naturales del mundo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Clima ≠ tiempo: el clima se repite durante años.</li>
+<li>Cálido, templado, frío y árido.</li>
+<li>Cuenca del Plata: Paraná, Uruguay y Paraguay.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=20" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 18-19 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Registro del tiempo:</strong> durante esta semana anotá cada día la temperatura y si llovió, estuvo nublado o soleado. Al final, armá un gráfico.</li>
+<li>Ubicá en un mapa los ríos Paraná, Uruguay, Paraguay, Colorado, Negro y el Río de la Plata.</li>
+<li><strong>Cuadro comparativo:</strong> clima cálido / templado / frío / árido: dónde está, temperatura, lluvias, un lugar de ejemplo.</li>
+<li>Buscá fotos de las Cataratas del Iguazú y escribí un epígrafe para cada una.</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre el tiempo y el clima?</li>
+<li>Nombrá los cuatro tipos de clima de la Argentina con un lugar de ejemplo.</li>
+<li>¿Qué ríos forman la cuenca del Plata?</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=suAB-OEb7Qc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/suAB-OEb7Qc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=suAB-OEb7Qc"><small>Seño Paula 2.0</small>Clima de Argentina</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=WAgm1KfR920" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/WAgm1KfR920/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=WAgm1KfR920"><small>Prof. Diego MedinaGEO</small>HIDROGRAFÍA DE LA ARGENTINA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Las estaciones y los ríos</strong></p>
+<p>Después del diluvio, Dios prometió: “Mientras la tierra permanezca, no cesarán la sementera y la siega, el frío y el calor, el verano y el invierno, y el día y la noche” (Génesis 8:22).</p>
+<p>“Los ríos todos van al mar, y el mar no se llena; al lugar de donde los ríos vinieron, allí vuelven para correr de nuevo” (Eclesiastés 1:7).</p>
+<p><strong>Para conversar:</strong> ¿Qué nos enseña de Dios que las estaciones se repitan cada año?</p>
+</div>
+</section>
+</section>
+<section id="s7" class="level2">
+<h2>Semana 7 · Los biomas de la Argentina</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Selva, monte, estepa, pastizal, bosques; flora y fauna de cada bioma</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 20-21 · Polimanual 4 · Carpeta de Ciencias Sociales, págs. 5-6</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 104:24-25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<p>Un <strong>bioma</strong> es una gran región con un clima, un tipo de vegetación y unos animales característicos. En la Argentina hay muchos: la <strong>selva</strong> misionera (con yaguaretés y tucanes), el <strong>bosque chaqueño</strong>, el <strong>monte</strong> (con cactus y arbustos), la <strong>puna</strong> (con vicuñas), el <strong>pastizal pampeano</strong>, la <strong>estepa patagónica</strong> (con guanacos y choiques) y el <strong>bosque andino patagónico</strong> (con coihues y huemules).</p>
+<p>Cada bioma muestra la creatividad de Dios, que adaptó cada planta y cada animal a su lugar.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Bioma: clima + vegetación + fauna.</li>
+<li>Selva, bosque chaqueño, monte, puna, pastizal, estepa y bosque andino.</li>
+<li>Cada ser vivo está adaptado a su ambiente.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=22" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 20-21 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4_carpeta.pdf#page=7" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Sociales<small>págs. 5-6 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> resolvé el «Mapa 2 · Biomas de la Argentina» (págs. 5 y 6).</li>
+<li><strong>Cuadro comparativo de biomas:</strong> bioma · provincias · clima · relieve · vegetación · un animal.</li>
+<li><strong>Collage:</strong> armá un mapa grande de la Argentina y pegá en cada bioma imágenes de sus plantas y animales.</li>
+<li>Elegí un animal en peligro (yaguareté, huemul, cardenal amarillo) e investigá por qué está amenazado.</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un bioma?</li>
+<li>Nombrá cuatro biomas argentinos y un animal de cada uno.</li>
+<li>¿Qué bioma hay en tu provincia?</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=D5Nwb1maF3I" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/D5Nwb1maF3I/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=D5Nwb1maF3I"><small>señoemiliacorrea</small>Biomas de Argentina</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=OyoS1MD0_lE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/OyoS1MD0_lE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=OyoS1MD0_lE"><small>La Profe López</small>Los biomas de Argentina</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Llena está la tierra</strong></p>
+<p>“¡Cuán innumerables son tus obras, oh Jehová! Hiciste todas ellas con sabiduría; La tierra está llena de tus beneficios. He allí el grande y anchuroso mar, En donde se mueven seres innumerables” (Salmo 104:24-25).</p>
+<p>Dios no hizo un solo paisaje: hizo selvas, desiertos, montañas y llanuras, cada uno lleno de vida.</p>
+<p><strong>Para conversar:</strong> ¿Qué bioma argentino te gustaría visitar? ¿Qué animal creado por Dios te gustaría ver?</p>
+</div>
+</section>
+</section>
+<section id="s8" class="level2">
+<h2>Semana 8 · El derecho a un ambiente sano</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El artículo 41 de la Constitución; cuidar la creación</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 22-23</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 2:15 · Salmo 24:1</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<p>La Constitución Nacional, en su <strong>artículo 41</strong>, dice que todos los habitantes tienen <strong>derecho a un ambiente sano</strong>, equilibrado y apto para el desarrollo humano, y también el <strong>deber de preservarlo</strong> para las generaciones futuras.</p>
+<p>Cuidar el ambiente no es solo una ley: es un mandato de Dios desde el principio. Dios puso al hombre en el huerto «para que lo labrara y lo guardase» (Génesis 2:15). La tierra es de Dios y nosotros somos sus administradores.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Art. 41: derecho a un ambiente sano y deber de cuidarlo.</li>
+<li>Pensar en las generaciones futuras.</li>
+<li>Somos administradores de la creación de Dios.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=24" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 22-23 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el caso del libro y respondé las preguntas.</li>
+<li><strong>Trabajo práctico · Guardianes de la creación:</strong> durante una semana anotá cuánta basura produce tu familia; separen lo reciclable y armen una compostera con restos de frutas y verduras.</li>
+<li>Hacé un afiche con cinco acciones para cuidar el agua y la energía en casa.</li>
+<li>Resolvé el «Repasando…» del capítulo 2 en el libro (pág. 23).</li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué dice el artículo 41 de la Constitución?</li>
+<li>¿Por qué los cristianos debemos cuidar el ambiente?</li>
+<li>Escribí tres acciones de tu familia para cuidar la creación.</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=iWEYWcW6XHQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/iWEYWcW6XHQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=iWEYWcW6XHQ"><small>Eco Tv</small>✅ 7 Problemas Ambientales y Cómo Solucionarlos</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=UyhaSyl4e9M" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/UyhaSyl4e9M/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=UyhaSyl4e9M"><small>Mundo Zamba</small>Las Asombrosas misiones de Zamba y Yazy por el cuidado del ambiente: Parques nacionales</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Labrar y guardar</strong></p>
+<p>“Tomó, pues, Jehová Dios al hombre, y lo puso en el huerto de Edén, para que lo labrara y lo guardase” (Génesis 2:15).</p>
+<p>“De Jehová es la tierra y su plenitud; El mundo, y los que en él habitan” (Salmo 24:1). Si la tierra es de Dios, la cuidamos como algo prestado por Él.</p>
+<p><strong>Para conversar:</strong> Si alguien te presta su bicicleta, ¿cómo la cuidás? ¿Y la tierra que Dios nos prestó?</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Ciencias Sociales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Relieve:</strong> nombrá y ubicá en el mapa las montañas, las mesetas y las llanuras de la Argentina.</li>
+<li><strong>Clima:</strong> ¿qué diferencia hay entre el tiempo y el clima? Nombrá dos climas argentinos con un lugar de ejemplo.</li>
+<li><strong>Ríos:</strong> ¿qué ríos forman la cuenca del Plata?</li>
+<li><strong>Biomas:</strong> completá un cuadro con tres biomas: ubicación, vegetación y un animal.</li>
+<li><strong>Ambiente sano:</strong> ¿qué dice el artículo 41 de la Constitución?</li>
+<li>📒 <strong>Carpeta de Polimanual:</strong> resolvé la «Evaluación de Ciencias Sociales · Primer bimestre» (págs. 9 y 10).</li>
+<li><strong>Mirada bíblica:</strong> ¿para qué puso Dios al hombre en el huerto de Edén? (Génesis 2:15).</li>
+</ol>
+</section>
+<section id="s9" class="level2">
+<h2>Semana 9 · La sociedad y los recursos naturales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Recursos renovables, no renovables y perpetuos; cómo la sociedad transforma la naturaleza</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 24-27 · Yo amo aprender 4, págs. 252-259</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 14:17 · Santiago 1:17</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>recursos naturales</strong> son elementos de la naturaleza que las personas usan para vivir: el agua, el suelo, los bosques, los peces, los minerales, el petróleo, el viento y el Sol.</p>
+<p>Algunos son <strong>renovables</strong> (se recuperan si se usan con cuidado: los bosques, los peces), otros son <strong>no renovables</strong> (se terminan: el petróleo, los minerales) y otros son <strong>perpetuos</strong> (no se agotan: la energía del Sol, el viento). La sociedad transforma la naturaleza para aprovecharlos: cultiva, cría animales, construye represas y ciudades.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Recursos naturales: lo que la naturaleza nos da.</li>
+<li>Renovables, no renovables y perpetuos.</li>
+<li>La sociedad transforma la naturaleza.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=26" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 24-27 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=255" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 252-259 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> el capítulo sobre los ambientes y resolvé las actividades.</li>
+<li><strong>Cuadro comparativo:</strong> recurso renovable / no renovable / perpetuo, con tres ejemplos y cómo se usa cada uno.</li>
+<li>Recorré la casa y anotá de qué recurso natural viene cada objeto (la mesa de madera, el vaso de vidrio, la olla de metal, el pan del trigo).</li>
+<li><strong>Lección oral:</strong> explicá el camino de un recurso desde la naturaleza hasta tu casa.</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un recurso natural?</li>
+<li>Explicá la diferencia entre renovable y no renovable con ejemplos.</li>
+<li>¿Cómo transforma la sociedad la naturaleza? Da dos ejemplos.</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=EVwqO0QqNUU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/EVwqO0QqNUU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=EVwqO0QqNUU"><small>GuerrerosPlanet</small>Recursos Naturales | Videos Educativos Para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=cHWq1fmZsfc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/cHWq1fmZsfc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=cHWq1fmZsfc"><small>A Cierta Ciencia</small>🌳Recursos Naturales: Renovables, No Renovables e Inagotables🌞 [Fácil y Rápido] | Biología |</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Lluvias y tiempos fructíferos</strong></p>
+<p>Pablo dijo que Dios “no se dejó a sí mismo sin testimonio, haciendo bien, dándonos lluvias del cielo y tiempos fructíferos, llenando de sustento y de alegría nuestros corazones” (Hechos 14:17).</p>
+<p>“Toda buena dádiva y todo don perfecto desciende de lo alto, del Padre de las luces” (Santiago 1:17).</p>
+<p><strong>Para conversar:</strong> Hagan una lista de recursos naturales que usaron hoy y den gracias a Dios por cada uno.</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · Ambientes naturales y construidos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Ambientes poco y muy transformados; ambientes de la Argentina</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 28-29 · Yo amo aprender 4, págs. 260-269</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:28-31</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<p>Un <strong>ambiente</strong> es el resultado de la relación entre la naturaleza y la sociedad que vive allí. Hay ambientes <strong>poco transformados</strong>, como la selva o la puna, y otros <strong>muy transformados</strong>, como las ciudades o los campos de cultivo.</p>
+<p>Para estudiar un ambiente miramos sus <strong>elementos naturales</strong> (relieve, clima, agua, vegetación, fauna) y sus <strong>elementos construidos</strong> por la sociedad (casas, rutas, cultivos, fábricas).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Ambiente = naturaleza + sociedad.</li>
+<li>Poco transformados y muy transformados.</li>
+<li>Elementos naturales y elementos construidos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=30" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 28-29 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=263" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 260-269 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Terminá en <em>Yo amo aprender 4</em> el capítulo sobre los ambientes.</li>
+<li>Buscá dos fotos, una de un ambiente poco transformado y otra de uno muy transformado, y escribí debajo los elementos naturales y construidos de cada una.</li>
+<li><strong>Cuadro comparativo:</strong> la puna / la ciudad de Buenos Aires: relieve, clima, actividades, construcciones, cantidad de habitantes.</li>
+<li>Observá desde la ventana o en una caminata tu ambiente y anotá qué es natural y qué fue construido.</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un ambiente?</li>
+<li>Escribí un ejemplo de ambiente poco transformado y uno muy transformado.</li>
+<li>¿Cómo es el ambiente donde vivís?</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=usv8SrSRGUI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/usv8SrSRGUI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=usv8SrSRGUI"><small>Prof. Diego MedinaGEO</small>CLIMAS Y ECORREGIONES DE LA ARGENTINA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dios vio que era bueno</strong></p>
+<p>Dios bendijo al hombre y a la mujer y les dijo: “Fructificad y multiplicaos; llenad la tierra, y sojuzgadla” (Génesis 1:28).</p>
+<p>“Y vio Dios todo lo que había hecho, y he aquí que era bueno en gran manera” (Génesis 1:31). Transformamos la tierra para vivir, pero con respeto por lo que Dios hizo bueno.</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas construidas por las personas ayudan a cuidar la creación? ¿Cuáles la dañan?</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · Los problemas ambientales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Contaminación del agua, del aire y del suelo; deforestación; residuos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 30-31</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romanos 8:20-22 · Apocalipsis 21:5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<p>Un <strong>problema ambiental</strong> aparece cuando la sociedad usa mal los recursos o los daña. Por ejemplo: la <strong>contaminación</strong> del agua de los ríos con residuos de fábricas, la contaminación del aire con humo, la <strong>deforestación</strong> (talar bosques sin replantar), los <strong>incendios</strong> y la acumulación de <strong>basura</strong>.</p>
+<p>Los problemas ambientales afectan a las personas, en especial a las más pobres, y a los animales y plantas. Para resolverlos hacen falta leyes, controles del Estado, empresas responsables y vecinos que cuiden su lugar.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Problema ambiental: daño a la naturaleza por mal uso.</li>
+<li>Contaminación, deforestación, incendios, basura.</li>
+<li>La solución necesita a todos: Estado, empresas y vecinos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=32" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 30-31 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Buscá con un adulto una noticia sobre un problema ambiental de la Argentina y respondé: ¿qué pasa?, ¿dónde?, ¿a quién afecta?, ¿qué se puede hacer?</li>
+<li><strong>Entrevista:</strong> preguntale a un abuelo cómo era el río, el arroyo o el barrio de su infancia y qué cambió.</li>
+<li>Hacé una campaña familiar: un cartel con tres reglas para cuidar el ambiente en casa.</li>
+<li><strong>Lección oral:</strong> presentá el problema ambiental investigado y una posible solución.</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un problema ambiental?</li>
+<li>Nombrá tres problemas ambientales y su causa.</li>
+<li>¿Qué podés hacer vos para cuidar el ambiente?</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=TV-YEQOIFuQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/TV-YEQOIFuQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=TV-YEQOIFuQ"><small>FlexFlix Kids en Español</small>¿Qué es la Contaminación Ambiental? | Videos Educativos Aula365</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=bR2X6sqsAiY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/bR2X6sqsAiY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=bR2X6sqsAiY"><small>Omar Ramsés Orozco Delgado</small>Contaminación del mundo animado</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La creación espera</strong></p>
+<p>Por el pecado, toda la creación sufre: “Porque sabemos que toda la creación gime a una, y a una está con dolores de parto hasta ahora” (Romanos 8:22).</p>
+<p>Pero Dios promete: “He aquí, yo hago nuevas todas las cosas” (Apocalipsis 21:5). Mientras tanto, cuidamos la creación con esperanza.</p>
+<p><strong>Para conversar:</strong> ¿Cómo se relaciona el egoísmo de las personas con los problemas ambientales?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · Las áreas protegidas y el 25 de Mayo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Parques y reservas nacionales; la Revolución de Mayo de 1810</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 32-33</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 12:10 · Salmo 33:12</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las <strong>áreas protegidas</strong> son lugares donde la ley cuida la naturaleza: los <strong>parques nacionales</strong> (como Iguazú, Nahuel Huapi, Los Glaciares o Talampaya) y las <strong>reservas</strong>. Allí trabajan los <strong>guardaparques</strong>, que cuidan los animales y las plantas y enseñan a los visitantes.</p>
+<p>El <strong>25 de mayo de 1810</strong>, en Buenos Aires, los vecinos reunidos en el <strong>Cabildo</strong> formaron la <strong>Primera Junta</strong>, el primer gobierno patrio. Fue el comienzo del camino hacia la independencia.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Parques nacionales y reservas: naturaleza protegida por ley.</li>
+<li>Guardaparques: los que la cuidan.</li>
+<li>25 de mayo de 1810: la Primera Junta, primer gobierno patrio.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=34" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 32-33 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el caso de las reservas y resolvé el «Repasando…» del capítulo 3 (pág. 33).</li>
+<li><strong>Folleto turístico:</strong> elegí un parque nacional y armá un folleto con mapa, fotos, animales, plantas y reglas para visitarlo.</li>
+<li>Hacé una línea del tiempo del 18 al 25 de mayo de 1810.</li>
+<li><strong>Celebración:</strong> preparen en familia un chocolate caliente con pastelitos o empanadas y conversen sobre la Revolución de Mayo.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Para qué sirven las áreas protegidas? Nombrá tres parques nacionales.</li>
+<li>¿Qué hace un guardaparque?</li>
+<li>¿Qué pasó el 25 de mayo de 1810?</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=7-PhkyNmEl4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/7-PhkyNmEl4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=7-PhkyNmEl4"><small>El Viajero Feliz</small>Parques Nacionales de Argentina 🇦🇷 | Naturaleza sin límietes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=8G9zfpD-0G0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/8G9zfpD-0G0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=8G9zfpD-0G0"><small>UN PIZARRÓN EN LA NUBE</small>La revolución de Mayo de 1810 para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El justo cuida a sus animales</strong></p>
+<p>“El justo cuida de la vida de su bestia” (Proverbios 12:10). Cuidar a los animales y sus lugares es parte de una vida justa.</p>
+<p>“Bienaventurada la nación cuyo Dios es Jehová, El pueblo que él escogió como heredad para sí” (Salmo 33:12).</p>
+<p><strong>Para conversar:</strong> Oren por la Argentina: por sus gobernantes, por la paz y para que muchos conozcan a Dios.</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Ciencias Sociales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Mapa integrador:</strong> en un mapa de la Argentina marcá: los países limítrofes, tu provincia, la cordillera de los Andes, el río Paraná, dos biomas y dos parques nacionales.</li>
+<li><strong>Gobierno:</strong> explicá qué significa que la Argentina sea una república representativa y federal.</li>
+<li><strong>Recursos:</strong> clasificá en renovables, no renovables y perpetuos: petróleo, bosque, viento, peces, oro, Sol.</li>
+<li><strong>Ambientes:</strong> escribí un ejemplo de ambiente poco transformado y uno muy transformado, con sus elementos naturales y construidos.</li>
+<li><strong>Problemas ambientales:</strong> elegí uno y escribí su causa, su consecuencia y una solución.</li>
+<li><strong>Efemérides:</strong> ¿qué pasó el 25 de mayo de 1810?</li>
+<li><strong>Lección oral:</strong> presentá el folleto de tu parque nacional.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué nos enseña el Salmo 24:1 sobre la tierra?</li>
+</ol>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · Espacios rurales y urbanos</h1>
+<blockquote>
+<p><em>Las actividades rurales, la agricultura y la ganadería pampeanas, las economías regionales, la vida en el campo, las ciudades, sus actividades, los usos del suelo y sus problemas.</em> <strong>Semanas 13 a 20.</strong> <strong>Versículo de la unidad:</strong> “Procurad la paz de la ciudad… y rogad por ella a Jehová” (Jeremías 29:7).</p>
+</blockquote>
+<section id="s13" class="level2">
+<h2>Semana 13 · Los espacios rurales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Qué es un espacio rural; actividades primarias; agricultura, ganadería, minería, pesca y forestación</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 34-35</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Santiago 5:7 · Génesis 3:19</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>espacios rurales</strong> son las zonas del campo, donde hay poca población y las viviendas están separadas. Allí se realizan sobre todo <strong>actividades primarias</strong>: las que obtienen recursos directamente de la naturaleza.</p>
+<p>Las actividades primarias son la <strong>agricultura</strong> (cultivar), la <strong>ganadería</strong> (criar animales), la <strong>pesca</strong>, la <strong>minería</strong> (extraer minerales) y la <strong>forestación</strong> (plantar árboles para obtener madera). Lo que se produce en el campo después se transforma en las industrias (actividades secundarias) y se vende en los comercios (actividades terciarias).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Espacio rural: poca población, viviendas dispersas.</li>
+<li>Actividades primarias: agricultura, ganadería, pesca, minería, forestación.</li>
+<li>Primarias → secundarias → terciarias.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=36" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 34-35 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Cuadro comparativo:</strong> actividades primarias, secundarias y terciarias: qué son y tres ejemplos de cada una.</li>
+<li>Elegí un alimento de tu mesa (el pan, la leche, el dulce de leche) y dibujá su <strong>circuito productivo</strong>: del campo a la fábrica, al comercio y a tu casa.</li>
+<li><strong>Collage:</strong> recortá imágenes de actividades del campo y clasificalas.</li>
+<li><strong>Entrevista:</strong> si conocés a alguien que viva o haya vivido en el campo, preguntale cómo era un día de trabajo.</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un espacio rural?</li>
+<li>¿Qué son las actividades primarias? Nombrá cinco.</li>
+<li>Dibujá el circuito productivo de un alimento.</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=dO-V1IfNq9o" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/dO-V1IfNq9o/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=dO-V1IfNq9o"><small>Clases Particulares en Ávila</small>🌳 RURAL Y URBANO | El CAMPO y la CIUDAD para NIÑOS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=l_Mv06EwzNM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/l_Mv06EwzNM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=l_Mv06EwzNM"><small>MissStephy</small>🔴 ACTIVIDADES ECONÓMICAS 🤓 | Primarias 🐔 Secundarias 🏭 Terciarias 🚛</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El labrador espera con paciencia</strong></p>
+<p>“Mirad cómo el labrador espera el precioso fruto de la tierra, aguardando con paciencia hasta que reciba la lluvia temprana y la tardía” (Santiago 5:7).</p>
+<p>Después del pecado, Dios dijo que el hombre comería el pan “con el sudor de tu rostro” (Génesis 3:19). Trabajar la tierra cuesta esfuerzo y paciencia.</p>
+<p><strong>Para conversar:</strong> ¿Qué podés aprender del labrador sobre la paciencia?</p>
+</div>
+</section>
+</section>
+<section id="s14" class="level2">
+<h2>Semana 14 · La agricultura y la ganadería pampeanas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La región pampeana; cereales, oleaginosas y ganado vacuno; el trabajo en el campo</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 36-37</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Levítico 19:9-10 · Rut 2:2-3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Plantas_de_Soja_en_R8.jpg?width=900" alt="Un campo de soja" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Un%20campo%20de%20soja" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un campo de <strong>soja</strong>: una de las principales oleaginosas que se cultivan en la llanura pampeana. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>llanura pampeana</strong> tiene suelos muy fértiles, clima templado y lluvias suficientes: por eso es una de las mejores zonas del mundo para la <strong>agricultura</strong> y la <strong>ganadería</strong>.</p>
+<p>Allí se cultivan <strong>cereales</strong> (trigo, maíz) y <strong>oleaginosas</strong> (soja, girasol), y se crían vacas para obtener carne y leche. Hoy se usan máquinas modernas, como sembradoras y cosechadoras, y gran parte de la producción se <strong>exporta</strong> a otros países.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Pampa: suelos fértiles y clima templado.</li>
+<li>Cereales (trigo, maíz) y oleaginosas (soja, girasol).</li>
+<li>Ganadería vacuna: carne y leche.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=38" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 36-37 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Pintá en un mapa la región pampeana y dibujá sus cultivos y animales.</li>
+<li><strong>Trabajo práctico:</strong> sembrá en un vasito semillas de trigo, maíz o girasol, y llevá un registro de su crecimiento durante el mes.</li>
+<li>Buscá en el almacén o la alacena productos que vengan del trigo, del maíz, de la soja y del girasol.</li>
+<li><strong>Lección oral:</strong> explicá el camino del trigo hasta el pan.</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué la región pampeana es buena para la agricultura y la ganadería?</li>
+<li>Escribí dos cereales y dos oleaginosas.</li>
+<li>¿Qué máquinas se usan hoy en el campo?</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=fRFoGr8P8Uw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fRFoGr8P8Uw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fRFoGr8P8Uw"><small> Pablo Pontorno  GEOSVÍDEOS </small>La agricultura pampeana</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=jB2okPejJSY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/jB2okPejJSY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=jB2okPejJSY"><small>InfolinkTV</small>GANADERÍA: EL DÍA A DÍA DE UN ESTABLECIMIENTO PAMPEANO</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dejar para el pobre</strong></p>
+<p>Dios mandó a Israel: “Cuando siegues la mies de tu tierra, no segarás hasta el último rincón de ella, ni espigarás tu tierra segada… para el pobre y para el extranjero lo dejarás” (Levítico 19:9-10).</p>
+<p>Así, Rut, una extranjera pobre, pudo recoger espigas en el campo de Booz (Rut 2:2-3).</p>
+<p><strong>Para conversar:</strong> ¿Qué podés compartir vos con alguien que tiene menos?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · Las economías regionales y el Día de la Bandera</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Producciones de cada región; Manuel Belgrano y la bandera</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 38-39 · Yo amo aprender 4, pág. 324</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 22:1 · Proverbios 11:3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<p>Fuera de la región pampeana, cada región produce lo que su clima y su suelo permiten: son las <strong>economías regionales</strong>. Por ejemplo: <strong>vid</strong> en Mendoza y San Juan, <strong>caña de azúcar</strong> en Tucumán y Jujuy, <strong>yerba mate</strong> y té en Misiones, <strong>algodón</strong> en el Chaco, <strong>manzanas y peras</strong> en el Alto Valle de Río Negro, <strong>ovejas</strong> en la Patagonia.</p>
+<p>El <strong>20 de junio</strong> recordamos a <strong>Manuel Belgrano</strong>, creador de la bandera, que la izó por primera vez a orillas del río Paraná, en Rosario, en 1812. Belgrano fue un hombre de fe, honrado, que donó su sueldo para fundar escuelas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Economías regionales: producciones de cada región.</li>
+<li>Vid, caña de azúcar, yerba mate, algodón, frutas, lana.</li>
+<li>20 de junio: Día de la Bandera; Manuel Belgrano.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=40" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 38-39 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=327" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>pág. 324 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Mapa productivo:</strong> en un mapa de la Argentina dibujá o pegá el producto principal de cada región.</li>
+<li><strong>Cuadro:</strong> producto · provincia · clima que necesita · qué se fabrica con él.</li>
+<li>Leé en <em>Yo amo aprender 4</em> la página del Día de la Bandera y escribí tres virtudes de Belgrano.</li>
+<li>Probá en familia productos de distintas regiones (mate, dulce de membrillo, miel, manzanas) y ubicá en el mapa de dónde vienen.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué son las economías regionales?</li>
+<li>Escribí el producto principal de: Mendoza, Tucumán, Misiones, Río Negro, Chaco.</li>
+<li>¿Quién fue Manuel Belgrano y qué hizo?</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=119Gygx7jhI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/119Gygx7jhI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=119Gygx7jhI"><small>Un Mundo por Descubrir </small>🚜 CIRCUITOS PRODUCTIVOS REGIONALES 🏭 o ECONOMÍAS REGIONALES de ARGENTINA 🇦🇷</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=LKLkVVlHfKY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/LKLkVVlHfKY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=LKLkVVlHfKY"><small>Paka Paka</small>Día de la Bandera para Niños: Manuel Belgrano  | Enseñas | Pakapaka</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Un buen nombre</strong></p>
+<p>“De más estima es el buen nombre que las muchas riquezas, Y la buena fama más que la plata y el oro” (Proverbios 22:1).</p>
+<p>Belgrano murió pobre, pero recordamos su honradez. “La integridad de los rectos los encaminará” (Proverbios 11:3).</p>
+<p><strong>Para conversar:</strong> ¿Por qué la honradez vale más que las riquezas?</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · La vida en el campo y las fiestas regionales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cómo se vive en el campo: escuelas, transporte, servicios; fiestas populares</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 40-43</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Deuteronomio 16:13-15</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>vida en el campo</strong> tiene ventajas —el aire puro, la tranquilidad, el contacto con la naturaleza y los animales— y desafíos: las distancias son largas, los caminos a veces son de tierra, y llegar a un hospital o a un comercio lleva tiempo. En muchos lugares, las familias rurales se ayudan entre sí y tienen una vida comunitaria fuerte.</p>
+<p>En todo el país se hacen <strong>fiestas regionales</strong> para celebrar las cosechas y las tradiciones: la Fiesta de la Vendimia en Mendoza, la del Poncho en Catamarca, la de la Yerba Mate en Misiones, la del Trigo en Leones.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Campo: tranquilidad y naturaleza, pero distancias largas.</li>
+<li>Las familias rurales se ayudan.</li>
+<li>Fiestas regionales: celebran cosechas y tradiciones.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=42" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 40-43 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el caso de las fiestas y resolvé el «Repasando…» del capítulo 4 en el libro (pág. 43).</li>
+<li><strong>Cuadro comparativo:</strong> vivir en el campo / vivir en la ciudad: ventajas y desventajas.</li>
+<li>Investigá una fiesta regional: dónde, cuándo, qué celebra, qué comidas y música tiene. Armá una tarjeta de invitación.</li>
+<li><strong>Lección oral:</strong> contá cómo te imaginás un día viviendo en el campo.</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Escribí dos ventajas y dos desafíos de vivir en el campo.</li>
+<li>Nombrá tres fiestas regionales y qué celebran.</li>
+<li>¿Por qué crees que en el campo las familias se ayudan tanto?</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=tz93CTucYec" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/tz93CTucYec/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=tz93CTucYec"><small>Cambá POR AHÍ!</small>Así es la VIDA en una COLONIA RURAL | Hombres de campo CHAQUEÑO</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=MaE6rk0daRk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/MaE6rk0daRk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=MaE6rk0daRk"><small>Seño Lore</small>Las economías regionales</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Las fiestas de la cosecha</strong></p>
+<p>Dios le mandó a Israel celebrar la fiesta de los tabernáculos “cuando hayas hecho la cosecha de tu era y de tu lagar. Y te alegrarás en tus fiestas, tú, tu hijo, tu hija, tu siervo, tu sierva, y el levita, el extranjero, el huérfano y la viuda” (Deuteronomio 16:13-14).</p>
+<p>Era una fiesta para agradecer a Dios por la cosecha… ¡e invitar a los que estaban solos!</p>
+<p><strong>Para conversar:</strong> ¿A quién podrían invitar en familia para compartir una comida y dar gracias a Dios?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Ciencias Sociales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Actividades:</strong> clasificá en primarias, secundarias y terciarias: ordeñar, fabricar queso, venderlo en el almacén, pescar, transportar.</li>
+<li><strong>Región pampeana:</strong> ¿por qué es tan buena para la agricultura? Nombrá dos cereales y dos oleaginosas.</li>
+<li><strong>Economías regionales:</strong> uní: Mendoza · Misiones · Tucumán · Río Negro → yerba mate · manzanas · vid · caña de azúcar.</li>
+<li><strong>Circuito productivo:</strong> dibujá el camino de la leche desde el tambo hasta tu mesa.</li>
+<li><strong>Campo y ciudad:</strong> escribí dos ventajas y dos desventajas de vivir en el campo.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué mandó Dios dejar en el campo para los pobres (Levítico 19:9-10)?</li>
+</ol>
+</section>
+<section id="s17" class="level2">
+<h2>Semana 17 · Los espacios urbanos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Qué es una ciudad; ciudades grandes, medianas y pequeñas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 44-45 · Yo amo aprender 4, págs. 312-317</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 5:14-16</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>espacios urbanos</strong> son las ciudades: tienen mucha población, las construcciones están juntas, hay calles pavimentadas, edificios, comercios y servicios. En la Argentina, más de 9 de cada 10 personas viven en ciudades.</p>
+<p>Hay <strong>ciudades pequeñas</strong> (pueblos), <strong>medianas</strong> (como muchas capitales de provincia) y <strong>grandes</strong>. Cuando una ciudad crece tanto que se une con las vecinas forma una <strong>aglomeración</strong>, como el Gran Buenos Aires, el Gran Córdoba o el Gran Rosario.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Espacio urbano: mucha población y construcciones juntas.</li>
+<li>Ciudades pequeñas, medianas y grandes.</li>
+<li>Aglomeración: varias ciudades unidas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=46" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 44-45 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=315" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 312-317 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> el capítulo sobre las ciudades.</li>
+<li>Ubicá en el mapa las cinco ciudades más pobladas de la Argentina.</li>
+<li><strong>Trabajo práctico:</strong> dibujá un plano de tu barrio o del centro de tu ciudad con la plaza, la iglesia, el hospital, los comercios y las referencias.</li>
+<li><strong>Entrevista:</strong> preguntale a un familiar cómo cambió tu ciudad desde que él era chico.</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un espacio urbano?</li>
+<li>¿Qué diferencia hay entre una ciudad pequeña y una grande?</li>
+<li>¿Qué es una aglomeración? Nombrá una.</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=VbIDV6gzUMA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/VbIDV6gzUMA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=VbIDV6gzUMA"><small>Flor marto Carreras</small>ciudades grandes, medianas y pequeñas</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=dO-V1IfNq9o" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/dO-V1IfNq9o/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=dO-V1IfNq9o"><small>Clases Particulares en Ávila</small>🌳 RURAL Y URBANO | El CAMPO y la CIUDAD para NIÑOS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Una ciudad sobre un monte</strong></p>
+<p>Jesús dijo: “Vosotros sois la luz del mundo; una ciudad asentada sobre un monte no se puede esconder” (Mateo 5:14).</p>
+<p>“Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos” (Mateo 5:16).</p>
+<p><strong>Para conversar:</strong> ¿Cómo puede tu familia ser luz en tu barrio o tu ciudad?</p>
+</div>
+</section>
+</section>
+<section id="s18" class="level2">
+<h2>Semana 18 · Las actividades urbanas y el 9 de Julio</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Industria, comercio y servicios; la Declaración de la Independencia</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 46-47 · Yo amo aprender 4, págs. 318-323</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Gálatas 5:1 · Juan 8:36</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<p>En las ciudades predominan las <strong>actividades secundarias</strong> (las <strong>industrias</strong>, que transforman la materia prima en productos) y las <strong>terciarias</strong> (el <strong>comercio</strong> y los <strong>servicios</strong>: transporte, salud, educación, bancos).</p>
+<p>El <strong>9 de julio de 1816</strong>, en una casa de Tucumán, los diputados de las provincias reunidos en el <strong>Congreso</strong> declararon la <strong>independencia</strong>: las Provincias Unidas de Sudamérica serían libres de España y de toda dominación extranjera.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Actividades secundarias: industria.</li>
+<li>Actividades terciarias: comercio y servicios.</li>
+<li>9 de julio de 1816: la Declaración de la Independencia en Tucumán.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=48" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 46-47 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=321" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 318-323 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Terminá en <em>Yo amo aprender 4</em> el capítulo de las ciudades.</li>
+<li><strong>Recorrido:</strong> con un adulto, caminá dos cuadras de tu barrio y anotá qué comercios, servicios o fábricas hay. Clasificalos.</li>
+<li><strong>Entrevista:</strong> preguntales a dos familiares en qué trabajan y si su trabajo es una actividad primaria, secundaria o terciaria.</li>
+<li>Dibujá la Casa de Tucumán y escribí debajo qué pasó allí.</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué son las actividades secundarias y terciarias? Dos ejemplos de cada una.</li>
+<li>¿Qué pasó el 9 de julio de 1816? ¿Dónde?</li>
+<li>¿En qué trabajan las personas de tu familia?</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=NsJfgkBl9Xo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NsJfgkBl9Xo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NsJfgkBl9Xo"><small>Smile and Learn - Español</small>Sector PRIMARIO, SECUNDARIO y TERCIARIO 🥕🏭🩺 La ACTIVIDAD ECONÓMICA para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=SJS6npyAiC0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/SJS6npyAiC0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=SJS6npyAiC0"><small>Myriam Arranz</small>9 de julio día de la INDEPENDENCIA ARGENTINA para niños. Video animado</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La verdadera libertad</strong></p>
+<p>Celebramos la independencia de nuestra patria. Pero la Biblia habla de una libertad aún mayor: “Estad, pues, firmes en la libertad con que Cristo nos hizo libres” (Gálatas 5:1).</p>
+<p>“Así que, si el Hijo os libertare, seréis verdaderamente libres” (Juan 8:36): libres del pecado para amar a Dios y servir a otros.</p>
+<p><strong>Para conversar:</strong> ¿De qué nos libera Jesús? ¿Cómo usamos bien esa libertad?</p>
+</div>
+</section>
+</section>
+<section id="s19" class="level2">
+<h2>Semana 19 · Los usos del suelo urbano</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Zonas residenciales, comerciales, industriales y verdes; los servicios urbanos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 48-49</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Nehemías 2:17-18 · 4:6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<p>En una ciudad, cada parte se usa para algo distinto: hay zonas <strong>residenciales</strong> (donde están las viviendas), <strong>comerciales</strong> (con muchos negocios, como el centro), <strong>industriales</strong> (con fábricas, en general en las afueras) y <strong>espacios verdes</strong> (plazas y parques). Estos son los <strong>usos del suelo</strong>.</p>
+<p>Para vivir bien, la ciudad necesita <strong>servicios</strong>: agua potable, cloacas, electricidad, gas, recolección de residuos, transporte público, hospitales y escuelas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Usos del suelo: residencial, comercial, industrial, verde.</li>
+<li>Servicios urbanos: agua, cloacas, luz, gas, transporte, residuos.</li>
+<li>El municipio organiza el uso del suelo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=50" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 48-49 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>En el plano de tu barrio, pintá con colores distintos las zonas residenciales, comerciales, industriales y verdes.</li>
+<li><strong>Maqueta:</strong> con cajitas y papeles armá una ciudad pequeña con todas sus zonas.</li>
+<li>Hacé una lista de los servicios que tiene tu casa y de dónde viene cada uno (por ejemplo, el agua de la red, la luz de la central).</li>
+<li><strong>Lección oral:</strong> presentá tu maqueta explicando cada uso del suelo.</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué son los usos del suelo? Nombrá cuatro.</li>
+<li>¿Qué servicios necesita una ciudad?</li>
+<li>¿Dónde suelen estar las industrias? ¿Por qué?</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=dRjzjihvTpw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/dRjzjihvTpw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=dRjzjihvTpw"><small>GeografiAndo</small>🌎 ¿Qué son las Actividades Económicas? 💰 Sector primario, secundario y terciario. 🌎 [Fácil y Rápido]</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Reconstruir la ciudad</strong></p>
+<p>Nehemías vio que los muros de Jerusalén estaban destruidos y dijo: “Venid, y edifiquemos el muro de Jerusalén” (Nehemías 2:17). Cada familia reparó la parte que estaba frente a su casa (Nehemías 3).</p>
+<p>“Edificamos, pues, el muro… porque el pueblo tuvo ánimo para trabajar” (Nehemías 4:6).</p>
+<p><strong>Para conversar:</strong> ¿Qué podría hacer tu familia para cuidar «la parte frente a su casa» en tu barrio?</p>
+</div>
+</section>
+</section>
+<section id="s20" class="level2">
+<h2>Semana 20 · Los problemas urbanos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Tránsito, contaminación, residuos, falta de vivienda; ciudades más amables</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 50-53 · Polimanual 4 · Carpeta de Ciencias Sociales, págs. 11-12</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Jeremías 29:7 · Mateo 25:35-36</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las ciudades grandes tienen <strong>problemas</strong>: el <strong>tránsito</strong> congestionado, la <strong>contaminación</strong> del aire y el ruido, la acumulación de <strong>residuos</strong>, y familias que no tienen una <strong>vivienda</strong> digna o que viven sin servicios.</p>
+<p>Para resolverlos, el gobierno planifica (transporte público, ciclovías, plantas de reciclaje, planes de vivienda) y los vecinos colaboran. Los cristianos también ayudamos: muchas iglesias sirven con comedores, roperos y visitas a los que están solos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Problemas urbanos: tránsito, contaminación, residuos, vivienda.</li>
+<li>Soluciones: planificación y participación de los vecinos.</li>
+<li>Servir al prójimo en nuestra ciudad.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=52" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 50-53 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4_carpeta.pdf#page=13" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Sociales<small>págs. 11-12 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el caso del libro y resolvé el «Repasando…» del capítulo 5 (pág. 53).</li>
+<li><strong>Cuadro comparativo:</strong> problema urbano · causa · consecuencia · solución posible.</li>
+<li><strong>Trabajo práctico solidario:</strong> organicen en familia una pequeña ayuda para alguien del barrio (llevar una comida, ordenar ropa para donar, visitar a un anciano).</li>
+<li>Mirá el video sobre la contaminación y hacé un cartel para un barrio más limpio.</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá tres problemas de las ciudades grandes y su causa.</li>
+<li>¿Qué puede hacer el gobierno? ¿Y los vecinos?</li>
+<li>¿Cómo puede ayudar una familia cristiana en su ciudad?</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=lhjMYig0WGY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/lhjMYig0WGY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=lhjMYig0WGY"><small>Mundo Divertido de Niños</small>La Contaminacion para Niños (Video Educativo para Niños)</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=m0ppScatiyA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/m0ppScatiyA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=m0ppScatiyA"><small>JunyTony en Español - Canciones Infantiles</small>Necesitamos Aire Limpio | Contaminación Ambiental | Canciones Infantiles | JunyTony en español</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Procurar la paz de la ciudad</strong></p>
+<p>Dios les dijo a los israelitas que vivían en Babilonia: “Y procurad la paz de la ciudad a la cual os hice transportar, y rogad por ella a Jehová; porque en su paz tendréis vosotros paz” (Jeremías 29:7).</p>
+<p>Jesús dijo: “Tuve hambre, y me disteis de comer… fui forastero, y me recogisteis” (Mateo 25:35).</p>
+<p><strong>Para conversar:</strong> ¿Qué necesidad de tu ciudad podrían presentar en oración esta semana?</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Ciencias Sociales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Ciudades:</strong> ¿qué es un espacio urbano? ¿Qué es una aglomeración? Da un ejemplo.</li>
+<li><strong>Usos del suelo:</strong> dibujá el plano de una ciudad pequeña con zonas residenciales, comerciales, industriales y verdes.</li>
+<li><strong>Servicios:</strong> nombrá cinco servicios urbanos.</li>
+<li><strong>Problemas urbanos:</strong> completá un cuadro con dos problemas: causa y solución.</li>
+<li><strong>Efemérides:</strong> ¿qué pasó el 9 de julio de 1816? ¿Dónde?</li>
+<li>📒 <strong>Carpeta de Polimanual:</strong> resolvé la «Evaluación de Ciencias Sociales · Segundo bimestre» (págs. 11 y 12).</li>
+<li><strong>Mirada bíblica:</strong> ¿qué les pidió Dios a los israelitas sobre la ciudad donde vivían (Jeremías 29:7)?</li>
+</ol>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · Los pueblos de América</h1>
+<blockquote>
+<p><em>Los primeros pobladores, los mayas, los aztecas y los incas; el poblamiento del actual territorio argentino, cazadores-recolectores y agricultores, y los pueblos originarios hoy.</em> <strong>Semanas 21 a 28.</strong> <strong>Versículo de la unidad:</strong> “Te alaben los pueblos, oh Dios; Todos los pueblos te alaben” (Salmo 67:3).</p>
+</blockquote>
+<section id="s21" class="level2">
+<h2>Semana 21 · Los primeros americanos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cómo llegaron las personas a América; cazadores y recolectores; la agricultura</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 54-55</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 17:26-27</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los primeros habitantes de América llegaron desde Asia, probablemente cruzando por el norte, donde Asia y América están muy cerca (el estrecho de Bering), y fueron bajando por todo el continente. Al principio eran <strong>cazadores y recolectores</strong>: se movían de un lugar a otro siguiendo a los animales y buscando frutos (eran <strong>nómades</strong>).</p>
+<p>Con el tiempo, algunos pueblos aprendieron a <strong>cultivar</strong> el maíz, la papa, el zapallo y el poroto. Entonces se quedaron a vivir en un lugar (se volvieron <strong>sedentarios</strong>), construyeron aldeas y después grandes ciudades. La Biblia enseña que todos los pueblos descienden de los mismos primeros padres y fueron poblando la tierra (Hechos 17:26).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Los primeros americanos llegaron desde Asia.</li>
+<li>Nómades: cazadores y recolectores. Sedentarios: agricultores.</li>
+<li>Maíz, papa, zapallo y poroto: cultivos americanos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=56" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 54-55 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Trazá en un planisferio el camino de los primeros pobladores, desde Asia hasta el sur de América.</li>
+<li><strong>Cuadro comparativo:</strong> nómades / sedentarios: cómo conseguían el alimento, vivienda, herramientas.</li>
+<li>Buscá en la cocina alimentos de origen americano (papa, maíz, tomate, zapallo, chocolate) y hacé una lista: ¡el mundo los conoció gracias a los pueblos de América!</li>
+<li><strong>Lección oral:</strong> explicá por qué la agricultura cambió la forma de vivir.</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Desde dónde llegaron los primeros pobladores de América?</li>
+<li>¿Qué diferencia hay entre un pueblo nómade y uno sedentario?</li>
+<li>Nombrá cinco alimentos de origen americano.</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=oNpJSqZwGoE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/oNpJSqZwGoE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=oNpJSqZwGoE"><small>FlexFlix Kids en Español</small>¿Quiénes Fueron los Primeros Pobladores de América? | Videos Educativos Aula365</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=fPTJ9BabMOU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fPTJ9BabMOU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fPTJ9BabMOU"><small>Profesor Geovanni</small>Teorías del Poblamiento de América - Para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Un solo linaje</strong></p>
+<p>“Y de una sangre ha hecho todo el linaje de los hombres, para que habiten sobre toda la faz de la tierra; y les ha prefijado el orden de los tiempos, y los límites de su habitación; para que busquen a Dios, si en alguna manera, palpando, puedan hallarle” (Hechos 17:26-27).</p>
+<p>Todos los pueblos de la tierra son una sola familia humana, creada por Dios.</p>
+<p><strong>Para conversar:</strong> Si todos venimos de la misma familia, ¿cómo deberíamos tratar a personas de otros pueblos?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · Los mayas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Ubicación, ciudades, escritura, matemática y calendario de los mayas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 56-57</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 19:1-3 · Romanos 1:20</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Chichen_Itza_3.jpg?width=900" alt="La pirámide de Chichén Itzá" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=La%20pir%C3%A1mide%20de%20Chich%C3%A9n%20Itz%C3%A1" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La gran pirámide de <strong>Chichén Itzá</strong>, construida por los mayas en el actual México. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los <strong>mayas</strong> vivieron en el sur de México y en América Central (Guatemala, Belice, Honduras). Construyeron <strong>ciudades</strong> con grandes pirámides escalonadas y templos, como Chichén Itzá, Tikal y Palenque.</p>
+<p>Eran grandes observadores del cielo: crearon un <strong>calendario</strong> muy preciso, usaron el <strong>cero</strong> en su numeración y desarrollaron una <strong>escritura</strong> con jeroglíficos. Cultivaban maíz, frijoles y cacao, y cada ciudad tenía su propio rey.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Mayas: sur de México y América Central.</li>
+<li>Pirámides, calendario, el cero y la escritura.</li>
+<li>Ciudades-Estado con su propio rey.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=58" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 56-57 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Ubicá en un mapa de América el territorio maya.</li>
+<li><strong>Desafío matemático:</strong> buscá cómo escribían los mayas los números con puntos y rayas y escribí tu edad y el año actual.</li>
+<li>Dibujá una pirámide maya con su templo arriba.</li>
+<li>Investigá: ¿qué bebida hacían los mayas con el cacao?</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Dónde vivieron los mayas?</li>
+<li>Nombrá tres aportes de los mayas.</li>
+<li>¿Cómo eran sus ciudades?</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=tZQWYafLrFM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/tZQWYafLrFM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=tZQWYafLrFM"><small>EnFoco</small>Una breve historia de los Mayas</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=NnsDI5PN1Fs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NnsDI5PN1Fs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NnsDI5PN1Fs"><small>Sapientitos - Videos educativos para niños</small>¡La Asombrosa Historia de los Mayas Contada para Niños Curiosos! | ¿Quiénes fueron los MAYAS?</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Los cielos cuentan la gloria de Dios</strong></p>
+<p>Los mayas miraban el cielo con atención y calculaban los movimientos del Sol y de Venus. La Biblia dice: “Los cielos cuentan la gloria de Dios, Y el firmamento anuncia la obra de sus manos” (Salmo 19:1).</p>
+<p>La creación muestra “su eterno poder y deidad” a todos los pueblos (Romanos 1:20).</p>
+<p><strong>Para conversar:</strong> ¿Qué te enseña el cielo de noche sobre Dios?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · Los aztecas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Tenochtitlan; organización, agricultura en chinampas, comercio y tributos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 58-59</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Hechos 17:22-25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>aztecas</strong> (o mexicas) fundaron su capital, <strong>Tenochtitlan</strong>, sobre una isla en el lago de Texcoco, donde hoy está la Ciudad de México. Era una ciudad enorme, con calzadas, canales y templos.</p>
+<p>Cultivaban en <strong>chinampas</strong>, unas huertas flotantes sobre el lago. Su emperador, el <strong>tlatoani</strong>, gobernaba un gran imperio, y los pueblos conquistados debían pagar <strong>tributos</strong> (alimentos, mantas, plumas, oro). Tenían grandes mercados, como el de Tlatelolco.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Aztecas: centro de México; capital Tenochtitlan.</li>
+<li>Chinampas: huertas sobre el lago.</li>
+<li>El tlatoani y los tributos de los pueblos sometidos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=60" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 58-59 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Dibujá Tenochtitlan sobre el lago, con sus calzadas y chinampas.</li>
+<li><strong>Trabajo práctico:</strong> armá una chinampa en miniatura: una bandeja con agua, un rectángulo de telgopor con tierra, y sembrá semillas de poroto o lenteja.</li>
+<li><strong>Cuadro comparativo:</strong> mayas / aztecas: ubicación, capital o ciudades, forma de gobierno, cultivos, aportes.</li>
+<li>Buscá palabras que el castellano tomó del náhuatl, la lengua azteca: chocolate, tomate, aguacate, chicle.</li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Dónde estaba Tenochtitlan?</li>
+<li>¿Qué eran las chinampas?</li>
+<li>¿Qué era un tributo?</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Z7mscV0Q_Qs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Z7mscV0Q_Qs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Z7mscV0Q_Qs"><small>EnFoco</small>Imperio Azteca</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=sR5wA4yxO9s" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/sR5wA4yxO9s/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=sR5wA4yxO9s"><small>Sapientitos - Videos educativos para niños</small>¡La Asombrosa Historia de los Aztecas Contada para Niños Curiosos! | ¿Quiénes fueron los AZTECAS?</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Al Dios no conocido</strong></p>
+<p>Los aztecas adoraban a muchos dioses y creían que debían alimentarlos con sacrificios. En Atenas, Pablo vio un altar “AL DIOS NO CONOCIDO” y anunció: “El Dios que hizo el mundo y todas las cosas que en él hay… ni es honrado por manos de hombres, como si necesitase de algo; pues él es quien da a todos vida y aliento y todas las cosas” (Hechos 17:23-25).</p>
+<p>Dios no necesita nuestros sacrificios: Jesús se entregó una vez y para siempre por nosotros (Hebreos 10:10).</p>
+<p><strong>Para conversar:</strong> ¿Qué diferencia hay entre los dioses que había que alimentar y el Dios que nos da todo?</p>
+</div>
+</section>
+</section>
+<section id="s24" class="level2">
+<h2>Semana 24 · Los incas y el 17 de Agosto</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El Tahuantinsuyo; Cusco; caminos, terrazas de cultivo y quipus; San Martín</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 60-63 · Yo amo aprender 4, págs. 276-285</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaías 40:3-4 · Juan 14:6</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/80_-_Machu_Picchu_-_Juin_2009_-_edit.jpg?width=900" alt="Machu Picchu" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Machu%20Picchu" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Machu Picchu</strong>, ciudad de piedra construida por los incas en lo alto de los Andes, en el actual Perú. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los <strong>incas</strong> formaron el imperio más grande de América: el <strong>Tahuantinsuyo</strong>, que iba desde el sur de Colombia hasta el centro de Chile y el noroeste de la Argentina. Su capital era <strong>Cusco</strong>, y su emperador, el <strong>Inca</strong>.</p>
+<p>Construyeron miles de kilómetros de <strong>caminos</strong> (el Qhapaq Ñan) por los que corrían los mensajeros (chasquis), <strong>terrazas de cultivo</strong> en las laderas de las montañas y ciudades de piedra como <strong>Machu Picchu</strong>. Para registrar datos usaban los <strong>quipus</strong>, cuerdas con nudos. El <strong>17 de agosto</strong> recordamos al general <strong>José de San Martín</strong>, que cruzó los Andes para liberar Chile y Perú.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Incas: Tahuantinsuyo, capital Cusco.</li>
+<li>Caminos, terrazas de cultivo, quipus, Machu Picchu.</li>
+<li>17 de agosto: el general San Martín.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=62" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 60-63 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=279" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 276-285 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> las páginas sobre los incas y resolvé las actividades.</li>
+<li><strong>Quipu casero:</strong> con hilos de colores y nudos, armá un quipu que registre cuántas personas hay en tu familia, cuántos libros leíste y cuántos días faltan para tu cumpleaños.</li>
+<li>Completá tu cuadro comparativo agregando la columna de los incas.</li>
+<li>Leé el caso sobre los Andes y resolvé el «Repasando…» del capítulo 6 (págs. 62 y 63). Agregá a tu línea del tiempo el cruce de los Andes (1817).</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué territorio ocupaba el imperio inca?</li>
+<li>¿Qué eran los quipus y los chasquis?</li>
+<li>Escribí tres semejanzas y tres diferencias entre mayas, aztecas e incas.</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ZX8-wvpz9uw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ZX8-wvpz9uw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ZX8-wvpz9uw"><small>Sapientitos - Videos educativos para niños</small>¡La Asombrosa Historia de los Incas para Niños CURIOSOS! | ¡Quienes fueron los INCAS?</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=iX3XYXxZtAg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/iX3XYXxZtAg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=iX3XYXxZtAg"><small>EnFoco</small>Los Incas: La gran civilización de las alturas</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=J5YoGQ8Os8Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/J5YoGQ8Os8Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=J5YoGQ8Os8Y"><small>Mundo Zamba</small>San Martín y Zamba: ¡La historia del Libertador! ⚔️ |  Historia para niños | Mundo Zamba</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Preparad camino</strong></p>
+<p>Los incas construyeron caminos que cruzaban montañas y quebradas. Isaías profetizó: “Preparad camino a Jehová; enderezad calzada en la soledad a nuestro Dios. Todo valle sea alzado, y bájese todo monte y collado” (Isaías 40:3-4).</p>
+<p>Jesús dijo: “Yo soy el camino, y la verdad, y la vida; nadie viene al Padre, sino por mí” (Juan 14:6).</p>
+<p><strong>Para conversar:</strong> ¿Por qué Jesús se llama a sí mismo «el camino»?</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Ciencias Sociales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Campo y ciudad:</strong> armá un cuadro comparativo entre espacios rurales y urbanos: población, viviendas, actividades, servicios, problemas.</li>
+<li><strong>Circuito productivo:</strong> elegí un producto regional y explicá su circuito.</li>
+<li><strong>Primeros americanos:</strong> explicá la diferencia entre nómades y sedentarios.</li>
+<li><strong>Grandes civilizaciones:</strong> completá el cuadro comparativo de mayas, aztecas e incas: ubicación, capital, gobierno, cultivos, aportes.</li>
+<li><strong>Mapa:</strong> ubicá en un mapa de América los territorios maya, azteca e inca.</li>
+<li><strong>Vocabulario:</strong> explicá qué eran las chinampas, los quipus y el tributo.</li>
+<li><strong>Efemérides:</strong> ¿a quién recordamos el 17 de agosto? ¿Qué hizo?</li>
+<li><strong>Lección oral:</strong> presentá tu quipu o tu chinampa.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué anunció Pablo sobre «el Dios no conocido» (Hechos 17:24-25)?</li>
+</ol>
+</section>
+<section id="s25" class="level2">
+<h2>Semana 25 · El poblamiento del actual territorio argentino</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los primeros pobladores de nuestro territorio; la megafauna; pinturas rupestres</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 64-65 · Polimanual 4 · Carpeta de Ciencias Sociales, págs. 17-18</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Job 40:15-19 · Génesis 1:24-25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los primeros pobladores llegaron al actual territorio argentino hace miles de años. Encontraron animales enormes, hoy desaparecidos, que forman la <strong>megafauna</strong>: el <strong>gliptodonte</strong> (un armadillo gigante), el <strong>megaterio</strong> (un perezoso del tamaño de un elefante) y el <strong>macrauquenia</strong>.</p>
+<p>Dejaron huellas de su vida: <strong>puntas de flecha</strong> de piedra, restos de fogones y <strong>pinturas rupestres</strong>, como las de la <strong>Cueva de las Manos</strong>, en Santa Cruz, donde estamparon el contorno de sus manos en la roca.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Primeros pobladores de nuestro territorio: cazadores y recolectores.</li>
+<li>Megafauna: gliptodonte, megaterio.</li>
+<li>Cueva de las Manos: pinturas rupestres.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=66" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 64-65 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4_carpeta.pdf#page=19" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Sociales<small>págs. 17-18 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> resolvé el «Espacio de Trabajo Integral 1 · Megafauna en Buenos Aires» (págs. 17 y 18).</li>
+<li><strong>Pintura rupestre:</strong> sobre una piedra grande o un papel madera arrugado, estampá tu mano con pintura y dibujá animales como en la Cueva de las Manos.</li>
+<li>Visitá, si es posible, un museo de ciencias naturales con restos de megafauna, o mirá fotos y dibujá un gliptodonte.</li>
+<li>Buscá en qué provincias se encontraron restos de gliptodontes.</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué era la megafauna? Nombrá dos animales.</li>
+<li>¿Qué es una pintura rupestre? ¿Dónde está la Cueva de las Manos?</li>
+<li>¿Qué objetos nos permiten conocer cómo vivían los primeros pobladores?</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=LnktiwB4Ff0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/LnktiwB4Ff0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=LnktiwB4Ff0"><small>Twisteando el Aula</small>“Pueblos Originarios: Historia Viva en Argentina”</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=MKoTo0josKM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/MKoTo0josKM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=MKoTo0josKM"><small>Tips educativos mx</small>EL POBLAMIENTO DE AMÉRICA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Los grandes animales de Dios</strong></p>
+<p>Dios le mostró a Job un animal enorme: “He aquí ahora behemot, el cual hice como a ti… Su fuerza está en sus lomos… Él es el principio de los caminos de Dios” (Job 40:15-19).</p>
+<p>Dios creó todos los animales de la tierra “según su especie… Y vio Dios que era bueno” (Génesis 1:25). Los fósiles nos recuerdan la grandeza de la creación.</p>
+<p><strong>Para conversar:</strong> ¿Qué animal enorme de la creación te asombra más?</p>
+</div>
+</section>
+</section>
+<section id="s26" class="level2">
+<h2>Semana 26 · Cazadores y recolectores</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los pueblos cazadores-recolectores: tehuelches, onas, yámanas; vivienda, alimento, herramientas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 66-67 · Polimanual 4 · Carpeta de Ciencias Sociales, págs. 7-8</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Romanos 10:14-15</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<p>Algunos pueblos del actual territorio argentino siguieron siendo <strong>cazadores y recolectores</strong> hasta la llegada de los europeos. En la Patagonia, los <strong>tehuelches</strong> cazaban guanacos y choiques con <strong>boleadoras</strong> y vivían en toldos de cuero que trasladaban.</p>
+<p>En Tierra del Fuego, los <strong>selk'nam</strong> (onas) cazaban guanacos, y los <strong>yámanas</strong> navegaban en canoas por los canales fríos y pescaban. En el Chaco, los <strong>qom</strong> (tobas) y los <strong>wichís</strong> cazaban, pescaban y recolectaban frutos del monte.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Cazadores y recolectores: se trasladaban según las estaciones.</li>
+<li>Tehuelches: guanacos, boleadoras, toldos.</li>
+<li>Yámanas: canoas y pesca en Tierra del Fuego.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=68" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 66-67 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4_carpeta.pdf#page=9" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Sociales<small>págs. 7-8 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> resolvé el «Mapa 3 · Pueblos originarios de la Argentina» (págs. 7 y 8).</li>
+<li>Hacé unas <strong>boleadoras</strong> de juguete con medias, arena y piolín (¡usalas solo afuera y con cuidado!).</li>
+<li><strong>Cuadro comparativo:</strong> tehuelches / selk'nam / yámanas / qom: región, alimento, vivienda, herramientas.</li>
+<li>Investigá sobre <strong>Allen Gardiner</strong>, un misionero que fue a Tierra del Fuego a llevar el evangelio a los yámanas.</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo conseguían su alimento los pueblos cazadores y recolectores?</li>
+<li>¿Qué eran las boleadoras? ¿Qué pueblo las usaba?</li>
+<li>¿Cómo vivían los yámanas?</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=41ZD4R7dZNI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/41ZD4R7dZNI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=41ZD4R7dZNI"><small>Paka Paka</small>Zamba en los Valles Calchaquíes 🏔️ | Historia de los pueblos originarios para niños | Pakapaka</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=R9xEr6B0Y0g" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/R9xEr6B0Y0g/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=R9xEr6B0Y0g"><small>Paka Paka</small>🚌La asombrosa excursión de Zamba a los pueblos originarios | Series Infantiles | Pakapaka</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>¿Cómo oirán?</strong></p>
+<p>“¿Cómo, pues, invocarán a aquel en el cual no han creído? ¿Y cómo creerán en aquel de quien no han oído? ¿Y cómo oirán sin haber quien les predique?… ¡Cuán hermosos son los pies de los que anuncian la paz!” (Romanos 10:14-15).</p>
+<p>Misioneros como Allen Gardiner y Thomas Bridges dieron su vida para llevar el evangelio a los pueblos del sur. Bridges escribió un diccionario de la lengua yámana.</p>
+<p><strong>Para conversar:</strong> Oren por los pueblos originarios de la Argentina y por los que traducen la Biblia a sus lenguas.</p>
+</div>
+</section>
+</section>
+<section id="s27" class="level2">
+<h2>Semana 27 · Los pueblos agricultores</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Diaguitas y guaraníes; aldeas, cultivos, cerámica; Sarmiento</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 68-69 · Yo amo aprender 4, págs. 270-275 · Polimanual 4 · Carpeta de Ciencias Sociales, págs. 19-20</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 65:9-11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<p>Otros pueblos eran <strong>agricultores</strong> y vivían en aldeas. En el noroeste, los <strong>diaguitas</strong> cultivaban maíz, papa y quinoa en terrazas, criaban llamas, hacían <strong>cerámica</strong> y tejidos, y construían casas de piedra. En el noreste, los <strong>guaraníes</strong> cultivaban mandioca, maíz y zapallo en claros de la selva y vivían en grandes casas comunales.</p>
+<p>Este mes, el <strong>11 de septiembre</strong>, recordamos a <strong>Domingo Faustino Sarmiento</strong>, que impulsó la educación en todo el país.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Agricultores: sedentarios, en aldeas.</li>
+<li>Diaguitas: terrazas, cerámica, llamas. Guaraníes: mandioca, selva.</li>
+<li>11 de septiembre: Día del Maestro, en memoria de Sarmiento.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=70" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 68-69 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=273" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 270-275 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4_carpeta.pdf#page=21" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Sociales<small>págs. 19-20 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> las páginas sobre los guaraníes y resolvé las actividades.</li>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> resolvé el «Espacio de Trabajo Integral 2 · Invención de la brújula» (págs. 19 y 20), y armá tu propia brújula con un imán, una aguja y un corcho en un plato con agua.</li>
+<li>Modelá en arcilla o masa una vasija con dibujos geométricos al estilo diaguita.</li>
+<li>Completá tu cuadro comparativo con los diaguitas y los guaraníes.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia había entre los pueblos cazadores y los agricultores?</li>
+<li>¿Cómo vivían los diaguitas? ¿Y los guaraníes?</li>
+<li>¿Quién fue Sarmiento?</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=CGGxuRIBQK4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/CGGxuRIBQK4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=CGGxuRIBQK4"><small>Dayana Cáceres Alvarez</small>La asombrosa excursión Zamba. Los guaraníes</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=CgthzTtvz_Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/CgthzTtvz_Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=CgthzTtvz_Y"><small>CNTV Infantil</small>Plumín y los pueblos originarios - Pueblo Guaraní</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=fCl9U0nJaWA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fCl9U0nJaWA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fCl9U0nJaWA"><small>Canal Duques</small>Domingo Faustino Sarmiento | 🇦🇷 ¿Quién fue? 📚</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dios riega la tierra</strong></p>
+<p>“Visitas la tierra, y la riegas; En gran manera la enriqueces; Con el río de Dios, lleno de aguas, Preparas el grano de ellos, cuando así la dispones… Tú coronas el año con tus bienes” (Salmo 65:9-11).</p>
+<p>Los pueblos agricultores dependían de la lluvia y del Sol. Detrás de cada cosecha está la mano de Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué alimento te gustaría agradecerle a Dios hoy?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · Los pueblos originarios hoy</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Comunidades actuales; lenguas, derechos y cultura; la Quebrada de Humahuaca</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 70-73 · Polimanual 4 · Carpeta de Ciencias Sociales, págs. 13-14</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Apocalipsis 7:9-10</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/AR378-Quebrada_de_Humahuaca.jpg?width=900" alt="La Quebrada de Humahuaca" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=La%20Quebrada%20de%20Humahuaca" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La <strong>Quebrada de Humahuaca</strong>, en Jujuy, con sus cerros de colores. Es Patrimonio de la Humanidad. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Hoy viven en la Argentina muchas <strong>comunidades de pueblos originarios</strong>: mapuches, qom, wichís, guaraníes, kollas, diaguitas, tehuelches y otros. Algunas viven en el campo y otras en las ciudades.</p>
+<p>La Constitución reconoce sus <strong>derechos</strong>: a su identidad, a una educación bilingüe y a las tierras que ocupan. En la <strong>Quebrada de Humahuaca</strong>, en Jujuy, declarada Patrimonio de la Humanidad, se conservan caminos, pucarás (fortalezas) y costumbres andinas. En muchas comunidades hay iglesias cristianas y la Biblia ya está traducida a sus lenguas, como el qom y el wichí.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Muchas comunidades originarias viven hoy en el país.</li>
+<li>Derechos: identidad, educación bilingüe, tierras.</li>
+<li>Quebrada de Humahuaca: Patrimonio de la Humanidad.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=72" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 70-73 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4_carpeta.pdf#page=15" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Sociales<small>págs. 13-14 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé el caso de la Quebrada de Humahuaca y resolvé el «Repasando…» del capítulo 7 (pág. 73).</li>
+<li><strong>Collage:</strong> armá una lámina con tejidos, cerámicas, instrumentos y comidas de los pueblos originarios de hoy.</li>
+<li>Escuchá con un adulto un fragmento de la Biblia leído en una lengua originaria y conversá sobre el trabajo de los traductores.</li>
+<li><strong>Lección oral:</strong> presentá un pueblo originario de hoy: dónde vive, su lengua y una costumbre.</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá cinco pueblos originarios que viven hoy en la Argentina.</li>
+<li>¿Qué derechos les reconoce la Constitución?</li>
+<li>¿Por qué la Quebrada de Humahuaca es Patrimonio de la Humanidad?</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=9EFQq-qSDZk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9EFQq-qSDZk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9EFQq-qSDZk"><small>Conociendo Lugares</small>🥇 QUEBRADA de HUMAHUACA ➜ Este PUEBLO es HERMOSO 😍【HUMAHUACA - JUJUY】🇦🇷</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=LnktiwB4Ff0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/LnktiwB4Ff0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=LnktiwB4Ff0"><small>Twisteando el Aula</small>“Pueblos Originarios: Historia Viva en Argentina”</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>De todas las lenguas</strong></p>
+<p>Juan vio en el cielo “una gran multitud, la cual nadie podía contar, de todas naciones y tribus y pueblos y lenguas, que estaban delante del trono y en la presencia del Cordero” (Apocalipsis 7:9).</p>
+<p>En esa multitud habrá qom, wichís, mapuches, guaraníes… ¡y argentinos de todas las provincias!</p>
+<p><strong>Para conversar:</strong> ¿Por qué es importante que cada pueblo tenga la Biblia en su propia lengua?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Ciencias Sociales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Megafauna:</strong> nombrá dos animales de la megafauna y describí uno.</li>
+<li><strong>Pueblos originarios:</strong> completá un cuadro con tehuelches, yámanas, diaguitas y guaraníes: región, alimento y vivienda.</li>
+<li><strong>Cazadores y agricultores:</strong> ¿por qué los pueblos agricultores vivían en aldeas?</li>
+<li><strong>Hoy:</strong> nombrá tres pueblos originarios que viven hoy en la Argentina y un derecho que les reconoce la Constitución.</li>
+<li>📒 <strong>Carpeta de Polimanual:</strong> resolvé la «Evaluación de Ciencias Sociales · Tercer bimestre» (págs. 13 y 14).</li>
+<li><strong>Mirada bíblica:</strong> ¿qué vio Juan en Apocalipsis 7:9?</li>
+</ol>
+</section>
+</section>
+<section id="u5" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Unidad 5 · Conquista y colonia</h1>
+<blockquote>
+<p><em>Los viajes de exploración, la llegada de los europeos, la conquista de los grandes imperios, la fundación de ciudades, el gobierno colonial, la minería, el comercio y la sociedad colonial.</em> <strong>Semanas 29 a 32.</strong> <strong>Versículo de la unidad:</strong> “Haced justicia, y amad misericordia, y humillaos ante vuestro Dios” (Miqueas 6:8).</p>
+</blockquote>
+<section id="s29" class="level2">
+<h2>Semana 29 · Los europeos y los océanos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los viajes de exploración; la brújula y las carabelas; Colón y el 12 de octubre</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 74-77</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 107:23-30</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<p>En el siglo XV, los europeos buscaban nuevas rutas por el mar para llegar a Asia y comprar especias. Gracias a la <strong>brújula</strong>, el <strong>astrolabio</strong> y las <strong>carabelas</strong> (barcos livianos y rápidos), se animaron a navegar océanos desconocidos.</p>
+<p><strong>Cristóbal Colón</strong>, con el apoyo de los reyes de España, cruzó el océano Atlántico con tres carabelas —la Niña, la Pinta y la Santa María— y el <strong>12 de octubre de 1492</strong> llegó a una isla de América. Hoy esa fecha se recuerda como el <strong>Día del Respeto a la Diversidad Cultural</strong>: fue el encuentro de dos mundos, con consecuencias buenas y muy dolorosas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Siglo XV: búsqueda de nuevas rutas a Asia.</li>
+<li>Brújula, astrolabio y carabelas.</li>
+<li>12 de octubre de 1492: Colón llega a América.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=76" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 74-77 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Trazá en un planisferio el primer viaje de Colón, desde Palos (España) hasta la isla de Guanahaní.</li>
+<li><strong>Diario de a bordo:</strong> imaginá que sos un marinero de Colón y escribí tres días del viaje.</li>
+<li>Armá con papel un barco y escribí en sus velas los instrumentos de navegación.</li>
+<li><strong>Línea del tiempo:</strong> sumale 1492.</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué los europeos buscaban nuevas rutas?</li>
+<li>¿Qué instrumentos los ayudaron a navegar?</li>
+<li>¿Qué pasó el 12 de octubre de 1492?</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=VMju6kZ_gDE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/VMju6kZ_gDE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=VMju6kZ_gDE"><small>FlexFlix Kids en Español</small>Los Viajes de Cristobal Colón | Videos Educativos Aula365</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=H4Slksy13gY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/H4Slksy13gY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=H4Slksy13gY"><small>FlexFlix Kids en Español</small>El Primer GPS: La Brújula | Videos Educativos Aula365</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Los que descienden al mar</strong></p>
+<p>“Los que descienden al mar en naves, Y hacen negocio en las muchas aguas, Ellos han visto las obras de Jehová, Y sus maravillas en las profundidades” (Salmo 107:23-24).</p>
+<p>“Cambia la tempestad en sosiego, Y se apaciguan sus ondas… Y así los guía al puerto que deseaban” (Salmo 107:29-30).</p>
+<p><strong>Para conversar:</strong> ¿Qué miedos habrán tenido los marineros? ¿Cómo nos ayuda Dios cuando tenemos miedo?</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · La conquista de América</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La conquista de los aztecas y los incas; la exploración del Río de la Plata; las primeras ciudades</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 78-83 · Yo amo aprender 4, págs. 286-299</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Miqueas 6:8 · Mateo 7:12</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<p>Después de Colón llegaron los <strong>conquistadores</strong> españoles. Hernán Cortés conquistó a los <strong>aztecas</strong> (1521) y Francisco Pizarro a los <strong>incas</strong> (1533). Tenían caballos, armas de fuego y armaduras, y se aliaron con pueblos enemigos de esos imperios. Además, las <strong>enfermedades</strong> traídas de Europa, como la viruela, causaron la muerte de muchísimos indígenas.</p>
+<p>En el actual territorio argentino, Juan Díaz de Solís llegó al Río de la Plata (1516) y los españoles <strong>fundaron ciudades</strong>: Santiago del Estero (1553), Córdoba, Santa Fe y Buenos Aires (fundada por Pedro de Mendoza en 1536 y otra vez por Juan de Garay en 1580). Con los conquistadores vinieron también sacerdotes y frailes; algunos, como <strong>Bartolomé de las Casas</strong>, defendieron a los indígenas de los abusos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Cortés conquistó a los aztecas; Pizarro, a los incas.</li>
+<li>Armas, caballos, alianzas y enfermedades.</li>
+<li>Fundación de ciudades: Santiago del Estero, Córdoba, Buenos Aires.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=80" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 78-83 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=289" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 286-299 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> las páginas sobre la conquista y resolvé las actividades.</li>
+<li><strong>Cuadro comparativo:</strong> conquistadores / pueblos originarios: armas, transporte, creencias, qué ganaron y qué perdieron.</li>
+<li>Ubicá en un mapa las primeras ciudades fundadas en el actual territorio argentino y escribí su año.</li>
+<li>Investigá quién fue Bartolomé de las Casas y escribí por qué defendía a los indígenas.</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué los españoles pudieron conquistar los grandes imperios?</li>
+<li>¿Quiénes fundaron Buenos Aires y cuándo?</li>
+<li>¿Qué hizo Bartolomé de las Casas?</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Sb2BY0Ih42Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Sb2BY0Ih42Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Sb2BY0Ih42Y"><small>EnFoco</small>La conquista de América</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=5ghishTvyoI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/5ghishTvyoI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=5ghishTvyoI"><small>Madeleine Janet Roque Chalco</small>LA CONQUISTA DEL IMPERIO INCAICO</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=SIQ9doSlV1U" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/SIQ9doSlV1U/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=SIQ9doSlV1U"><small>Felipe Pigna</small>FELIPE PIGNA ¿CÓMO NACIÓ BUENOS AIRES?. LAS FUNDACIONES DE BUENOS AIRES.</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Hacer justicia</strong></p>
+<p>“Oh hombre, él te ha declarado lo que es bueno, y qué pide Jehová de ti: solamente hacer justicia, y amar misericordia, y humillarte ante tu Dios” (Miqueas 6:8).</p>
+<p>Muchos conquistadores decían ser cristianos, pero no obedecían a Cristo, que enseñó: “Todas las cosas que queráis que los hombres hagan con vosotros, así también haced vosotros con ellos” (Mateo 7:12).</p>
+<p><strong>Para conversar:</strong> ¿Se puede llevar el mensaje de Jesús por la fuerza? ¿Cómo lo hacía Jesús?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · El gobierno colonial y la plata de Potosí</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El virreinato; el Cabildo; el comercio y el monopolio; la minería y el trabajo indígena</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 84-89 · Yo amo aprender 4, págs. 300-305 · Polimanual 4 · Carpeta de Ciencias Sociales, págs. 23-24</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 6:19-21 · Santiago 5:4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cerro_Rico_over_Potos%C3%AD%2C_Bolivia.jpg?width=900" alt="El Cerro Rico de Potosí" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=El%20Cerro%20Rico%20de%20Potos%C3%AD" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>Cerro Rico de Potosí</strong>: de sus minas salió la plata que enriqueció a España en la época colonial. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>España organizó sus territorios americanos en <strong>virreinatos</strong>, gobernados por un <strong>virrey</strong> en nombre del rey. Al principio, nuestro territorio pertenecía al Virreinato del Perú; en 1776 se creó el <strong>Virreinato del Río de la Plata</strong>, con capital en Buenos Aires. En cada ciudad, el <strong>Cabildo</strong> se ocupaba del gobierno local.</p>
+<p>España tenía el <strong>monopolio</strong> del comercio: las colonias solo podían comerciar con ella. La gran riqueza era la <strong>plata del Cerro Rico de Potosí</strong> (en la actual Bolivia), que se sacaba con el trabajo forzado de los indígenas en la <strong>mita</strong>, en condiciones muy duras.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Virreinatos y virreyes; el Cabildo en cada ciudad.</li>
+<li>Monopolio comercial con España.</li>
+<li>La plata de Potosí y el trabajo forzado de la mita.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=86" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 84-89 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=303" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 300-305 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4_carpeta.pdf#page=25" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Sociales<small>págs. 23-24 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> las páginas sobre la colonia.</li>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> resolvé el «Proyecto de Alfabetización Financiera · La importancia de la plata de Potosí» (págs. 23 y 24).</li>
+<li><strong>Organigrama:</strong> dibujá la organización del gobierno colonial: rey, Consejo de Indias, virrey, gobernadores, Cabildo.</li>
+<li><strong>Lección oral:</strong> explicá qué era la mita y por qué era injusta.</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué era un virreinato? ¿Cuándo se creó el del Río de la Plata?</li>
+<li>¿Qué hacía el Cabildo?</li>
+<li>¿Qué era la mita?</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=osoeAOW9vAs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/osoeAOW9vAs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=osoeAOW9vAs"><small>Inst Juan Pablo 2</small>El Virreinato del Río de La Plata</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=3Z-QYQ_ygpE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/3Z-QYQ_ygpE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=3Z-QYQ_ygpE"><small>José Ninaja</small>POTOSÍ LA PLATA DEL MUNDO</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=fJg6cvxSKMI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fJg6cvxSKMI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fJg6cvxSKMI"><small>Quinto Grado A y B</small>VIRREINATO DEL RÍO DE LA PLATA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Tesoros en el cielo</strong></p>
+<p>“No os hagáis tesoros en la tierra, donde la polilla y el orín corrompen… sino haceos tesoros en el cielo… Porque donde esté vuestro tesoro, allí estará también vuestro corazón” (Mateo 6:19-21).</p>
+<p>“He aquí, clama el jornal de los obreros que han cosechado vuestras tierras, el cual por engaño no les ha sido pagado por vosotros; y los clamores de los que habían segado han entrado en los oídos del Señor” (Santiago 5:4).</p>
+<p><strong>Para conversar:</strong> ¿Qué dice la Biblia sobre los que se enriquecen con el trabajo injusto de otros?</p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · La sociedad colonial</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Grupos sociales; la vida cotidiana en la colonia; las mujeres; repaso del año</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Sociales, págs. 90-95 · Yo amo aprender 4, págs. 306-311 · Polimanual 4 · Carpeta de Ciencias Sociales, págs. 15-16</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Gálatas 3:28 · Filemón 15-16</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cabildo_of_Buenos_Aires_-_tower.jpg?width=900" alt="El Cabildo de Buenos Aires" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=El%20Cabildo%20de%20Buenos%20Aires" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>Cabildo de Buenos Aires</strong>: allí funcionaba el gobierno de la ciudad en la época colonial. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La <strong>sociedad colonial</strong> estaba dividida en grupos: arriba, los <strong>españoles</strong> nacidos en España; después, los <strong>criollos</strong> (hijos de españoles nacidos en América); luego, los <strong>mestizos</strong> y otras mezclas; y abajo, los <strong>indígenas</strong> y los <strong>africanos esclavizados</strong>, traídos a la fuerza y vendidos como mercadería.</p>
+<p>En la vida cotidiana se iba a misa, se hacían tertulias, se vendía en la plaza y se iluminaba con velas. Las <strong>mujeres</strong> trabajaban en las casas, los comercios y los oficios. Aunque la sociedad colonial ponía a unos por encima de otros, el evangelio enseña que ante Dios todos valemos lo mismo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Españoles, criollos, mestizos, indígenas y africanos esclavizados.</li>
+<li>Vida cotidiana: misa, tertulias, plaza, velas.</li>
+<li>Ante Dios, todos tenemos el mismo valor.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4.pdf#page=92" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Sociales<small>págs. 90-95 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=309" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 306-311 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Sociales_4_carpeta.pdf#page=17" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Sociales<small>págs. 15-16 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> las páginas sobre la vida en la colonia y resolvé el «Repasando…» del capítulo 9 en el libro (pág. 95).</li>
+<li><strong>Pirámide social:</strong> dibujala con los grupos de la sociedad colonial y escribí qué hacía cada uno.</li>
+<li><strong>Trabajo práctico final:</strong> armá un museo en casa de todo el año: maqueta del relieve, mapas, quipu, vasija, línea del tiempo… e invitá a la familia a recorrerlo mientras explicás cada objeto.</li>
+<li>Completá tu línea del tiempo con todas las fechas del año.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá los grupos de la sociedad colonial y explicá uno.</li>
+<li>¿Cómo era la vida cotidiana en la colonia?</li>
+<li>¿Qué enseña el evangelio sobre el valor de las personas?</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=bZdP19gt9HQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/bZdP19gt9HQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=bZdP19gt9HQ"><small>EnFoco</small>Organización social en las colonias</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=zSRjToF864c" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/zSRjToF864c/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=zSRjToF864c"><small>EnFoco</small>Organización Colonial</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Todos uno en Cristo</strong></p>
+<p>“Ya no hay judío ni griego; no hay esclavo ni libre; no hay varón ni mujer; porque todos vosotros sois uno en Cristo Jesús” (Gálatas 3:28).</p>
+<p>Pablo le pidió a Filemón que recibiera a Onésimo, un esclavo que había huido, “no ya como esclavo, sino como más que esclavo, como hermano amado” (Filemón 16).</p>
+<p><strong>Para conversar:</strong> ¿Cómo cambia el evangelio la forma de mirar a las personas que la sociedad pone «abajo»?</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Ciencias Sociales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Línea del tiempo:</strong> ubicá en orden: llegada de Colón (1492), fundación de Buenos Aires por Garay (1580), Virreinato del Río de la Plata (1776), Revolución de Mayo (1810), Independencia (1816), Constitución (1853).</li>
+<li><strong>Mapa:</strong> en un mapa de la Argentina marcá tu provincia, la región pampeana, un bioma, un parque nacional, la Quebrada de Humahuaca y Buenos Aires.</li>
+<li><strong>Conquista:</strong> explicá por qué los españoles pudieron conquistar a los aztecas y a los incas.</li>
+<li><strong>Colonia:</strong> dibujá la pirámide de la sociedad colonial y explicá qué era la mita.</li>
+<li><strong>Gobierno colonial:</strong> ¿qué era un virreinato? ¿Qué hacía el Cabildo?</li>
+<li><strong>Cuadro final:</strong> compará cómo era la vida antes de la conquista y en la colonia: gobierno, trabajo, ciudades, creencias.</li>
+<li>📒 <strong>Carpeta de Polimanual:</strong> resolvé la «Evaluación de Ciencias Sociales · Cuarto bimestre» (págs. 15 y 16).</li>
+<li><strong>Lección oral final:</strong> guiá a tu familia por el museo del año y explicá tres objetos.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña Gálatas 3:28 sobre las personas de distintos grupos?</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>N, S, E, O; el Sol sale por el este.</li>
+<li>Chile, Bolivia, Paraguay, Brasil, Uruguay; el Atlántico al este.</li>
+<li>Porque tiene territorio en América del Sur y en la Antártida.</li>
+<li>Legislativo: Congreso, hace las leyes · Ejecutivo: presidente, gobierna · Judicial: jueces, juzgan.</li>
+<li>Presidente → nación · gobernador → provincia · intendente → municipio.</li>
+<li>Orar por ellos, para que vivamos en paz.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>Andes al oeste; mesetas en la Patagonia; llanuras pampeana y chaqueña.</li>
+<li>El clima se repite durante años; el tiempo cambia día a día · por ejemplo, cálido (Misiones), frío (Tierra del Fuego).</li>
+<li>Paraná, Uruguay y Paraguay.</li>
+<li>Por ejemplo: selva misionera, yaguareté · estepa patagónica, guanaco · puna, vicuña.</li>
+<li>Que todos tenemos derecho a un ambiente sano y el deber de cuidarlo.</li>
+<li>Se corrige con los capítulos 1 y 2 del libro de Polimanual.</li>
+<li>Para que lo labrara y lo guardase.</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>Se valora la ubicación correcta y las referencias.</li>
+<li>Representativa: el pueblo elige representantes · republicana: tres poderes · federal: cada provincia tiene su gobierno.</li>
+<li>Renovables: bosque, peces · no renovables: petróleo, oro · perpetuos: viento, Sol.</li>
+<li>Por ejemplo: la puna (montañas, vicuñas) / la ciudad (edificios, calles).</li>
+<li>Por ejemplo: contaminación del río por fábricas → peces muertos → controles y plantas de tratamiento.</li>
+<li>Se formó la Primera Junta, el primer gobierno patrio.</li>
+<li>Se valora el orden y la claridad.</li>
+<li>Que la tierra es de Dios y nosotros la cuidamos.</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>Primarias: ordeñar, pescar · secundaria: fabricar queso · terciarias: venderlo, transportar.</li>
+<li>Suelos fértiles, clima templado y lluvias · trigo, maíz · soja, girasol.</li>
+<li>Mendoza → vid · Misiones → yerba mate · Tucumán → caña de azúcar · Río Negro → manzanas.</li>
+<li>Tambo → usina láctea → camión → comercio → casa.</li>
+<li>Por ejemplo: aire puro, tranquilidad / distancias largas, menos servicios.</li>
+<li>Las espigas de los rincones y lo que quedaba después de la cosecha.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>Zona con mucha población y construcciones juntas · varias ciudades unidas, como el Gran Buenos Aires.</li>
+<li>Se valoran las referencias.</li>
+<li>Agua, cloacas, luz, gas, transporte, recolección de residuos (cinco).</li>
+<li>Por ejemplo: tránsito → muchos autos → transporte público.</li>
+<li>Se declaró la independencia en el Congreso de Tucumán.</li>
+<li>Se corrige con los capítulos 3, 4 y 5 del libro de Polimanual.</li>
+<li>Que procuraran su paz y oraran por ella.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>Rural: poca población, viviendas dispersas, actividades primarias · urbano: mucha población, construcciones juntas, industria y servicios.</li>
+<li>Por ejemplo: uva → bodega → vino o jugo → comercio.</li>
+<li>Nómades: se trasladaban, cazaban y recolectaban · sedentarios: vivían en un lugar y cultivaban.</li>
+<li>Mayas: sur de México y Centroamérica, ciudades-Estado, calendario y cero · aztecas: Tenochtitlan, tlatoani, chinampas · incas: Cusco, el Inca, caminos y terrazas.</li>
+<li>Se valora la ubicación correcta.</li>
+<li>Huertas sobre el lago · cuerdas con nudos para registrar datos · pago obligatorio de los pueblos sometidos.</li>
+<li>Al general José de San Martín, que cruzó los Andes para liberar Chile y Perú.</li>
+<li>Se valora la explicación.</li>
+<li>Que Dios hizo el mundo, no necesita nada y da vida a todos.</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>Gliptodonte, megaterio · por ejemplo, el gliptodonte: un armadillo gigante con caparazón.</li>
+<li>Tehuelches: Patagonia, guanaco, toldos · yámanas: Tierra del Fuego, pesca, chozas y canoas · diaguitas: noroeste, maíz y llamas, casas de piedra · guaraníes: noreste, mandioca, casas comunales.</li>
+<li>Porque tenían que cuidar sus cultivos y esperar la cosecha.</li>
+<li>Por ejemplo: mapuches, qom, wichís · identidad, educación bilingüe o tierras.</li>
+<li>Se corrige con los capítulos 6 y 7 del libro de Polimanual.</li>
+<li>Una multitud de todas las naciones, tribus, pueblos y lenguas adorando a Dios.</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>1492 → 1580 → 1776 → 1810 → 1816 → 1853.</li>
+<li>Se valora la ubicación correcta y las referencias.</li>
+<li>Por sus armas, caballos y armaduras, las alianzas con pueblos enemigos y las enfermedades.</li>
+<li>Españoles, criollos, mestizos, indígenas y africanos esclavizados · trabajo forzado de los indígenas en las minas.</li>
+<li>Un territorio gobernado por un virrey en nombre del rey · el gobierno de cada ciudad.</li>
+<li>Se valora que compare al menos tres aspectos.</li>
+<li>Se corrige con los capítulos 8 y 9 del libro de Polimanual.</li>
+<li>Se valora la claridad y el orden.</li>
+<li>Que en Cristo todos somos uno: nadie vale más que otro.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>

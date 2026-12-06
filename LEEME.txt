@@ -2,18 +2,18 @@ CARPETA DE TRABAJO · EDUCACIÓN EN EL HOGAR
 ==========================================
 
 planificaciones\           El sitio. Lo publica en Cloudflare Pages .github\workflows\publicar-sitio.yml. Ver su CLAUDE.md.
-                           primaria\segundo, quinto, sexto, septimo, secundaria\octavo, bibliografia\, recursos\
+                           primaria\segundo, cuarto, quinto, sexto, septimo, secundaria\octavo, bibliografia\, recursos\
 
 herramientas\
   generador_primaria\      Genera las plataformas de primaria:
                              python -I verificar.py <grado> <materia>
                              python -I generar.py <grado> lengua matematica sociales naturales ingles
-                           Un grado = una carpeta (segundo\, quinto\, sexto\, septimo\) con grado.py y un .py por materia.
+                           Un grado = una carpeta (segundo\, cuarto\, quinto\, sexto\, septimo\) con grado.py y un .py por materia.
   video_tutorial\          Generador del video tutorial (ver generador\LEEME.txt).
   octavo_historicos\       Scripts que armaron 8.º una sola vez. NO volver a correrlos.
 
 material_original\         Los PDF tal como llegaron, sin tocar.
-  primaria\quinto, sexto, septimo
+  primaria\cuarto, quinto, sexto, septimo
   secundaria\octavo\historia, geografia, fec, ingles
 
 documentos\                Documentos de planificación del proyecto.

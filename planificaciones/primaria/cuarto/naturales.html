@@ -1,0 +1,3071 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script src="../../acceso.js"></script>
+<title>Ciencias Naturales 4 · 4.º grado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --u1:#40c057; --u1s:#ebfbee;
+  --u2:#4dabf7; --u2s:#e7f5ff;
+  --u3:#ff922b; --u3s:#fff4e6;
+  --u4:#9775fa; --u4s:#f3f0ff;
+  --u5:#ff6b6b; --u5s:#ffe3e3;
+  --acc:#2f6fd6; --accs:#e7effd;
+  --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px; --side:290px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (max-width:980px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2,h3,h4{font-family:Fredoka,Nunito,sans-serif;line-height:1.2;margin:1.4em 0 .5em}
+
+/* ---------- barra lateral ---------- */
+#side{position:fixed;inset:0 auto 0 0;width:var(--side);background:#1d2233;color:#cfd5e6;overflow-y:auto;padding:22px 14px 40px;z-index:20}
+#side .logo{display:flex;gap:10px;align-items:center;padding:4px 8px 18px;border-bottom:1px solid #303750;margin-bottom:12px}
+#side .logo span{font-size:30px}
+#side .logo b{font-family:Fredoka;font-size:20px;color:#fff;display:block;line-height:1.1}
+#side .logo small{color:#8f98b3;font-size:12px}
+#side a{display:block;text-decoration:none;color:inherit;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3}
+#side a:hover{background:#2a3149;color:#fff}
+#side a.on{background:#fff;color:#1d2233;font-weight:700}
+#side .nav-u{margin-top:14px;font-family:Fredoka;font-weight:600;color:#fff;font-size:15px}
+#side .nav-u b{display:inline-block;background:var(--gold);color:#1d2233;border-radius:7px;padding:0 6px;margin-right:6px;font-size:13px}
+#side .nav-s{display:flex;gap:8px;padding-left:14px}
+#side .nav-s i{font-style:normal;min-width:22px;height:22px;border-radius:50%;background:#303750;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800;flex:none}
+#side .nav-x{color:var(--gold)}
+#burger{display:none}
+#mtop{display:none;position:fixed;top:0;left:0;right:0;height:64px;background:#1d2233;color:#fff;z-index:35;align-items:center;padding-left:70px;font-family:Fredoka;font-size:18px}
+
+/* ---------- contenido ---------- */
+main{margin-left:var(--side);padding:0 0 80px}
+.wrap{max-width:900px;margin:0 auto;padding:0 28px}
+#progress{position:fixed;top:0;z-index:36;left:var(--side);right:0;height:5px;background:transparent;z-index:30}
+#progress div{height:100%;width:0;background:linear-gradient(90deg,var(--u1),var(--u2),var(--u3),var(--u4));border-radius:0 4px 4px 0}
+
+.hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 28px 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:.35em 0 .2em}
+.hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+.hero .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;font-size:14px}
+.hero .stats b{font-family:Fredoka;font-size:26px;display:block;color:#fff;line-height:1}
+
+/* secciones de unidad */
+section.level1{--c:var(--acc);--cs:var(--accs)}
+section.level1[data-color=u1]{--c:var(--u1);--cs:var(--u1s)}
+section.level1[data-color=u2]{--c:var(--u2);--cs:var(--u2s)}
+section.level1[data-color=u3]{--c:var(--u3);--cs:var(--u3s)}
+section.level1[data-color=u4]{--c:var(--u4);--cs:var(--u4s)}
+section.level1[data-color=u5]{--c:var(--u5);--cs:var(--u5s)}
+section.level1>h1{background:var(--c);color:#fff;margin:56px 0 0;padding:34px 30px 28px;border-radius:var(--radius) var(--radius) 0 0;font-size:clamp(26px,3.6vw,36px)}
+section.level1>blockquote{margin:0 0 30px;background:var(--cs);border-radius:0 0 var(--radius) var(--radius);padding:18px 30px 20px;border:2px solid var(--c);border-top:0;font-size:16px}
+section.level1>blockquote p{margin:.35em 0}
+
+/* tarjetas de semana */
+section.level2{background:var(--card);border-radius:var(--radius);padding:8px 34px 30px;margin:0 0 34px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);border-top:8px solid var(--c,var(--acc))}
+#intro{border-top-color:var(--gold)}
+section.level2>h2{font-size:28px;margin-top:26px;color:var(--c,var(--ink))}
+section.level2>h2:before{content:attr(data-badge);}
+section.level2>table:first-of-type{background:var(--cs,#f5f5f5);border-radius:12px;overflow:hidden;font-size:15px}
+section.level2>table:first-of-type thead,section.level2>table:first-of-type colgroup{display:none}
+section.level2>table:first-of-type{table-layout:auto}
+section.level2>table:first-of-type td:first-child{width:170px;font-weight:700;color:var(--c,var(--ink))}
+section.level3>h3, section.level2>h3{font-size:21px;border-bottom:2px dashed var(--line);padding-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
+@media (min-width:700px){table{display:table}}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cs,#f2f2f2);font-family:Fredoka;font-weight:600}
+blockquote{margin:16px 0}
+
+/* recuadro bíblico */
+.biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px 22px;margin:26px 0;position:relative}
+.biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.biblia p:first-child{margin-top:18px}
+
+/* fotos */
+figure.foto{margin:24px 0;background:#f2efe9;border-radius:16px;overflow:hidden}
+.foto-marco{position:relative;min-height:60px;background:#e9e4da}
+.foto-marco img{display:block;width:100%;max-height:440px;object-fit:cover}
+.foto-fallback{display:none}
+.sin-foto .foto-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:180px;text-decoration:none;font-size:42px;background:repeating-linear-gradient(45deg,#ece6db,#ece6db 12px,#e4ddd0 12px,#e4ddd0 24px)}
+.sin-foto .foto-fallback span{font-size:15px;font-weight:800;background:#fff;border-radius:99px;padding:4px 14px}
+figcaption{padding:10px 16px 12px;font-size:14.5px;color:#3c4253;font-style:italic}
+figcaption .glink{font-style:normal;font-size:13px;white-space:nowrap;margin-left:4px}
+
+/* video */
+a.video{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px;margin:8px 0;max-width:560px;transition:.15s}
+a.video:hover{border-color:#e33;transform:translateY(-2px)}
+.vthumb{flex:none;width:136px;aspect-ratio:16/9;border-radius:10px;background:#222 center/cover;display:grid;place-items:center}
+.vthumb b{background:#e33;color:#fff;border-radius:10px;padding:2px 12px;font-size:14px}
+.vtxt{font-weight:700;font-size:15px;line-height:1.3}
+.vtxt small{display:block;color:#e33;font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+
+/* pruebas */
+section.prueba{background:#fff;border:2px dashed var(--c,var(--acc));border-top-width:8px;border-top-style:solid}
+section.prueba>h2{display:flex;align-items:center;gap:10px}
+section.claves{border-top-color:#1d2233}
+.toggle-claves{font:700 15px Nunito;background:#1d2233;color:#fff;border:0;border-radius:99px;padding:10px 18px;cursor:pointer;margin:6px 0 10px}
+section.claves.cerrado>*:not(h2):not(.toggle-claves){display:none}
+
+.arriba{position:fixed;right:18px;bottom:18px;background:#1d2233;color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-size:20px;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:15}
+
+/* descargas de bibliografía */
+ul.descargas{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+ul.descargas a{display:block;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px 10px 46px;position:relative;font-size:15.5px;line-height:1.35;transition:.15s}
+ul.descargas a:before{content:"📄";position:absolute;left:14px;top:10px;font-size:20px}
+ul.descargas a:hover{border-color:var(--acc);transform:translateY(-2px)}
+ul.descargas b{color:var(--acc)}
+ul.descargas small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.btn-descargas{font:700 15px Nunito;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer;margin:6px 0 10px}
+.btn-descargas:disabled{opacity:.6;cursor:wait}
+
+@media (max-width:980px){
+  :root{--side:0px}
+  #side{transform:translateX(-100%);width:290px;transition:.25s}
+  body.menu #side{transform:none}
+  #burger{display:grid;place-items:center;position:fixed;top:11px;left:10px;z-index:40;width:46px;height:42px;border-radius:12px;border:0;background:#303750;color:#fff;font-size:22px}
+  .wrap{padding:0 16px}
+  section.level2{padding:6px 18px 22px}
+  section.level1>h1{padding:26px 18px 20px}
+  section.level1>blockquote{padding:14px 18px}
+  .hero{padding:80px 16px 40px}
+  section.level2>table:first-of-type,section.level2>table:first-of-type tbody,section.level2>table:first-of-type tr,section.level2>table:first-of-type td{display:block;width:auto!important;border:0}
+  section.level2>table:first-of-type td:first-child{padding-bottom:0}
+  section.level2>table:first-of-type tr{border-bottom:1px solid var(--line)}
+  main{padding-top:64px}
+  #mtop{display:flex}
+  .vthumb{width:104px}
+}
+@media print{
+  @page{size:A4;margin:14mm 13mm 16mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #side,#burger,#progress,.arriba,.toggle-claves,#mtop,.hero .deco,.btn-descargas{display:none!important}
+  main{margin:0!important;padding:0!important} body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:60mm 10mm 20mm;min-height:250mm;break-after:page;border-radius:0}
+  .hero h1{font-size:40pt}
+  section.level1{break-before:page}
+  section.level1>h1{margin-top:0}
+  section.level2{box-shadow:none;break-before:page;padding:2mm 6mm 4mm;margin:0;border-radius:10px}
+  section.level1>section.level2:first-of-type{break-before:avoid}
+  #intro{break-before:avoid}
+  h2,h3{break-after:avoid}
+  table,figure,.biblia,a.video,li{break-inside:avoid}
+  figure.foto .foto-marco img{max-height:85mm}
+  .sin-foto .foto-fallback{height:28mm;font-size:22pt}
+  section.claves.cerrado>*{display:block!important}
+  section.claves.cerrado>table{display:table!important}
+  a{color:inherit;text-decoration:none}
+  a.video{border:1px solid #ccc;max-width:none}
+  a.video .vtxt:after{content:attr(data-url);display:block;font-weight:400;font-size:8pt;color:#555;word-break:break-all}
+  figcaption .glink{display:none}
+}
+
+/* ===== variante primaria (5.º grado): colores alegres, letra más grande ===== */
+body{background:#fffaf2;font-size:18px}
+#side{background:linear-gradient(180deg,#3b2f8f,#25205e)}
+#side a.on{background:#ffd43b;color:#25205e}
+#side .nav-u b{background:#ffd43b}
+.hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0)}
+.hero .deco{opacity:.35}
+.hero .chip{background:#ffd43b}
+.hero .stats div{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3)}
+section.level1>h1{border-radius:28px 28px 0 0}
+section.level1>blockquote{border-radius:0 0 28px 28px}
+section.level2{border-radius:28px;border-top-width:12px}
+section.level2>h2{font-size:30px}
+section.level3>h3{border-bottom:3px dotted var(--c,#ffd43b)}
+section.level3 li{margin:.4em 0}
+.foto-marco img{object-fit:contain;max-height:430px;background:#f4efe6}
+.biblia{background:#fff9db;border-color:#fcc419}
+section.prueba{background:#fffdf5}
+.recordar{background:#e7f5ff;border:2px solid #74c0fc;border-radius:18px;padding:12px 20px;margin:14px 0}
+.recordar>p:first-child{margin-top:4px;font-weight:800;color:#1971c2}
+.hoja{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;color:var(--muted);margin:6px 0 14px}
+</style>
+</head>
+<body>
+<button id="burger" aria-label="Menú" onclick="document.body.classList.toggle('menu')">☰</button>
+<div id="mtop">🔬 Ciencias Naturales 4</div>
+<div id="progress"><div></div></div>
+<nav id="side">
+  <div class="logo"><span>🔬</span><div><b>Ciencias Naturales</b><small>4.º grado · Primaria</small></div></div>
+  <a href="index.html">🎒 Materias de 4.º grado</a>
+  <a href="#top">⬆️ Portada</a>
+  <a class="nav-s nav-x" href="#intro">¡Bienvenido!</a>
+  <a class="nav-s nav-x" href="#descargas">📥 Descargar bibliografía</a>
+<a class="nav-u" href="#u1"><b>U1</b> Seres vivos</a>
+<a class="nav-s" href="#s1"><i>1</i>Las características de los seres vivos</a>
+<a class="nav-s" href="#s2"><i>2</i>La clasificación de los seres vivos</a>
+<a class="nav-s" href="#s3"><i>3</i>Las plantas</a>
+<a class="nav-s" href="#s4"><i>4</i>Los animales</a>
+<a class="nav-s nav-x" href="#p1">📝 Evaluación mensual 1</a>
+<a class="nav-s" href="#s5"><i>5</i>Microorganismos y hongos</a>
+<a class="nav-u" href="#u2"><b>U2</b> Desarrollo y movimiento</a>
+<a class="nav-s" href="#s6"><i>6</i>La reproducción de los animales</a>
+<a class="nav-s" href="#s7"><i>7</i>El cortejo y el cuidado de las crías</a>
+<a class="nav-s" href="#s8"><i>8</i>El desarrollo de los animales</a>
+<a class="nav-s nav-x" href="#p2">📝 Evaluación mensual 2</a>
+<a class="nav-s" href="#s9"><i>9</i>Las plantas sin flor</a>
+<a class="nav-s" href="#s10"><i>10</i>Las plantas con flor</a>
+<a class="nav-s" href="#s11"><i>11</i>El sostén y la locomoción de los animales</a>
+<a class="nav-s" href="#s12"><i>12</i>El sostén y los movimientos de las plantas</a>
+<a class="nav-s nav-x" href="#p3">🏅 Integradora del 1.er trimestre</a>
+<a class="nav-u" href="#u3"><b>U3</b> Ambientes y cuerpo</a>
+<a class="nav-s" href="#s13"><i>13</i>Los ambientes aeroterrestres</a>
+<a class="nav-s" href="#s14"><i>14</i>Los ambientes del norte</a>
+<a class="nav-s" href="#s15"><i>15</i>Los ambientes del centro</a>
+<a class="nav-s" href="#s16"><i>16</i>Los ambientes del sur y la Antártida</a>
+<a class="nav-s nav-x" href="#p4">📝 Evaluación mensual 4</a>
+<a class="nav-s" href="#s17"><i>17</i>El esqueleto humano</a>
+<a class="nav-s" href="#s18"><i>18</i>Los músculos</a>
+<a class="nav-s" href="#s19"><i>19</i>Las articulaciones</a>
+<a class="nav-u" href="#u4"><b>U4</b> El Sol y los materiales</a>
+<a class="nav-s" href="#s20"><i>20</i>El Sol en el cielo</a>
+<a class="nav-s nav-x" href="#p5">📝 Evaluación mensual 5</a>
+<a class="nav-s" href="#s21"><i>21</i>Las estaciones del año</a>
+<a class="nav-s" href="#s22"><i>22</i>Los materiales</a>
+<a class="nav-s" href="#s23"><i>23</i>Los metales</a>
+<a class="nav-s" href="#s24"><i>24</i>Los cerámicos y el vidrio</a>
+<a class="nav-s nav-x" href="#p6">🏅 Integradora del 2.º trimestre</a>
+<a class="nav-s" href="#s25"><i>25</i>Los plásticos</a>
+<a class="nav-s" href="#s26"><i>26</i>Reducir, reutilizar y reciclar</a>
+<a class="nav-u" href="#u5"><b>U5</b> Electricidad y la Tierra</a>
+<a class="nav-s" href="#s27"><i>27</i>La electricidad</a>
+<a class="nav-s" href="#s28"><i>28</i>Los circuitos eléctricos</a>
+<a class="nav-s nav-x" href="#p7">📝 Evaluación mensual 7</a>
+<a class="nav-s" href="#s29"><i>29</i>El magnetismo</a>
+<a class="nav-s" href="#s30"><i>30</i>Las propiedades de los imanes y la brújula</a>
+<a class="nav-s" href="#s31"><i>31</i>La forma y la estructura de la Tierra</a>
+<a class="nav-s" href="#s32"><i>32</i>Volcanes, terremotos y modelos</a>
+<a class="nav-s nav-x" href="#p8">🏆 Integradora anual</a>
+<a class="nav-u" href="#final">Claves de corrección</a>
+<a class="nav-s nav-x" href="#claves">🔑 Claves (para el adulto)</a>
+</nav>
+<main>
+  <header class="hero" id="top">
+    <div class="deco">🔬🌱🧲</div>
+    <div class="wrap">
+      <span class="chip">4.º grado · Primaria</span>
+      <h1>Científicos de la creación</h1>
+      <p>Los seres vivos y su diversidad, cómo nacen y crecen animales y plantas, los ambientes de la Argentina, el esqueleto y los músculos, el Sol en el cielo, los materiales, la electricidad, los imanes y nuestro planeta: un año para observar, experimentar y maravillarnos con la obra de Dios.</p>
+      <div class="stats">
+        <div><b>5</b>unidades</div><div><b>32</b>semanas</div><div><b>64</b>videos</div><div><b>8</b>evaluaciones</div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+  <section id="intro" class="level2">
+<h2>¡Bienvenido a Ciencias Naturales!</h2>
+<p>Este año vamos a observar y clasificar los seres vivos, descubrir cómo se reproducen y se desarrollan los animales y las plantas, recorrer los ambientes de la Argentina, conocer cómo nos sostenemos y nos movemos, seguir al Sol en el cielo, estudiar los materiales, la electricidad y los imanes, y mirar por dentro nuestro planeta.</p><p>Hacer ciencia es mirar con atención la creación de Dios. «Porque las cosas invisibles de él, su eterno poder y deidad, se hacen claramente visibles desde la creación del mundo, siendo entendidas por medio de las cosas hechas» (Romanos 1:20). Cada experimento es una oportunidad para descubrir el orden, la sabiduría y la belleza con que Dios hizo todas las cosas.</p>
+<section id="cómo-está-organizada-cada-semana" class="level3">
+<h3>Cómo estudiar en casa</h3>
+<p>El año tiene <strong>32 semanas</strong>. En Ciencias Naturales alcanza con <strong>tres encuentros por semana</strong> (45 minutos):</p>
+<ol>
+<li><strong>Primer día:</strong> leer «📖 Para leer» y las páginas del <strong>libro de estudio</strong>; mirar el video.</li>
+<li><strong>Segundo día:</strong> hacer la <strong>experiencia</strong> o el trabajo práctico de «✏️ Actividades» y las páginas de la <strong>carpeta de Polimanual</strong> y de <em>Yo amo aprender 4</em>.</li>
+<li><strong>Tercer día:</strong> responder «📝 Para escribir en la carpeta», dar la <strong>lección oral</strong> y conversar la «🕊️ Mirada bíblica».</li>
+</ol>
+<p>Armá un <strong>cuaderno de científico</strong> para registrar cada experiencia: pregunta, hipótesis (lo que creo que va a pasar), materiales, pasos, resultados y conclusión. Tené a mano una lupa, un frasco con tapa, una linterna, una pila, un imán y una cinta métrica. <strong>Toda experiencia con fuego, electricidad o herramientas se hace con un adulto.</strong></p>
+<p>Cada mes hay una <strong>evaluación</strong>. Las de las semanas 12 y 24 son <strong>integradoras trimestrales</strong>, y la de la
+semana 32 es la <strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección», para el adulto que acompaña.</p>
+</section>
+<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
+<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>
+<p>Jesús es el centro de toda la historia y de toda la creación: «todas las cosas en él subsisten» (Colosenses 1:17). Por eso, en cada
+semana hay un recuadro <strong>🕊️ Mirada bíblica</strong>, que leemos con cuatro «anteojos»:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Anteojo</th>
+<th>Qué pregunta hacemos</th>
+<th>En esta materia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>🌱 <strong>Creación</strong></td>
+<td>¿Qué hay de bueno en esto, que muestra la obra de Dios?</td>
+<td>La diversidad, el diseño y la belleza de los seres vivos y de la materia</td>
+</tr>
+<tr class="even">
+<td>💔 <strong>Caída</strong></td>
+<td>¿Dónde aparece el pecado: el orgullo, la injusticia o el mal uso de lo que Dios nos dio?</td>
+<td>El descuido de la creación: contaminación, derroche y daño a los seres vivos</td>
+</tr>
+<tr class="odd">
+<td>✝️ <strong>Redención</strong></td>
+<td>¿Cómo obra Dios para rescatar y restaurar, y qué hizo Jesús?</td>
+<td>Dios, el Creador sabio que sostiene todas las cosas con su poder</td>
+</tr>
+<tr class="even">
+<td>👑 <strong>Propósito</strong></td>
+<td>¿Qué me enseña esto para vivir hoy?</td>
+<td>Investigar con asombro, cuidar la creación y cuidar el cuerpo que Dios nos dio</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="mapa-del-año" class="level3">
+<h3>Mapa del año</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Semana</th>
+<th>Título</th>
+<th>Tema</th>
+<th>Evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#s1">1</a></td>
+<td>Las características de los seres vivos</td>
+<td>Qué tienen en común todos los seres vivos; seres vivos y elementos inertes</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s2">2</a></td>
+<td>La clasificación de los seres vivos</td>
+<td>Los cinco reinos; criterios para clasificar; la clave dicotómica</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s3">3</a></td>
+<td>Las plantas</td>
+<td>Características de las plantas; la fotosíntesis; partes de la planta; diversidad</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s4">4</a></td>
+<td>Los animales</td>
+<td>Características de los animales; vertebrados e invertebrados; cómo se alimentan</td>
+<td>Evaluación mensual 1</td>
+</tr>
+<tr class="odd">
+<td><a href="#s5">5</a></td>
+<td>Microorganismos y hongos</td>
+<td>Bacterias y otros microorganismos; los hongos; usos y cuidados; el microscopio</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s6">6</a></td>
+<td>La reproducción de los animales</td>
+<td>Ovíparos, vivíparos y ovovivíparos; fecundación interna y externa</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s7">7</a></td>
+<td>El cortejo y el cuidado de las crías</td>
+<td>Cómo buscan pareja los animales; nidos; cuidado parental</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s8">8</a></td>
+<td>El desarrollo de los animales</td>
+<td>Desarrollo directo e indirecto; la metamorfosis de la mariposa y la rana</td>
+<td>Evaluación mensual 2</td>
+</tr>
+<tr class="odd">
+<td><a href="#s9">9</a></td>
+<td>Las plantas sin flor</td>
+<td>Musgos y helechos; las esporas; las coníferas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s10">10</a></td>
+<td>Las plantas con flor</td>
+<td>Partes de la flor; polinización; fruto y semilla; germinación; reproducción por esquejes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s11">11</a></td>
+<td>El sostén y la locomoción de los animales</td>
+<td>Esqueleto interno y externo; cómo se desplazan los animales</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s12">12</a></td>
+<td>El sostén y los movimientos de las plantas</td>
+<td>Tallos herbáceos y leñosos; tropismos: las plantas responden a la luz y la gravedad</td>
+<td>Integradora del 1.er trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s13">13</a></td>
+<td>Los ambientes aeroterrestres</td>
+<td>Componentes del ambiente; adaptaciones de los seres vivos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s14">14</a></td>
+<td>Los ambientes del norte</td>
+<td>La selva misionera, las yungas, el monte chaqueño y la puna</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s15">15</a></td>
+<td>Los ambientes del centro</td>
+<td>El pastizal pampeano, el espinal y el monte; ambientes modificados por las personas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s16">16</a></td>
+<td>Los ambientes del sur y la Antártida</td>
+<td>Estepa patagónica, bosque andino patagónico, mar y Antártida</td>
+<td>Evaluación mensual 4</td>
+</tr>
+<tr class="odd">
+<td><a href="#s17">17</a></td>
+<td>El esqueleto humano</td>
+<td>Los huesos; funciones del esqueleto: sostén, protección y movimiento; el calcio</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s18">18</a></td>
+<td>Los músculos</td>
+<td>Músculos voluntarios e involuntarios; cómo se contraen y se relajan; cuidar el cuerpo</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s19">19</a></td>
+<td>Las articulaciones</td>
+<td>Articulaciones móviles, semimóviles y fijas; la postura; prevenir lesiones</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s20">20</a></td>
+<td>El Sol en el cielo</td>
+<td>El movimiento aparente del Sol; las sombras a lo largo del día; el día y la noche</td>
+<td>Evaluación mensual 5</td>
+</tr>
+<tr class="odd">
+<td><a href="#s21">21</a></td>
+<td>Las estaciones del año</td>
+<td>La traslación de la Tierra; la inclinación del eje; las estaciones y la duración del día</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s22">22</a></td>
+<td>Los materiales</td>
+<td>Materiales naturales y artificiales; propiedades de los materiales</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s23">23</a></td>
+<td>Los metales</td>
+<td>Propiedades de los metales; minerales y aleaciones; usos</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s24">24</a></td>
+<td>Los cerámicos y el vidrio</td>
+<td>Arcilla, cocción, porcelana, ladrillos; el vidrio</td>
+<td>Integradora del 2.º trimestre</td>
+</tr>
+<tr class="odd">
+<td><a href="#s25">25</a></td>
+<td>Los plásticos</td>
+<td>Origen y propiedades de los plásticos; ventajas y problemas; plásticos en el ambiente</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s26">26</a></td>
+<td>Reducir, reutilizar y reciclar</td>
+<td>El reciclado; las tres erres; residuos orgánicos e inorgánicos</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s27">27</a></td>
+<td>La electricidad</td>
+<td>Qué es la electricidad; de dónde viene; electricidad estática; uso seguro y ahorro</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s28">28</a></td>
+<td>Los circuitos eléctricos</td>
+<td>Pila, cables, lamparita e interruptor; circuito abierto y cerrado; conductores y aislantes</td>
+<td>Evaluación mensual 7</td>
+</tr>
+<tr class="odd">
+<td><a href="#s29">29</a></td>
+<td>El magnetismo</td>
+<td>Los imanes; materiales magnéticos y no magnéticos; la fuerza a distancia</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s30">30</a></td>
+<td>Las propiedades de los imanes y la brújula</td>
+<td>Polos norte y sur; atracción y repulsión; la Tierra como un gran imán; la brújula</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><a href="#s31">31</a></td>
+<td>La forma y la estructura de la Tierra</td>
+<td>La Tierra es casi una esfera; geósfera, hidrósfera, atmósfera y biósfera; las capas internas</td>
+<td></td>
+</tr>
+<tr class="even">
+<td><a href="#s32">32</a></td>
+<td>Volcanes, terremotos y modelos</td>
+<td>Procesos que cambian la superficie: volcanes y terremotos; los modelos científicos; repaso del año</td>
+<td>Integradora anual</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="notas-bibliográficas" class="level3">
+<h3>Notas bibliográficas</h3>
+<ul>
+<li><strong>Polimanual Miniaturas 4</strong> · Estación Mandioca, edición nacional, 2025. Libros principales de Lengua, Matemática,
+Ciencias Sociales y Ciencias Naturales: un <strong>libro de estudio</strong> y una <strong>carpeta de actividades</strong> por materia. Las actividades
+de cada semana y parte de cada evaluación se resuelven en la carpeta. Se citan las páginas impresas; el enlace abre el PDF en esa página.</li>
+<li><strong>Yo amo aprender 4</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Complemento de distribución gratuita,
+alineado con el Diseño Curricular.</li>
+<li><strong>Yo amo enseñar 4</strong> · Ministerio de Educación de la Ciudad de Buenos Aires, 2026. Orientaciones para quien enseña.</li>
+<li><strong>Diseño Curricular · Nivel Primario · 4.º grado</strong> · Ministerio de Educación de la Ciudad de Buenos Aires. Es la guía principal
+de los temas de esta planificación, junto con los NAP.</li>
+<li><strong>NAP</strong> · Núcleos de Aprendizajes Prioritarios, segundo ciclo, Ministerio de Educación de la Nación.</li>
+<li><strong>Biblia</strong> · Las citas siguen la versión Reina-Valera 1960.</li>
+<li><strong>Videos</strong> · Son públicos en YouTube (Happy Learning, Smile and Learn, Paka Paka, Canal Encuentro y otros canales educativos).
+<strong>Conviene que un adulto los mire antes.</strong></li>
+<li><strong>Imágenes</strong> · Vienen de Wikimedia Commons, un archivo de imágenes libres. Si alguna no carga, el recuadro ofrece
+buscarla en Google Imágenes.</li>
+</ul>
+</section>
+<section id="descargas" class="level3">
+<h3>📥 Descargar la bibliografía</h3>
+<p>Los libros que usamos en Ciencias Naturales este año: el libro de estudio y la carpeta de actividades de Polimanual Miniaturas 4, y los complementos. Podés bajarlos de a uno o todos juntos. Si el navegador pregunta si
+permitís <strong>descargar varios archivos</strong>, respondé que sí.</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf" download><b>Libro</b> · Polimanual Miniaturas 4 · Ciencias Naturales · Libro de estudio<small>Libro principal de la materia · PDF · 27,9 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf" download><b>Carpeta</b> · Polimanual Miniaturas 4 · Ciencias Naturales · Carpeta de actividades<small>Actividades y evaluaciones · PDF · 6,8 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf" download><b>Libro</b> · Yo amo aprender 4 (Ministerio de Educación de la Ciudad)<small>Complemento de las cuatro áreas · PDF · 68,8 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_ensenar_4.pdf" download><b>Guía</b> · Yo amo enseñar 4<small>Orientaciones para el adulto que acompaña · PDF · 1,8 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Diseno_curricular_4.pdf" download><b>Diseño</b> · Diseño Curricular · Nivel Primario · 4.º grado<small>Ministerio de Educación de la Ciudad · PDF · 10,8 MB</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/../comun/NAP_segundo_ciclo.pdf" download><b>NAP</b> · Núcleos de Aprendizajes Prioritarios · Segundo ciclo<small>Ministerio de Educación de la Nación · PDF · 1,6 MB</small></a></li>
+</ul>
+<button type="button" class="btn-descargas" id="btn-descargas">📥 Descargar todo (6 archivos · 118 MB)</button>
+</section>
+</section>
+
+<section id="u1" class="level1 unidad" data-color="u1">
+<h1 class="unidad" data-color="u1">Unidad 1 · Los seres vivos y su diversidad</h1>
+<blockquote>
+<p><em>Las características de los seres vivos, cómo se clasifican, las plantas, los animales, los microorganismos y los hongos.</em> <strong>Semanas 1 a 5.</strong> <strong>Versículo de la unidad:</strong> “¡Cuán innumerables son tus obras, oh Jehová! Hiciste todas ellas con sabiduría” (Salmo 104:24).</p>
+</blockquote>
+<section id="s1" class="level2">
+<h2>Semana 1 · Las características de los seres vivos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Qué tienen en común todos los seres vivos; seres vivos y elementos inertes</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 6-7</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 2:7 · Hechos 17:25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s1" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>seres vivos</strong> son muy distintos entre sí —una ballena, un hongo, un cactus, una bacteria—, pero todos comparten características: <strong>nacen</strong>, <strong>se nutren</strong> (toman alimento y energía), <strong>crecen</strong>, <strong>respiran</strong>, <strong>responden a estímulos</strong> (reaccionan ante la luz, el calor, el peligro), <strong>se reproducen</strong> y <strong>mueren</strong>.</p>
+<p>Todos están formados por <strong>células</strong>, unas unidades pequeñísimas que solo se ven con microscopio. Los <strong>elementos inertes</strong> (una piedra, el agua, una silla) no tienen estas características.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Los seres vivos nacen, se nutren, crecen, respiran, responden, se reproducen y mueren.</li>
+<li>Todos están formados por células.</li>
+<li>Elementos inertes: no tienen vida.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=8" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 6-7 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s1" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Safari en el patio:</strong> recorré el patio o una plaza con una lupa y anotá en dos columnas los seres vivos y los elementos inertes que encuentres.</li>
+<li><strong>Cuadro comparativo:</strong> un perro / una planta / una piedra: ¿nace?, ¿se nutre?, ¿crece?, ¿respira?, ¿se reproduce?</li>
+<li>Armá tu <strong>cuaderno de científico</strong> con una tapa decorada y la primera observación del año.</li>
+<li><strong>Lección oral:</strong> explicá por qué un auto que se mueve no es un ser vivo.</li>
+</ul>
+</section>
+<section id="carpeta-s1" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá las características de los seres vivos.</li>
+<li>¿Qué es una célula?</li>
+<li>¿Por qué el fuego, que «crece» y «se mueve», no es un ser vivo?</li>
+</ol>
+</section>
+<section id="videos-s1" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=B56zZNSdAvg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/B56zZNSdAvg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=B56zZNSdAvg"><small>Aprender en Casa</small>LOS SERES VIVOS 🌳🐣 Características en común - Resumen para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=1HITSsx9rZM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/1HITSsx9rZM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=1HITSsx9rZM"><small>CNTV Infantil</small>Seres vivos y lo inerte | Camaleón</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s1" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Dios da la vida</strong></p>
+<p>“Entonces Jehová Dios formó al hombre del polvo de la tierra, y sopló en su nariz aliento de vida, y fue el hombre un ser viviente” (Génesis 2:7).</p>
+<p>Dios “es quien da a todos vida y aliento y todas las cosas” (Hechos 17:25). Los científicos pueden estudiar la vida, pero solo Dios puede darla.</p>
+<p><strong>Para conversar:</strong> ¿Qué diferencia hay entre una muñeca muy parecida a un bebé y un bebé de verdad?</p>
+</div>
+</section>
+</section>
+<section id="s2" class="level2">
+<h2>Semana 2 · La clasificación de los seres vivos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los cinco reinos; criterios para clasificar; la clave dicotómica</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 8-9 · Polimanual 4 · Carpeta de Ciencias Naturales, págs. 3-4</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:11-12, 21, 24-25</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s2" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para estudiar la enorme variedad de seres vivos, los científicos los <strong>clasifican</strong>: los agrupan según sus características comunes. Hoy se usan cinco grandes grupos o <strong>reinos</strong>: <strong>animales</strong>, <strong>plantas</strong>, <strong>hongos</strong>, <strong>protistas</strong> (como las algas y las amebas) y <strong>bacterias</strong>.</p>
+<p>Una herramienta para clasificar es la <strong>clave dicotómica</strong>: una serie de preguntas con dos respuestas posibles (sí o no) que nos van llevando hasta identificar un ser vivo. ¡El primer «clasificador» fue Adán, que puso nombre a los animales! (Génesis 2:19).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Clasificar: agrupar por características comunes.</li>
+<li>Cinco reinos: animales, plantas, hongos, protistas y bacterias.</li>
+<li>Clave dicotómica: preguntas con dos opciones.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=10" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 8-9 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf#page=5" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Naturales<small>págs. 3-4 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s2" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> hacé la experiencia «Clave dicotómica» (págs. 3 y 4).</li>
+<li><strong>Juego de clasificación:</strong> recortá 20 imágenes de seres vivos y clasificalas de dos maneras distintas (por reino, por dónde viven, por cómo se mueven).</li>
+<li>Armá tu propia clave dicotómica para identificar a los miembros de tu familia (¿usa anteojos? ¿tiene pelo largo?…).</li>
+<li>Dibujá un afiche de los cinco reinos con dos ejemplos de cada uno.</li>
+</ul>
+</section>
+<section id="carpeta-s2" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Para qué sirve clasificar los seres vivos?</li>
+<li>Nombrá los cinco reinos con un ejemplo de cada uno.</li>
+<li>¿Qué es una clave dicotómica?</li>
+</ol>
+</section>
+<section id="videos-s2" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=6MQ3DLTK2aA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6MQ3DLTK2aA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6MQ3DLTK2aA"><small>Happy Learning Español</small>LA CLASIFICACIÓN DE LOS SERES VIVOS| Vídeos Educativos para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=6tttZ_7Q9a8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6tttZ_7Q9a8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6tttZ_7Q9a8"><small>Smile and Learn - Español</small>Clasificación de los SERES VIVOS 🦠 🐰 5 REINOS 🌱 Ciencias para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s2" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Según su género</strong></p>
+<p>Diez veces repite Génesis 1 que Dios creó los seres vivos “según su género” o “según su especie”: las plantas, los peces, las aves, las bestias y los animales que se arrastran.</p>
+<p>“E hizo Dios animales de la tierra según su género… Y vio Dios que era bueno” (Génesis 1:25). Cuando clasificamos, descubrimos el orden que Dios puso en la creación.</p>
+<p><strong>Para conversar:</strong> ¿Qué te dice de Dios que haya creado tanta variedad?</p>
+</div>
+</section>
+</section>
+<section id="s3" class="level2">
+<h2>Semana 3 · Las plantas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Características de las plantas; la fotosíntesis; partes de la planta; diversidad</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 10-11</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:11-12, 29-30</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s3" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las <strong>plantas</strong> son seres vivos que <strong>fabrican su propio alimento</strong> con la luz del Sol, el agua y el aire: este proceso se llama <strong>fotosíntesis</strong> y ocurre sobre todo en las hojas verdes. Por eso se dice que son <strong>autótrofas</strong>. Además, liberan el oxígeno que respiramos.</p>
+<p>Las plantas no se desplazan de un lugar a otro. Sus partes principales son la <strong>raíz</strong> (las sostiene y absorbe agua), el <strong>tallo</strong> (las sostiene y transporta el agua), las <strong>hojas</strong> (hacen la fotosíntesis) y, en muchas, las <strong>flores</strong>, los <strong>frutos</strong> y las <strong>semillas</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Las plantas fabrican su alimento: fotosíntesis.</li>
+<li>Liberan oxígeno.</li>
+<li>Raíz, tallo, hojas, flores, frutos y semillas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=12" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 10-11 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s3" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experiencia:</strong> tapá una hoja de una planta con papel de aluminio durante una semana y compará su color con las otras. ¿Qué pasó? ¿Por qué?</li>
+<li><strong>Herbario:</strong> juntá diez hojas distintas, prensalas entre hojas de diario debajo de libros pesados y pegalas en tu cuaderno con su nombre.</li>
+<li>Dibujá una planta con sus partes y la función de cada una.</li>
+<li>Poné una rama de apio o una flor blanca en un vaso con agua y colorante: observá cómo sube el agua por el tallo.</li>
+</ul>
+</section>
+<section id="carpeta-s3" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la fotosíntesis? ¿Qué necesita la planta para hacerla?</li>
+<li>Nombrá las partes de una planta y su función.</li>
+<li>¿Por qué decimos que las plantas son autótrofas?</li>
+</ol>
+</section>
+<section id="videos-s3" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ThbSPNlRz0o" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ThbSPNlRz0o/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ThbSPNlRz0o"><small>Happy Learning Español</small>El reino de las plantas. Sus características y clasificación | Vídeos Educativos para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=-2uaY6dSuXQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/-2uaY6dSuXQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=-2uaY6dSuXQ"><small>Clases Particulares en Ávila</small>🥀 El REINO de las PLANTAS: sus CARACTERÍSTICAS y CLASIFICACIÓN</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s3" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Toda planta verde</strong></p>
+<p>El tercer día, Dios dijo: “Produzca la tierra hierba verde, hierba que dé semilla; árbol de fruto que dé fruto según su género, que su semilla esté en él” (Génesis 1:11).</p>
+<p>Y le dio a los animales y a las personas las plantas como alimento (Génesis 1:29-30). Las plantas son el primer eslabón de la alimentación de toda la creación.</p>
+<p><strong>Para conversar:</strong> ¿Qué comiste hoy que venga de una planta? ¡Dale gracias a Dios!</p>
+</div>
+</section>
+</section>
+<section id="s4" class="level2">
+<h2>Semana 4 · Los animales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Características de los animales; vertebrados e invertebrados; cómo se alimentan</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 12-13</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Job 12:7-10</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 1</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s4" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>animales</strong> no fabrican su alimento: lo obtienen comiendo otros seres vivos (son <strong>heterótrofos</strong>). Pueden ser <strong>herbívoros</strong> (comen plantas), <strong>carnívoros</strong> (comen otros animales) u <strong>omnívoros</strong> (comen de todo). La mayoría se <strong>desplaza</strong> para buscar alimento, refugio o escapar del peligro.</p>
+<p>Se clasifican en <strong>vertebrados</strong>, que tienen columna vertebral y esqueleto interno (peces, anfibios, reptiles, aves y mamíferos), e <strong>invertebrados</strong>, que no la tienen (insectos, arañas, gusanos, caracoles, estrellas de mar). ¡Más del 95 % de los animales son invertebrados!</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Animales: heterótrofos; herbívoros, carnívoros u omnívoros.</li>
+<li>Vertebrados: peces, anfibios, reptiles, aves, mamíferos.</li>
+<li>Invertebrados: sin columna vertebral (insectos, arañas, gusanos…).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=14" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 12-13 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s4" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Cuadro comparativo de vertebrados:</strong> grupo · cubierta del cuerpo (escamas, plumas, pelos, piel húmeda) · cómo respira · dónde vive · un ejemplo argentino.</li>
+<li><strong>Búsqueda de bichos:</strong> levantá piedras o macetas del jardín y observá con la lupa los invertebrados. Dibujá tres y volvé a dejarlos en su lugar.</li>
+<li><strong>Collage:</strong> armá una lámina con animales herbívoros, carnívoros y omnívoros.</li>
+<li><strong>Entrevista:</strong> si conocés a un veterinario o a alguien que cuide animales, preguntale qué come cada uno y por qué.</li>
+</ul>
+</section>
+<section id="carpeta-s4" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre un animal herbívoro, uno carnívoro y uno omnívoro?</li>
+<li>Nombrá los cinco grupos de vertebrados con un ejemplo.</li>
+<li>Escribí cinco invertebrados.</li>
+</ol>
+</section>
+<section id="videos-s4" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=5hOBFMX_JPE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/5hOBFMX_JPE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=5hOBFMX_JPE"><small>Happy Learning Español</small>🐘🦋Animales VERTEBRADOS E INVERTEBRADOS | Vídeos Educativos para Niños de PRIMARIA@HappyLearningES</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=LtEALRiMauM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/LtEALRiMauM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=LtEALRiMauM"><small>CRECE TV</small>“Animales! 🐶🦋 Vertebrados e Invertebrados para Niños”</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s4" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Pregunta a las bestias</strong></p>
+<p>“Y en efecto, pregunta ahora a las bestias, y ellas te enseñarán; A las aves de los cielos, y ellas te lo mostrarán… ¿Qué cosa de todas estas no entiende Que la mano de Jehová la hizo? En su mano está el alma de todo viviente” (Job 12:7-10).</p>
+<p>Cada animal, con su forma y sus habilidades, nos enseña algo de la sabiduría de su Creador.</p>
+<p><strong>Para conversar:</strong> ¿Qué animal te enseña algo sobre Dios? Por ejemplo, la hormiga (Proverbios 6:6-8).</p>
+</div>
+</section>
+</section>
+<section id="p1" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 1 · Semanas 1 a 4</h2>
+<p class="hoja"><span>Ciencias Naturales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Seres vivos:</strong> nombrá cinco características de los seres vivos.</li>
+<li><strong>Clasificá</strong> en seres vivos y elementos inertes: hongo, piedra, bacteria, agua, helecho, lápiz.</li>
+<li><strong>Reinos:</strong> escribí los cinco reinos con un ejemplo de cada uno.</li>
+<li><strong>Plantas:</strong> dibujá una planta con sus partes y explicá qué es la fotosíntesis.</li>
+<li><strong>Animales:</strong> completá un cuadro con los cinco grupos de vertebrados: cubierta del cuerpo, respiración y un ejemplo.</li>
+<li><strong>Experiencia:</strong> explicá qué pasó con la hoja tapada con papel de aluminio y por qué.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Génesis 1 que hizo Dios con los seres vivos «según su género»?</li>
+</ol>
+</section>
+<section id="s5" class="level2">
+<h2>Semana 5 · Microorganismos y hongos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Bacterias y otros microorganismos; los hongos; usos y cuidados; el microscopio</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 14-17</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 13:33 · Levítico 13:47-52</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s5" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Agaricus_bisporus_mushroom.jpg?width=900" alt="Champiñones" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Champi%C3%B1ones" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption><strong>Champiñones</strong>: son hongos, no plantas. No hacen fotosíntesis; se alimentan descomponiendo restos de otros seres vivos. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Los <strong>microorganismos</strong> son seres vivos tan pequeños que solo se ven con microscopio. Muchos son útiles: algunas <strong>bacterias</strong> transforman la leche en yogur y otras viven en nuestro intestino y nos ayudan a digerir. Otros pueden causar enfermedades; por eso es tan importante <strong>lavarse las manos</strong>.</p>
+<p>Los <strong>hongos</strong> no son plantas: no hacen fotosíntesis. Se alimentan descomponiendo restos de otros seres vivos. Hay hongos grandes, como los champiñones, y otros microscópicos, como las <strong>levaduras</strong>, que hacen crecer el pan, y los <strong>mohos</strong>, que aparecen en los alimentos viejos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Microorganismos: solo se ven con microscopio.</li>
+<li>Bacterias útiles (yogur) y dañinas (enfermedades).</li>
+<li>Hongos: champiñones, levaduras y mohos; descomponen.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=16" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 14-17 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s5" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experiencia con levadura:</strong> en una botella con agua tibia, azúcar y levadura, colocá un globo en el pico. Esperá una hora: ¿qué pasa? Las levaduras producen un gas.</li>
+<li><strong>Experiencia del moho:</strong> dejá una rodaja de pan húmedo en una bolsa cerrada durante una semana y observalo con la lupa cada día (¡no lo abras ni lo huelas!).</li>
+<li>Hagan pan casero en familia y observen cómo la levadura hace crecer la masa.</li>
+<li>Leé la técnica del libro (pág. 16) y resolvé el «Repasando…» del capítulo 1 (pág. 17).</li>
+</ul>
+</section>
+<section id="carpeta-s5" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué son los microorganismos? Nombrá uno útil y uno dañino.</li>
+<li>¿Por qué los hongos no son plantas?</li>
+<li>Escribí la conclusión de la experiencia con levadura.</li>
+</ol>
+</section>
+<section id="videos-s5" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=sjXegsXg7V8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/sjXegsXg7V8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=sjXegsXg7V8"><small>Smile and Learn - Español</small>¿Qué son los Microorganismos? - Las bacterias, los virus y los hongos para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=KNgS8vkB0Eo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/KNgS8vkB0Eo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=KNgS8vkB0Eo"><small>Smile and Learn - Español</small>¿Qué son los hongos? - El reino de los hongos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s5" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>La levadura</strong></p>
+<p>Jesús dijo: “El reino de los cielos es semejante a la levadura que tomó una mujer, y escondió en tres medidas de harina, hasta que todo fue leudado” (Mateo 13:33).</p>
+<p>Un poquito de levadura transforma toda la masa. Así, el evangelio va transformando, desde adentro, el corazón de las personas.</p>
+<p><strong>Para conversar:</strong> ¿Cómo puede una persona que ama a Jesús transformar a su familia o su barrio?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u2" class="level1 unidad" data-color="u2">
+<h1 class="unidad" data-color="u2">Unidad 2 · Nacer, crecer, sostenerse y moverse</h1>
+<blockquote>
+<p><em>La reproducción y el desarrollo de los animales, las plantas sin flor y con flor, el sostén y la locomoción de los animales, y el sostén y los movimientos de las plantas.</em> <strong>Semanas 6 a 12.</strong> <strong>Versículo de la unidad:</strong> “Produzca la tierra seres vivientes según su género” (Génesis 1:24).</p>
+</blockquote>
+<section id="s6" class="level2">
+<h2>Semana 6 · La reproducción de los animales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Ovíparos, vivíparos y ovovivíparos; fecundación interna y externa</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 18-19</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Génesis 1:22</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s6" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los animales se <strong>reproducen</strong>: tienen crías que se parecen a ellos. En la mayoría se necesita un macho y una hembra. Según dónde se desarrolla la cría, los animales son <strong>ovíparos</strong> (la cría se desarrolla dentro de un huevo, fuera del cuerpo de la madre: aves, la mayoría de los peces, reptiles, insectos) o <strong>vivíparos</strong> (la cría se desarrolla dentro del cuerpo de la madre: la mayoría de los mamíferos).</p>
+<p>Algunos son <strong>ovovivíparos</strong>: el huevo queda dentro de la madre hasta que nace la cría (algunos tiburones y serpientes).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Los animales se reproducen y tienen crías parecidas a ellos.</li>
+<li>Ovíparos: nacen de huevos.</li>
+<li>Vivíparos: se desarrollan dentro de la madre.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=20" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 18-19 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s6" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Cuadro comparativo:</strong> ovíparos / vivíparos: dónde se desarrolla la cría, cómo se alimenta, cinco ejemplos.</li>
+<li><strong>Juego de cartas:</strong> hacé tarjetas con animales; un familiar saca una y vos decís si es ovíparo o vivíparo.</li>
+<li>Observá un huevo de gallina abierto en un plato e identificá la cáscara, la clara y la yema. ¿Para qué sirve cada parte?</li>
+<li><strong>Collage:</strong> armá una lámina «Mamás y crías» con fotos de animales y sus bebés.</li>
+</ul>
+</section>
+<section id="carpeta-s6" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un animal ovíparo? ¿Y uno vivíparo? Tres ejemplos de cada uno.</li>
+<li>¿Qué partes tiene un huevo de gallina y para qué sirve cada una?</li>
+<li>¿Qué animales son ovovivíparos?</li>
+</ol>
+</section>
+<section id="videos-s6" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=O7SJYmZiLZ4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/O7SJYmZiLZ4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=O7SJYmZiLZ4"><small>Educamundo</small>Animales ovíparos y vivíparos para niños de preescolar - EducaMundo</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=1Qpx5sXit2s" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/1Qpx5sXit2s/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=1Qpx5sXit2s"><small>DETODOCURIOSO</small>vivíparos ,ovíparos y ovoviviparos /video educativos para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s6" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Fructificad y multiplicaos</strong></p>
+<p>Al crear a los peces y las aves, “Dios los bendijo, diciendo: Fructificad y multiplicaos, y llenad las aguas en los mares, y multiplíquense las aves en la tierra” (Génesis 1:22).</p>
+<p>Cada cría que nace es parte de la bendición de Dios, que sigue llenando la tierra de vida.</p>
+<p><strong>Para conversar:</strong> ¿Qué crías de animales viste nacer o crecer? ¿Qué sentiste?</p>
+</div>
+</section>
+</section>
+<section id="s7" class="level2">
+<h2>Semana 7 · El cortejo y el cuidado de las crías</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Cómo buscan pareja los animales; nidos; cuidado parental</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 20-21</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Mateo 23:37 · Deuteronomio 32:11-12</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s7" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rufous_hornero_%28Furnarius_rufus%29_at_nest_Colonia.jpg?width=900" alt="Un hornero en su nido" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Un%20hornero%20en%20su%20nido" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>hornero</strong>, ave nacional argentina, construye con barro y paja su nido en forma de horno. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Antes de reproducirse, muchos animales realizan un <strong>cortejo</strong>: el macho muestra sus colores, canta, baila o construye un nido para atraer a la hembra. Por ejemplo, el <strong>hornero</strong> construye con barro su nido en forma de horno, y el pavo real despliega su cola.</p>
+<p>Después, muchos animales <strong>cuidan a sus crías</strong>: las alimentan, las abrigan, las defienden y les enseñan a buscar comida. Los mamíferos <strong>amamantan</strong> a sus crías con leche. Otros, como muchos peces e insectos, ponen muchísimos huevos y no los cuidan.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Cortejo: conductas para formar pareja.</li>
+<li>Nidos y madrigueras para proteger a las crías.</li>
+<li>Cuidado parental: alimentar, abrigar, defender y enseñar.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=22" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 20-21 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s7" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Observá un nido de hornero (o una foto) y dibujalo por fuera y por dentro.</li>
+<li>Investigá tres animales que cuidan mucho a sus crías y uno que no las cuida. Armá un cuadro.</li>
+<li><strong>Entrevista:</strong> preguntale a tu mamá, papá o abuelos qué cuidados necesitaste vos cuando eras bebé.</li>
+<li><strong>Lección oral:</strong> contá cómo cuida a sus crías un animal que te guste.</li>
+</ul>
+</section>
+<section id="carpeta-s7" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es el cortejo? Da dos ejemplos.</li>
+<li>¿Cómo cuidan los mamíferos a sus crías?</li>
+<li>¿Por qué algunos animales ponen tantos huevos?</li>
+</ol>
+</section>
+<section id="videos-s7" class="level3">
+<h3>🎬 Video</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=UcGKVBYM5d0" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/UcGKVBYM5d0/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=UcGKVBYM5d0"><small>Smile and Learn - Español</small>REPRODUCCIÓN de los ANIMALES 🐶🐦 SEXUAL Y ASEXUAL 🥚🤰🏻 OVÍPAROS, VIVÍPAROS Y OVOVIVÍPAROS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s7" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Como la gallina junta a sus pollitos</strong></p>
+<p>Jesús dijo: “¡Jerusalén, Jerusalén…! ¡Cuántas veces quise juntar a tus hijos, como la gallina junta sus polluelos debajo de las alas, y no quisiste!” (Mateo 23:37).</p>
+<p>Dios cuida a su pueblo “como el águila que excita su nidada, revolotea sobre sus pollos, extiende sus alas, los toma, los lleva sobre sus plumas” (Deuteronomio 32:11).</p>
+<p><strong>Para conversar:</strong> ¿En qué se parece el cuidado de Dios al de una gallina con sus pollitos?</p>
+</div>
+</section>
+</section>
+<section id="s8" class="level2">
+<h2>Semana 8 · El desarrollo de los animales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Desarrollo directo e indirecto; la metamorfosis de la mariposa y la rana</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 22-23</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>2 Corintios 5:17 · Romanos 12:2</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 2</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s8" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Monarch_butterfly_chrysalis_%2853138332352%29.jpg?width=900" alt="Crisálida de una mariposa monarca" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Cris%C3%A1lida%20de%20una%20mariposa%20monarca" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>La <strong>crisálida</strong> de una mariposa monarca: adentro, la oruga se transforma en mariposa. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Algunos animales nacen parecidos a sus padres y simplemente crecen: tienen <strong>desarrollo directo</strong> (perros, gallinas, tortugas). Otros cambian muchísimo de forma a lo largo de su vida: tienen <strong>desarrollo indirecto</strong> o <strong>metamorfosis</strong>.</p>
+<p>La <strong>mariposa</strong> pasa por cuatro etapas: <strong>huevo → larva</strong> (oruga) <strong>→ pupa</strong> (crisálida) <strong>→ adulto</strong>. La <strong>rana</strong> nace del huevo como un <strong>renacuajo</strong> que vive en el agua y respira por branquias; después le salen patas, pierde la cola y se convierte en rana.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Desarrollo directo: la cría se parece al adulto.</li>
+<li>Metamorfosis de la mariposa: huevo, oruga, crisálida, mariposa.</li>
+<li>Metamorfosis de la rana: huevo, renacuajo, rana.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=24" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 22-23 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s8" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Criadero de orugas:</strong> si encontrás una oruga en una planta del jardín (con un adulto), ponela en un frasco con hojas de esa planta y tapa con tela agujereada. Registrá día a día su transformación y después liberá la mariposa.</li>
+<li>Dibujá en un círculo el ciclo de vida de la mariposa y en otro el de la rana.</li>
+<li><strong>Cuadro comparativo:</strong> desarrollo directo / indirecto, con tres ejemplos.</li>
+<li>Mirá los videos y explicá en voz alta qué pasa dentro de la crisálida.</li>
+</ul>
+</section>
+<section id="carpeta-s8" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la metamorfosis?</li>
+<li>Escribí las etapas de la metamorfosis de la mariposa y de la rana.</li>
+<li>Nombrá tres animales con desarrollo directo.</li>
+</ol>
+</section>
+<section id="videos-s8" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=9HrGzMO6DF8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/9HrGzMO6DF8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=9HrGzMO6DF8"><small>Smile and Learn - Español</small>🦋 METAMORFOSIS de la MARIPOSA para niños 🌿  🔄 Huevo → Oruga → Crisálida → Mariposa</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=EbJSFQ5gYfg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/EbJSFQ5gYfg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=EbJSFQ5gYfg"><small>Smile and Learn - Español</small>🐸 METAMORFOSIS de la RANA para niños 🌱 🔄 Huevo → Larva → Pupa → Adulto</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s8" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Una nueva criatura</strong></p>
+<p>La oruga se transforma en mariposa. La Biblia dice: “De modo que si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron; he aquí todas son hechas nuevas” (2 Corintios 5:17).</p>
+<p>“No os conforméis a este siglo, sino transformaos por medio de la renovación de vuestro entendimiento” (Romanos 12:2).</p>
+<p><strong>Para conversar:</strong> ¿Qué cambia en una persona cuando empieza a seguir a Jesús?</p>
+</div>
+</section>
+</section>
+<section id="p2" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 2 · Semanas 5 a 8</h2>
+<p class="hoja"><span>Ciencias Naturales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Microorganismos y hongos:</strong> nombrá un microorganismo útil, uno dañino y un hongo que se use en la cocina.</li>
+<li><strong>Reproducción:</strong> clasificá en ovíparos y vivíparos: gallina, perro, tortuga, ballena, mariposa, vaca.</li>
+<li><strong>Cuidado de las crías:</strong> nombrá dos formas en que los animales cuidan a sus crías.</li>
+<li><strong>Metamorfosis:</strong> dibujá el ciclo de vida de la mariposa con el nombre de cada etapa.</li>
+<li><strong>Desarrollo:</strong> ¿qué diferencia hay entre el desarrollo directo y la metamorfosis?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice 2 Corintios 5:17 de la persona que está en Cristo?</li>
+</ol>
+</section>
+<section id="s9" class="level2">
+<h2>Semana 9 · Las plantas sin flor</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Musgos y helechos; las esporas; las coníferas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 24-25</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Isaías 41:19-20</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s9" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Unrolling_young_frond_of_a_true_fern_%28Polypodiopsida%29_%285908200713%29.jpg?width=900" alt="Hoja joven de helecho" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Hoja%20joven%20de%20helecho" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una hoja joven de <strong>helecho</strong> desenrollándose. Los helechos no tienen flores: se reproducen por esporas. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>No todas las plantas tienen flores. Los <strong>musgos</strong> y los <strong>helechos</strong> se reproducen por <strong>esporas</strong>: unas células diminutas que se forman en cápsulas (en los musgos) o en puntitos marrones debajo de las hojas (en los helechos). Cuando caen en un lugar húmedo, crece una nueva planta. Por eso viven en lugares húmedos y sombríos.</p>
+<p>Las <strong>coníferas</strong>, como los pinos y las araucarias, tampoco tienen flores verdaderas, pero sí <strong>semillas</strong>, que se forman en las <strong>piñas</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Musgos y helechos: se reproducen por esporas.</li>
+<li>Necesitan humedad.</li>
+<li>Coníferas (pinos, araucarias): semillas en piñas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=26" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 24-25 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s9" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Buscá un helecho, dá vuelta una hoja y observá con la lupa los puntitos marrones (soros). Dibujalos.</li>
+<li>Observá un musgo con la lupa y dibujalo en tu cuaderno de científico.</li>
+<li>Juntá piñas de pino, observá dónde están las semillas e intentá hacer germinar alguna.</li>
+<li><strong>Mini terrario:</strong> en un frasco de vidrio con piedritas, tierra y un poco de musgo, armá un pequeño ambiente húmedo y cerralo. Observá cómo el agua circula.</li>
+</ul>
+</section>
+<section id="carpeta-s9" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo se reproducen los musgos y los helechos?</li>
+<li>¿Por qué viven en lugares húmedos?</li>
+<li>¿Dónde se forman las semillas de los pinos?</li>
+</ol>
+</section>
+<section id="videos-s9" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=fxkn4PCp8cg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/fxkn4PCp8cg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=fxkn4PCp8cg"><small>jlgomez</small>¿Cómo son las plantas sin flores?</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=I-DQaEjuphQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/I-DQaEjuphQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=I-DQaEjuphQ"><small>Aprende Con Lupita</small>REPRODUCCIÓN DE</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s9" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Para que vean y conozcan</strong></p>
+<p>“Daré en el desierto cedros, acacias, arrayanes y olivos; pondré en la soledad cipreses, pinos y bojes juntamente, para que vean y conozcan, y adviertan y entiendan todos, que la mano de Jehová hace esto” (Isaías 41:19-20).</p>
+<p>Hasta las plantas más pequeñas, como los musgos, muestran la mano de Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué planta pequeña te sorprendió al mirarla con la lupa?</p>
+</div>
+</section>
+</section>
+<section id="s10" class="level2">
+<h2>Semana 10 · Las plantas con flor</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Partes de la flor; polinización; fruto y semilla; germinación; reproducción por esquejes</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 26-27 · Polimanual 4 · Carpeta de Ciencias Naturales, págs. 5-6</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 12:24 · Gálatas 6:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s10" class="level3">
+<h3>📖 Para leer</h3>
+<p>En las plantas con flor, la <strong>flor</strong> es el órgano de reproducción. Tiene <strong>pétalos</strong> de colores, <strong>estambres</strong> (que producen el polen) y el <strong>pistilo</strong> (que contiene los óvulos). En la <strong>polinización</strong>, el polen viaja de una flor a otra, llevado por el viento o por animales como las abejas, los picaflores y las mariposas.</p>
+<p>Después, el pistilo se transforma en el <strong>fruto</strong>, y los óvulos en <strong>semillas</strong>. Cuando una semilla cae en un lugar adecuado, <strong>germina</strong> y crece una nueva planta. Muchas plantas también pueden reproducirse a partir de un pedacito de tallo o de hoja (un <strong>esqueje</strong>), como las suculentas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Flor: pétalos, estambres (polen) y pistilo (óvulos).</li>
+<li>Polinización: el polen viaja por el viento o los animales.</li>
+<li>Flor → fruto con semillas → germinación.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=28" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 26-27 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf#page=7" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Naturales<small>págs. 5-6 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s10" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> hacé la experiencia «Suculentas» y reproducí una suculenta a partir de una hoja (págs. 5 y 6).</li>
+<li><strong>Disección de una flor:</strong> con un adulto, abrí una flor grande (lirio, azucena, flor de zapallo) y pegá sus partes en el cuaderno con nombres.</li>
+<li><strong>Germinador:</strong> poné porotos sobre algodón húmedo en un frasco y registrá con dibujos cómo germinan durante dos semanas.</li>
+<li>Cortá frutas por la mitad (tomate, manzana, durazno, morrón) y contá sus semillas.</li>
+</ul>
+</section>
+<section id="carpeta-s10" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá las partes de la flor y su función.</li>
+<li>¿Qué es la polinización? ¿Quiénes ayudan?</li>
+<li>¿Qué necesita una semilla para germinar?</li>
+</ol>
+</section>
+<section id="videos-s10" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=gYjTtWBCUnw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/gYjTtWBCUnw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=gYjTtWBCUnw"><small>Happy Learning Español</small>LAS PARTES DE LA FLOR | Videos Educativos para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=pyGWP1rvQ9Q" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/pyGWP1rvQ9Q/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=pyGWP1rvQ9Q"><small>Smile and Learn - Español</small>🌼 ¿Qué es la POLINIZACIÓN? 🐝 Polinización para niños 🍓</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s10" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Si el grano de trigo no cae</strong></p>
+<p>Jesús dijo: “De cierto, de cierto os digo, que si el grano de trigo no cae en la tierra y muere, queda solo; pero si muere, lleva mucho fruto” (Juan 12:24).</p>
+<p>Jesús hablaba de su muerte en la cruz: por su sacrificio, muchísimas personas reciben vida. “Todo lo que el hombre sembrare, eso también segará” (Gálatas 6:7).</p>
+<p><strong>Para conversar:</strong> ¿Qué «semillas» buenas podés sembrar esta semana con tus palabras y acciones?</p>
+</div>
+</section>
+</section>
+<section id="s11" class="level2">
+<h2>Semana 11 · El sostén y la locomoción de los animales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Esqueleto interno y externo; cómo se desplazan los animales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 28-31</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Job 39:13, 19, 26-27</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s11" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los animales tienen estructuras de <strong>sostén</strong> que les dan forma y los protegen. Los vertebrados tienen un <strong>esqueleto interno</strong> (endoesqueleto) de huesos. Los insectos, las arañas y los cangrejos tienen un <strong>esqueleto externo</strong> (exoesqueleto), una cubierta dura que deben cambiar para crecer. Otros, como los caracoles, tienen <strong>caparazón</strong>, y algunos, como las lombrices y las medusas, no tienen esqueleto rígido.</p>
+<p>Para <strong>desplazarse</strong>, los animales caminan, corren, saltan, reptan, nadan o vuelan. Cada uno tiene estructuras adecuadas: patas, alas, aletas, o músculos que se contraen como en la lombriz.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Endoesqueleto: huesos internos (vertebrados).</li>
+<li>Exoesqueleto: cubierta externa dura (insectos, arañas, cangrejos).</li>
+<li>Locomoción: caminar, saltar, reptar, nadar, volar.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=30" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 28-31 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s11" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Cuadro comparativo:</strong> animal · tipo de sostén · forma de desplazamiento · estructura que usa (patas, alas, aletas…). Incluí diez animales.</li>
+<li>Observá con la lupa una lombriz sobre un papel húmedo y describí cómo se mueve (después devolvela a la tierra).</li>
+<li>Buscá en el jardín un exoesqueleto vacío de cigarra o la cáscara de un caracol.</li>
+<li><strong>Juego de mímica:</strong> imitá cómo se desplaza un animal y que tu familia adivine cuál es.</li>
+</ul>
+</section>
+<section id="carpeta-s11" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre el endoesqueleto y el exoesqueleto?</li>
+<li>Nombrá cinco formas de desplazamiento con un animal de ejemplo.</li>
+<li>¿Por qué los insectos tienen que cambiar su exoesqueleto?</li>
+</ol>
+</section>
+<section id="videos-s11" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=1QaIXCqH7Oo" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/1QaIXCqH7Oo/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=1QaIXCqH7Oo"><small>Bluecinante</small>¿Cuál es la diferencia entre EXOESQUELETO y ENDOESQUELETO?</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=QE_34PIztZs" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/QE_34PIztZs/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=QE_34PIztZs"><small>EnFoco</small>Desplazamiento de los animales</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s11" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El avestruz, el caballo y el águila</strong></p>
+<p>Dios le mostró a Job sus animales: el avestruz que corre más rápido que el caballo, el caballo valiente, el gavilán que “vuela… y extiende hacia el sur sus alas”, y el águila que “se remonta” (Job 39:13-27).</p>
+<p>Cada animal tiene un diseño perfecto para moverse en su ambiente.</p>
+<p><strong>Para conversar:</strong> ¿Qué animal te parece mejor diseñado para moverse? ¿Por qué?</p>
+</div>
+</section>
+</section>
+<section id="s12" class="level2">
+<h2>Semana 12 · El sostén y los movimientos de las plantas</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Tallos herbáceos y leñosos; tropismos: las plantas responden a la luz y la gravedad</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 32-37 · Polimanual 4 · Carpeta de Ciencias Naturales, págs. 17-18</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 8:12 · Salmo 1:3</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 1.er trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s12" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las plantas también tienen estructuras de sostén. Algunas tienen <strong>tallos herbáceos</strong> (blandos y verdes, como el perejil) y otras, <strong>tallos leñosos</strong> (duros, de madera, como los árboles). Las enredaderas se sostienen enroscándose en otras plantas o en paredes.</p>
+<p>Aunque no se desplazan, las plantas <strong>se mueven</strong>: los tallos crecen hacia la luz (<strong>fototropismo</strong>), las raíces crecen hacia abajo (<strong>geotropismo</strong>) y algunas plantas cierran sus hojas al tocarlas, como la mimosa, o abren sus flores de día, como el girasol, que sigue al Sol.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Tallos herbáceos (blandos) y leñosos (de madera).</li>
+<li>Fototropismo: hacia la luz. Geotropismo: la raíz hacia abajo.</li>
+<li>Las plantas responden a estímulos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=34" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 32-37 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf#page=19" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Naturales<small>págs. 17-18 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s12" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experiencia del laberinto:</strong> en una caja de zapatos con tabiques de cartón y un agujero en un extremo, poné una papa con brotes o una planta de poroto. En unas semanas verás cómo el tallo busca la luz.</li>
+<li>Poné una planta en maceta cerca de la ventana y girala cada tres días. ¿Qué pasa con el tallo?</li>
+<li>Leé la técnica del libro (pág. 36) y resolvé el «Repasando…» del capítulo 2 (pág. 37).</li>
+<li><strong>Lección oral:</strong> explicá con dibujos los tropismos.</li>
+</ul>
+</section>
+<section id="carpeta-s12" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre un tallo herbáceo y uno leñoso?</li>
+<li>¿Qué es el fototropismo? ¿Y el geotropismo?</li>
+<li>Escribí la hipótesis y la conclusión de la experiencia del laberinto.</li>
+</ol>
+</section>
+<section id="videos-s12" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=u98R0JQz0qk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/u98R0JQz0qk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=u98R0JQz0qk"><small>Trinidad Depiante</small>Estímulos y respuestas en las plantas - Barrionuevo, Depiante y Longhi 3°A</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=j-yv-x4Ni5g" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/j-yv-x4Ni5g/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=j-yv-x4Ni5g"><small>Clases Particulares en Ávila</small>🌻 La FUNCIÓN de RELACIÓN de las PLANTAS</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s12" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Crecer hacia la luz</strong></p>
+<p>Las plantas crecen hacia la luz porque la necesitan para vivir. Jesús dijo: “Yo soy la luz del mundo; el que me sigue, no andará en tinieblas, sino que tendrá la luz de la vida” (Juan 8:12).</p>
+<p>El que ama la Palabra de Dios “será como árbol plantado junto a corrientes de aguas” (Salmo 1:3).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés «crecer hacia la luz» de Jesús cada día?</p>
+</div>
+</section>
+</section>
+<section id="p3" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 1.er trimestre · Semanas 1 a 12</h2>
+<p class="hoja"><span>Ciencias Naturales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Clasificación:</strong> armá una clave dicotómica sencilla para identificar: perro, gallina, araña, rosa, helecho.</li>
+<li><strong>Plantas:</strong> completá un cuadro comparativo de plantas sin flor y con flor: cómo se reproducen, dos ejemplos.</li>
+<li><strong>Flor:</strong> nombrá las partes de la flor y explicá la polinización.</li>
+<li><strong>Germinación:</strong> escribí la hipótesis, los resultados y la conclusión de tu germinador de porotos.</li>
+<li><strong>Sostén:</strong> explicá la diferencia entre endoesqueleto y exoesqueleto con dos ejemplos.</li>
+<li><strong>Tropismos:</strong> ¿qué es el fototropismo? ¿Qué pasó en el laberinto?</li>
+<li>📒 <strong>Carpeta de Polimanual:</strong> resolvé la «Evaluación bimestral 1» (págs. 17 y 18).</li>
+<li><strong>Lección oral:</strong> presentá una experiencia del trimestre con tu cuaderno de científico.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseñó Jesús con el grano de trigo que cae en la tierra (Juan 12:24)?</li>
+</ol>
+</section>
+</section>
+<section id="u3" class="level1 unidad" data-color="u3">
+<h1 class="unidad" data-color="u3">Unidad 3 · Los ambientes y el cuerpo humano</h1>
+<blockquote>
+<p><em>Los ambientes aeroterrestres del norte, el centro y el sur de la Argentina y la Antártida; el esqueleto, los músculos y las articulaciones.</em> <strong>Semanas 13 a 19.</strong> <strong>Versículo de la unidad:</strong> “Te alabaré; porque formidables, maravillosas son tus obras” (Salmo 139:14).</p>
+</blockquote>
+<section id="s13" class="level2">
+<h2>Semana 13 · Los ambientes aeroterrestres</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Componentes del ambiente; adaptaciones de los seres vivos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 38-39 · Yo amo aprender 4, pág. 340 · Yo amo aprender 4, págs. 344-349</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 104:16-18</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s13" class="level3">
+<h3>📖 Para leer</h3>
+<p>Un <strong>ambiente aeroterrestre</strong> es el que está formado por el aire y el suelo, como un bosque, un pastizal o un desierto. Tiene <strong>componentes no vivos</strong> (el suelo, el agua, la luz, la temperatura, el aire) y <strong>componentes vivos</strong> (plantas, animales, hongos, microorganismos), que se relacionan entre sí.</p>
+<p>Los seres vivos tienen <strong>adaptaciones</strong>, características que les permiten vivir en su ambiente: el cactus guarda agua en su tallo y tiene espinas en lugar de hojas; el guanaco tiene un pelaje espeso para el frío; el yaguareté tiene manchas para esconderse en la selva.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Ambiente aeroterrestre: aire + suelo.</li>
+<li>Componentes vivos y no vivos.</li>
+<li>Adaptaciones: características para vivir en un ambiente.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=40" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 38-39 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=343" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>pág. 340 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=347" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 344-349 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s13" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> las páginas sobre los ambientes aeroterrestres y resolvé las actividades.</li>
+<li><strong>Observación de campo:</strong> elegí un metro cuadrado del patio o de una plaza, marcalo con un hilo y anotá todos los componentes vivos y no vivos que encuentres.</li>
+<li><strong>Cuadro de adaptaciones:</strong> ser vivo · ambiente · adaptación · para qué le sirve (cinco ejemplos).</li>
+<li>Dibujá un cactus y un helecho y explicá por qué viven en ambientes distintos.</li>
+</ul>
+</section>
+<section id="carpeta-s13" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un ambiente aeroterrestre?</li>
+<li>Nombrá tres componentes vivos y tres no vivos.</li>
+<li>¿Qué es una adaptación? Da dos ejemplos.</li>
+</ol>
+</section>
+<section id="videos-s13" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=yoZFg8y_Gls" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/yoZFg8y_Gls/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=yoZFg8y_Gls"><small>APRENDER ES INCREIBLE</small>🐠 FACTORES BIÓTICOS Y ABIÓTICOS 🐍 ¿Qué son? En el medio ambiente o ecosistemas para niños, biología</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=QZ8otMadpeg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/QZ8otMadpeg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=QZ8otMadpeg"><small>Clases Particulares en Ávila</small>🌍 COMPONENTES NATURALES de la TIERRA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s13" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Cada uno en su lugar</strong></p>
+<p>“Se llenan de savia los árboles de Jehová, Los cedros del Líbano que él plantó. Allí anidan las aves; En las hayas hace su casa la cigüeña. Los montes altos para las cabras monteses; Las peñas, madrigueras para los conejos” (Salmo 104:16-18).</p>
+<p>Dios preparó un lugar para cada criatura y la equipó para vivir allí.</p>
+<p><strong>Para conversar:</strong> ¿Qué lugar preparó Dios para vos? ¿Qué «adaptaciones» te dio para servirle?</p>
+</div>
+</section>
+</section>
+<section id="s14" class="level2">
+<h2>Semana 14 · Los ambientes del norte</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La selva misionera, las yungas, el monte chaqueño y la puna</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 40-41 · Yo amo aprender 4, págs. 350-353</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 50:10-11</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s14" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Yaguarete_%2827339248585%29.jpg?width=900" alt="Un yaguareté" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Un%20yaguaret%C3%A9" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>yaguareté</strong>, el felino más grande de América, vive en la selva misionera y en las yungas. Está en peligro de extinción. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En el norte argentino hay ambientes muy distintos. La <strong>selva misionera</strong> y las <strong>yungas</strong> (en Salta, Jujuy y Tucumán) son cálidas y muy lluviosas, con árboles altísimos, lianas, helechos, orquídeas, monos, tucanes y el <strong>yaguareté</strong>.</p>
+<p>El <strong>monte chaqueño</strong> tiene quebrachos, algarrobos y animales como el oso hormiguero y el tatú carreta. En la <strong>puna</strong>, alta, fría y seca, viven las vicuñas, las llamas y los flamencos, y crecen pastos duros y arbustos bajos.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Selva misionera y yungas: cálidas y lluviosas.</li>
+<li>Monte chaqueño: quebrachos, algarrobos.</li>
+<li>Puna: alta, fría y seca; vicuñas y llamas.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=42" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 40-41 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=353" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 350-353 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s14" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> las páginas sobre los ambientes y completá las actividades.</li>
+<li><strong>Cuadro comparativo:</strong> selva / monte / puna: clima, plantas, animales, una adaptación.</li>
+<li><strong>Collage:</strong> armá una lámina de la selva misionera con capas: árboles altos, árboles medianos, arbustos y suelo.</li>
+<li>Investigá por qué el yaguareté está en peligro y qué se hace para protegerlo.</li>
+</ul>
+</section>
+<section id="carpeta-s14" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo es la selva misionera?</li>
+<li>Nombrá dos animales y dos plantas del monte chaqueño.</li>
+<li>¿Qué adaptaciones tienen los animales de la puna?</li>
+</ol>
+</section>
+<section id="videos-s14" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=chh3SDEQM9s" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/chh3SDEQM9s/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=chh3SDEQM9s"><small>Biologia con santi</small>La Selva Misionera🦜🐒  (Selva Paranaense) | Documental, buscando al Bailarín Naranja</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=lI6vFwHQlqY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/lI6vFwHQlqY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=lI6vFwHQlqY"><small>Canal Siete</small>Nuestro Mapa: Las yungas - Seguimos Educando</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s14" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Mías son todas las bestias del bosque</strong></p>
+<p>Dios dice: “Porque mía es toda bestia del bosque, Y los millares de animales en los collados. Conozco a todas las aves de los montes, Y todo lo que se mueve en los campos me pertenece” (Salmo 50:10-11).</p>
+<p>El yaguareté, la vicuña y el tucán son de Dios, y nos los confió para cuidarlos.</p>
+<p><strong>Para conversar:</strong> ¿Qué podemos hacer para proteger a los animales en peligro?</p>
+</div>
+</section>
+</section>
+<section id="s15" class="level2">
+<h2>Semana 15 · Los ambientes del centro</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El pastizal pampeano, el espinal y el monte; ambientes modificados por las personas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 42-43 · Yo amo aprender 4, págs. 354-357</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Proverbios 12:10 · Génesis 9:9-10</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s15" class="level3">
+<h3>📖 Para leer</h3>
+<p>En el centro del país está el <strong>pastizal pampeano</strong>: una llanura con pastos altos, donde antes vivían el venado de las pampas, el ñandú y la vizcacha. Hoy casi todo el pastizal se transformó en campos de cultivo y de ganadería.</p>
+<p>Alrededor está el <strong>espinal</strong>, con caldenes, algarrobos y chañares, y hacia el oeste el <strong>monte</strong>, seco, con jarillas y cactus. Muchas especies están amenazadas porque su ambiente fue modificado.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Pastizal pampeano: llanura con pastos; hoy, cultivos.</li>
+<li>Espinal: caldenes y algarrobos. Monte: seco, jarillas y cactus.</li>
+<li>Las personas modifican los ambientes.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=44" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 42-43 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=357" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 354-357 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s15" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Terminá en <em>Yo amo aprender 4</em> el capítulo de los ambientes.</li>
+<li>Buscá información sobre el <strong>venado de las pampas</strong>: ¿por qué casi desapareció? ¿Dónde vive hoy?</li>
+<li><strong>Antes y ahora:</strong> dibujá el pastizal pampeano como era hace 300 años y como es hoy.</li>
+<li><strong>Lección oral:</strong> explicá cómo cambió el ambiente pampeano por la acción de las personas.</li>
+</ul>
+</section>
+<section id="carpeta-s15" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo era el pastizal pampeano? ¿Cómo es hoy?</li>
+<li>Nombrá dos animales del pastizal.</li>
+<li>¿Por qué hay especies en peligro?</li>
+</ol>
+</section>
+<section id="videos-s15" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=rcayFWI9DDM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/rcayFWI9DDM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=rcayFWI9DDM"><small>ESTUDIAR LA NATURALEZA</small>El pastizal pampeano y el venado de las pampas</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=yZQRT9ohptM" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/yZQRT9ohptM/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=yZQRT9ohptM"><small>Instituto Armonia</small>CFI - GRUPO C - VIDEO PASTIZAL PAMPEANO</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s15" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El pacto con toda la creación</strong></p>
+<p>Después del diluvio, Dios hizo un pacto con Noé “y con todo ser viviente que está con vosotros; aves, animales y toda bestia de la tierra” (Génesis 9:10).</p>
+<p>“El justo cuida de la vida de su bestia” (Proverbios 12:10).</p>
+<p><strong>Para conversar:</strong> ¿Qué significa para vos que Dios haya hecho un pacto también con los animales?</p>
+</div>
+</section>
+</section>
+<section id="s16" class="level2">
+<h2>Semana 16 · Los ambientes del sur y la Antártida</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Estepa patagónica, bosque andino patagónico, mar y Antártida</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 44-47 · Polimanual 4 · Carpeta de Ciencias Naturales, págs. 7-8 · Polimanual 4 · Carpeta de Ciencias Naturales, págs. 19-20</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Job 37:6, 10 · Job 38:22, 29-30</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 4</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s16" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Magellanic_penguin%2C_Valdes_Peninsula%2C_e.jpg?width=900" alt="Un pingüino de Magallanes" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Un%20ping%C3%BCino%20de%20Magallanes" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un <strong>pingüino de Magallanes</strong> en la península Valdés, Chubut. Sus plumas y su grasa lo protegen del frío. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>En el sur está la <strong>estepa patagónica</strong>, fría, ventosa y seca, con arbustos bajos y animales como el guanaco, el choique y el zorro. Junto a la cordillera crece el <strong>bosque andino patagónico</strong>, húmedo, con coihues, lengas, arrayanes y el huemul.</p>
+<p>En las costas viven pingüinos, lobos marinos y ballenas francas. Más al sur, la <strong>Antártida</strong> es el lugar más frío del planeta: casi todo está cubierto de hielo, y los seres vivos —pingüinos emperador, focas, krill— tienen adaptaciones asombrosas, como capas de grasa y plumas impermeables.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Estepa patagónica: fría, ventosa y seca.</li>
+<li>Bosque andino patagónico: húmedo; coihues, lengas, huemul.</li>
+<li>Antártida: hielo, pingüinos, focas y krill.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=46" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 44-47 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf#page=9" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Naturales<small>págs. 7-8 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf#page=21" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Naturales<small>págs. 19-20 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s16" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> hacé la experiencia «Áreas protegidas» (págs. 7 y 8).</li>
+<li><strong>Experiencia de la grasa:</strong> meté una mano en agua helada y medí cuánto aguantás. Después cubrí un dedo con manteca dentro de un guante de látex y repetí. ¿Cómo protege la grasa a las focas y los pingüinos?</li>
+<li>Resolvé el «Repasando…» del capítulo 3 en el libro (pág. 47).</li>
+<li><strong>Cuadro final de ambientes:</strong> norte / centro / sur / Antártida: clima, plantas, animales, adaptaciones.</li>
+</ul>
+</section>
+<section id="carpeta-s16" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo es la estepa patagónica?</li>
+<li>¿Qué adaptaciones tienen los animales de la Antártida?</li>
+<li>Escribí la conclusión de la experiencia de la grasa.</li>
+</ol>
+</section>
+<section id="videos-s16" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=hK6C874dZ5U" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/hK6C874dZ5U/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=hK6C874dZ5U"><small>Fundación Azara (fundacionazara)</small>Ecorregiones - Bosque andino patagónico</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=FHAVTETm9xY" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/FHAVTETm9xY/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=FHAVTETm9xY"><small>Monster&#x27;s Chest Recursos educativos para enseñar</small>¿Qué es la Antártida? Descubre el continente del hielo y su tratado internacional ❄️🌍</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s16" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Los tesoros de la nieve</strong></p>
+<p>Dios “dice a la nieve: Desciende a la tierra” (Job 37:6). “Por el soplo de Dios se da el hielo, Y las anchas aguas se congelan” (Job 37:10).</p>
+<p>Dios le preguntó a Job: “¿Has entrado tú en los tesoros de la nieve?” (Job 38:22). Incluso en el lugar más frío, Dios sostiene la vida.</p>
+<p><strong>Para conversar:</strong> ¿Qué te sorprende de los animales que viven en la Antártida?</p>
+</div>
+</section>
+</section>
+<section id="p4" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 4 · Semanas 13 a 16</h2>
+<p class="hoja"><span>Ciencias Naturales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Ambiente:</strong> nombrá tres componentes vivos y tres no vivos de un ambiente aeroterrestre.</li>
+<li><strong>Adaptaciones:</strong> explicá una adaptación del cactus, del guanaco y del pingüino.</li>
+<li><strong>Ambientes argentinos:</strong> completá un cuadro con selva misionera, pastizal pampeano, estepa patagónica y Antártida: clima, una planta, un animal.</li>
+<li><strong>Experiencia:</strong> explicá cómo protege la grasa del frío.</li>
+<li>📒 <strong>Carpeta de Polimanual:</strong> resolvé la «Evaluación bimestral 2» (págs. 19 y 20).</li>
+<li><strong>Mirada bíblica:</strong> ¿de quién son los animales del bosque según el Salmo 50:10-11?</li>
+</ol>
+</section>
+<section id="s17" class="level2">
+<h2>Semana 17 · El esqueleto humano</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los huesos; funciones del esqueleto: sostén, protección y movimiento; el calcio</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 48-49 · Polimanual 4 · Carpeta de Ciencias Naturales, págs. 9-10</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 139:13-15 · Ezequiel 37:4-6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s17" class="level3">
+<h3>📖 Para leer</h3>
+<p>Nuestro cuerpo se sostiene gracias al <strong>esqueleto</strong>, formado por <strong>206 huesos</strong> en un adulto. Cumple tres funciones: <strong>sostén</strong> (nos da forma), <strong>protección</strong> (el cráneo protege el cerebro; las costillas, el corazón y los pulmones) y <strong>movimiento</strong> (junto con los músculos).</p>
+<p>Los huesos son órganos vivos: crecen y se reparan. Necesitan <strong>calcio</strong> (que está en la leche, el queso, el yogur y las verduras de hoja verde), vitamina D (que se forma con el sol) y ejercicio. Hay huesos <strong>largos</strong> (fémur), <strong>cortos</strong> (los de la muñeca) y <strong>planos</strong> (el cráneo, el omóplato).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>206 huesos en un adulto.</li>
+<li>Funciones: sostén, protección y movimiento.</li>
+<li>Huesos sanos: calcio, sol y ejercicio.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=50" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 48-49 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf#page=11" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Naturales<small>págs. 9-10 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s17" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> hacé la experiencia «El calcio en los huesos» (págs. 9 y 10).</li>
+<li><strong>Experiencia del hueso de pollo:</strong> dejá un hueso de pollo limpio en vinagre durante una semana. ¿Qué pasa? El vinagre disuelve el calcio y el hueso queda blando.</li>
+<li><strong>Esqueleto de papel:</strong> dibujá y recortá los huesos principales y armalos con broches mariposa para que se muevan.</li>
+<li>Palpá tus huesos y buscá: cráneo, clavícula, costillas, columna, húmero, fémur, rótula.</li>
+</ul>
+</section>
+<section id="carpeta-s17" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cuáles son las funciones del esqueleto?</li>
+<li>Nombrá un hueso largo, uno corto y uno plano.</li>
+<li>¿Qué necesitan los huesos para estar sanos?</li>
+</ol>
+</section>
+<section id="videos-s17" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=qBNb8FwOlzQ" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/qBNb8FwOlzQ/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=qBNb8FwOlzQ"><small>Smile and Learn - Español</small>Los huesos para niños | El sistema óseo | El cuerpo humano para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=NknwJY-ywFw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NknwJY-ywFw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NknwJY-ywFw"><small>Peques Aprenden Jugando</small>👉 El sistema óseo para niños 🦴 | Aprende los huesos del cuerpo humano Peques Aprenden Jugando</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s17" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Formado en lo secreto</strong></p>
+<p>“Porque tú formaste mis entrañas; Tú me hiciste en el vientre de mi madre… No fue encubierto de ti mi cuerpo, Bien que en oculto fui formado” (Salmo 139:13, 15).</p>
+<p>En una visión, Dios le mostró a Ezequiel un valle de huesos secos y dijo: “He aquí, yo hago entrar espíritu en vosotros, y viviréis” (Ezequiel 37:5).</p>
+<p><strong>Para conversar:</strong> Contá cuántos huesos tiene tu mano (¡son 27!). ¿Qué te dice eso del cuidado con que Dios te hizo?</p>
+</div>
+</section>
+</section>
+<section id="s18" class="level2">
+<h2>Semana 18 · Los músculos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Músculos voluntarios e involuntarios; cómo se contraen y se relajan; cuidar el cuerpo</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 50-51</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>1 Corintios 6:19-20 · 1 Timoteo 4:8</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s18" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>músculos</strong> están unidos a los huesos por los <strong>tendones</strong>. Cuando un músculo se <strong>contrae</strong> (se acorta), tira del hueso y lo mueve; cuando se <strong>relaja</strong>, vuelve a su lugar. Por eso trabajan en pareja: cuando el bíceps se contrae, el brazo se dobla; cuando se contrae el tríceps, se estira.</p>
+<p>Hay músculos <strong>voluntarios</strong>, que movemos cuando queremos (los de los brazos y las piernas), e <strong>involuntarios</strong>, que funcionan solos (el corazón, el estómago). Para mantenerlos sanos hay que hacer <strong>ejercicio</strong>, comer bien y descansar.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Los músculos mueven los huesos al contraerse.</li>
+<li>Trabajan en pareja: bíceps y tríceps.</li>
+<li>Voluntarios e involuntarios; el corazón es un músculo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=52" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 50-51 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s18" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Modelo del brazo:</strong> con dos tiras de cartón, un broche mariposa y dos globos alargados, armá un brazo que muestre cómo trabajan el bíceps y el tríceps.</li>
+<li>Poné la mano sobre tu bíceps y doblá el brazo: ¿qué sentís? Repetí con el tríceps.</li>
+<li><strong>Plan de ejercicio familiar:</strong> armá una rutina de 15 minutos con saltos, estiramientos y una caminata, y hacela toda la semana.</li>
+<li>Tomá tu pulso en reposo y después de saltar un minuto. ¿Por qué cambia?</li>
+</ul>
+</section>
+<section id="carpeta-s18" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo mueven los músculos a los huesos?</li>
+<li>Explicá la diferencia entre músculos voluntarios e involuntarios.</li>
+<li>¿Por qué el corazón es un músculo involuntario?</li>
+</ol>
+</section>
+<section id="videos-s18" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=w8PnlLptHXE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/w8PnlLptHXE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=w8PnlLptHXE"><small>CNTV Infantil</small>Cuerpo humano: Huesos y músculos | Camaleón</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=irrqXpu9XX8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/irrqXpu9XX8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=irrqXpu9XX8"><small>Peques Aprenden Jugando</small>El sistema muscular para niños  Video de Peques Aprenden Jugando</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s18" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El cuerpo, templo de Dios</strong></p>
+<p>“¿O ignoráis que vuestro cuerpo es templo del Espíritu Santo, el cual está en vosotros…? Porque habéis sido comprados por precio; glorificad, pues, a Dios en vuestro cuerpo” (1 Corintios 6:19-20).</p>
+<p>“El ejercicio corporal para poco es provechoso, pero la piedad para todo aprovecha” (1 Timoteo 4:8). Cuidamos el cuerpo y también el alma.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés cuidar el cuerpo que Dios te dio?</p>
+</div>
+</section>
+</section>
+<section id="s19" class="level2">
+<h2>Semana 19 · Las articulaciones</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Articulaciones móviles, semimóviles y fijas; la postura; prevenir lesiones</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 52-55 · Yo amo aprender 4, págs. 358-365</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Efesios 4:16 · Colosenses 2:19</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s19" class="level3">
+<h3>📖 Para leer</h3>
+<p>Las <strong>articulaciones</strong> son las uniones entre los huesos. Hay articulaciones <strong>móviles</strong>, que permiten mucho movimiento (el hombro, la rodilla, el codo), <strong>semimóviles</strong>, que se mueven poco (las de la columna vertebral) y <strong>fijas</strong>, que no se mueven (las del cráneo).</p>
+<p>Para cuidar el esqueleto, los músculos y las articulaciones hay que mantener una buena <strong>postura</strong> al sentarse y al cargar la mochila, entrar en calor antes de hacer deporte y usar protección en la bicicleta o los patines.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Articulaciones móviles, semimóviles y fijas.</li>
+<li>Buena postura al sentarse y al cargar peso.</li>
+<li>Entrar en calor y usar protección.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=54" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 52-55 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=361" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 358-365 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s19" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> el capítulo sobre el sostén y resolvé las actividades.</li>
+<li><strong>Investigación con el cuerpo:</strong> mové cada articulación (cuello, hombro, codo, muñeca, cadera, rodilla, tobillo) y anotá en un cuadro hacia dónde se mueve.</li>
+<li>Pedile a un familiar que te saque una foto sentado estudiando. ¿Tu postura es buena? Hacé un cartel con consejos.</li>
+<li>Resolvé el «Repasando…» del capítulo 4 en el libro (pág. 55).</li>
+</ul>
+</section>
+<section id="carpeta-s19" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es una articulación? Nombrá los tres tipos con un ejemplo.</li>
+<li>Escribí tres consejos para cuidar la postura.</li>
+<li>¿Qué sistema forman los huesos, los músculos y las articulaciones?</li>
+</ol>
+</section>
+<section id="videos-s19" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=gwK5f2cyhgc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/gwK5f2cyhgc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=gwK5f2cyhgc"><small>Peques Aprenden Jugando</small>Articulaciones para niños  Video con nombres y movimientos de articulaciones PequesAprendenJugando</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=lu8t5lMV7Jw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/lu8t5lMV7Jw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=lu8t5lMV7Jw"><small>Clases Particulares en Ávila</small>💪 Las ARTICULACIONES para NIÑOS de PRIMARIA</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s19" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Bien concertado y unido</strong></p>
+<p>La iglesia es como un cuerpo: “de quien todo el cuerpo, bien concertado y unido entre sí por todas las coyunturas que se ayudan mutuamente… recibe su crecimiento para ir edificándose en amor” (Efesios 4:16).</p>
+<p>Las coyunturas son las articulaciones: unen y permiten que el cuerpo se mueva junto.</p>
+<p><strong>Para conversar:</strong> ¿Cómo podés ser una «coyuntura» que une a tu familia o a tu iglesia?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u4" class="level1 unidad" data-color="u4">
+<h1 class="unidad" data-color="u4">Unidad 4 · El Sol en el cielo y los materiales</h1>
+<blockquote>
+<p><em>El movimiento aparente del Sol, las sombras, el día y la noche y las estaciones; los materiales, los metales, los cerámicos, los plásticos y el reciclado.</em> <strong>Semanas 20 a 26.</strong> <strong>Versículo de la unidad:</strong> “Desde el nacimiento del sol hasta donde se pone, Sea alabado el nombre de Jehová” (Salmo 113:3).</p>
+</blockquote>
+<section id="s20" class="level2">
+<h2>Semana 20 · El Sol en el cielo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El movimiento aparente del Sol; las sombras a lo largo del día; el día y la noche</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 4, págs. 366-372</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 19:4-6 · Génesis 1:14-16</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s20" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sundial_on_the_porch_of_St._Giles_Church%2C_Chesterton.jpg?width=900" alt="Un reloj de sol" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Un%20reloj%20de%20sol" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Un <strong>reloj de sol</strong>: la sombra de la varilla marca la hora según la posición del Sol en el cielo. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Cada día vemos el Sol salir por el <strong>este</strong>, subir hasta lo más alto al <strong>mediodía</strong> (en nuestro país, hacia el norte) y ponerse por el <strong>oeste</strong>. Parece que el Sol se mueve, pero en realidad es la <strong>Tierra la que gira</strong> sobre sí misma: es el <strong>movimiento aparente del Sol</strong>.</p>
+<p>Por eso las <strong>sombras</strong> cambian durante el día: a la mañana y a la tarde son largas; al mediodía, cortas. La Tierra tarda 24 horas en dar una vuelta completa (<strong>rotación</strong>), y así se producen el <strong>día</strong> y la <strong>noche</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>El Sol sale por el este y se pone por el oeste.</li>
+<li>Sombras largas a la mañana y la tarde; cortas al mediodía.</li>
+<li>Rotación de la Tierra (24 h): el día y la noche.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=369" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 366-372 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s20" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> «El Sol en el cielo» y resolvé las actividades.</li>
+<li><strong>Reloj de sol:</strong> clavá un palito en el patio y marcá con piedritas la punta de su sombra cada hora, de 9 a 17. Medí cada sombra y anotalas en un cuadro.</li>
+<li>Con una linterna (el Sol) y una naranja con un palillo (la Tierra), mostrá en un cuarto oscuro cómo se producen el día y la noche.</li>
+<li><strong>Lección oral:</strong> explicá por qué decimos que el movimiento del Sol es «aparente».</li>
+</ul>
+</section>
+<section id="carpeta-s20" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Por qué decimos que el movimiento del Sol es aparente?</li>
+<li>¿Cómo cambian las sombras durante el día?</li>
+<li>¿Qué movimiento produce el día y la noche? ¿Cuánto tarda?</li>
+</ol>
+</section>
+<section id="videos-s20" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=6_c-srxDZyg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/6_c-srxDZyg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=6_c-srxDZyg"><small>EnFoco</small>Movimiento aparente del Sol</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=1QuuqzXnvwE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/1QuuqzXnvwE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=1QuuqzXnvwE"><small>EnFoco</small>Características de las sombras</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s20" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Como esposo que sale de su tálamo</strong></p>
+<p>“En ellos puso tabernáculo para el sol; Y éste, como esposo que sale de su tálamo, Se alegra cual gigante para correr el camino. De un extremo de los cielos es su salida, Y su curso hasta el término de ellos” (Salmo 19:4-6).</p>
+<p>El cuarto día, Dios hizo “la lumbrera mayor para que señorease en el día” y puso las lumbreras “para señales para las estaciones, para días y años” (Génesis 1:14-16).</p>
+<p><strong>Para conversar:</strong> ¿Qué te enseña de Dios que el Sol salga puntual cada mañana?</p>
+</div>
+</section>
+</section>
+<section id="p5" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 5 · Semanas 17 a 20</h2>
+<p class="hoja"><span>Ciencias Naturales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Esqueleto:</strong> nombrá las tres funciones del esqueleto y un hueso que proteja un órgano.</li>
+<li><strong>Músculos:</strong> explicá cómo se mueve el brazo con el bíceps y el tríceps.</li>
+<li><strong>Articulaciones:</strong> clasificá en móviles, semimóviles y fijas: rodilla, columna, cráneo, hombro.</li>
+<li><strong>Salud:</strong> escribí tres hábitos para cuidar los huesos y los músculos.</li>
+<li><strong>El Sol:</strong> ¿por qué las sombras son largas a la mañana y cortas al mediodía? ¿Por qué decimos que el movimiento del Sol es aparente?</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice 1 Corintios 6:19-20 sobre nuestro cuerpo?</li>
+</ol>
+</section>
+<section id="s21" class="level2">
+<h2>Semana 21 · Las estaciones del año</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La traslación de la Tierra; la inclinación del eje; las estaciones y la duración del día</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 4, págs. 373-379</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Eclesiastés 3:1 · Génesis 8:22</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s21" class="level3">
+<h3>📖 Para leer</h3>
+<p>La Tierra, además de girar sobre sí misma, da una vuelta alrededor del Sol que dura un <strong>año</strong> (365 días): es la <strong>traslación</strong>. Como el eje de la Tierra está <strong>inclinado</strong>, durante el año los rayos del Sol llegan más directos a un hemisferio o al otro.</p>
+<p>Así se producen las <strong>estaciones</strong>: en verano los días son más largos y el Sol sube más alto; en invierno, los días son más cortos y el Sol está más bajo. Cuando en la Argentina es verano, en Europa es invierno.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Traslación: una vuelta al Sol en un año.</li>
+<li>El eje inclinado produce las estaciones.</li>
+<li>Verano: días largos y Sol alto. Invierno: días cortos y Sol bajo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=376" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 373-379 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s21" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Terminá en <em>Yo amo aprender 4</em> el capítulo «El Sol en el cielo».</li>
+<li>Buscá en el diario o en internet la hora de salida y de puesta del Sol en distintos meses y calculá cuántas horas de luz hay en enero y en julio.</li>
+<li>Con la linterna y la naranja inclinada, mostrá por qué hay estaciones.</li>
+<li><strong>Collage de las estaciones:</strong> dividí una hoja en cuatro y pegá imágenes de cada estación en tu provincia.</li>
+</ul>
+</section>
+<section id="carpeta-s21" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la traslación? ¿Cuánto dura?</li>
+<li>¿Por qué hay estaciones?</li>
+<li>¿Por qué cuando acá es verano en Europa es invierno?</li>
+</ol>
+</section>
+<section id="videos-s21" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=RRLMBbt778A" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/RRLMBbt778A/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=RRLMBbt778A"><small>Mundo Divertido de Niños</small>Las Estaciones del Año para Niños (Videos Educativos para Niños)</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=JiEcHB4iT8Q" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/JiEcHB4iT8Q/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=JiEcHB4iT8Q"><small>lunacreciente</small>Las Estaciones del Año para Niños. Video Educativo de Lunacreciente</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s21" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Todo tiene su tiempo</strong></p>
+<p>“Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora” (Eclesiastés 3:1).</p>
+<p>“Mientras la tierra permanezca, no cesarán la sementera y la siega, el frío y el calor, el verano y el invierno” (Génesis 8:22). Las estaciones son una promesa fiel de Dios.</p>
+<p><strong>Para conversar:</strong> ¿Cuál es tu estación favorita? ¿Qué regalos de Dios disfrutás en ella?</p>
+</div>
+</section>
+</section>
+<section id="s22" class="level2">
+<h2>Semana 22 · Los materiales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Materiales naturales y artificiales; propiedades de los materiales</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 56-57</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Éxodo 31:1-5</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s22" class="level3">
+<h3>📖 Para leer</h3>
+<p>Todos los objetos están hechos de <strong>materiales</strong>. Algunos son <strong>naturales</strong> (la madera, la lana, la piedra, el algodón) y otros son <strong>artificiales</strong>, fabricados por las personas a partir de materiales naturales (el vidrio, el plástico, el papel).</p>
+<p>Cada material tiene <strong>propiedades</strong>: puede ser <strong>duro</strong> o blando, <strong>flexible</strong> o rígido, <strong>transparente</strong> u opaco, <strong>impermeable</strong> o absorbente, <strong>buen o mal conductor</strong> del calor. Elegimos el material según para qué vamos a usar el objeto.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Materiales naturales y artificiales.</li>
+<li>Propiedades: dureza, flexibilidad, transparencia, impermeabilidad, conducción del calor.</li>
+<li>Se elige el material según el uso.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=58" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 56-57 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s22" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Laboratorio de materiales:</strong> juntá muestras (madera, metal, plástico, vidrio, tela, papel, goma) y probá: ¿se raya?, ¿se dobla?, ¿deja pasar la luz?, ¿absorbe el agua? Armá un cuadro.</li>
+<li>Recorré la cocina y anotá de qué material es cada objeto y por qué te parece que se eligió ese material.</li>
+<li><strong>Desafío:</strong> diseñá un paraguas con materiales de la casa. ¿Qué propiedad debe tener?</li>
+<li><strong>Lección oral:</strong> explicá tu cuadro de materiales.</li>
+</ul>
+</section>
+<section id="carpeta-s22" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué diferencia hay entre un material natural y uno artificial? Tres ejemplos de cada uno.</li>
+<li>Nombrá cuatro propiedades de los materiales.</li>
+<li>¿Por qué las ollas son de metal y los mangos de plástico o madera?</li>
+</ol>
+</section>
+<section id="videos-s22" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=_a0OxAKSz_Y" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/_a0OxAKSz_Y/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=_a0OxAKSz_Y"><small>Smile and Learn - Español</small>El ORIGEN de los MATERIALES 🧶 Clasificación de materiales para niños 🧱 Naturales y artificiales</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=c1lzLt2pGkc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/c1lzLt2pGkc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=c1lzLt2pGkc"><small>DETODOCURIOSO</small>MATERIALES NATURALES Y ARTIFICIALES (PARA NIÑOS)/video educativo para niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s22" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Bezaleel, el artesano</strong></p>
+<p>Para construir el tabernáculo, Dios llenó a Bezaleel “del Espíritu de Dios, en sabiduría y en inteligencia, en ciencia y en todo arte, para inventar diseños, para trabajar en oro, en plata y en bronce, y en artificio de piedras… y en artificio de madera” (Éxodo 31:3-5).</p>
+<p>Saber trabajar bien los materiales es un don de Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué te gustaría construir o fabricar? ¿Con qué materiales?</p>
+</div>
+</section>
+</section>
+<section id="s23" class="level2">
+<h2>Semana 23 · Los metales</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Propiedades de los metales; minerales y aleaciones; usos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 58-59</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Malaquías 3:3 · 1 Pedro 1:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s23" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>metales</strong> (hierro, cobre, aluminio, oro, plata) se obtienen de <strong>minerales</strong> que se extraen de las rocas. Tienen propiedades especiales: son <strong>brillantes</strong>, <strong>buenos conductores</strong> del calor y de la electricidad, <strong>dúctiles</strong> (se pueden estirar en hilos, como los cables de cobre) y <strong>maleables</strong> (se pueden aplastar en láminas, como el papel de aluminio).</p>
+<p>Se pueden mezclar para formar <strong>aleaciones</strong>: el <strong>acero</strong> (hierro y carbono), el <strong>bronce</strong> (cobre y estaño). Algunos metales, como el hierro, se <strong>oxidan</strong> con el agua y el aire.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Metales: brillantes, buenos conductores, dúctiles y maleables.</li>
+<li>Aleaciones: acero, bronce.</li>
+<li>El hierro se oxida.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=60" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 58-59 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s23" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Experiencia de conducción:</strong> poné una cuchara de metal, una de plástico y una de madera en una taza con agua caliente (con un adulto). Después de dos minutos tocá los mangos. ¿Cuál está más caliente?</li>
+<li><strong>Experiencia de oxidación:</strong> dejá un clavo en agua, otro en aceite y otro seco durante una semana. Compará.</li>
+<li>Buscá objetos de metal en la casa y clasificalos según el metal.</li>
+<li>Investigá: ¿de qué metal son las monedas argentinas?</li>
+</ul>
+</section>
+<section id="carpeta-s23" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá cuatro propiedades de los metales.</li>
+<li>¿Qué es una aleación? Da un ejemplo.</li>
+<li>Escribí la conclusión de la experiencia de oxidación.</li>
+</ol>
+</section>
+<section id="videos-s23" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Xl5IePthqsg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Xl5IePthqsg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Xl5IePthqsg"><small>A Cierta Ciencia</small>🔧 Propiedades de los Metales 📎 [Fácil y Rápido] | QUÍMICA |</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=BvELTShsiHE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/BvELTShsiHE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=BvELTShsiHE"><small>Happy Learning Español</small>LOS MATERIALES Y SUS PROPIEDADES | Vídeos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s23" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Como el oro refinado en el fuego</strong></p>
+<p>Dios “se sentará para afinar y limpiar la plata” (Malaquías 3:3). El platero calienta la plata hasta que las impurezas suben y las saca: sabe que está lista cuando ve su cara reflejada en ella.</p>
+<p>Las pruebas de la vida hacen que nuestra fe sea “mucho más preciosa que el oro, el cual aunque perecedero se prueba con fuego” (1 Pedro 1:7).</p>
+<p><strong>Para conversar:</strong> ¿Cómo usa Dios las dificultades para hacernos más parecidos a Jesús?</p>
+</div>
+</section>
+</section>
+<section id="s24" class="level2">
+<h2>Semana 24 · Los cerámicos y el vidrio</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Arcilla, cocción, porcelana, ladrillos; el vidrio</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 60-61 · Polimanual 4 · Carpeta de Ciencias Naturales, págs. 21-22</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Jeremías 18:1-6 · Isaías 64:8</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora del 2.º trimestre</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s24" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>cerámicos</strong> se fabrican con <strong>arcilla</strong> mezclada con agua, que se moldea y después se <strong>cuece</strong> en un horno a altas temperaturas. Así se hacen ladrillos, tejas, macetas, platos, tazas y azulejos. Son duros, resisten el calor y no se oxidan, pero son <strong>frágiles</strong>: se rompen con un golpe.</p>
+<p>El <strong>vidrio</strong> se fabrica fundiendo arena con otros materiales. Es transparente, impermeable y se puede reciclar muchas veces.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Cerámicos: arcilla moldeada y cocida en un horno.</li>
+<li>Duros, resistentes al calor, pero frágiles.</li>
+<li>Vidrio: arena fundida; transparente y reciclable.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=62" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 60-61 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf#page=23" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Naturales<small>págs. 21-22 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s24" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Taller de alfarería:</strong> con arcilla o masa de sal, modelá una vasija o una maceta y dejala secar. Si podés, cocinala en el horno de la casa con un adulto (la masa de sal).</li>
+<li>Buscá en la casa cinco objetos cerámicos y cinco de vidrio.</li>
+<li><strong>Cuadro comparativo:</strong> metal / cerámico / vidrio: propiedades y usos.</li>
+<li>Investigá cómo se fabrica un ladrillo.</li>
+</ul>
+</section>
+<section id="carpeta-s24" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Cómo se fabrican los cerámicos?</li>
+<li>Nombrá dos ventajas y una desventaja de los cerámicos.</li>
+<li>¿De qué se hace el vidrio?</li>
+</ol>
+</section>
+<section id="videos-s24" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=d92om0ik1Sw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/d92om0ik1Sw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=d92om0ik1Sw"><small>Tikilis Gomez</small>CERÁMICOS - PROPIEDADES Y CARACTERÍSTICAS</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=NUqdM_RFohk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NUqdM_RFohk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NUqdM_RFohk"><small>ChicAula</small>🏺🔥 La cerámica en la prehistoria: ¡El arte de almacenar y cocinar! 🔥🏺</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s24" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Como el barro en la mano del alfarero</strong></p>
+<p>Dios mandó a Jeremías a la casa del alfarero, que estaba haciendo una vasija; cuando se echó a perder, la volvió a hacer. Dios dijo: “He aquí que como el barro en la mano del alfarero, así sois vosotros en mi mano” (Jeremías 18:6).</p>
+<p>“Ahora pues, Jehová, tú eres nuestro padre; nosotros barro, y tú el que nos formaste; así que obra de tus manos somos todos nosotros” (Isaías 64:8).</p>
+<p><strong>Para conversar:</strong> Si Dios es el alfarero, ¿qué significa dejarse moldear por Él?</p>
+</div>
+</section>
+</section>
+<section id="p6" class="level2 prueba">
+<h2 class="prueba">🏅 Integradora del 2.º trimestre · Semanas 13 a 24</h2>
+<p class="hoja"><span>Ciencias Naturales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Día y estaciones:</strong> explicá con un dibujo la rotación y la traslación de la Tierra y qué produce cada una.</li>
+<li><strong>Materiales:</strong> clasificá en naturales y artificiales: madera, vidrio, lana, plástico, piedra, papel.</li>
+<li><strong>Propiedades:</strong> completá un cuadro comparativo de metales, cerámicos y vidrio: propiedades y dos usos.</li>
+<li><strong>Experiencias:</strong> escribí la conclusión de la experiencia de conducción del calor y la de oxidación.</li>
+<li><strong>Ambientes y cuerpo:</strong> elegí un animal de un ambiente argentino y explicá cómo se sostiene y se desplaza.</li>
+<li>📒 <strong>Carpeta de Polimanual:</strong> resolvé la «Evaluación bimestral 3» (págs. 21 y 22).</li>
+<li><strong>Lección oral:</strong> presentá la vasija que modelaste y explicá cómo se fabrican los cerámicos.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué aprendió Jeremías en la casa del alfarero?</li>
+</ol>
+</section>
+<section id="s25" class="level2">
+<h2>Semana 25 · Los plásticos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Origen y propiedades de los plásticos; ventajas y problemas; plásticos en el ambiente</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 62-63 · Polimanual 4 · Carpeta de Ciencias Naturales, págs. 11-12</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 104:24-25 · Génesis 1:20-21</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s25" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>plásticos</strong> son materiales artificiales que se fabrican, en su mayoría, a partir del <strong>petróleo</strong>. Son livianos, impermeables, baratos, fáciles de moldear y resistentes: por eso están en todas partes (envases, juguetes, caños, ropa).</p>
+<p>Pero tienen un gran problema: <strong>tardan cientos de años en degradarse</strong>. Muchos terminan en los ríos y los mares, donde dañan a peces, tortugas y aves. Por eso es importante <strong>usar menos plástico</strong> y reciclarlo.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Plásticos: se fabrican del petróleo.</li>
+<li>Livianos, impermeables, baratos y moldeables.</li>
+<li>Problema: tardan cientos de años en degradarse.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=64" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 62-63 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf#page=13" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Naturales<small>págs. 11-12 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s25" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> hacé la experiencia «Plásticos» (págs. 11 y 12).</li>
+<li><strong>Registro familiar:</strong> durante una semana juntá (limpios) todos los envases de plástico que se usan en casa. Pesalos y pensá cómo reducirlos.</li>
+<li>Buscá en los envases el triángulo con un número: indica el tipo de plástico. Clasificalos.</li>
+<li><strong>Collage de denuncia:</strong> armá un afiche sobre el plástico en el mar con imágenes y un mensaje.</li>
+</ul>
+</section>
+<section id="carpeta-s25" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿De qué se fabrican los plásticos?</li>
+<li>Nombrá tres ventajas y un problema de los plásticos.</li>
+<li>¿Qué puede hacer tu familia para usar menos plástico?</li>
+</ol>
+</section>
+<section id="videos-s25" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=_MosbMVHIgU" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/_MosbMVHIgU/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=_MosbMVHIgU"><small>Happy Learning Español</small>EL PLÁSTICO, EL ENEMIGO DEL AGUA | Vídeos Educativos para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=2d7SfUYM4-4" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/2d7SfUYM4-4/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=2d7SfUYM4-4"><small>Todos Somos Reciclaje</small>⚠️ ¿Qué es el PLÁSTICO? Definición | Masterclass RECICLAJE de PLÁSTICO ♻️ (Parte 2)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s25" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>El grande y anchuroso mar</strong></p>
+<p>“He allí el grande y anchuroso mar, En donde se mueven seres innumerables, Seres pequeños y grandes” (Salmo 104:25).</p>
+<p>Dios creó “los grandes monstruos marinos, y todo ser viviente que se mueve, que las aguas produjeron… Y vio Dios que era bueno” (Génesis 1:21).</p>
+<p><strong>Para conversar:</strong> ¿Cómo podemos cuidar el mar que Dios creó, aunque vivamos lejos de él?</p>
+</div>
+</section>
+</section>
+<section id="s26" class="level2">
+<h2>Semana 26 · Reducir, reutilizar y reciclar</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>El reciclado; las tres erres; residuos orgánicos e inorgánicos</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 64-67</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 6:12 · Lucas 16:10</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s26" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para cuidar la creación podemos aplicar las <strong>tres erres</strong>: <strong>reducir</strong> (comprar y usar menos), <strong>reutilizar</strong> (darles otro uso a los objetos) y <strong>reciclar</strong> (transformar los materiales usados en nuevos productos).</p>
+<p>Se pueden reciclar el papel, el cartón, el vidrio, los metales y muchos plásticos. Los <strong>residuos orgánicos</strong> (cáscaras, restos de comida) se pueden convertir en abono con el <strong>compost</strong>.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Reducir, reutilizar y reciclar.</li>
+<li>Se reciclan papel, cartón, vidrio, metal y plástico.</li>
+<li>Residuos orgánicos → compost.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=66" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 64-67 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s26" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li><strong>Estación de reciclado:</strong> armá en casa cajas para separar papel, plástico, vidrio, metal y orgánicos, con carteles. Averiguá dónde llevar cada material en tu ciudad.</li>
+<li><strong>Taller de reutilización:</strong> transformá envases en un juguete, un portalápices o una maceta.</li>
+<li>Hacé papel reciclado con diarios viejos remojados, licuados y secados en un bastidor.</li>
+<li>Resolvé el «Repasando…» del capítulo 5 en el libro (pág. 67).</li>
+</ul>
+</section>
+<section id="carpeta-s26" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué significan las tres erres? Da un ejemplo de cada una.</li>
+<li>¿Qué materiales se pueden reciclar?</li>
+<li>¿Qué es el compost?</li>
+</ol>
+</section>
+<section id="videos-s26" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=cvakvfXj0KE" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/cvakvfXj0KE/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=cvakvfXj0KE"><small>Happy Learning Español</small>Reducir, Reutilizar y Reciclar. Para mejorar el mundo | Videos Educativos para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=yM0SeWPybu8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/yM0SeWPybu8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=yM0SeWPybu8"><small>Smile and Learn - Español</small>Consumo responsable para niños - Las tres erres: Reducir, Reutilizar y Reciclar</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s26" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Que no se pierda nada</strong></p>
+<p>Después de multiplicar los panes y los peces, Jesús dijo a sus discípulos: “Recoged los pedazos que sobraron, para que no se pierda nada” (Juan 6:12).</p>
+<p>“El que es fiel en lo muy poco, también en lo más es fiel” (Lucas 16:10). Cuidar lo pequeño también es obedecer a Dios.</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas tiran en tu casa que podrían aprovecharse?</p>
+</div>
+</section>
+</section>
+</section>
+<section id="u5" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Unidad 5 · Electricidad, imanes y la Tierra</h1>
+<blockquote>
+<p><em>La electricidad, los circuitos, los conductores y aislantes, el magnetismo y los imanes, la forma y la estructura de la Tierra, los volcanes y los terremotos.</em> <strong>Semanas 27 a 32.</strong> <strong>Versículo de la unidad:</strong> “Él extiende el norte sobre vacío, Cuelga la tierra sobre nada” (Job 26:7).</p>
+</blockquote>
+<section id="s27" class="level2">
+<h2>Semana 27 · La electricidad</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Qué es la electricidad; de dónde viene; electricidad estática; uso seguro y ahorro</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 68-69 · Yo amo aprender 4, págs. 380-384</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Job 38:35 · Salmo 135:7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s27" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>electricidad</strong> es una forma de energía que hace funcionar las luces, la heladera, la computadora y muchos aparatos. Se produce en <strong>centrales</strong> (hidroeléctricas, en los ríos; térmicas; nucleares; eólicas, con el viento; solares) y llega a las casas por cables.</p>
+<p>También existe la <strong>electricidad estática</strong>: al frotar un globo en el pelo, se carga y atrae papelitos. Los <strong>rayos</strong> son enormes descargas de electricidad. La electricidad es útil pero peligrosa: nunca hay que tocar enchufes ni cables con las manos mojadas.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Electricidad: energía que hace funcionar aparatos.</li>
+<li>Centrales: hidroeléctricas, térmicas, nucleares, eólicas y solares.</li>
+<li>Electricidad estática; uso seguro.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=70" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 68-69 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=383" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 380-384 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s27" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> las páginas sobre la electricidad y resolvé las actividades.</li>
+<li><strong>Experiencia de electricidad estática:</strong> frotá un globo en tu pelo y acercalo a papelitos, a un chorrito fino de agua y a tu cabello. Anotá qué pasa.</li>
+<li><strong>Inventario eléctrico:</strong> hacé una lista de los aparatos eléctricos de tu casa y de qué transforman la electricidad (luz, calor, movimiento, sonido).</li>
+<li>Hacé un afiche con cinco reglas de seguridad eléctrica y cinco formas de ahorrar energía.</li>
+</ul>
+</section>
+<section id="carpeta-s27" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es la electricidad? ¿Dónde se produce?</li>
+<li>¿Qué es la electricidad estática? Da un ejemplo.</li>
+<li>Escribí tres reglas de seguridad con la electricidad.</li>
+</ol>
+</section>
+<section id="videos-s27" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=ovrgMD6tEm8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/ovrgMD6tEm8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=ovrgMD6tEm8"><small>Smile and Learn - Español</small>¿Qué es la electricidad? - Ciencia para niños - Episodio 1</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=Ad9dA9atU4Q" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Ad9dA9atU4Q/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Ad9dA9atU4Q"><small>Happy Learning Español</small>LA ELECTRICIDAD | Vídeos Educativos para Niños</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s27" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>¿Enviarás tú los relámpagos?</strong></p>
+<p>Dios le preguntó a Job: “¿Enviarás tú los relámpagos, para que ellos vayan? ¿Y te dirán ellos: Henos aquí?” (Job 38:35).</p>
+<p>“Hace subir las nubes de los extremos de la tierra; Hace los relámpagos para la lluvia; Saca de sus depósitos los vientos” (Salmo 135:7).</p>
+<p><strong>Para conversar:</strong> Los científicos aprendieron a usar la electricidad, pero ¿quién la creó?</p>
+</div>
+</section>
+</section>
+<section id="s28" class="level2">
+<h2>Semana 28 · Los circuitos eléctricos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Pila, cables, lamparita e interruptor; circuito abierto y cerrado; conductores y aislantes</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Yo amo aprender 4, págs. 385-389</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 15:5</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Evaluación mensual 7</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s28" class="level3">
+<h3>📖 Para leer</h3>
+<p>Para que la electricidad circule hace falta un <strong>circuito</strong>: un camino cerrado formado por una <strong>fuente</strong> (una pila), <strong>cables</strong> conductores, un <strong>receptor</strong> (una lamparita, un motor, un timbre) y, muchas veces, un <strong>interruptor</strong>.</p>
+<p>Si el camino está completo, el circuito está <strong>cerrado</strong> y la lamparita se enciende; si se corta, está <strong>abierto</strong> y se apaga. Los <strong>conductores</strong> dejan pasar la electricidad (los metales) y los <strong>aislantes</strong>, no (el plástico, la goma, la madera seca).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Circuito: pila, cables, receptor e interruptor.</li>
+<li>Cerrado: funciona. Abierto: se corta.</li>
+<li>Conductores (metales) y aislantes (plástico, goma, madera).</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=388" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 385-389 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s28" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Terminá en <em>Yo amo aprender 4</em> las páginas de la electricidad.</li>
+<li><strong>Construí un circuito</strong> con una pila de 1,5 V, dos cables, una lamparita de linterna y un interruptor hecho con un clip y dos chinches (con un adulto).</li>
+<li><strong>Detector de conductores:</strong> abrí el circuito e intercalá distintos objetos (una moneda, una goma, un lápiz, papel de aluminio, una llave). ¿Con cuáles se enciende la luz? Armá un cuadro.</li>
+<li><strong>Lección oral:</strong> mostrá tu circuito y explicá cómo funciona.</li>
+</ul>
+</section>
+<section id="carpeta-s28" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>Nombrá las partes de un circuito eléctrico.</li>
+<li>¿Qué diferencia hay entre un circuito abierto y uno cerrado?</li>
+<li>Clasificá en conductores y aislantes: cobre, plástico, aluminio, madera, goma, hierro.</li>
+</ol>
+</section>
+<section id="videos-s28" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=PFP9LsBdnLA" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/PFP9LsBdnLA/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=PFP9LsBdnLA"><small>Clases Particulares en Ávila</small>💡 El CIRCUITO ELÉCTRICO y sus COMPONENTES</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=a4mY3YMNLz8" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/a4mY3YMNLz8/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=a4mY3YMNLz8"><small>Smile and Learn - Español</small>ELECTRICIDAD para niños ⚡ Episodio 3 💡 Circuito 🔌 Materiales conductores y materiales aislantes</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s28" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Conectados a la vid</strong></p>
+<p>Una lamparita solo brilla si está conectada a la pila. Jesús dijo: “Yo soy la vid, vosotros los pámpanos; el que permanece en mí, y yo en él, éste lleva mucho fruto; porque separados de mí nada podéis hacer” (Juan 15:5).</p>
+<p>Para brillar con el amor de Jesús, tenemos que estar «conectados» a Él: orando, leyendo su Palabra y obedeciéndolo.</p>
+<p><strong>Para conversar:</strong> ¿Qué cosas te ayudan a estar «conectado» con Jesús cada día?</p>
+</div>
+</section>
+</section>
+<section id="p7" class="level2 prueba">
+<h2 class="prueba">📝 Evaluación mensual 7 · Semanas 25 a 28</h2>
+<p class="hoja"><span>Ciencias Naturales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Plásticos:</strong> nombrá dos ventajas y un problema de los plásticos.</li>
+<li><strong>Tres erres:</strong> explicá reducir, reutilizar y reciclar con un ejemplo de tu casa.</li>
+<li><strong>Electricidad:</strong> nombrá tres tipos de centrales eléctricas y tres reglas de seguridad.</li>
+<li><strong>Circuito:</strong> dibujá un circuito con pila, cables, lamparita e interruptor, y explicá qué pasa si se abre.</li>
+<li><strong>Conductores:</strong> clasificá en conductores y aislantes: cobre, goma, aluminio, plástico, hierro, madera.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué enseña Juan 15:5 sobre estar conectados a Jesús?</li>
+</ol>
+</section>
+<section id="s29" class="level2">
+<h2>Semana 29 · El magnetismo</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Los imanes; materiales magnéticos y no magnéticos; la fuerza a distancia</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 70-71 · Yo amo aprender 4, págs. 390-394</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Juan 12:32 · Jeremías 31:3</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s29" class="level3">
+<h3>📖 Para leer</h3>
+<p>Los <strong>imanes</strong> atraen ciertos materiales, como el <strong>hierro</strong>, el <strong>níquel</strong> y el <strong>acero</strong>: son materiales <strong>magnéticos</strong>. No atraen la madera, el plástico, el vidrio, el papel, ni tampoco el aluminio, el cobre o el oro.</p>
+<p>La fuerza del imán actúa <strong>a distancia</strong>: puede atraer un clip sin tocarlo, y atraviesa el papel, el vidrio o el agua. Existen imanes naturales, como la <strong>magnetita</strong>, una piedra que ya conocían los antiguos, y artificiales.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Imanes: atraen hierro, níquel y acero.</li>
+<li>No atraen madera, plástico, vidrio, aluminio ni cobre.</li>
+<li>La fuerza magnética actúa a distancia y atraviesa materiales.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=72" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 70-71 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=393" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 390-394 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s29" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> las páginas sobre el magnetismo y resolvé las actividades.</li>
+<li><strong>Pesca magnética:</strong> hacé peces de papel con un clip y una caña con un imán en un hilo. ¡Jugá en familia!</li>
+<li><strong>Experiencia:</strong> probá con un imán veinte objetos de la casa y clasificalos en magnéticos y no magnéticos. ¿Todos los metales son atraídos?</li>
+<li>Probá si el imán atrae un clip a través de una hoja, un vaso de vidrio, una tabla y una bandeja de agua.</li>
+</ul>
+</section>
+<section id="carpeta-s29" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué materiales atraen los imanes?</li>
+<li>¿Todos los metales son atraídos por los imanes? Explicá.</li>
+<li>¿Qué quiere decir que la fuerza magnética actúa a distancia?</li>
+</ol>
+</section>
+<section id="videos-s29" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=vf657n_akeg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/vf657n_akeg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=vf657n_akeg"><small>Smile and Learn - Español</small>MAGNETISMO para niños 🔧🧲 ¿Qué son los imanes? 🧭 Ciencias para niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=7afwV_aJcjk" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/7afwV_aJcjk/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=7afwV_aJcjk"><small>CuriosaMente</small>¿Cómo funcionan los imanes?</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s29" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Atraeré a todos a mí mismo</strong></p>
+<p>Jesús dijo: “Y yo, si fuere levantado de la tierra, a todos atraeré a mí mismo” (Juan 12:32). Hablaba de la cruz.</p>
+<p>“Con amor eterno te he amado; por tanto, te prolongué mi misericordia” (Jeremías 31:3). El amor de Dios nos atrae a Él, aunque estemos lejos.</p>
+<p><strong>Para conversar:</strong> ¿Qué te atrae de Jesús?</p>
+</div>
+</section>
+</section>
+<section id="s30" class="level2">
+<h2>Semana 30 · Las propiedades de los imanes y la brújula</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Polos norte y sur; atracción y repulsión; la Tierra como un gran imán; la brújula</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 72-75 · Polimanual 4 · Carpeta de Ciencias Naturales, págs. 13-14 · Yo amo aprender 4, págs. 395-399</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 32:8 · Proverbios 3:5-6</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s30" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/2016_Busola.JPG?width=900" alt="Una brújula" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=Una%20br%C3%BAjula" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>Una <strong>brújula</strong>: su aguja imantada se orienta siempre hacia el norte, porque la Tierra se comporta como un gran imán. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>Todo imán tiene dos <strong>polos</strong>: <strong>norte</strong> y <strong>sur</strong>, donde la fuerza es mayor. Los polos <strong>distintos se atraen</strong> y los polos <strong>iguales se repelen</strong>. Si partís un imán, cada pedazo vuelve a tener dos polos.</p>
+<p>La <strong>Tierra</strong> se comporta como un <strong>gran imán</strong>. Por eso la aguja imantada de una <strong>brújula</strong> siempre señala el norte. Gracias a la brújula, los navegantes pudieron orientarse en alta mar.</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Dos polos: norte y sur.</li>
+<li>Polos distintos se atraen; iguales se repelen.</li>
+<li>La Tierra es un gran imán: la brújula señala el norte.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=74" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 72-75 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf#page=15" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Naturales<small>págs. 13-14 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=398" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 395-399 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s30" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> hacé la experiencia «Calor y magnetismo» (págs. 13 y 14).</li>
+<li><strong>Brújula casera:</strong> frotá una aguja 30 veces con un imán, siempre en el mismo sentido; apoyala sobre un corcho en un plato con agua y observá hacia dónde apunta. Comprobalo con la salida del Sol.</li>
+<li>Con dos imanes, probá qué pasa al acercar los polos iguales y los distintos.</li>
+<li>Terminá en <em>Yo amo aprender 4</em> el capítulo del magnetismo y resolvé el «Repasando…» del capítulo 6 (pág. 75).</li>
+</ul>
+</section>
+<section id="carpeta-s30" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué son los polos de un imán?</li>
+<li>¿Qué pasa si acercás dos polos iguales? ¿Y distintos?</li>
+<li>¿Por qué la brújula señala el norte?</li>
+</ol>
+</section>
+<section id="videos-s30" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=O2NmnIAylII" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/O2NmnIAylII/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=O2NmnIAylII"><small>Happy Learning Español</small>🧲 EL MAGNETISMO: ¿Qué es y cómo funciona? | Vídeos Educativos para Niños | @HappyLearningES</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=DW4lemtq9Aw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/DW4lemtq9Aw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=DW4lemtq9Aw"><small>𝓐𝓷𝓭𝓻𝓮𝓪 𝓒𝓱𝓲𝓬𝓪 🏫</small>¿Qué es la brújula?🧭🌍🔰🌲</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s30" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Te haré entender el camino</strong></p>
+<p>Como la brújula guía al navegante, Dios guía a sus hijos: “Te haré entender, y te enseñaré el camino en que debes andar; Sobre ti fijaré mis ojos” (Salmo 32:8).</p>
+<p>“Fíate de Jehová de todo tu corazón, Y no te apoyes en tu propia prudencia. Reconócelo en todos tus caminos, Y él enderezará tus veredas” (Proverbios 3:5-6).</p>
+<p><strong>Para conversar:</strong> ¿Cuál es la «brújula» de un cristiano para tomar decisiones?</p>
+</div>
+</section>
+</section>
+<section id="s31" class="level2">
+<h2>Semana 31 · La forma y la estructura de la Tierra</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>La Tierra es casi una esfera; geósfera, hidrósfera, atmósfera y biósfera; las capas internas</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 76-79 · Yo amo aprender 4, págs. 326-335</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Job 26:7 · Isaías 40:22</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s31" class="level3">
+<h3>📖 Para leer</h3>
+<p>La <strong>Tierra</strong> tiene forma casi <strong>esférica</strong>, un poco achatada en los polos. Hace mucho tiempo, observando la sombra de la Tierra sobre la Luna en los eclipses y los barcos que desaparecían en el horizonte, las personas se dieron cuenta de que era redonda.</p>
+<p>Nuestro planeta tiene partes: la <strong>geósfera</strong> (las rocas), la <strong>hidrósfera</strong> (el agua), la <strong>atmósfera</strong> (el aire) y la <strong>biósfera</strong> (los seres vivos). Por dentro, la geósfera tiene tres capas: la <strong>corteza</strong> (donde vivimos), el <strong>manto</strong> (rocas muy calientes) y el <strong>núcleo</strong> (metales a altísima temperatura).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>La Tierra es casi una esfera.</li>
+<li>Geósfera, hidrósfera, atmósfera y biósfera.</li>
+<li>Capas internas: corteza, manto y núcleo.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=78" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 76-79 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Yo_amo_aprender_4.pdf#page=329" target="_blank" rel="noopener"><b>Libro</b> · Yo amo aprender 4<small>págs. 326-335 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s31" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>Leé en <em>Yo amo aprender 4</em> las páginas sobre la Tierra (hasta la 335) y resolvé las actividades.</li>
+<li><strong>Modelo de la Tierra:</strong> con plastilina de tres colores armá una esfera con núcleo, manto y corteza. Cortala por la mitad con un hilo para ver las capas.</li>
+<li><strong>Cuadro:</strong> geósfera / hidrósfera / atmósfera / biósfera: qué es y tres ejemplos.</li>
+<li><strong>Lección oral:</strong> presentá tu modelo de la Tierra.</li>
+</ul>
+</section>
+<section id="carpeta-s31" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué forma tiene la Tierra? ¿Cómo se dieron cuenta las personas?</li>
+<li>Nombrá las cuatro partes de la Tierra.</li>
+<li>Nombrá las capas internas de la Tierra.</li>
+</ol>
+</section>
+<section id="videos-s31" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=NUU6lPEDIdg" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/NUU6lPEDIdg/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=NUU6lPEDIdg"><small>Smile and Learn - Español</small>Las capas de la tierra para niños - Atmósfera, biosfera, hidrosfera y geosfera</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=vxYzsSbVKtw" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/vxYzsSbVKtw/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=vxYzsSbVKtw"><small>Mundo Divertido de Niños</small>Las Capas de la Tierra para Niños - La Tierra y sus Partes (Videos Educativos para Niños)</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s31" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Cuelga la tierra sobre nada</strong></p>
+<p>Hace más de tres mil años, Job escribió: “Él extiende el norte sobre vacío, Cuelga la tierra sobre nada” (Job 26:7).</p>
+<p>“Él está sentado sobre el círculo de la tierra” (Isaías 40:22). La Tierra flota en el espacio, sostenida por el poder de Dios (Hebreos 1:3).</p>
+<p><strong>Para conversar:</strong> ¿Qué te sorprende de que la Biblia hable así de la Tierra?</p>
+</div>
+</section>
+</section>
+<section id="s32" class="level2">
+<h2>Semana 32 · Volcanes, terremotos y modelos</h2>
+<table>
+<tbody>
+<tr class="odd">
+<td><strong>Tema</strong></td>
+<td>Procesos que cambian la superficie: volcanes y terremotos; los modelos científicos; repaso del año</td>
+</tr>
+<tr class="even">
+<td><strong>En el libro</strong></td>
+<td>Polimanual 4 · Ciencias Naturales, págs. 80-83 · Polimanual 4 · Carpeta de Ciencias Naturales, págs. 15-16 · Polimanual 4 · Carpeta de Ciencias Naturales, págs. 23-24</td>
+</tr>
+<tr class="odd">
+<td><strong>Mirada bíblica</strong></td>
+<td>Salmo 46:1-3 · Mateo 7:24-25</td>
+</tr>
+<tr class="even">
+<td><strong>Evaluación</strong></td>
+<td>Al terminar la semana: Integradora anual</td>
+</tr>
+</tbody>
+</table>
+<section id="para-leer-s32" class="level3">
+<h3>📖 Para leer</h3>
+<figure class="foto"><div class="foto-marco"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Lanin_volcano_in_autumn.jpg?width=900" alt="El volcán Lanín" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><a class="foto-fallback" href="https://www.google.com/search?tbm=isch&amp;q=El%20volc%C3%A1n%20Lan%C3%ADn" target="_blank" rel="noopener">🖼️<span>Ver imagen en Google</span></a></div><figcaption>El <strong>volcán Lanín</strong>, en Neuquén, en la frontera con Chile. <span class="glink">(Imagen: Wikimedia Commons)</span></figcaption></figure>
+<p>La superficie de la Tierra cambia. Algunos cambios son <strong>rápidos</strong>: los <strong>volcanes</strong> expulsan <strong>lava</strong> (roca fundida), cenizas y gases desde el interior, y los <strong>terremotos</strong> sacuden el suelo. Otros son <strong>lentos</strong>: el viento, el agua y el hielo desgastan las rocas (<strong>erosión</strong>). En la Argentina hay volcanes, como el Lanín, y zonas con sismos, como San Juan y Mendoza.</p>
+<p>Los científicos usan <strong>modelos</strong> (maquetas, dibujos, simulaciones) para estudiar lo que no pueden ver directamente, como el interior de la Tierra. Algunos libros hablan de «millones de años»; los cristianos creemos que Dios creó la Tierra y que el diluvio de Noé también la transformó profundamente (Génesis 7:11).</p>
+<div class="recordar">
+<p>💡 Para recordar</p>
+<ul>
+<li>Cambios rápidos: volcanes y terremotos. Lentos: erosión.</li>
+<li>Volcán: lava, cenizas y gases.</li>
+<li>Modelos científicos: para estudiar lo que no vemos.</li>
+</ul>
+</div>
+<p>Leé también en el libro:</p>
+<ul class="descargas">
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4.pdf#page=82" target="_blank" rel="noopener"><b>Libro</b> · Polimanual 4 · Ciencias Naturales<small>págs. 80-83 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf#page=17" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Naturales<small>págs. 15-16 · se abre en esa página</small></a></li>
+<li><a href="../../bibliografia/primaria/cuarto/Polimanual_Naturales_4_carpeta.pdf#page=25" target="_blank" rel="noopener"><b>Carpeta</b> · Polimanual 4 · Carpeta de Ciencias Naturales<small>págs. 23-24 · se abre en esa página</small></a></li>
+</ul>
+</section>
+<section id="actividades-s32" class="level3">
+<h3>✏️ Actividades</h3>
+<ul>
+<li>📒 <strong>Carpeta de actividades de Polimanual:</strong> hacé la experiencia «Volcán» (págs. 15 y 16): armá un volcán con arcilla o papel y producí una «erupción» con bicarbonato, vinagre, detergente y colorante.</li>
+<li><strong>Experiencia de erosión:</strong> armá una montañita de arena en una bandeja y regala suavemente con una regadera. ¿Qué pasa?</li>
+<li>Investigá qué hay que hacer en caso de sismo y armá un plan familiar.</li>
+<li><strong>Feria de ciencias familiar:</strong> elegí tus tres experiencias favoritas del año y presentalas a la familia con tu cuaderno de científico.</li>
+</ul>
+</section>
+<section id="carpeta-s32" class="level3">
+<h3>📝 Para escribir en la carpeta</h3>
+<ol>
+<li>¿Qué es un volcán? ¿Qué expulsa?</li>
+<li>¿Qué diferencia hay entre un cambio rápido y uno lento de la superficie terrestre?</li>
+<li>¿Para qué usan modelos los científicos?</li>
+</ol>
+</section>
+<section id="videos-s32" class="level3">
+<h3>🎬 Videos</h3>
+<p><a class="video" href="https://www.youtube.com/watch?v=Swn1nJEGogI" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/Swn1nJEGogI/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=Swn1nJEGogI"><small>GuerrerosPlanet</small>¿Qué es un Volcán? | Vídeos Educativos Para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=sk_x58kM_70" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/sk_x58kM_70/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=sk_x58kM_70"><small>Happy Learning Español</small>¿Qué es un terremoto? | Vídeos Educativos para Niños</span></a></p>
+<p><a class="video" href="https://www.youtube.com/watch?v=UVou_Dmndqc" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/UVou_Dmndqc/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=UVou_Dmndqc"><small>Ana Upia</small>Biblia para Niños - La Creación - Génesis 1</span></a></p>
+<p><em>Conviene que un adulto mire el video antes.</em></p>
+</section>
+<section id="mirada-biblica-s32" class="level3">
+<h3>🕊️ Mirada bíblica</h3>
+<div class="biblia">
+<p><strong>Aunque la tierra sea removida</strong></p>
+<p>“Dios es nuestro amparo y fortaleza, Nuestro pronto auxilio en las tribulaciones. Por tanto, no temeremos, aunque la tierra sea removida, Y se traspasen los montes al corazón del mar” (Salmo 46:1-2).</p>
+<p>Jesús dijo que el que oye sus palabras y las hace es como el que edificó su casa sobre la roca: vinieron los ríos y los vientos, “y no cayó, porque estaba fundada sobre la roca” (Mateo 7:25).</p>
+<p><strong>Para conversar:</strong> ¿Qué es lo más firme en tu vida, que no se mueve aunque todo tiemble?</p>
+</div>
+</section>
+</section>
+<section id="p8" class="level2 prueba">
+<h2 class="prueba">🏆 Integradora anual · Semanas 1 a 32</h2>
+<p class="hoja"><span>Ciencias Naturales · 4.º grado</span><span>Nombre: ______________________</span><span>Fecha: ________</span></p>
+<p>Resolvé en la carpeta, con letra clara. Leé cada consigna dos veces antes de responder.</p>
+<ol>
+<li><strong>Seres vivos:</strong> armá un mapa conceptual con los cinco reinos, sus características y ejemplos.</li>
+<li><strong>Desarrollo:</strong> compará la reproducción de un animal y de una planta con flor.</li>
+<li><strong>Ambientes:</strong> elegí un ambiente argentino y describí sus componentes y dos adaptaciones.</li>
+<li><strong>Cuerpo humano:</strong> explicá cómo trabajan juntos huesos, músculos y articulaciones al patear una pelota.</li>
+<li><strong>Imanes:</strong> ¿qué materiales atraen? ¿Qué pasa con los polos iguales y distintos? ¿Por qué funciona la brújula?</li>
+<li><strong>La Tierra:</strong> dibujá las capas internas de la Tierra y nombrá sus cuatro partes (geósfera, etc.).</li>
+<li><strong>Volcanes y terremotos:</strong> explicá qué es un volcán y qué hacer en caso de sismo.</li>
+<li>📒 <strong>Carpeta de Polimanual:</strong> resolvé la «Evaluación bimestral 4» (págs. 23 y 24).</li>
+<li><strong>Feria de ciencias:</strong> presentá tus tres experiencias favoritas del año.</li>
+<li><strong>Mirada bíblica:</strong> ¿qué dice Romanos 1:20 sobre lo que la creación nos enseña de Dios?</li>
+</ol>
+</section>
+</section>
+<section id="final" class="level1 unidad" data-color="u5">
+<h1 class="unidad" data-color="u5">Claves de corrección</h1>
+<blockquote>
+<p><em>Respuestas esperadas de las evaluaciones, para el adulto que acompaña.</em></p>
+</blockquote>
+<section id="claves" class="level2 claves">
+<h2 class="claves">🔑 Claves de corrección (para el adulto que acompaña)</h2>
+<p>En las preguntas abiertas hay más de una respuesta posible: se valora que el chico explique con sus palabras y use lo que estudió. Las evaluaciones son una oportunidad para ver qué hay que repasar, no solo para poner una nota.</p>
+<h3>📝 Evaluación mensual 1</h3>
+<ol>
+<li>Nacen, se nutren, crecen, respiran, responden a estímulos, se reproducen y mueren (cinco).</li>
+<li>Vivos: hongo, bacteria, helecho · inertes: piedra, agua, lápiz.</li>
+<li>Animales (perro), plantas (rosa), hongos (champiñón), protistas (ameba), bacterias (las del yogur).</li>
+<li>La planta fabrica su alimento con luz, agua y aire.</li>
+<li>Peces: escamas, branquias · anfibios: piel húmeda, pulmones y piel · reptiles: escamas, pulmones · aves: plumas, pulmones · mamíferos: pelos, pulmones.</li>
+<li>Se puso amarillenta: sin luz no puede hacer fotosíntesis.</li>
+<li>Los creó con orden y variedad, cada uno según su especie, y vio que era bueno.</li>
+</ol>
+<h3>📝 Evaluación mensual 2</h3>
+<ol>
+<li>Por ejemplo: bacterias del yogur · bacterias que causan enfermedades · levadura.</li>
+<li>Ovíparos: gallina, tortuga, mariposa · vivíparos: perro, ballena, vaca.</li>
+<li>Alimentarlas, abrigarlas, defenderlas, enseñarles (dos).</li>
+<li>Huevo → oruga (larva) → crisálida (pupa) → mariposa (adulto).</li>
+<li>En el directo la cría se parece al adulto y solo crece; en la metamorfosis cambia mucho de forma.</li>
+<li>Que es una nueva criatura: las cosas viejas pasaron.</li>
+</ol>
+<h3>🏅 Integradora del 1.er trimestre</h3>
+<ol>
+<li>Por ejemplo: ¿es planta? sí → ¿tiene flores? (rosa / helecho) · no → ¿tiene plumas? (gallina) / ¿tiene ocho patas? (araña / perro).</li>
+<li>Sin flor: esporas (musgo, helecho) · con flor: semillas en frutos (naranjo, poroto).</li>
+<li>Pétalos, estambres (polen), pistilo (óvulos) · el polen viaja de una flor a otra por el viento o los animales.</li>
+<li>Se valora el registro ordenado.</li>
+<li>Endo: huesos internos (perro, pez) · exo: cubierta externa (hormiga, cangrejo).</li>
+<li>El crecimiento del tallo hacia la luz · el tallo rodeó los tabiques buscando el agujero.</li>
+<li>Se corrige con los capítulos 1 y 2 del libro de Polimanual.</li>
+<li>Se valora la claridad.</li>
+<li>Que su muerte daría mucho fruto: vida para muchos.</li>
+</ol>
+<h3>📝 Evaluación mensual 4</h3>
+<ol>
+<li>Vivos: plantas, animales, hongos · no vivos: suelo, agua, luz, aire, temperatura.</li>
+<li>Cactus: guarda agua y tiene espinas · guanaco: pelaje espeso · pingüino: grasa y plumas impermeables.</li>
+<li>Selva: cálida y lluviosa, palo rosa, yaguareté · pastizal: templado, pastos, ñandú · estepa: fría y seca, coirón, guanaco · Antártida: helada, musgos y líquenes, pingüino emperador.</li>
+<li>La grasa es un aislante: no deja que el calor del cuerpo se escape.</li>
+<li>Se corrige con los capítulos 2 y 3 del libro de Polimanual.</li>
+<li>De Dios: Él conoce a todos.</li>
+</ol>
+<h3>📝 Evaluación mensual 5</h3>
+<ol>
+<li>Sostén, protección y movimiento · el cráneo protege el cerebro (o las costillas, el corazón).</li>
+<li>Cuando el bíceps se contrae, el brazo se dobla; cuando se contrae el tríceps, se estira.</li>
+<li>Móviles: rodilla, hombro · semimóvil: columna · fija: cráneo.</li>
+<li>Tomar calcio, tomar sol, hacer ejercicio, buena postura (tres).</li>
+<li>Porque el Sol está bajo a la mañana y alto al mediodía · porque es la Tierra la que gira.</li>
+<li>Que es templo del Espíritu Santo y debemos glorificar a Dios con él.</li>
+</ol>
+<h3>🏅 Integradora del 2.º trimestre</h3>
+<ol>
+<li>Rotación (24 h): día y noche · traslación (365 días) con el eje inclinado: las estaciones.</li>
+<li>Naturales: madera, lana, piedra · artificiales: vidrio, plástico, papel.</li>
+<li>Metales: brillantes, conductores (ollas, cables) · cerámicos: duros, frágiles, resisten el calor (ladrillos, platos) · vidrio: transparente, reciclable (ventanas, frascos).</li>
+<li>Los metales conducen el calor mejor que el plástico y la madera · el clavo en agua se oxidó; el del aceite, no.</li>
+<li>Se valora la relación entre sostén, locomoción y ambiente.</li>
+<li>Se corrige con los capítulos 4 y 5 del libro de Polimanual.</li>
+<li>Se valora la explicación del proceso.</li>
+<li>Que somos como barro en las manos de Dios, que nos forma.</li>
+</ol>
+<h3>📝 Evaluación mensual 7</h3>
+<ol>
+<li>Livianos, impermeables, baratos · tardan cientos de años en degradarse.</li>
+<li>Se valoran ejemplos concretos.</li>
+<li>Hidroeléctrica, térmica, eólica, solar, nuclear (tres) · no tocar enchufes con las manos mojadas, no meter objetos en los enchufes, no tirar de los cables.</li>
+<li>Si el circuito se abre, la electricidad no circula y la lamparita se apaga.</li>
+<li>Conductores: cobre, aluminio, hierro · aislantes: goma, plástico, madera.</li>
+<li>Que separados de Él no podemos hacer nada; unidos a Él damos fruto.</li>
+</ol>
+<h3>🏆 Integradora anual</h3>
+<ol>
+<li>Se valora la organización del mapa conceptual.</li>
+<li>Por ejemplo: la gallina pone huevos y los empolla; la planta forma flores, frutos y semillas que germinan.</li>
+<li>Se valora que nombre componentes vivos y no vivos.</li>
+<li>Los músculos se contraen y tiran de los huesos; la cadera, la rodilla y el tobillo permiten el movimiento.</li>
+<li>Hierro, níquel y acero · iguales se repelen, distintos se atraen · porque la Tierra es un gran imán.</li>
+<li>Corteza, manto y núcleo · geósfera, hidrósfera, atmósfera y biósfera.</li>
+<li>Una abertura por donde sale lava, cenizas y gases · alejarse de ventanas, protegerse bajo una mesa firme, seguir el plan familiar.</li>
+<li>Se corrige con los capítulos 6 y 7 del libro de Polimanual.</li>
+<li>Se valora el registro científico.</li>
+<li>Que su eterno poder y deidad se ven claramente en las cosas creadas.</li>
+</ol>
+</section>
+</section>
+
+  </div>
+</main>
+<a class="arriba" href="#top" title="Volver arriba">↑</a>
+<script>
+(function(){
+  // cerrar menú al navegar en celular
+  document.querySelectorAll('#side a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu')));
+  // heredar color de la unidad en tarjetas
+  document.querySelectorAll('section.level1').forEach(u=>{
+    const c=u.getAttribute('data-color');
+    if(c) u.querySelectorAll('section.level2').forEach(s=>{s.style.setProperty('--c','var(--'+c+')');s.style.setProperty('--cs','var(--'+c+'s)')});
+  });
+  // claves plegables
+  const cl=document.querySelector('section.claves');
+  if(cl){cl.classList.add('cerrado');const b=document.createElement('button');b.className='toggle-claves';b.textContent='👩‍🏫 Mostrar claves (adulto que acompaña)';
+    cl.querySelector('h2').after(b);b.onclick=()=>{cl.classList.toggle('cerrado');b.textContent=cl.classList.contains('cerrado')?'👩‍🏫 Mostrar claves (adulto que acompaña)':'Ocultar claves';};}
+  // progreso + menú activo
+  const bar=document.querySelector('#progress div');
+  const links=[...document.querySelectorAll('#side a[href^="#"]')];
+  const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    let cur=secs[0]; for(const s of secs){ if(s.getBoundingClientRect().top<120) cur=s; }
+    links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // descargar toda la bibliografía (de a un archivo, con pausa para que el navegador no las bloquee)
+  const bd=document.getElementById('btn-descargas');
+  if(bd){const txt=bd.textContent;bd.onclick=async()=>{
+    const as=[...document.querySelectorAll('ul.descargas a[download]')];bd.disabled=true;
+    for(let i=0;i<as.length;i++){bd.textContent='Descargando '+(i+1)+' de '+as.length+'…';as[i].click();await new Promise(r=>setTimeout(r,900));}
+    bd.textContent='✅ Listo: revisá tu carpeta de Descargas';setTimeout(()=>{bd.textContent=txt;bd.disabled=false;},5000);
+  };}
+})();
+</script>
+</body>
+</html>

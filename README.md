@@ -26,7 +26,7 @@ educacionhogar/
 
 ## Generar las páginas de primaria
 
-Las páginas de `planificaciones/primaria/` se generan: se edita el `.py` del grado y se regenera, nunca el HTML. Cada grado es una carpeta (`segundo/`, `quinto/`, `sexto/`, `septimo/`) con un `grado.py` y un módulo por materia.
+Las páginas de `planificaciones/primaria/` se generan: se edita el `.py` del grado y se regenera, nunca el HTML. Cada grado es una carpeta (`segundo/`, `cuarto/`, `quinto/`, `sexto/`, `septimo/`) con un `grado.py` y un módulo por materia.
 
 Desde `herramientas/generador_primaria/`:
 
