@@ -13,3 +13,4 @@ bun.lockb
 /seed/
 /comparacion/
 worker-configuration.d.ts
+/src/lib/estilos/

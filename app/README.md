@@ -23,6 +23,7 @@ cp .dev.vars.example .dev.vars        # secretos de desarrollo (no se suben a gi
 npm run db:migrate:local              # crea las tablas en la D1 local
 npm run importar:primaria             # opcional: vuelve a exportar primaria desde los .py (los seeds ya están en git)
 npm run importar:octavo               # opcional: vuelve a leer los HTML de 8.º
+npm run importar:portada              # opcional: vuelve a leer las tarjetas de la portada
 npm run db:seed:local                 # carga catálogo, planificaciones y usuarios de prueba
 npm run r2:seed:local                 # copia PDF, fotos y video de ../planificaciones al R2 local (1,6 GB; tarda unos minutos)
 
@@ -52,7 +53,8 @@ Para probar con el runtime real de Workers (en vez del servidor de Vite): `npm r
 | `npm run r2:seed:local`     | Copia los archivos de `../planificaciones/` al R2 local                                       |
 | `npm run importar:primaria` | Exporta primaria desde los `.py` del generador → `seed/primaria/*.json` y `seed/primaria.sql` |
 | `npm run importar:octavo`   | Lee los HTML de 8.º → `seed/octavo/*.json`, `seed/octavo.sql` y `seed/octavo/reporte.md`      |
-| `npm run comparar`          | Capturas lado a lado (original y nueva) en `comparacion/`                                     |
+| `npm run importar:portada`  | Lee las tarjetas de `planificaciones/index.html` → `seed/portada.json` y `seed/portada.sql`   |
+| `npm run comparar`          | Con `npm run dev` corriendo: capturas lado a lado (original y nueva) en `comparacion/`        |
 
 Para empezar de cero la base local: borrá `.wrangler/state/v3/d1` y repetí `db:migrate:local` y `db:seed:local`.
 
@@ -62,7 +64,7 @@ Para empezar de cero la base local: borrá `.wrangler/state/v3/d1` y repetí `db
 src/
   hooks.server.ts            redirecciones viejas, sesión y control de acceso
   lib/componentes/           componentes del diseño (Semana, MiradaBiblica, Video…)
-  lib/estilos/               CSS compartido (plantilla de 8.º y variante de primaria)
+  lib/estilos/               CSS del sitio original, encapsulado por página (lo genera scripts/extraer_estilos.ts)
   lib/server/db/             esquema Drizzle y consultas
   lib/server/auth.ts         Better Auth (email y contraseña, plugin admin)
   lib/server/acceso.ts       reglas de alcance por rol
@@ -71,6 +73,7 @@ src/
 drizzle/                     migraciones SQL (las aplica wrangler)
 scripts/                     importadores, seeds y utilidades
 seed/                        datos exportados (JSON y SQL) y reportes
+static/js/                   JS chico del navegador (menú, progreso, desplegables), igual al del sitio viejo
 ```
 
 ## Despliegue

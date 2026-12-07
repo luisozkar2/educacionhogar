@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { eq } from 'drizzle-orm';
-import { getDb } from '../src/lib/server/db';
+import { getDb } from '../src/lib/server/db/cliente';
 import { grado, materia, nivel, semana, unidad } from '../src/lib/server/db/schema';
 import { D1Memoria } from './d1_memoria';
 

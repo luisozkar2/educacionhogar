@@ -1,6 +1,10 @@
 {
  "clave": "geografia",
  "palabraSemana": "Semana",
+ "cuadroAnchos": [
+  "50%",
+  "50%"
+ ],
  "titulo": "Geografía 1",
  "icono": "🌎",
  "nombreLogo": "Geografía 1",
@@ -202,6 +206,10 @@
      "Creación: un mundo con orden (Génesis 1:1, 14; Isaías 40:22; EP\r\np.&#160;1) · El viaje de Abraham de Ur a Canaán (Génesis 11:31-12:5)"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer",
@@ -291,6 +299,10 @@
      "<strong>Mirada bíblica</strong>",
      "“Subieron los montes, descendieron los valles” (Salmo 104:8) · El\r\narca en los montes de Ararat (Génesis 8:4; EP p.&#160;5) · Salmo 46:1-2"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -382,6 +394,10 @@
      "El ciclo del agua en Eclesiastés 1:7 · El río del Edén (Génesis\r\n2:10) · Mayordomía: “De Jehová es la tierra” (Salmo 24:1; EP p.&#160;2)"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-2",
@@ -470,6 +486,10 @@
      "<strong>Mirada bíblica</strong>",
      "“No cesarán… el frío y el calor” (Génesis 8:22) · El arco iris como\r\nseñal (Génesis 9:13; EP p.&#160;5) · Job 38:22"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -561,6 +581,10 @@
      "“Según su especie” (Génesis 1:11-25) · Adán pone nombre a los\r\nanimales (Génesis 2:19-20; EP p.&#160;2) · Salmo 104:24"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer",
@@ -651,6 +675,10 @@
      "Labrar y guardar (Génesis 2:15; EP p.&#160;2) · No talar los árboles\r\n(Deuteronomio 20:19)"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-1",
@@ -739,6 +767,10 @@
      "<strong>Mirada bíblica</strong>",
      "Espinos y malezas (Génesis 3:17-19; EP p.&#160;2) · Abraham y Lot:\r\nsobrepastoreo (Génesis 13) · El descanso de la tierra (Levítico\r\n25:3-4)"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -830,6 +862,10 @@
      "El descenso a Egipto y el Nilo (Génesis 12:10; 46) · Egipto y Canaán\r\n(Deuteronomio 11:10-12) · El oasis de Elim (Éxodo 15:27) · Isaías\r\n35:1"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-3",
@@ -913,6 +949,10 @@
      "<strong>Mirada bíblica</strong>",
      "La creación que gime (Romanos 8:22; EP p.&#160;2) · La torre de Siloé\r\n(Lucas 13:4-5) · La casa sobre la roca (Mateo 7:24-25)"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -1004,6 +1044,10 @@
      "El Diluvio y la promesa (Génesis 6-9; EP p.&#160;5) · “El avisado ve el\r\nmal” (Proverbios 22:3) · Hebreos 11:7"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-1",
@@ -1092,6 +1136,10 @@
      "<strong>Mirada bíblica</strong>",
      "La cultura de Caín (Génesis 4; EP p.&#160;3) · “La tierra mía es”\r\n(Levítico 25:23) · Isaías 24:5"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -1182,6 +1230,10 @@
      "<strong>Mirada bíblica</strong>",
      "Babel (Génesis 11:1-9; EP pp.&#160;5-6) · El rico insensato (Lucas\r\n12:16-20) · “Fiel en lo muy poco” (Lucas 16:10)"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -1274,6 +1326,10 @@
      "“Multiplicaos; llenad la tierra” (Génesis 1:28; EP p.&#160;2) · El censo\r\nde Números 1 y el de Augusto (Lucas 2:1-3) · Mateo 10:30"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer",
@@ -1362,6 +1418,10 @@
      "<strong>Mirada bíblica</strong>",
      "Babel y el mandato de poblar (Génesis 9:1; 11:4; EP pp.&#160;5-6) · El\r\nfaraón y las parteras (Éxodo 1) · Salmo 127:3"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -1453,6 +1513,10 @@
      "Abraham, Jacob, Rut y Jesús migrantes · “Amarás al extranjero”\r\n(Levítico 19:34) · “De una sangre” (Hechos 17:26; EP p.&#160;5)"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-2",
@@ -1542,6 +1606,10 @@
      "<strong>Mirada bíblica</strong>",
      "Babel, la ciudad del orgullo (EP pp.&#160;5-6) · “Procurad la paz de la\r\nciudad” (Jeremías 29:7) · Nehemías · La ciudad de Apocalipsis 22"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {

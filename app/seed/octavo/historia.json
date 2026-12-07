@@ -1,6 +1,10 @@
 {
  "clave": "historia",
  "palabraSemana": "Semana",
+ "cuadroAnchos": [
+  "50%",
+  "50%"
+ ],
  "titulo": "Historia 1",
  "icono": "🏺",
  "nombreLogo": "Historia 1",
@@ -212,6 +216,10 @@
      "Cuadro comparativo"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer",
@@ -296,6 +304,10 @@
      "<strong>Tipo de actividad</strong>",
      "Collage + análisis de fuente arqueológica"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -382,6 +394,10 @@
      "Análisis de fuente escrita + línea de tiempo"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-2",
@@ -467,6 +483,10 @@
      "<strong>Tipo de actividad</strong>",
      "Infografía de la pirámide social + escritura creativa"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -555,6 +575,10 @@
      "Cuadro comparativo de tres Estados + lectura de fuente bíblica"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer",
@@ -642,6 +666,10 @@
      "Investigación + cuadro comparativo Oriente-América"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-1",
@@ -726,6 +754,10 @@
      "<strong>Tipo de actividad</strong>",
      "Simulación de asamblea en familia + cuadro “Atenas vs.&#160;Argentina\r\nhoy”"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -812,6 +844,10 @@
      "Cuadro sinóptico Platón vs.&#160;Aristóteles + lección oral"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-3",
@@ -896,6 +932,10 @@
      "<strong>Tipo de actividad</strong>",
      "Organigrama de instituciones + historieta"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -983,6 +1023,10 @@
      "Trabajo con mapas + línea de tiempo"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-1",
@@ -1067,6 +1111,10 @@
      "<strong>Tipo de actividad</strong>",
      "Periódico histórico (“Noticias de Roma”)"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -1153,6 +1201,10 @@
      "Diagrama de causas y consecuencias"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-3",
@@ -1237,6 +1289,10 @@
      "<strong>Tipo de actividad</strong>",
      "Cuadro comparativo de tres mundos + mapa"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -1323,6 +1379,10 @@
      "Dramatización en familia de la ceremonia de vasallaje + esquema"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-1",
@@ -1408,6 +1468,10 @@
      "Análisis de fuente + debate en familia"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-2",
@@ -1492,6 +1556,10 @@
      "<strong>Tipo de actividad</strong>",
      "Feria de gremios en casa + línea de tiempo integradora del\r\ncuatrimestre"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {

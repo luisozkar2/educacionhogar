@@ -1,0 +1,68 @@
+/* Generado por scripts/extraer_estilos.ts desde planificaciones/secundaria/octavo/index.html. No editar a mano. Raíz: .pgrado8 */
+:root:has(.pgrado8){
+  --bg:#f6f3ee; --card:#ffffff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --acc:#2f6fd6; --gold:#f2b632; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:18px;
+}
+.pgrado8,.pgrado8 *{box-sizing:border-box}
+body:has(.pgrado8){margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+.pgrado8 h1,.pgrado8 h2,.pgrado8 h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.2}
+.pgrado8 .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+
+/* portada (igual que en las plataformas) */
+.pgrado8 .hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:64px 0 96px;position:relative;overflow:hidden}
+.pgrado8 .hero .wrap{position:relative}
+.pgrado8 .hero .chip{display:inline-block;background:var(--gold);color:#1d2233;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.pgrado8 .hero h1{font-size:clamp(38px,6.5vw,68px);margin:.3em 0 .05em}
+.pgrado8 .hero .bajada{font-size:clamp(24px,3.2vw,32px);font-weight:600;color:var(--gold);margin:0 0 .5em}
+.pgrado8 .hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.pgrado8 .hero .deco{position:absolute;right:-10px;top:-20px;font-size:120px;opacity:.18;letter-spacing:-20px;user-select:none}
+
+/* tarjetas de materias */
+.pgrado8 .materias{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:24px;margin:-56px 0 40px;position:relative}
+.pgrado8 .materia{--c:var(--acc);position:relative;display:flex;flex-direction:column;background:var(--card);border-radius:var(--radius);border-top:8px solid var(--c);padding:22px 24px 24px;text-decoration:none;color:var(--ink);box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);transition:.15s}
+.pgrado8 .materia:not(.pronto):hover{transform:translateY(-4px);box-shadow:0 2px 0 var(--line),0 18px 36px -18px rgba(30,35,60,.45)}
+.pgrado8 .materia .ico{font-size:44px;line-height:1}
+.pgrado8 .materia h2{font-size:26px;margin:12px 0 0;color:var(--c)}
+.pgrado8 .materia .sub{font-family:Fredoka;font-weight:500;color:var(--muted);font-size:15px;margin:2px 0 10px}
+.pgrado8 .materia .desc{font-size:15.5px;margin:0 0 16px;flex:1}
+.pgrado8 .materia .stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.pgrado8 .materia .stats span{background:var(--cs,#f2f2f2);border-radius:10px;padding:4px 10px;font-size:13px;font-weight:700;color:var(--c)}
+.pgrado8 .materia .stats b{font-family:Fredoka;font-size:16px;margin-right:3px}
+.pgrado8 .materia .acciones{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.pgrado8 .materia .ir{background:var(--c);color:#fff;font-weight:800;font-size:15px;border-radius:99px;padding:9px 18px;text-decoration:none}
+.pgrado8 .materia a.ir:after{content:"";position:absolute;inset:0;border-radius:var(--radius)} /* toda la tarjeta lleva a la materia */
+.pgrado8 .materia .wa{position:relative;z-index:1;display:inline-flex;align-items:center;gap:7px;background:#25d366;color:#fff;font-weight:800;font-size:15px;border-radius:99px;padding:8px 16px 8px 12px;text-decoration:none;transition:.15s}
+.pgrado8 .materia .wa:hover{background:#1da851}
+.pgrado8 .materia .wa svg{width:20px;height:20px;fill:currentColor;flex:none}
+.pgrado8 .materia.pronto{border-top-style:dashed;background:transparent;box-shadow:none;border:2px dashed var(--line);border-top:8px dashed var(--line)}
+.pgrado8 .materia.pronto h2{color:var(--muted)}
+.pgrado8 .materia.pronto .ir{background:var(--line);color:var(--muted)}
+
+/* video tutorial */
+html:has(.pgrado8){scroll-behavior:smooth}
+.pgrado8 .hero .ver-video{display:inline-block;margin-top:22px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;font-weight:800;border-radius:99px;padding:9px 18px;font-size:15px;transition:.15s}
+.pgrado8 .hero .ver-video:hover{background:var(--gold);color:#1d2233;border-color:var(--gold)}
+
+/* nota para las familias */
+.pgrado8 .biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:16px;padding:6px 22px 10px;margin:10px 0 60px;position:relative}
+.pgrado8 .biblia:before{content:"🕊️";position:absolute;top:-18px;left:18px;font-size:26px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.pgrado8 .biblia p:first-child{margin-top:18px}
+/* enlace al staff de tutoras */
+.pgrado8 .staff-link{display:flex;align-items:center;gap:18px;background:#1d2233;color:#fff;text-decoration:none;border-radius:var(--radius);padding:20px 26px;margin:-20px 0 50px;box-shadow:0 10px 30px -18px rgba(30,35,60,.6);transition:.15s}
+.pgrado8 .staff-link:hover{transform:translateY(-3px);background:#2a3149}
+.pgrado8 .staff-link .ico{font-size:40px;line-height:1}
+.pgrado8 .staff-link .t{flex:1;color:#cfd5e6;font-size:15px}
+.pgrado8 .staff-link .t b{display:block;font-family:Fredoka,Nunito,sans-serif;font-weight:600;font-size:23px;color:#fff;line-height:1.25}
+.pgrado8 .staff-link .flecha{background:var(--gold);color:#1d2233;font-weight:800;font-size:22px;border-radius:50%;width:46px;height:46px;display:grid;place-items:center;flex:none}
+.pgrado8 footer{text-align:center;color:var(--muted);font-size:14px;padding:0 0 40px}
+
+@media (max-width:700px){
+  .pgrado8 .wrap{padding:0 16px}
+  .pgrado8 .hero{padding:48px 0 84px}
+  .pgrado8 .hero .deco{font-size:80px}
+  .pgrado8 .materias{grid-template-columns:1fr;gap:18px}
+  .pgrado8 .tutorial{padding:6px 18px 22px}
+}
+.pgrado8 .hero .marca{display:inline-flex;align-items:center;gap:8px;font-family:Fredoka,Nunito,sans-serif;font-weight:600;font-size:18px;color:#fff;text-decoration:none;margin-bottom:12px}
+.pgrado8 .hero .marca img{width:36px;height:36px}

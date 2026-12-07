@@ -1,2 +1,10 @@
-<h1>Educación Libre</h1>
-<p>Proyecto base de la migración. La portada llega en la fase 4.</p>
+<script lang="ts">
+	import Portada from '#lib/componentes/Portada.svelte';
+	import type { PageProps } from './$types';
+
+	let { data }: PageProps = $props();
+</script>
+
+<svelte:head><title>Educación Libre</title></svelte:head>
+
+<Portada niveles={data.niveles} totalMaterias={data.totalMaterias} />

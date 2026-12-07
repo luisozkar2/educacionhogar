@@ -1,0 +1,127 @@
+{
+	"niveles": [
+		{
+			"id": "primaria",
+			"icono": "🎒",
+			"color": "#e8590c",
+			"colorSuave": "#fff0e6",
+			"resumen": "2.º, 4.º, 5.º, 6.º y 7.º grado",
+			"subtituloPanel": "Elegí el grado y entrá a sus materias"
+		},
+		{
+			"id": "secundaria",
+			"icono": "🎓",
+			"color": "#2f6fd6",
+			"colorSuave": "#e7effd",
+			"resumen": "8.º grado · 1.º año NES",
+			"subtituloPanel": "1.º año NES"
+		}
+	],
+	"grados": [
+		{
+			"id": "segundo",
+			"nivelId": "primaria",
+			"icono": "🐣",
+			"color": "#e64980",
+			"colorSuave": "#fff0f6",
+			"subnivel": null,
+			"portadaHtml": "Guiado por los NAP y el Diseño Curricular, con <em>Yo amo aprender 2</em> como libro principal y un inglés explicado en español para la familia.",
+			"materiasPortada": [
+				"Lengua",
+				"Matemática",
+				"Conocimiento del Mundo",
+				"Inglés"
+			],
+			"datoPortada": "32 semanas · 8 evaluaciones por materia"
+		},
+		{
+			"id": "cuarto",
+			"nivelId": "primaria",
+			"icono": "🚀",
+			"color": "#0c8599",
+			"colorSuave": "#e3fafc",
+			"subnivel": null,
+			"portadaHtml": "Guiado por los NAP y el Diseño Curricular, con <em>Polimanual Miniaturas 4</em> (libros y carpetas) y <em>Yo amo aprender 4</em>, y un circuito de lectura con Narnia y misioneros.",
+			"materiasPortada": [
+				"Lengua",
+				"Matemática",
+				"Ciencias Sociales",
+				"Ciencias Naturales",
+				"Inglés"
+			],
+			"datoPortada": "32 semanas · 8 evaluaciones por materia"
+		},
+		{
+			"id": "quinto",
+			"nivelId": "primaria",
+			"icono": "🎒",
+			"color": "#7048e8",
+			"colorSuave": "#f0ebff",
+			"subnivel": null,
+			"portadaHtml": "Guiado por los NAP y el Diseño Curricular, con <em>Polimanual Miniaturas 5</em> (libros y carpetas) y <em>Yo amo aprender 5</em>, un circuito de lectura con Narnia y misioneros, e Inglés con manual y cuadernillo propios.",
+			"materiasPortada": [
+				"Lengua",
+				"Matemática",
+				"Ciencias Sociales",
+				"Ciencias Naturales",
+				"Inglés"
+			],
+			"datoPortada": "32 semanas · 8 evaluaciones por materia"
+		},
+		{
+			"id": "sexto",
+			"nivelId": "primaria",
+			"icono": "🔭",
+			"color": "#e8590c",
+			"colorSuave": "#fff0e6",
+			"subnivel": null,
+			"portadaHtml": "Guiado por los NAP y el Diseño Curricular, con <em>Yo amo aprender 6</em> como libro principal.",
+			"materiasPortada": [
+				"Lengua",
+				"Matemática",
+				"Ciencias Sociales",
+				"Ciencias Naturales",
+				"Inglés"
+			],
+			"datoPortada": "32 semanas · 8 evaluaciones por materia"
+		},
+		{
+			"id": "septimo",
+			"nivelId": "primaria",
+			"icono": "🧭",
+			"color": "#2b8a3e",
+			"colorSuave": "#ebfbee",
+			"subnivel": null,
+			"portadaHtml": "Guiado por los NAP y el Diseño Curricular, con <em>Yo amo aprender 7</em> como libro principal.",
+			"materiasPortada": [
+				"Lengua",
+				"Matemática",
+				"Ciencias Sociales",
+				"Ciencias Naturales",
+				"Inglés"
+			],
+			"datoPortada": "32 semanas · 8 evaluaciones por materia"
+		},
+		{
+			"id": "octavo",
+			"nivelId": "secundaria",
+			"icono": "📚",
+			"color": "#2f6fd6",
+			"colorSuave": "#e7effd",
+			"subnivel": "1.º año NES",
+			"portadaHtml": "Basado en la NES de la Ciudad de Buenos Aires, con tutoras que acompañan cada materia.",
+			"materiasPortada": [
+				"Historia",
+				"Geografía",
+				"FEC",
+				"Lengua",
+				"Matemática",
+				"Biología",
+				"Música",
+				"Arte",
+				"Inglés"
+			],
+			"datoPortada": "9 materias · staff de tutoras"
+		}
+	]
+}

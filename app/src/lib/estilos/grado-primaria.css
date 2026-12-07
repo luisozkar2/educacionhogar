@@ -1,0 +1,27 @@
+/* Generado por scripts/extraer_estilos.ts desde generar.py (pagina_grado). No editar a mano. Raíz: .pgrado */
+.pgrado,.pgrado *{box-sizing:border-box}
+body:has(.pgrado){margin:0;background:#fffaf2;color:#1f2330;font:18px/1.6 Nunito,system-ui,sans-serif}
+.pgrado h1,.pgrado h2{font-family:Fredoka,Nunito,sans-serif;line-height:1.15}
+.pgrado .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.pgrado .hero{background:radial-gradient(circle at 12% 88%,rgba(255,135,135,.55) 0,transparent 38%),radial-gradient(circle at 88% 15%,rgba(116,192,252,.6) 0,transparent 42%),linear-gradient(135deg,#5f3dc4,#7048e8 45%,#339af0);color:#fff;padding:44px 0 110px;position:relative;overflow:hidden}
+.pgrado .hero .marca{display:inline-flex;align-items:center;gap:8px;font-family:Fredoka,Nunito,sans-serif;font-weight:600;font-size:18px;color:#fff;text-decoration:none;margin-bottom:10px}
+.pgrado .hero .marca img{width:36px;height:36px}
+.pgrado .hero .volver{color:#e7e3ff;text-decoration:none;font-weight:800;font-size:15px}
+.pgrado .hero .chip{display:inline-block;background:#ffd43b;color:#25205e;font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin-top:18px}
+.pgrado .hero h1{font-size:clamp(38px,6.5vw,66px);margin:.3em 0 .1em}
+.pgrado .hero p{font-size:20px;color:#f1efff;max-width:680px;margin:0}
+.pgrado .hero .deco{position:absolute;right:-10px;top:-10px;font-size:120px;opacity:.35;letter-spacing:-18px}
+.pgrado .hero p.fuentes{display:inline-block;margin-top:14px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:8px 16px;font-size:16px;font-weight:700;color:#fff}
+.pgrado .materias{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin:-70px 0 40px;position:relative}
+.pgrado .materia{display:flex;flex-direction:column;background:#fff;border-radius:28px;border-top:12px solid var(--c);padding:22px 24px 24px;text-decoration:none;color:inherit;box-shadow:0 2px 0 #eee3d0,0 14px 30px -18px rgba(40,30,90,.45);transition:.15s}
+.pgrado a.materia:hover{transform:translateY(-5px) rotate(-.4deg)}
+.pgrado .materia .ico{font-size:52px;line-height:1}
+.pgrado .materia h2{font-size:30px;margin:12px 0 6px;color:var(--c)}
+.pgrado .materia .desc{flex:1;margin:0 0 18px;font-size:16px}
+.pgrado .materia .ir{align-self:flex-start;background:var(--c);color:#fff;font-weight:800;border-radius:99px;padding:10px 20px}
+.pgrado .materia.pronto{opacity:.6;box-shadow:none;border:3px dashed #e6dccb;border-top:12px dashed #e6dccb}
+.pgrado .materia.pronto h2{color:#868e96}.pgrado .materia.pronto .ir{background:#dee2e6;color:#495057}
+.pgrado .nota{background:#fff9db;border:2px solid #fcc419;border-radius:20px;padding:16px 22px;margin:0 0 50px}
+.pgrado footer{text-align:center;color:#868e96;font-size:14px;padding:0 0 40px}
+.pgrado footer a{color:#5f3dc4;font-weight:700}
+@media (max-width:700px){.pgrado .wrap{padding:0 16px}.pgrado .materias{grid-template-columns:1fr}.pgrado .hero .deco{font-size:80px}}

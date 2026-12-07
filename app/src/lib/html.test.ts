@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { escapar, limpiar } from './html';
+import { escapar, limpiar, preparar } from './html';
 
 describe('limpiar (sanitización con lista blanca)', () => {
 	it('conserva el formato inline de las planificaciones', () => {
@@ -40,6 +40,14 @@ describe('limpiar (sanitización con lista blanca)', () => {
 			'<table><colgroup><col style="width:50%" /></colgroup><tbody><tr class="odd"><td>a</td></tr></tbody></table><ol type="a"><li>x</li></ol>';
 		expect(limpiar(h)).toContain('<col style="width:50%" />');
 		expect(limpiar(h)).toContain('<ol type="a">');
+	});
+
+	it('prepara las miniaturas de video para carga diferida', () => {
+		const r = preparar(
+			'<p><a class="video" href="https://www.youtube.com/watch?v=w6A5VY_cf7w" target="_blank" rel="noopener"><span class="vthumb" style="background-image:url(https://img.youtube.com/vi/w6A5VY_cf7w/mqdefault.jpg)"><b>▶</b></span><span class="vtxt" data-url="https://www.youtube.com/watch?v=w6A5VY_cf7w"><small>Canal</small>Título</span></a></p>'
+		);
+		expect(r).toContain('<span class="vthumb" data-yt="w6A5VY_cf7w"><b>▶</b></span>');
+		expect(r).not.toContain('style=');
 	});
 
 	it('devuelve vacío para null', () => {

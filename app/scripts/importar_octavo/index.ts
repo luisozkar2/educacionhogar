@@ -143,6 +143,7 @@ export function sqlOctavo(r: ResultadoOctavo): string {
 				deco: m.deco,
 				stats: m.stats,
 				palabra_semana: m.palabraSemana,
+				cuadro_anchos: m.cuadroAnchos,
 				stats_tarjeta: Object.entries(t.stats).map(([texto, n]) => ({ n: String(n), texto })),
 				descripcion: t.desc,
 				color: t.color,

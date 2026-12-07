@@ -1,6 +1,6 @@
 /**
  * Carga los datos de semilla en la D1 local (.wrangler/state), en este orden:
- *   seed/primaria.sql · seed/octavo.sql · seed/usuarios_dev.sql
+ *   seed/primaria.sql · seed/octavo.sql · seed/portada.sql · seed/usuarios_dev.sql
  * Los archivos se generan con `npm run importar:primaria`, `npm run importar:octavo` y scripts/seed_usuarios.ts.
  * Uso: npm run db:seed:local [-- --remoto]   (el modo remoto lo corre el administrador, no la CI)
  */
@@ -9,7 +9,7 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 const remoto = process.argv.includes('--remoto');
-const ORDEN = ['primaria.sql', 'octavo.sql', 'usuarios_dev.sql'];
+const ORDEN = ['primaria.sql', 'octavo.sql', 'portada.sql', 'usuarios_dev.sql'];
 const raiz = join(import.meta.dirname, '..');
 
 if (!remoto && existsSync(join(raiz, 'scripts', 'seed_usuarios.ts'))) {

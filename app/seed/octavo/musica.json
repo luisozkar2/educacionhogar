@@ -1,6 +1,7 @@
 {
  "clave": "musica",
  "palabraSemana": "Semana",
+ "cuadroAnchos": null,
  "titulo": "Música 1",
  "icono": "🎵",
  "nombreLogo": "Música 1",
@@ -60,7 +61,7 @@
    "urlExterna": null,
    "etiqueta": "Plan",
    "tituloHtml": "Plan de estudio de Música · 1.º año",
-   "detalle": "Documento de Word · 49 KB"
+   "detalle": null
   }
  ],
  "unidades": [
@@ -126,6 +127,7 @@
      "1 Reyes 19:11-12 · Salmo 46:10 · Eclesiastés 3:7"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s1",
@@ -180,6 +182,7 @@
      "Juan 10:27 · Salmo 33:3"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s2",
@@ -254,6 +257,7 @@
      "Salmo 150:3-5 · Génesis 4:21 · HM 1, p. 4"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s3",
@@ -315,6 +319,7 @@
      "Éxodo 31:3 · Colosenses 3:17"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s4",
@@ -376,6 +381,7 @@
      "Génesis 8:22 · Eclesiastés 3:1"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s5",
@@ -437,6 +443,7 @@
      "Amós 3:3 · Gálatas 5:25"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s6",
@@ -498,6 +505,7 @@
      "Salmo 136 · Salmo 150"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s7",
@@ -566,6 +574,7 @@
      "Romanos 15:5-6 · Mateo 11:28"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s8",
@@ -634,6 +643,7 @@
      "1 Samuel 16:23 · Filipenses 4:8"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s9",
@@ -688,6 +698,7 @@
      "1 Corintios 11:1"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s10",
@@ -742,6 +753,7 @@
      "Apocalipsis 5:9 · Salmo 96:1 · HM 1, p. 6"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s11",
@@ -796,6 +808,7 @@
      "Colosenses 3:16 · Efesios 5:19"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "teoria-s12",

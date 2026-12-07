@@ -1,6 +1,7 @@
 {
  "clave": "biologia",
  "palabraSemana": "Semana",
+ "cuadroAnchos": null,
  "titulo": "Biología 1",
  "icono": "🧬",
  "nombreLogo": "Biología 1",
@@ -67,7 +68,7 @@
    "urlExterna": null,
    "etiqueta": "Planificación",
    "tituloHtml": "Planificación anual de Biología: 30 semanas",
-   "detalle": "Documento de Word · 43 KB"
+   "detalle": null
   }
  ],
  "unidades": [
@@ -137,6 +138,7 @@
      "Génesis 1:11-25 · Salmo 104:24 · HM 1, p. 1"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s1",
@@ -209,6 +211,7 @@
      "Génesis 6-9 · 2 Pedro 3:3-6 · HM 1, p. 5"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s2",
@@ -281,6 +284,7 @@
      "Génesis 2:19-20 · Proverbios 25:2"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s3",
@@ -353,6 +357,7 @@
      "Génesis 1:24-25 · Job 12:7-10"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s4",
@@ -425,6 +430,7 @@
      "Romanos 1:20 · Génesis 1:27 · HM 1, p. 2"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s5",
@@ -497,6 +503,7 @@
      "Mateo 6:26 · Génesis 30:37-43"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s6",
@@ -569,6 +576,7 @@
      "Job 38:4 · Isaías 40:8"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s7",
@@ -641,6 +649,7 @@
      "Hechos 17:26 · Génesis 1:25"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s8",
@@ -713,6 +722,7 @@
      "Salmo 104:24-27"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s9",
@@ -785,6 +795,7 @@
      "Génesis 1:22 · Génesis 8:17"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s10",
@@ -857,6 +868,7 @@
      "Génesis 7:1-3 · Génesis 11:8-9 · HM 1, pp. 5-6"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s11",
@@ -929,6 +941,7 @@
      "Génesis 2:7 · Hechos 17:25 · Colosenses 1:17"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s12",
@@ -1001,6 +1014,7 @@
      "1 Corintios 12:12-21"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s13",
@@ -1073,6 +1087,7 @@
      "Salmo 139:14 · Proverbios 25:2"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s14",
@@ -1145,6 +1160,7 @@
      "Génesis 1:31 · Colosenses 1:16"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s15",
@@ -1217,6 +1233,7 @@
      "Proverbios 4:23"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s16",
@@ -1289,6 +1306,7 @@
      "Salmo 119:11 · Salmo 139:16"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s17",
@@ -1361,6 +1379,7 @@
      "1 Corintios 12:21 · Isaías 40:29"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s18",
@@ -1433,6 +1452,7 @@
      "Romanos 12:2 · Gálatas 6:2"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s19",
@@ -1505,6 +1525,7 @@
      "Mateo 4:4 · Juan 6:35"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s20",
@@ -1577,6 +1598,7 @@
      "Génesis 1:3,11-12,29 · Juan 8:12"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s21",
@@ -1649,6 +1671,7 @@
      "Job 33:4 · Salmo 150:6"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s22",
@@ -1721,6 +1744,7 @@
      "1 Corintios 6:19-20"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s23",
@@ -1793,6 +1817,7 @@
      "1 Corintios 10:31 · Daniel 1:8-15 · 1 Samuel 16:7"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s24",
@@ -1865,6 +1890,7 @@
      "Salmo 139:16 · Jeremías 1:5 · HM 1, p. 3"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s25",
@@ -1937,6 +1963,7 @@
      "Deuteronomio 17:18 · Salmo 12:6"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s26",
@@ -2009,6 +2036,7 @@
      "Hechos 17:26 · Romanos 8:22 · Génesis 1:27"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s27",
@@ -2081,6 +2109,7 @@
      "Eclesiastés 3:1-2 · 2 Corintios 4:16"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s28",
@@ -2153,6 +2182,7 @@
      "Génesis 1:27-28 · Salmo 139:13"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s29",
@@ -2225,6 +2255,7 @@
      "Génesis 1:11-12 · Gálatas 6:7 · Salmo 104:24"
     ]
    ],
+   "anchos": null,
    "secciones": [
     {
      "ancla": "para-leer-s30",

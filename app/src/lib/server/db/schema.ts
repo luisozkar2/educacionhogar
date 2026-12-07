@@ -26,7 +26,13 @@ const ahora = sql`(cast(unixepoch('subsecond') * 1000 as integer))`;
 export const nivel = sqliteTable('nivel', {
 	id: text('id').primaryKey(), // 'primaria' | 'secundaria'
 	nombre: text('nombre').notNull(),
-	orden: integer('orden').notNull()
+	orden: integer('orden').notNull(),
+	// Botón desplegable de la portada (planificaciones/index.html)
+	icono: text('icono'),
+	color: text('color'),
+	colorSuave: text('color_suave'),
+	resumen: text('resumen'), // '2.º, 4.º, 5.º, 6.º y 7.º grado'
+	subtituloPanel: text('subtitulo_panel') // 'Elegí el grado y entrá a sus materias'
 });
 
 export const grado = sqliteTable('grado', {
@@ -42,7 +48,15 @@ export const grado = sqliteTable('grado', {
 	cuaderno: text('cuaderno').notNull().default('carpeta'), // 'carpeta' | 'cuaderno' (2.º)
 	notasHtml: text('notas_html'), // notas bibliográficas por defecto (NOTAS_DEF)
 	bib: text('bib'), // prefijo de la bibliografía en R2: 'bibliografia/primaria/quinto/'
-	paginaHtml: text('pagina_html') // texto extra de la página del grado (8.º: encabezado e indicaciones)
+	paginaHtml: text('pagina_html'), // texto extra de la página del grado (8.º: encabezado e indicaciones)
+	// Tarjeta del grado en la portada (planificaciones/index.html)
+	icono: text('icono'),
+	color: text('color'),
+	colorSuave: text('color_suave'),
+	subnivel: text('subnivel'), // '1.º año NES'
+	portadaHtml: text('portada_html'), // párrafo descriptivo
+	materiasPortada: text('materias_portada', { mode: 'json' }).$type<string[]>(), // nombres cortos de la lista
+	datoPortada: text('dato_portada') // '32 semanas · 8 evaluaciones por materia'
 });
 
 export const materia = sqliteTable(
@@ -69,6 +83,7 @@ export const materia = sqliteTable(
 		stats: json<{ n: string; texto: string }[]>('stats'), // números de la portada de la materia
 		statsTarjeta: json<{ n: string; texto: string }[]>('stats_tarjeta'), // números de la tarjeta (8.º)
 		palabraSemana: text('palabra_semana').notNull().default('Semana'), // 'Week' en Inglés de 8.º
+		cuadroAnchos: json<string[]>('cuadro_anchos'), // 8.º: anchos del <colgroup> del cuadro semanal (null = sin colgroup)
 		descripcion: text('descripcion'), // texto de la tarjeta en la página del grado
 		color: text('color'), // color de la tarjeta
 		colorSuave: text('color_suave'),

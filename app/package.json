@@ -24,7 +24,9 @@
 		"db:seed:local": "tsx scripts/seed_local.ts",
 		"r2:seed:local": "tsx scripts/r2_seed_local.ts",
 		"importar:primaria": "python -I scripts/exportar_primaria.py && tsx scripts/seed_primaria.ts",
-		"importar:octavo": "tsx scripts/importar_octavo/index.ts"
+		"importar:octavo": "tsx scripts/importar_octavo/index.ts",
+		"importar:portada": "tsx scripts/importar_portada.ts",
+		"comparar": "tsx scripts/comparar.ts"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
@@ -40,6 +42,7 @@
 		"eslint-plugin-svelte": "^3.24.1",
 		"globals": "^17.14.0",
 		"linkedom": "^0.18.15",
+		"playwright-core": "^1.65.2",
 		"prettier": "^3.10.1",
 		"prettier-plugin-svelte": "^4.1.1",
 		"svelte": "^5.57.3",

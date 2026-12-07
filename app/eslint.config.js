@@ -10,7 +10,8 @@ const gitignorePath = path.resolve(import.meta.dirname, '.gitignore');
 
 export default defineConfig(
 	includeIgnoreFile(gitignorePath),
-	{ ignores: ['worker-configuration.d.ts', 'seed/', 'drizzle/'] },
+	// static/js: JS chico del navegador que se sirve tal cual (las páginas de contenido no hidratan)
+	{ ignores: ['worker-configuration.d.ts', 'seed/', 'drizzle/', 'static/'] },
 	js.configs.recommended,
 	ts.configs.recommendedTypeChecked,
 	svelte.configs.recommended,
@@ -38,8 +39,15 @@ export default defineConfig(
 		}
 	},
 	{
-		// Override or add rule settings here, such as:
-		// 'svelte/button-has-type': 'error'
-		rules: {}
+		rules: {
+			// La app no usa `paths.base` y las páginas de contenido se renderizan solo en el servidor;
+			// la mayoría de los enlaces vienen armados desde D1. resolve() no agrega nada acá.
+			'svelte/no-navigation-without-resolve': 'off',
+			// `{ descartado: _x, ...resto }` para sacar una propiedad
+			'@typescript-eslint/no-unused-vars': [
+				'error',
+				{ varsIgnorePattern: '^_', argsIgnorePattern: '^_' }
+			]
+		}
 	}
 );

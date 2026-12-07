@@ -1,0 +1,163 @@
+/* Generado por scripts/extraer_estilos.ts desde planificaciones/index.html. No editar a mano. Raíz: .portada */
+:root:has(.portada){
+  --bg:#f6f3ee; --card:#fff; --ink:#1f2330; --muted:#5d6475; --line:#e6e1d8;
+  --acc:#2f6fd6; --gold:#f2b632; --dark:#1d2233; --biblia:#fff8e1; --biblia-b:#e8b923;
+  --radius:22px;
+}
+.portada,.portada *{box-sizing:border-box}
+html:has(.portada){scroll-behavior:smooth}
+body:has(.portada){margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Nunito,system-ui,sans-serif}
+.portada h1,.portada h2,.portada h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.18}
+.portada .wrap{max-width:1060px;margin:0 auto;padding:0 28px}
+
+/* menú superior */
+.portada .menu{position:sticky;top:0;z-index:10;background:rgba(29,34,51,.94);backdrop-filter:blur(6px)}
+.portada .menu .wrap{display:flex;align-items:center;gap:6px;height:56px;overflow-x:auto;scrollbar-width:none}
+.portada .menu .wrap::-webkit-scrollbar{display:none}
+.portada .menu .marca{display:flex;align-items:center;gap:8px;font-family:Fredoka;font-weight:600;color:#fff;text-decoration:none;font-size:19px;margin-right:auto;white-space:nowrap}
+.portada .menu .marca img{width:34px;height:34px}
+.portada .menu a.it{color:#cfd5e6;text-decoration:none;font-weight:700;font-size:14.5px;padding:6px 12px;border-radius:99px;white-space:nowrap;transition:.15s}
+.portada .menu a.it:hover{background:rgba(255,255,255,.1);color:#fff}
+.portada .menu a.entrar{background:var(--gold);color:var(--dark)}
+.portada .menu a.entrar:hover{background:#ffc94d;color:var(--dark)}
+
+/* portada */
+.portada .hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:70px 0 130px;position:relative;overflow:hidden}
+.portada .hero .deco{position:absolute;right:-40px;top:-20px;width:380px;opacity:.12;user-select:none;pointer-events:none}
+.portada .hero .deco-emo{position:absolute;right:-10px;bottom:120px;font-size:120px;line-height:1;opacity:.16;letter-spacing:-18px;user-select:none;pointer-events:none}
+.portada .hero .chip{display:inline-block;background:var(--gold);color:var(--dark);font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.portada .hero h1{font-size:clamp(38px,6.5vw,66px);margin:.3em 0 .1em;max-width:780px;display:flex;align-items:center;gap:.25em}
+.portada .hero h1 img{width:1.35em;height:1.35em;flex:none}
+.portada .hero .bajada{font-family:Fredoka;font-weight:500;font-size:clamp(21px,2.8vw,28px);color:var(--gold);margin:0 0 .6em}
+.portada .hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
+.portada .hero .botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.portada .btn{display:inline-block;font-weight:800;font-size:16px;border-radius:99px;padding:11px 22px;text-decoration:none;transition:.15s}
+.portada .btn.oro{background:var(--gold);color:var(--dark)}
+.portada .btn.oro:hover{background:#ffc94d}
+.portada .btn.claro{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);color:#fff}
+.portada .btn.claro:hover{background:rgba(255,255,255,.2)}
+
+/* números */
+.portada .numeros{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-radius:var(--radius);margin:-70px 0 0;position:relative;box-shadow:0 2px 0 var(--line),0 14px 30px -18px rgba(30,30,60,.5)}
+.portada .numeros div{text-align:center;padding:22px 10px}
+.portada .numeros div+div{border-left:2px solid var(--line)}
+.portada .numeros b{display:block;font-family:Fredoka;font-size:42px;line-height:1;color:var(--acc)}
+.portada .numeros span{font-size:14px;font-weight:700;color:var(--muted)}
+
+/* secciones */
+.portada section.bloque{padding:70px 0 0}
+.portada .titulo{max-width:680px;margin-bottom:28px}
+.portada .titulo .eti{font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.portada .titulo h2{font-size:clamp(30px,4vw,40px);margin:4px 0 8px}
+.portada .titulo p{margin:0;color:var(--muted);font-size:18px}
+
+/* tarjetas genéricas */
+.portada .grilla{display:grid;gap:22px}
+.portada .g3{grid-template-columns:repeat(3,1fr)}
+.portada .g2{grid-template-columns:repeat(2,1fr)}
+.portada .tarjeta{background:var(--card);border-radius:var(--radius);border-top:8px solid var(--c,var(--acc));padding:22px 24px 24px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35)}
+.portada .tarjeta .ico{font-size:40px;line-height:1}
+.portada .tarjeta h3{font-size:23px;margin:12px 0 6px;color:var(--c,var(--ink))}
+.portada .tarjeta p{margin:0;font-size:16px;color:var(--muted)}
+
+/* niveles (los enlaces a cada grado) */
+.portada .grado{display:flex;flex-direction:column;background:var(--card);border-radius:var(--radius);border-top:12px solid var(--c);padding:24px 26px 26px;text-decoration:none;color:inherit;box-shadow:0 2px 0 var(--line),0 14px 30px -18px rgba(30,30,60,.5);transition:.15s}
+.portada .grado:hover{transform:translateY(-5px)}
+.portada .grado .cab{display:flex;align-items:center;gap:14px}
+.portada .grado .ico{font-size:50px;line-height:1}
+.portada .grado .nivel{font-weight:800;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--c)}
+.portada .grado h3{font-size:30px;margin:0}
+.portada .grado .para{margin:14px 0 12px;font-size:16px;color:var(--muted)}
+.portada .grado ul{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-wrap:wrap;gap:8px;flex:1;align-content:flex-start}
+.portada .grado li{background:var(--cs);color:var(--c);font-weight:700;font-size:14px;border-radius:10px;padding:4px 11px}
+.portada .grado .pie{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.portada .grado .dato{font-size:14px;font-weight:700;color:var(--muted)}
+.portada .grados .grado{padding:22px 22px 24px}
+.portada .etapa{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:28px;margin:40px 0 18px;padding-bottom:10px;border-bottom:4px solid var(--c);color:var(--c)}
+.portada .etapa{margin-top:34px}
+.portada .etapa-btn{display:flex;align-items:center;gap:18px;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:var(--card);border:0;border-radius:var(--radius);border-top:12px solid var(--c);padding:26px 28px;box-shadow:0 2px 0 var(--line),0 14px 30px -18px rgba(30,30,60,.5);transition:.15s}
+.portada .etapa-btn:hover{transform:translateY(-4px)}
+.portada .etapa-btn:focus-visible{outline:4px solid var(--c);outline-offset:3px}
+.portada .etapa-btn .ico{font-size:56px;line-height:1}
+.portada .etapa-btn .txt{flex:1;display:flex;flex-direction:column}
+.portada .etapa-btn b{font-family:Fredoka,Nunito,sans-serif;font-size:34px;line-height:1.1;color:var(--c)}
+.portada .etapa-btn small{font-size:16px;font-weight:700;color:var(--muted);margin-top:4px}
+.portada .etapa-btn .flecha{background:var(--c);color:#fff;font-weight:800;border-radius:99px;width:46px;height:46px;display:grid;place-items:center;font-size:22px;transition:transform .2s}
+.portada .etapa-btn[aria-expanded="true"]{background:var(--cs)}
+.portada .etapa-btn[aria-expanded="true"] .flecha{transform:rotate(180deg)}
+.portada .panel-etapa{scroll-margin-top:80px;animation:aparecer .25s ease-out}
+@keyframes aparecer{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.portada .etapa span{font-size:34px}
+.portada .etapa small{font-family:Nunito,system-ui,sans-serif;font-size:15px;font-weight:700;color:var(--muted)}
+.portada .grado .ir{background:var(--c);color:#fff;font-weight:800;border-radius:99px;padding:10px 22px}
+
+/* una semana por dentro */
+.portada .pasos{counter-reset:p;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.portada .paso{background:var(--card);border-radius:18px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start;box-shadow:0 2px 0 var(--line)}
+.portada .paso .ico{font-size:30px;line-height:1.1}
+.portada .paso b{display:block;font-family:Fredoka;font-weight:600;font-size:19px}
+.portada .paso span{font-size:15px;color:var(--muted)}
+
+/* video tutorial (dentro de «Cómo trabajamos») */
+.portada .tutorial{background:var(--card);border-radius:var(--radius);border-top:8px solid var(--gold);padding:8px 34px 28px;margin-top:28px;box-shadow:0 2px 0 var(--line),0 10px 30px -18px rgba(30,35,60,.35);scroll-margin-top:80px}
+.portada .tutorial h3{font-family:Fredoka;font-weight:600;font-size:26px;margin:22px 0 4px}
+.portada .tutorial p{margin:0 0 16px;color:var(--muted)}
+.portada .tutorial video{display:block;width:100%;border-radius:14px;background:var(--dark);aspect-ratio:16/9}
+.portada .tutorial .bajar{display:inline-block;margin-top:14px;font-weight:800;font-size:15px;color:var(--acc);text-decoration:none}
+.portada .tutorial .bajar:hover{text-decoration:underline}
+@media (max-width:640px){.portada .tutorial{padding:4px 16px 20px}}
+
+/* mirada bíblica */
+.portada .biblia{background:var(--biblia);border:2px solid var(--biblia-b);border-radius:var(--radius);padding:28px 30px;position:relative}
+.portada .biblia:before{content:"🕊️";position:absolute;top:-20px;left:22px;font-size:28px;background:var(--biblia);border-radius:50%;padding:0 6px}
+.portada .biblia h2{font-size:30px;margin:4px 0 8px}
+.portada .biblia > p{margin:0 0 20px;color:#5b4a14}
+.portada .anteojos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.portada .anteojos div{background:#fff;border-radius:16px;padding:14px 16px;border:1px solid #f0dc9a}
+.portada .anteojos b{display:block;font-family:Fredoka;font-weight:600;font-size:19px;color:#8a6a00}
+.portada .anteojos span{font-size:14.5px;color:var(--muted)}
+.portada .biblia .cita{margin:20px 0 0;font-style:italic;color:#5b4a14}
+
+/* acompañamiento */
+.portada .acomp{display:grid;grid-template-columns:1.2fr 1fr;gap:22px}
+.portada .oscura{background:var(--dark);color:#cfd5e6;border-radius:var(--radius);padding:28px 30px;display:flex;flex-direction:column}
+.portada .oscura h3{color:#fff;font-size:26px;margin:0 0 8px}
+.portada .oscura p{margin:0 0 18px}
+.portada .oscura .btn{align-self:flex-start;margin-top:auto}
+.portada .lista{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.portada .lista li{background:var(--card);border-radius:16px;padding:14px 18px;box-shadow:0 2px 0 var(--line);font-size:16px}
+.portada .lista li b{font-family:Fredoka;font-weight:600}
+
+/* preguntas frecuentes */
+.portada .faq details{background:var(--card);border-radius:16px;margin-bottom:12px;box-shadow:0 2px 0 var(--line)}
+.portada .faq summary{cursor:pointer;list-style:none;padding:16px 52px 16px 20px;font-weight:800;position:relative}
+.portada .faq summary::-webkit-details-marker{display:none}
+.portada .faq summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-family:Fredoka;font-size:26px;color:var(--acc)}
+.portada .faq details[open] summary:after{content:"−"}
+.portada .faq details p{margin:0;padding:0 20px 18px;color:var(--muted);font-size:16px}
+
+/* cierre */
+.portada .cierre{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;border-radius:var(--radius);padding:38px 34px;margin:70px 0 40px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.portada .cierre h2{margin:0 0 4px;font-size:30px}
+.portada .cierre p{margin:0;color:#d6dcf0}
+.portada footer{text-align:center;color:#868e96;font-size:14px;padding:0 0 40px}
+.portada footer a{color:var(--acc);font-weight:700}
+
+@media (max-width:860px){
+  .portada .g3,.portada .pasos{grid-template-columns:1fr 1fr}
+  .portada .anteojos{grid-template-columns:1fr 1fr}
+  .portada .acomp{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .portada .wrap{padding:0 16px}
+  .portada .hero{padding:48px 0 110px}
+  .portada .hero .deco{display:none}
+  .portada .hero .deco-emo{font-size:80px;top:-10px;bottom:auto}
+  .portada .numeros{grid-template-columns:1fr 1fr}
+  .portada .numeros div:nth-child(3){border-left:0}
+  .portada .numeros div:nth-child(n+3){border-top:2px solid var(--line)}
+  .portada .g3,.portada .g2,.portada .pasos,.portada .anteojos{grid-template-columns:1fr}
+  .portada .biblia,.portada .oscura{padding:24px 20px}
+  .portada .cierre{padding:30px 22px}
+  .portada section.bloque{padding-top:54px}
+}

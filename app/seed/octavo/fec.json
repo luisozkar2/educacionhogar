@@ -1,6 +1,10 @@
 {
  "clave": "fec",
  "palabraSemana": "Semana",
+ "cuadroAnchos": [
+  "50%",
+  "50%"
+ ],
  "titulo": "FEC 1",
  "icono": "⚖️",
  "nombreLogo": "FEC 1",
@@ -212,6 +216,10 @@
      "Mapa conceptual + lectura guiada del Preámbulo"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer",
@@ -296,6 +304,10 @@
      "<strong>Tipo de actividad</strong>",
      "Organigrama ilustrado + “¿A quién le corresponde?”"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -382,6 +394,10 @@
      "Investigación + proyecto: “Armamos una organización para mi\r\nbarrio”"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-2",
@@ -466,6 +482,10 @@
      "<strong>Tipo de actividad</strong>",
      "Línea de tiempo + cuadro “Lo que dice la Constitución / Lo que hizo\r\nla dictadura”"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -552,6 +572,10 @@
      "Investigación biográfica + carta"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-4",
@@ -636,6 +660,10 @@
      "<strong>Tipo de actividad</strong>",
      "Cuadro comparativo + “Clasificadores de normas” (juego en\r\ngrupos)"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -722,6 +750,10 @@
      "Collage “Mis derechos en mi vida diaria”"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-1",
@@ -806,6 +838,10 @@
      "<strong>Tipo de actividad</strong>",
      "Biografías de mujeres de la Biblia y mujeres cristianas + línea de\r\ntiempo"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -892,6 +928,10 @@
      "Maqueta o infografía de la pirámide jurídica + resolución de\r\ncasos"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-3",
@@ -976,6 +1016,10 @@
      "<strong>Tipo de actividad</strong>",
      "Entrevista familiar + mapa de la diversidad + collage"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -1062,6 +1106,10 @@
      "Investigación + entrevista + mural “Lo que estaba prohibido”"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-1",
@@ -1146,6 +1194,10 @@
      "<strong>Tipo de actividad</strong>",
      "Análisis de publicidades + “Detox de consumo” (diario de una\r\nsemana)"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -1232,6 +1284,10 @@
      "Cuadro “igualdad formal / igualdad real” + análisis de casos +\r\ndebate en familia"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer-3",
@@ -1316,6 +1372,10 @@
      "<strong>Tipo de actividad</strong>",
      "Proyecto: “Diseño una política pública”"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {
@@ -1402,6 +1462,10 @@
      "Collage comparativo “La belleza a través del tiempo” + cuadro de\r\nestereotipos"
     ]
    ],
+   "anchos": [
+    "50%",
+    "50%"
+   ],
    "secciones": [
     {
      "ancla": "para-leer",
@@ -1486,6 +1550,10 @@
      "<strong>Tipo de actividad</strong>",
      "“Detectives de retoques” + cuadro de tres columnas + carta"
     ]
+   ],
+   "anchos": [
+    "50%",
+    "50%"
    ],
    "secciones": [
     {

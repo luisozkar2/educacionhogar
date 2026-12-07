@@ -35,6 +35,8 @@ export interface SemanaOctavo {
 	titulo: string;
 	tituloMenu: string | null;
 	datos: [string, string][];
+	/** Anchos del <colgroup> del cuadro ('50%'…), o null si el cuadro no tiene colgroup. */
+	anchos: string[] | null;
 	secciones: SeccionOctavo[];
 	biblia: {
 		ref: string | null;
@@ -76,6 +78,7 @@ export interface DescargaOctavo {
 export interface MateriaOctavo {
 	clave: string;
 	palabraSemana: string;
+	cuadroAnchos: string[] | null;
 	titulo: string; // texto de #mtop sin el ícono
 	icono: string;
 	nombreLogo: string;
@@ -215,7 +218,10 @@ function descargas(
 		// detalle: el <small> sin el formato y el tamaño, que se recalculan («PDF · 90 MB», «· en el sitio oficial»)
 		const detalle =
 			(small?.innerHTML ?? '')
-				.replace(/(^|\s*·\s*)(PDF|DOCX?|Word|JPG|PNG|ZIP)\s*·\s*[\d.,]+\s*[KMG]B\s*$/i, '')
+				.replace(
+					/(^|\s*·\s*)(PDF|DOCX?|Documento de Word|Word|JPG|PNG|ZIP)\s*·\s*[\d.,]+\s*[KMG]B\s*$/i,
+					''
+				)
 				.replace(/(^|\s*·\s*)en el sitio oficial\s*$/, '')
 				.trim() || null;
 		const externo = /^https?:/.test(href);
@@ -350,9 +356,13 @@ export function parsearMateria(clave: string, html: string): MateriaOctavo {
 	const palabras = new Set(semanas.map((s) => s.palabra));
 	if (palabras.size > 1)
 		noMapeado.push(`semanas tituladas con palabras distintas: ${[...palabras].join(', ')}`);
+	const anchos = new Set(semanas.map((s) => JSON.stringify(s.anchos)));
+	if (anchos.size > 1)
+		noMapeado.push(`cuadros semanales con anchos distintos: ${[...anchos].join(' · ')}`);
 	return {
 		clave,
 		palabraSemana: semanas[0]?.palabra ?? 'Semana',
+		cuadroAnchos: semanas[0]?.anchos ?? null,
 		titulo: mtop.startsWith(icono) ? mtop.slice(icono.length).trim() : mtop,
 		icono,
 		nombreLogo: texto(logo?.querySelector('b')),
@@ -399,12 +409,18 @@ function parsearSemana(
 	const datos: [string, string][] = [];
 	const secciones: SeccionOctavo[] = [];
 	let tablaVista = false;
+	let anchos: string[] | null = null;
 	let filaBiblia: string | null = null;
 
 	for (const hijo of sec.children) {
 		if (hijo.tagName === 'H2') continue;
 		if (hijo.tagName === 'TABLE' && !tablaVista) {
 			tablaVista = true;
+			const cols = [...hijo.querySelectorAll(':scope > colgroup > col')];
+			if (cols.length)
+				anchos = cols.map(
+					(c) => /width:\s*([^;]+)/.exec(c.getAttribute('style') ?? '')?.[1]?.trim() ?? ''
+				);
 			for (const tr of hijo.querySelectorAll('tbody > tr')) {
 				const [a, b, ...resto] = [...tr.children];
 				if (!a || !b || resto.length)
@@ -443,6 +459,7 @@ function parsearSemana(
 		titulo,
 		tituloMenu: tituloMenu === titulo ? null : tituloMenu,
 		datos,
+		anchos,
 		secciones,
 		biblia: biblia(sec, filaBiblia)
 	};

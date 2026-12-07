@@ -106,6 +106,18 @@ export function limpiar(html: string | null | undefined): string {
 	return sanitizeHtml(html, OPCIONES);
 }
 
+/**
+ * HTML listo para mostrar: sanitizado y con las miniaturas de video preparadas para carga diferida
+ * (el `style="background-image:…"` original se descarta al sanitizar; el id de YouTube queda en `data-yt`
+ * y la acción `plataforma` del cliente pone la miniatura cuando el video entra en pantalla).
+ */
+export function preparar(html: string | null | undefined): string {
+	return limpiar(html).replace(
+		/(<a class="video" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})"[^>]*>)<span class="vthumb">/g,
+		'$1<span class="vthumb" data-yt="$2">'
+	);
+}
+
 /** Escapa texto plano para interpolarlo en HTML. */
 export function escapar(texto: string): string {
 	return texto.replace(
