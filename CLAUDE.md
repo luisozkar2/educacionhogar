@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Qué hay en esta carpeta
 
-Carpeta de trabajo del proyecto «Educación en el Hogar» (www.educacionhogar.com.ar): planificaciones anuales para familias que educan en casa, con mirada cristiana. Todo el contenido está en español rioplatense con voseo («fijate», «armá»); mantené ese tono.
+Carpeta de trabajo del proyecto «Educación Libre» (antes «Educación en el Hogar»; www.educacionhogar.com.ar): planificaciones anuales para familias que educan en casa, con mirada cristiana. Todo el contenido está en español rioplatense con voseo («fijate», «armá»); mantené ese tono.
 
 Es **un solo repositorio**: `C:\wks_homeschool\educacionhogar\` → `github.com/luisozkar2/educacionhogar` (privado), rama `master`.
 

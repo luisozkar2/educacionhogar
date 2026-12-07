@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Qué es esta carpeta
 
-Sitio estático «Educación en el Hogar» (www.educacionhogar.com.ar) con planificaciones anuales para familias que educan en casa, con mirada cristiana. Hoy tiene **2.º, 4.º, 5.º, 6.º y 7.º grado de primaria** y **8.º grado (1.º año de la NES, CABA)**. Es la carpeta `planificaciones/` del repositorio `educacionhogar` (ver el `CLAUDE.md` de la raíz) y se publica en Cloudflare Pages.
+Sitio estático «Educación Libre» (antes «Educación en el Hogar»; www.educacionhogar.com.ar) con planificaciones anuales para familias que educan en casa, con mirada cristiana. Hoy tiene **2.º, 4.º, 5.º, 6.º y 7.º grado de primaria** y **8.º grado (1.º año de la NES, CABA)**. Es la carpeta `planificaciones/` del repositorio `educacionhogar` (ver el `CLAUDE.md` de la raíz) y se publica en Cloudflare Pages.
 
 No hay paso de compilación, gestor de paquetes, linter ni tests. Para ver una página, abrí el `.html` en el navegador. Para revisar un cambio visual, se puede sacar una captura con Edge sin ventana: `msedge.exe --headless=new --screenshot=... --window-size=1280,900 file:///...`. A veces el primer intento con un perfil nuevo no genera la imagen; repetirlo con el mismo `--user-data-dir` suele funcionar.
 
@@ -47,6 +47,13 @@ recursos/
 
 En noviembre de 2026 el sitio se reorganizó: antes todas las páginas estaban en la raíz (`Historia1_Plataforma.html`, `Quinto_Lengua.html`, `octavo.html`, `bibliografia/historia/…`). El hosting muestra `404.html` cuando una dirección no existe, y ese archivo redirige las direcciones viejas a las nuevas, conservando el `#ancla`. Usa dos tablas: `PAGINAS` (página vieja → nueva) y `CARPETAS` (prefijo viejo → nuevo, para los PDF, las fotos y el video). **Si movés o renombrás una página o una carpeta, agregá la equivalencia ahí.**
 
+## Marca y logo
+
+- Nombre: **«Educación Libre»** (el dominio sigue siendo `www.educacionhogar.com.ar`). Logo: un libro abierto azul (`#2f6fd6`) del que levanta vuelo una paloma dorada (`#f2b632`).
+- Archivos en `recursos/marca/`: `logo.svg` (para fondos claros; también es el favicon) y `logo-blanco.svg` (libro claro, para fondos oscuros: menú, barras laterales y portadas).
+- **Toda página nueva** lleva en el `<head>` `<link rel="icon" type="image/svg+xml" href="<ruta>/recursos/marca/logo.svg">` y la marca enlazada a la portada: en las plataformas, `<a class="marca">` arriba del `.logo` de la barra lateral `#side`; en las portadas de grado y en `tutoras.html`, `<a class="marca">` arriba de la portada (`.hero`). El generador de primaria ya lo incluye (lo toma de `secundaria/octavo/historia.html` y de su plantilla de grado).
+- `404.html` lleva el logo dentro del HTML (SVG en línea), porque se muestra en cualquier ruta.
+
 ## Ingreso al sitio (usuario y contraseña)
 
 - Todas las páginas cargan [acceso.js](acceso.js) en el `<head>` (con la ruta relativa que corresponda), junto con `<meta name="robots" content="noindex">`. Si el visitante no ingresó, el script lo manda a [login.html](login.html)`?volver=<ruta>` y después de ingresar vuelve ahí.
@@ -63,7 +70,7 @@ En noviembre de 2026 el sitio se reorganizó: antes todas las páginas estaban e
 
 ## Portada (`index.html`)
 
-Portada «Educación en el Hogar»: menú fijo, nosotros (misión y visión), en `#niveles`, dos botones (Primaria y Secundaria) que despliegan cada uno su panel (`#panel-primaria`, `#panel-secundaria`, ocultos al cargar; un script al final del `<body>` los abre, también con `#primaria` o `#secundaria` en la URL) con las tarjetas de grado (grilla de dos columnas: enlazan a `primaria/segundo/index.html`, `primaria/cuarto/index.html`, `primaria/quinto/index.html`, `primaria/sexto/index.html`, `primaria/septimo/index.html` y `secundaria/octavo/index.html`), cómo es una semana, mirada bíblica, acompañamiento (enlaza a `secundaria/octavo/tutoras.html`) y preguntas frecuentes. Si se suma un grado o una materia, actualizá su tarjeta, el subtítulo del botón de su nivel y el contador de materias de la franja de números.
+Portada «Educación Libre»: menú fijo, nosotros (misión y visión), en `#niveles`, dos botones (Primaria y Secundaria) que despliegan cada uno su panel (`#panel-primaria`, `#panel-secundaria`, ocultos al cargar; un script al final del `<body>` los abre, también con `#primaria` o `#secundaria` en la URL) con las tarjetas de grado (grilla de dos columnas: enlazan a `primaria/segundo/index.html`, `primaria/cuarto/index.html`, `primaria/quinto/index.html`, `primaria/sexto/index.html`, `primaria/septimo/index.html` y `secundaria/octavo/index.html`), cómo es una semana, mirada bíblica, acompañamiento (enlaza a `secundaria/octavo/tutoras.html`) y preguntas frecuentes. Si se suma un grado o una materia, actualizá su tarjeta, el subtítulo del botón de su nivel y el contador de materias de la franja de números.
 
 **Contador de visitas:** al final del `<body>`, la portada carga GoatCounter (sin cookies; panel privado en `https://educacionhogar.goatcounter.com`). Solo se cuenta la portada, y solo de quien ya ingresó (`acceso.js` redirige antes). No cuenta las visitas desde `localhost` ni desde archivos locales. Para contar otra página, copiale el mismo `<script data-goatcounter=…>`.
 

@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <script src="acceso.js"></script>
-<title>Educación en el Hogar</title>
+<title>Educación Libre</title>
+<link rel="icon" type="image/svg+xml" href="recursos/marca/logo.svg">
 <link rel="canonical" href="https://www.educacionhogar.com.ar/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -25,7 +26,8 @@ h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.18}
 .menu{position:sticky;top:0;z-index:10;background:rgba(29,34,51,.94);backdrop-filter:blur(6px)}
 .menu .wrap{display:flex;align-items:center;gap:6px;height:56px;overflow-x:auto;scrollbar-width:none}
 .menu .wrap::-webkit-scrollbar{display:none}
-.menu .marca{font-family:Fredoka;font-weight:600;color:#fff;text-decoration:none;font-size:19px;margin-right:auto;white-space:nowrap}
+.menu .marca{display:flex;align-items:center;gap:8px;font-family:Fredoka;font-weight:600;color:#fff;text-decoration:none;font-size:19px;margin-right:auto;white-space:nowrap}
+.menu .marca img{width:34px;height:34px}
 .menu a.it{color:#cfd5e6;text-decoration:none;font-weight:700;font-size:14.5px;padding:6px 12px;border-radius:99px;white-space:nowrap;transition:.15s}
 .menu a.it:hover{background:rgba(255,255,255,.1);color:#fff}
 .menu a.entrar{background:var(--gold);color:var(--dark)}
@@ -33,9 +35,11 @@ h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.18}
 
 /* portada */
 .hero{background:radial-gradient(circle at 85% 20%,#3b4a7a 0,#1d2233 60%);color:#fff;padding:70px 0 130px;position:relative;overflow:hidden}
-.hero .deco{position:absolute;right:-10px;top:-10px;font-size:120px;opacity:.16;letter-spacing:-18px;user-select:none}
+.hero .deco{position:absolute;right:-40px;top:-20px;width:380px;opacity:.12;user-select:none;pointer-events:none}
+.hero .deco-emo{position:absolute;right:-10px;bottom:120px;font-size:120px;line-height:1;opacity:.16;letter-spacing:-18px;user-select:none;pointer-events:none}
 .hero .chip{display:inline-block;background:var(--gold);color:var(--dark);font-weight:800;border-radius:99px;padding:4px 14px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
-.hero h1{font-size:clamp(38px,6.5vw,66px);margin:.3em 0 .1em;max-width:780px}
+.hero h1{font-size:clamp(38px,6.5vw,66px);margin:.3em 0 .1em;max-width:780px;display:flex;align-items:center;gap:.25em}
+.hero h1 img{width:1.35em;height:1.35em;flex:none}
 .hero .bajada{font-family:Fredoka;font-weight:500;font-size:clamp(21px,2.8vw,28px);color:var(--gold);margin:0 0 .6em}
 .hero p{font-size:19px;color:#d6dcf0;max-width:640px;margin:0}
 .hero .botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
@@ -159,7 +163,8 @@ footer a{color:var(--acc);font-weight:700}
 @media (max-width:640px){
   .wrap{padding:0 16px}
   .hero{padding:48px 0 110px}
-  .hero .deco{font-size:80px}
+  .hero .deco{display:none}
+  .hero .deco-emo{font-size:80px;top:-10px;bottom:auto}
   .numeros{grid-template-columns:1fr 1fr}
   .numeros div:nth-child(3){border-left:0}
   .numeros div:nth-child(n+3){border-top:2px solid var(--line)}
@@ -174,7 +179,7 @@ footer a{color:var(--acc);font-weight:700}
 
 <nav class="menu">
   <div class="wrap">
-    <a class="marca" href="#top">🏡 Educación en el Hogar</a>
+    <a class="marca" href="#top"><img src="recursos/marca/logo-blanco.svg" alt="">Educación Libre</a>
     <a class="it" href="#nosotros">Nosotros</a>
     <a class="it" href="#niveles">Niveles</a>
     <a class="it" href="#semana">Cómo trabajamos</a>
@@ -185,10 +190,11 @@ footer a{color:var(--acc);font-weight:700}
 </nav>
 
 <header class="hero" id="top">
-  <div class="deco">🏡📚✏️</div>
+  <img class="deco" src="recursos/marca/logo-blanco.svg" alt="">
+  <div class="deco-emo">🏡📚✏️</div>
   <div class="wrap">
     <span class="chip">Planificaciones · Con los anteojos de la Biblia</span>
-    <h1>Educación en el Hogar</h1>
+    <h1><img src="recursos/marca/logo-blanco.svg" alt="">Educación Libre</h1>
     <p class="bajada">Aprender en casa, semana por semana: padres e hijos que aprenden juntos.</p>
     <p>Planificaciones completas para acompañar a tus hijos: lecturas, actividades, videos, evaluaciones y bibliografía para descargar, todo ordenado en un solo lugar.</p>
     <div class="botones">
@@ -419,7 +425,7 @@ footer a{color:var(--acc);font-weight:700}
   </div>
 
 </main>
-<footer><p style="margin:0 0 6px">Educación en el Hogar · www.educacionhogar.com.ar</p><a href="login.html" onclick="cerrarSesion();return false;">🔒 Cerrar sesión</a></footer>
+<footer><p style="margin:0 0 6px">Educación Libre · www.educacionhogar.com.ar</p><a href="login.html" onclick="cerrarSesion();return false;">🔒 Cerrar sesión</a></footer>
 <!-- Contador de visitas (GoatCounter, sin cookies). Panel privado: https://educacionhogar.goatcounter.com -->
 <script data-goatcounter="https://educacionhogar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>

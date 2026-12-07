@@ -60,7 +60,7 @@ MATERIA = dict(
     ],
     descargas_texto="Los dos cuadernillos de Inglés de 5.º para imprimir: el manual teórico y el cuadernillo de actividades.",
     notas=[
-        "<strong>Inglés 5 · Manual teórico</strong> y <strong>Inglés 5 · Cuadernillo de actividades</strong> · Material propio de Educación en el Hogar, 2026, nivel A1+. Se armó porque no existe un libro oficial y gratuito de Inglés para 5.º grado. Cada lección y cada ficha corresponden a una semana; el enlace abre el PDF en esa página.",
+        "<strong>Inglés 5 · Manual teórico</strong> y <strong>Inglés 5 · Cuadernillo de actividades</strong> · Material propio de Educación Libre, 2026, nivel A1+. Se armó porque no existe un libro oficial y gratuito de Inglés para 5.º grado. Cada lección y cada ficha corresponden a una semana; el enlace abre el PDF en esa página.",
         "<strong>Diseño Curricular</strong> (Lenguas Extranjeras, Ciudad de Buenos Aires) y <strong>NAP</strong> de Lenguas Extranjeras para el segundo ciclo: guían los temas y las prácticas de lectura, escucha, habla y escritura.",
         "<strong>Biblia</strong> · Los versículos en inglés son de la <em>King James Version</em> (dominio público) y su traducción al español, de la Reina-Valera 1960.",
         "<strong>Videos</strong> · Son públicos en YouTube; muchos explican en castellano (Inglés para niños con Mr Pea, Amigo Mumu, Smile and Learn). <strong>Conviene que un adulto los mire antes.</strong>",

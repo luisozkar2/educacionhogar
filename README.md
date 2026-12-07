@@ -1,6 +1,6 @@
-# Educación en el Hogar · carpeta de trabajo
+# Educación Libre · carpeta de trabajo
 
-Herramientas, material original y documentos del sitio **Educación en el Hogar** ([www.educacionhogar.com.ar](https://www.educacionhogar.com.ar)): planificaciones anuales para familias que educan en casa, con mirada cristiana.
+Herramientas, material original y documentos del sitio **Educación Libre** ([www.educacionhogar.com.ar](https://www.educacionhogar.com.ar)): planificaciones anuales para familias que educan en casa, con mirada cristiana.
 
 Hoy el sitio tiene **5.º, 6.º y 7.º grado de primaria** (Lengua, Matemática, Ciencias Sociales, Ciencias Naturales e Inglés) y **8.º grado** (1.º año de la NES, CABA, con nueve materias y un staff de tutoras).
 

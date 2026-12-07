@@ -69,7 +69,7 @@ def tapa(doc, titulo, sub):
     indice = "".join(f'<li><b>{u["titulo"]}</b> · semanas {u["semanas"][0]} a {u["semanas"][-1]}<br><span style="font-size:9pt;color:#555;">{u["resumen"]}</span></li>'
                      for u in ING.MATERIA["unidades"])
     p.insert_htmlbox(pymupdf.Rect(50, 330, A4.width - 50, A4.height - 60),
-                     f'<h2>Contenido</h2><ul>{indice}</ul><p style="font-size:9pt;color:#555;">Educación en el Hogar · www.educacionhogar.com.ar · 2026. '
+                     f'<h2>Contenido</h2><ul>{indice}</ul><p style="font-size:9pt;color:#555;">Educación Libre · www.educacionhogar.com.ar · 2026. '
                      f'Material de uso libre para familias. Versículos: King James Version y Reina-Valera 1960.</p>', css=CSS)
 
 
@@ -137,6 +137,6 @@ if __name__ == "__main__":
     DESTINO.mkdir(parents=True, exist_ok=True)
     for nombre, fn in (("Ingles_5_manual_teorico.pdf", manual), ("Ingles_5_cuadernillo.pdf", cuadernillo)):
         d = fn()
-        d.set_metadata({"title": nombre[:-4].replace("_", " "), "author": "Educación en el Hogar"})
+        d.set_metadata({"title": nombre[:-4].replace("_", " "), "author": "Educación Libre"})
         d.save(DESTINO / nombre, garbage=4, deflate=True)
         print(nombre, d.page_count, "páginas")
