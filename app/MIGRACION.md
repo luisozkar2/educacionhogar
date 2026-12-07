@@ -17,6 +17,77 @@ Rama `mig_nuevo_stack`. El sitio estático (`../planificaciones/`) pasa a ser un
 | Mails             | Interfaz `Mailer`: consola (desarrollo) y Resend (producción)   |
 | CI/CD             | GitHub Actions con `wrangler deploy` (solo `workflow_dispatch`) |
 
+## Modelo de datos
+
+Esquema: [src/lib/server/db/schema.ts](src/lib/server/db/schema.ts). Migraciones: [drizzle/](drizzle/) (las genera `npm run db:generate` y las aplica wrangler).
+
+```mermaid
+erDiagram
+	nivel ||--o{ grado : agrupa
+	grado ||--o{ materia : tiene
+	grado ||--o{ libro : cita
+	grado ||--o{ descarga : "bibliografía del grado"
+	materia ||--o{ descarga : "bibliografía propia"
+	materia ||--o{ unidad : tiene
+	materia ||--o{ evaluacion : tiene
+	unidad ||--o{ semana : agrupa
+	semana ||--o{ semana_dato : "cuadro (8.º)"
+	semana ||--o{ semana_seccion : "subsecciones (8.º)"
+	semana ||--o{ semana_libro : "páginas del libro"
+	libro ||--o{ semana_libro : ""
+	semana ||--o{ semana_video : videos
+	semana_seccion |o--o{ semana_video : "dentro de"
+	semana ||--o{ semana_audio : "audios (Inglés)"
+	tutora ||--o{ tutora_materia : atiende
+	materia ||--o{ tutora_materia : ""
+	user ||--o{ session : ""
+	user ||--o{ account : "credenciales"
+	user ||--o{ familia_alumno : "familia"
+	user ||--o{ familia_alumno : "alumno"
+	user ||--o{ alumno_grado : "cursa (por ciclo)"
+	grado ||--o{ alumno_grado : ""
+	user ||--o{ docente_materia : "enseña"
+	materia ||--o{ docente_materia : ""
+```
+
+Los ids del catálogo son texto legible y estable (`quinto`, `quinto/sociales`, `quinto/sociales/s3`): los seeds se pueden regenerar sin cambiar claves, y las rutas de la app salen directo de los datos.
+
+### Catálogo
+
+| Tabla            | Qué guarda                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `nivel`          | Primaria y Secundaria (los desplegables de la portada).                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| `grado`          | Un grado (`segundo`…`septimo`, `octavo`): nombre, chip y decoración de su portada, `fuentes` («Contenidos elaborados a partir de…»), `cuaderno` (carpeta o cuaderno), notas bibliográficas por defecto (`NOTAS_DEF`) y prefijo de la bibliografía en R2.                                                                                                                                                                                                                                                     |
+| `materia`        | Una materia de un grado. `clave` es el segmento de la URL. `formato` dice cómo se arma la página: `primaria` (desde campos, como `generar.py`) u `octavo` (desde el HTML importado). Guarda nombre, ícono, títulos y portada (`hero_h1`, `hero_p`, `stats`), tarjeta (descripción y colores), paleta de unidades, bienvenida, rutina, «anteojos», notas, anexo (circuito de lectura) y, en 8.º, la introducción, el bloque final y las claves como HTML. `disponible = false` es una tarjeta «Próximamente». |
+| `unidad`         | Unidad de una materia: título, texto corto del menú, resumen, versículo (cita y referencia), rango de semanas y color (`u1`…`u5`).                                                                                                                                                                                                                                                                                                                                                                           |
+| `semana`         | Número (correlativo en todo el año), título y tema. En primaria, los campos tipados: `leer` (párrafos), `recordar`, `actividades`, `carpeta`, `imagen` (Commons). En los dos formatos, la mirada bíblica: referencia, título, texto (párrafos) y pregunta «Para conversar».                                                                                                                                                                                                                                  |
+| `semana_dato`    | Filas del cuadro inicial de cada semana de 8.º (en primaria el cuadro se arma con tema, libro, referencia bíblica y evaluación).                                                                                                                                                                                                                                                                                                                                                                             |
+| `semana_seccion` | Subsecciones de una semana de 8.º en su orden original, con su tipo (`leer`, `fuente`, `actividad`, `preguntas`, `videos`, `biblia`, `ficha`, `teoria`, `otra`), su título con emoji y su HTML.                                                                                                                                                                                                                                                                                                              |
+| `semana_libro`   | Páginas de un libro para una semana (desde, hasta). El enlace al PDF se calcula con el desfase y el modo del libro.                                                                                                                                                                                                                                                                                                                                                                                          |
+| `semana_video`   | Videos de YouTube (id, título, canal) o enlaces de búsqueda, en orden; si vienen de una sección de 8.º, `seccion_id` la indica.                                                                                                                                                                                                                                                                                                                                                                              |
+| `semana_audio`   | Audios de Inglés (título, enlace, detalle).                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| `libro`          | Libro citable de un grado: clave (`PS`, `YA`…), título, ruta en R2 o URL externa, desfase de página y modo (`impresa`, `pdf`, `fichas`).                                                                                                                                                                                                                                                                                                                                                                     |
+| `descarga`       | Bibliografía para descargar: del grado (`materia_id` nulo) o de una materia. Ruta en R2 o URL externa, etiqueta, título, detalle y tamaño.                                                                                                                                                                                                                                                                                                                                                                   |
+| `evaluacion`     | Evaluaciones y pruebas. Primaria: tipo (mensual, trimestral, anual), rango de semanas, consignas y claves. 8.º: HTML completo de la prueba o diagnóstico, y en qué semana aparece.                                                                                                                                                                                                                                                                                                                           |
+| `tutora`         | Staff de 8.º: nombre, nombre corto, rol, teléfono (solo dígitos), foto en R2 y color.                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| `tutora_materia` | Qué tutoras atienden cada materia (botones de WhatsApp del inicio de 8.º).                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+
+### Usuarios y alcance
+
+| Tabla             | Qué guarda                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `user`            | Tabla de Better Auth más los campos del plugin `admin`: `role` (`admin`, `docente`, `familia`, `alumno`), `banned`, `ban_reason`, `ban_expires`. |
+| `session`         | Sesiones de Better Auth (token, vencimiento, IP, navegador).                                                                                     |
+| `account`         | Credenciales: para email y contraseña, `provider_id = 'credential'` y el hash en `password`.                                                     |
+| `verification`    | Tokens de Better Auth (reseteo de contraseña).                                                                                                   |
+| `familia_alumno`  | Qué alumnos son hijos de cada familia.                                                                                                           |
+| `alumno_grado`    | Qué grado cursa cada alumno en cada ciclo lectivo (un grado por alumno y año).                                                                   |
+| `docente_materia` | Qué materias tiene asignadas cada docente.                                                                                                       |
+
+### HTML guardado
+
+Los textos que traen HTML inline (`<strong>`, `<em>`, enlaces) y los bloques de 8.º se guardan tal cual y se **sanitizan al renderizar** con [src/lib/html.ts](src/lib/html.ts) (`sanitize-html` con lista blanca: formato de texto, listas, tablas, figuras y enlaces; las imágenes solo de Wikimedia Commons, YouTube o `/archivos/`; sin `script`, `style`, `iframe` ni atributos `on*`). El `onerror` de las fotos de Commons, que el sanitizador quita, lo reemplaza una acción de Svelte en el cliente.
+
 ## Decisiones
 
 _(se completa en cada fase)_

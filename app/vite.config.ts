@@ -13,6 +13,10 @@ export default defineConfig({
 			adapter: adapter({ platformProxy: { persist: true } })
 		})
 	],
+	// En los tests, sin pre-bundling de dependencias: si Vite descubre una nueva en la primera corrida,
+	// recarga y el archivo de test falla con «Cannot read properties of undefined (reading 'config')».
+	ssr: process.env.VITEST ? { optimizeDeps: { noDiscovery: true, include: [] } } : undefined,
+	optimizeDeps: process.env.VITEST ? { noDiscovery: true, include: [] } : undefined,
 	test: {
 		expect: { requireAssertions: true },
 		environment: 'node',
