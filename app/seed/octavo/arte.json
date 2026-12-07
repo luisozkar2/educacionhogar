@@ -1,0 +1,831 @@
+{
+ "clave": "arte",
+ "palabraSemana": "Semana",
+ "titulo": "Arte 1",
+ "icono": "🎨",
+ "nombreLogo": "Arte 1",
+ "subtitulo": "Arte plástica · 1.er trimestre",
+ "tituloPagina": "Arte 1 · Mirar, dibujar y crear",
+ "heroH1": "Mirar, dibujar y crear",
+ "heroP": "Simetría, fondo y figura, perspectiva y color: un trimestre de trabajos prácticos para aprender a componer una obra. Todo, mirado con los anteojos de la Biblia.",
+ "chip": "1.º año · NES · CABA",
+ "deco": "🎨✏️🖌️",
+ "stats": [
+  {
+   "n": "3",
+   "texto": "unidades"
+  },
+  {
+   "n": "12",
+   "texto": "semanas"
+  },
+  {
+   "n": "12",
+   "texto": "trabajos"
+  }
+ ],
+ "paleta": [
+  [
+   "#d9642b",
+   "#fdeee6"
+  ],
+  [
+   "#2f6fd6",
+   "#e7effd"
+  ],
+  [
+   "#d23f7a",
+   "#fdeaf2"
+  ],
+  [
+   "#6a4bc4",
+   "#efeafc"
+  ],
+  [
+   "#139a8c",
+   "#e3f6f3"
+  ]
+ ],
+ "bienvenida": "Bienvenidos a Arte",
+ "bienvenidaMenu": "Bienvenidos a Arte",
+ "introHtml": "<p>En este primer trimestre vamos a <strong>mirar, dibujar y crear</strong>: aprender cómo se equilibra una composición\r\ncon la simetría, cómo una figura se destaca sobre un fondo, cómo se representa la profundidad con la perspectiva y qué\r\nsensaciones transmiten los colores. Cada semana tiene un trabajo práctico.</p>\r\n<section id=\"los-cuatro-anteojos-de-la-cosmovisión-bíblica\" class=\"level3\">\r\n<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>\r\n<p>En cada semana vas a encontrar un recuadro <strong>🕊️ Mirada bíblica</strong>. Dios es el primer artista: el mundo que creó está lleno de formas, colores y armonía, y nos hizo capaces de crear también. Para leerlo usamos cuatro «anteojos»:</p>\r\n<table>\r\n<thead>\r\n<tr class=\"header\">\r\n<th>Anteojo</th>\r\n<th>Qué pregunta hacemos</th>\r\n<th>Ejemplo en esta materia</th>\r\n</tr>\r\n</thead>\r\n<tbody>\r\n<tr class=\"odd\">\r\n<td>🌱 <strong>Creación</strong></td>\r\n<td>¿Qué hay de bueno en esto, que refleja que fuimos hechos a imagen de Dios?</td>\r\n<td>La belleza, el equilibrio y el color de la creación; la creatividad humana, que refleja al Creador</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td>💔 <strong>Caída</strong></td>\r\n<td>¿Dónde aparece el orgullo, el error o el mal uso de lo que Dios nos dio?</td>\r\n<td>El arte usado para la idolatría o el orgullo; la obsesión por la apariencia</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td>✝️ <strong>Redención</strong></td>\r\n<td>¿Cómo obra Dios para rescatar y restaurar?</td>\r\n<td>Dios renueva y hace «todas las cosas nuevas»: nosotros somos su obra (Efesios 2:10)</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td>👑 <strong>Propósito</strong></td>\r\n<td>¿Qué me enseña esto para vivir hoy?</td>\r\n<td>Trabajar con esmero, mirar con atención la creación y usar el arte para expresar lo verdadero y lo bueno</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</section>\r\n<section id=\"cómo-está-organizada-cada-semana\" class=\"level3\">\r\n<h3>Cómo trabajamos</h3>\r\n<ul>\r\n<li>Todos los trabajos prácticos se hacen en <strong>hoja blanca tamaño oficio</strong>.</li>\r\n<li>Se trazan primero <strong>suave, con lápiz</strong>, y se terminan <strong>pasando tinta negra</strong> por las líneas definitivas\r\n(salvo los trabajos de color, que se pintan con témperas).</li>\r\n<li>Cada semana tiene la <strong>teoría para leer</strong> (y copiar en la carpeta), la <strong>consigna</strong> del trabajo\r\npráctico, los pasos para hacerlo y, a veces, un <strong>ejemplo de referencia</strong>. Los ejemplos sirven para entender la\r\nconsigna: no hay que copiarlos.</li>\r\n<li>Las palabras «que ocupe gran parte de la hoja» están en casi todas las consignas: los trabajos tienen que aprovechar\r\nel espacio.</li>\r\n<li><strong>🕊️ Mirada bíblica:</strong> un recuadro que relaciona el tema de la semana con la Biblia, y una pregunta para conversar en familia.</li>\r\n</ul>\r\n</section>\r\n<section id=\"mapa-del-año\" class=\"level3\">\r\n<h3>Mapa del trimestre</h3>\r\n<table>\r\n<thead>\r\n<tr class=\"header\">\r\n<th>Semana</th>\r\n<th>Unidad</th>\r\n<th>Trabajo</th>\r\n</tr>\r\n</thead>\r\n<tbody>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s1\">1</a></td>\r\n<td>Simetría, fondo y figura, color</td>\r\n<td>Simetría bilateral o axial</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s2\">2</a></td>\r\n<td>Simetría, fondo y figura, color</td>\r\n<td>Simetría central o radial</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s3\">3</a></td>\r\n<td>Simetría, fondo y figura, color</td>\r\n<td>Fondo y figura</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s4\">4</a></td>\r\n<td>Simetría, fondo y figura, color</td>\r\n<td>Monocromatismo y arte paleolítico</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s5\">5</a></td>\r\n<td>Perspectiva geométrica</td>\r\n<td>Perspectiva central: el trazado</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s6\">6</a></td>\r\n<td>Perspectiva geométrica</td>\r\n<td>Perspectiva central: muebles y tinta</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s7\">7</a></td>\r\n<td>Perspectiva geométrica</td>\r\n<td>Perspectiva angular: el trazado</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s8\">8</a></td>\r\n<td>Perspectiva geométrica</td>\r\n<td>Perspectiva angular: prismas y tinta</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s9\">9</a></td>\r\n<td>Teoría del color</td>\r\n<td>La temperatura del color</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s10\">10</a></td>\r\n<td>Teoría del color</td>\r\n<td>El color en obras de arte</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s11\">11</a></td>\r\n<td>Teoría del color</td>\r\n<td>Composición cromática mixta</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s12\">12</a></td>\r\n<td>Teoría del color</td>\r\n<td>Boceto en perspectiva central</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</section>\r\n<section id=\"notas-bibliográficas\" class=\"level3\">\r\n<h3>Notas bibliográficas</h3>\r\n<ul>\r\n<li><strong>Planificación del trimestre</strong> · Las consignas, la teoría y los ejemplos de esta plataforma son los del PDF\r\ndel primer trimestre, que se puede descargar abajo.</li>\r\n<li><strong>Apunte de teoría</strong> · Incluye un apartado de volumetrías y perspectiva, y el <em>Cuadernillo de Educación\r\nPlástica</em> de la Prof. Liliana González Ríos (recopilación teórica, 2013): punto, línea, plano, forma, textura, color,\r\ncomposición e historia del arte. En cada semana se indica qué páginas leer.</li>\r\n<li><strong>Biblia</strong> · Las citas siguen la versión <strong>Reina-Valera 1960</strong>. Cuando no es cita textual, se indica la referencia para que el estudiante la busque y la lea.</li>\r\n<li><strong>HM</strong> · <em>Historia mundial</em>, Unidad 1 «Del Edén a Israel» (traducción al español de <em>History of the World in Christian Perspective</em>). Se cita por capítulo y página del archivo: <a href=\"/archivos/bibliografia/comun/HM_Cap1_El_comienzo.pdf\" target=\"_blank\" rel=\"noopener\">HM 1 «El comienzo»</a>, <a href=\"/archivos/bibliografia/comun/HM_Cap2_De_Sumeria_a_Canaan.pdf\" target=\"_blank\" rel=\"noopener\">HM 2 «De Sumeria a Canaán»</a>, <a href=\"/archivos/bibliografia/comun/HM_Cap3_Descenso_a_Egipto.pdf\" target=\"_blank\" rel=\"noopener\">HM 3 «Descenso a Egipto»</a> y <a href=\"/archivos/bibliografia/comun/HM_Cap4_Israel_en_su_tierra.pdf\" target=\"_blank\" rel=\"noopener\">HM 4 «Israel en su tierra»</a>. Esos capítulos usan una cronología corta, basada en las genealogías bíblicas; cuando una fecha no coincide con la de un libro de texto, conviene compararlas.</li>\r\n</ul>\r\n</section>",
+ "descargasTexto": "Acá están la planificación del trimestre y el apunte de teoría.",
+ "descargas": [
+  {
+   "ruta": "bibliografia/secundaria/octavo/arte/Arte_plastica_primer_trimestre.pdf",
+   "urlExterna": null,
+   "etiqueta": "Trimestre",
+   "tituloHtml": "Arte plástica · Primer trimestre",
+   "detalle": "Teoría, consignas y ejemplos de las 12 semanas"
+  },
+  {
+   "ruta": "bibliografia/secundaria/octavo/arte/Apunte_teoria_Arte_plastica.pdf",
+   "urlExterna": null,
+   "etiqueta": "Apunte",
+   "tituloHtml": "Apunte de teoría de Arte plástica",
+   "detalle": "Elementos del lenguaje visual, color, composición e historia del arte"
+  }
+ ],
+ "unidades": [
+  {
+   "ancla": "u1",
+   "n": 1,
+   "color": "u1",
+   "etiqueta": "U1",
+   "titulo": "Unidad 1 · Simetría, fondo y figura y monocromía",
+   "corto": "Simetría, fondo y figura, color",
+   "resumenHtml": "<p><em>El equilibrio en la composición: las simetrías, la relación entre la figura y el fondo, y la armonía de un solo color.</em> <strong>Una actividad por semana</strong>, siempre en hoja blanca tamaño oficio. <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Arte_plastica_primer_trimestre.pdf#page=1\" target=\"_blank\" rel=\"noopener\">Ver la unidad en el PDF del trimestre (págs. 1 a 4)</a>. <strong>Versículo de la unidad:</strong> “Todo lo hizo hermoso en su tiempo” (Eclesiastés 3:11).</p>",
+   "versiculoCita": "Todo lo hizo hermoso en su tiempo",
+   "versiculoRef": "Eclesiastés 3:11",
+   "semanaDesde": 1,
+   "semanaHasta": 4
+  },
+  {
+   "ancla": "u2",
+   "n": 2,
+   "color": "u2",
+   "etiqueta": "U2",
+   "titulo": "Unidad 2 · Iniciación a la perspectiva geométrica",
+   "corto": "Perspectiva geométrica",
+   "resumenHtml": "<p><em>El primer acercamiento al dibujo técnico y espacial: cómo representar la profundidad en una hoja plana.</em> <strong>Dos trabajos prácticos de dos semanas cada uno.</strong> Se trazan primero con lápiz suave y se finalizan pasando tinta negra sobre las líneas definitivas. <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Arte_plastica_primer_trimestre.pdf#page=5\" target=\"_blank\" rel=\"noopener\">Ver la unidad en el PDF del trimestre (págs. 5 a 7)</a>. <strong>Versículo de la unidad:</strong> “no mirando nosotros las cosas que se ven, sino las que no se ven; pues las cosas que se ven son temporales, pero las que no se ven son eternas” (2 Corintios 4:18).</p>",
+   "versiculoCita": "no mirando nosotros las cosas que se ven, sino las que no se ven; pues las cosas que se ven son temporales, pero las que no se ven son eternas",
+   "versiculoRef": "2 Corintios 4:18",
+   "semanaDesde": 5,
+   "semanaHasta": 8
+  },
+  {
+   "ancla": "u3",
+   "n": 3,
+   "color": "u3",
+   "etiqueta": "U3",
+   "titulo": "Unidad 3 · Teoría del color: colores fríos y cálidos",
+   "corto": "Teoría del color",
+   "resumenHtml": "<p><em>La temperatura del color, su uso en obras de arte, una composición mixta y un boceto en perspectiva.</em> <strong>Dos clases por semana</strong>, de 60 a 75 minutos. <strong>Materiales:</strong> hojas blancas oficio, témperas, pinceles, lápiz, goma, regla y tinta negra. Usar témperas, no acuarela, y no aplicar agua al material pigmentario. <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Arte_plastica_primer_trimestre.pdf#page=8\" target=\"_blank\" rel=\"noopener\">Ver la unidad en el PDF del trimestre (págs. 8 a 14)</a>. <strong>Versículo de la unidad:</strong> “Mi arco he puesto en las nubes, el cual será por señal del pacto entre mí y la tierra” (Génesis 9:13).</p>",
+   "versiculoCita": "Mi arco he puesto en las nubes, el cual será por señal del pacto entre mí y la tierra",
+   "versiculoRef": "Génesis 9:13",
+   "semanaDesde": 9,
+   "semanaHasta": 12
+  }
+ ],
+ "semanas": [
+  {
+   "n": 1,
+   "unidad": "u1",
+   "orden": 1,
+   "palabra": "Semana",
+   "titulo": "Simetría bilateral o axial",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Simetría bilateral o axial"
+    ],
+    [
+     "<strong>Trabajo práctico</strong>",
+     "Figura especular con un eje central definido"
+    ],
+    [
+     "<strong>Materiales</strong>",
+     "Hoja blanca oficio, regla, compás, lápiz y tinta negra."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Génesis 1:27 · Salmo 139:14"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-leer-s1",
+     "tipo": "leer",
+     "titulo": "📖 Para leer",
+     "html": "<p>Un factor importante en una composición plástica es <strong>el equilibrio</strong>, o sea la compensación de los distintos elementos para llegar, por medio del movimiento perceptivo, a una situación de reposo, de armonía.</p>\r\n<p>Uno de los recursos que podemos utilizar para lograr dicho equilibrio es la <strong>simetría</strong>: la «reflexión especular» (como si los elementos se vieran reflejados en un espejo) de los componentes con respecto a uno o dos ejes, o a un punto central, que puede ser visible o no.</p>\r\n<p><strong>Asimetría</strong> significa lo opuesto, lo no simétrico, aunque si la variación con respecto al eje no es grande puede considerarse como «simetría aproximada», siempre que presente la suficiente similitud entre las partes como para que el eje o el centro se sientan positivamente.</p>\r\n<p><strong>Simetría bilateral o axial:</strong> es la más simple. Consiste en la reflexión especular de elementos con respecto a un eje central, visible o no, que puede ser vertical u horizontal, o pueden cortarse ambos en ángulo recto.</p>\r\n<p>📚 <strong>En el apunte de teoría:</strong> <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Apunte_teoria_Arte_plastica.pdf#page=30\" target=\"_blank\" rel=\"noopener\">Simetría y asimetría (pág. 30)</a>.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s1",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>La simetría en la creación</strong></p>\r\n<p>Mirá una mariposa, una hoja o tu propia cara: tienen simetría bilateral. El equilibrio y la armonía aparecen en toda la creación, como una firma del Creador. “Te alabaré; porque formidables, maravillosas son tus obras” (Salmo 139:14).</p>\r\n<p>La simetría es un reflejo, como en un espejo. La Biblia dice que el ser humano fue creado “a imagen de Dios” (Génesis 1:27): fuimos hechos para reflejar algo de cómo es Él, también con nuestra creatividad.</p>\r\n<p><strong>Para conversar:</strong> Buscá en tu casa o en la naturaleza tres ejemplos de simetría bilateral. ¿Cuál te parece más bello?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "trabajo-s1",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajo práctico",
+     "html": "<p><strong>Soporte:</strong> Hoja blanca oficio · <strong>Técnica:</strong> Lápiz y tinta negra</p>\r\n<p><strong>Consigna:</strong> realizar una ejercitación de <strong>simetría bilateral</strong> —que ocupe gran parte de la hoja— con un eje simétrico definido y que la composición contenga rectas, curvas, círculos, arcos y diagonales (todos conformando una figura). Luego finalizar la obra pasándole tinta negra en las líneas.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "ejemplo-s1",
+     "tipo": "otra",
+     "titulo": "🖼️ Ejemplo de referencia",
+     "html": "<figure style=\"margin:24px 0\"><img src=\"/archivos/bibliografia/secundaria/octavo/arte/img/ejemplo_semana_1.jpg\" alt=\"Mariposa simétrica en tinta negra con eje vertical\" loading=\"lazy\" style=\"display:block;max-width:100%;max-height:420px;margin:0 auto;border-radius:12px\"><figcaption><strong>Ejemplo de referencia.</strong> Figura simétrica respecto a un eje vertical central, combinando rectas, curvas, círculos, arcos y diagonales en tinta negra. Es orientativo: sirve para entender la consigna, no para copiarlo.</figcaption></figure>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Génesis 1:27 · Salmo 139:14",
+    "titulo": "La simetría en la creación",
+    "texto": [
+     "Mirá una mariposa, una hoja o tu propia cara: tienen simetría bilateral. El equilibrio y la armonía aparecen en toda la creación, como una firma del Creador. “Te alabaré; porque formidables, maravillosas son tus obras” (Salmo 139:14).",
+     "La simetría es un reflejo, como en un espejo. La Biblia dice que el ser humano fue creado “a imagen de Dios” (Génesis 1:27): fuimos hechos para reflejar algo de cómo es Él, también con nuestra creatividad."
+    ],
+    "pregunta": "Buscá en tu casa o en la naturaleza tres ejemplos de simetría bilateral. ¿Cuál te parece más bello?"
+   }
+  },
+  {
+   "n": 2,
+   "unidad": "u1",
+   "orden": 2,
+   "palabra": "Semana",
+   "titulo": "Simetría central o radial",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Simetría central o radial"
+    ],
+    [
+     "<strong>Trabajo práctico</strong>",
+     "Figura simple de 4 direcciones iguales desde un punto central"
+    ],
+    [
+     "<strong>Materiales</strong>",
+     "Hoja blanca oficio, regla, compás, lápiz y tinta negra."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Mateo 6:28-29"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-leer-s2",
+     "tipo": "leer",
+     "titulo": "📖 Para leer",
+     "html": "<p><strong>Simetría central o radial:</strong> es la más dinámica. Consiste en elementos colocados por rotación alrededor de un punto central, equidistantes (a igual distancia) entre sí y de dicho centro. Con solamente dos elementos se puede lograr una organización simétrica central; en este caso se la llama también <strong>simetría por oposición</strong>, ya que la imagen ha hecho un giro de 180° hasta quedar exactamente en forma opuesta sobre el eje de rotación.</p>\r\n<p>Repasá lo que es la simetría en la <a href=\"#para-leer-s1\">semana 1</a>.</p>\r\n<p>📚 <strong>En el apunte de teoría:</strong> <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Apunte_teoria_Arte_plastica.pdf#page=30\" target=\"_blank\" rel=\"noopener\">Simetría (pág. 30)</a>.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s2",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Los lirios del campo</strong></p>\r\n<p>Muchas flores tienen simetría radial: sus pétalos se repiten alrededor de un centro. Jesús las usó para enseñar: “Considerad los lirios del campo, cómo crecen: no trabajan ni hilan; pero os digo, que ni aun Salomón con toda su gloria se vistió así como uno de ellos” (Mateo 6:28-29).</p>\r\n<p>Si Dios pone tanto cuidado en una flor que dura pocos días, ¡cuánto más cuida de nosotros! En la simetría radial todo se ordena alrededor del centro: Dios quiere ser el centro de nuestra vida.</p>\r\n<p><strong>Para conversar:</strong> Observá una flor de cerca y dibujá su simetría. ¿Cuántas «direcciones» tiene?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "trabajo-s2",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajo práctico",
+     "html": "<p><strong>Soporte:</strong> Hoja blanca oficio · <strong>Técnica:</strong> Lápiz y tinta negra</p>\r\n<p><strong>Consigna:</strong> realizar una ejercitación de <strong>simetría radial</strong> —que ocupe gran parte de la hoja— partiendo de un punto central y trazando una figura simple de 4 direcciones iguales (sin necesidad de hacer un mandala complejo) que contenga rectas, curvas, círculos, arcos y diagonales. Luego finalizar la obra pasándole tinta negra en las líneas.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "ejemplo-s2",
+     "tipo": "otra",
+     "titulo": "🖼️ Ejemplo de referencia",
+     "html": "<figure style=\"margin:24px 0\"><img src=\"/archivos/bibliografia/secundaria/octavo/arte/img/ejemplo_semana_2.jpg\" alt=\"Figura radial de cuatro puntas en tinta negra\" loading=\"lazy\" style=\"display:block;max-width:100%;max-height:420px;margin:0 auto;border-radius:12px\"><figcaption><strong>Ejemplo de referencia.</strong> Figura radial simple de 4 puntas equidistantes desde el centro, integrando rectas, diagonales, arcos, curvas y círculos en tinta negra. Es orientativo: sirve para entender la consigna, no para copiarlo.</figcaption></figure>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Mateo 6:28-29",
+    "titulo": "Los lirios del campo",
+    "texto": [
+     "Muchas flores tienen simetría radial: sus pétalos se repiten alrededor de un centro. Jesús las usó para enseñar: “Considerad los lirios del campo, cómo crecen: no trabajan ni hilan; pero os digo, que ni aun Salomón con toda su gloria se vistió así como uno de ellos” (Mateo 6:28-29).",
+     "Si Dios pone tanto cuidado en una flor que dura pocos días, ¡cuánto más cuida de nosotros! En la simetría radial todo se ordena alrededor del centro: Dios quiere ser el centro de nuestra vida."
+    ],
+    "pregunta": "Observá una flor de cerca y dibujá su simetría. ¿Cuántas «direcciones» tiene?"
+   }
+  },
+  {
+   "n": 3,
+   "unidad": "u1",
+   "orden": 3,
+   "palabra": "Semana",
+   "titulo": "Fondo y figura",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Fondo y figura"
+    ],
+    [
+     "<strong>Trabajo práctico</strong>",
+     "Figura humana no realista inspirada en <em>Mujer en el espejo</em>, de Pablo Picasso"
+    ],
+    [
+     "<strong>Materiales</strong>",
+     "Hoja blanca oficio, lápiz y tinta negra."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "1 Samuel 16:7 · Mateo 5:14-16"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-leer-s3",
+     "tipo": "leer",
+     "titulo": "📖 Para leer",
+     "html": "<p>Si la línea se cierra sobre sí misma, actúa como <strong>perímetro</strong> (del griego <em>peri</em> = alrededor, y <em>metros</em> = medida: contorno de una figura) y se transforma en el contorno de una figura. La porción encerrada dentro de la línea es físicamente igual al resto del plano, pero desde el punto de vista psicológico resulta totalmente diferente.</p>\r\n<p>Mientras el área encerrada actúa como <strong>figura</strong> o forma, el resto del plano se convierte en <strong>fondo</strong> y parece continuar por debajo de ella. Se podría afirmar que todo objeto sensible existe contra un fondo; la figura tiene calidad de cosa, y el fondo, de sustancia; los límites nunca son comunes a ambos campos, sino que siempre se los percibe como pertenecientes a la figura.</p>\r\n<p>📚 <strong>En el apunte de teoría:</strong> <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Apunte_teoria_Arte_plastica.pdf#page=28\" target=\"_blank\" rel=\"noopener\">Relación figura-fondo (pág. 28)</a>.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s3",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>La figura y el fondo; la apariencia y el corazón</strong></p>\r\n<p>En <em>Mujer en el espejo</em>, Picasso pinta una chica y su reflejo, que es distinto: lo que vemos por fuera no siempre coincide con lo que hay adentro. “Jehová no mira lo que mira el hombre; pues el hombre mira lo que está delante de sus ojos, pero Jehová mira el corazón” (1 Samuel 16:7).</p>\r\n<p>Una figura se destaca porque contrasta con el fondo. Jesús dijo: “Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras” (Mateo 5:16). Nuestra vida también puede «destacarse» por lo bueno.</p>\r\n<p><strong>Para conversar:</strong> ¿Por qué creés que Picasso pintó el reflejo distinto de la chica? ¿Qué cosas no se ven en un espejo?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "trabajo-s3",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajo práctico",
+     "html": "<p><strong>Soporte:</strong> Hoja blanca oficio · <strong>Técnica:</strong> Tinta negra sobre fondo blanco</p>\r\n<p><strong>Consigna:</strong> realizar una ejercitación de <strong>fondo y figura</strong> —que ocupe gran parte de la hoja— con tinta negra, en donde la composición figurativa sobre fondo blanco exprese una obra de Pablo Picasso: figura humana no realista, inspirada en <em>Mujer en el espejo</em>.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "ejemplo-s3",
+     "tipo": "otra",
+     "titulo": "🖼️ Ejemplo de referencia",
+     "html": "<figure style=\"margin:24px 0\"><img src=\"/archivos/bibliografia/secundaria/octavo/arte/img/ejemplo_semana_3.jpg\" alt=\"Figura humana no realista en tinta negra inspirada en Picasso\" loading=\"lazy\" style=\"display:block;max-width:100%;max-height:420px;margin:0 auto;border-radius:12px\"><figcaption><strong>Ejemplo de referencia.</strong> Figura humana no realista con planos y contornos marcados en tinta negra sobre fondo blanco. Es orientativo: sirve para entender la consigna, no para copiarlo.</figcaption></figure>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "1 Samuel 16:7 · Mateo 5:14-16",
+    "titulo": "La figura y el fondo; la apariencia y el corazón",
+    "texto": [
+     "En <em>Mujer en el espejo</em>, Picasso pinta una chica y su reflejo, que es distinto: lo que vemos por fuera no siempre coincide con lo que hay adentro. “Jehová no mira lo que mira el hombre; pues el hombre mira lo que está delante de sus ojos, pero Jehová mira el corazón” (1 Samuel 16:7).",
+     "Una figura se destaca porque contrasta con el fondo. Jesús dijo: “Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras” (Mateo 5:16). Nuestra vida también puede «destacarse» por lo bueno."
+    ],
+    "pregunta": "¿Por qué creés que Picasso pintó el reflejo distinto de la chica? ¿Qué cosas no se ven en un espejo?"
+   }
+  },
+  {
+   "n": 4,
+   "unidad": "u1",
+   "orden": 4,
+   "palabra": "Semana",
+   "titulo": "Monocromatismo y arte paleolítico",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Monocromatismo y arte del Paleolítico"
+    ],
+    [
+     "<strong>Trabajo práctico</strong>",
+     "Pintura monocromática con la temática y la técnica del Paleolítico Superior"
+    ],
+    [
+     "<strong>Materiales</strong>",
+     "Hoja blanca oficio, témperas (un color base, blanco y negro) y pinceles."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Génesis 4:20-22 · Éxodo 31:3-5 · HM 1, p. 4"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-leer-s4",
+     "tipo": "leer",
+     "titulo": "📖 Para leer",
+     "html": "<p><strong>Monocromía</strong> viene del griego: <em>monos</em> = único y <em>croma</em> = color. En la pintura, el color es un elemento de fundamental importancia. Los colores surgen a partir de las ondas luminosas, que componen la luz incolora: al encontrarse con un cuerpo, las células de la retina del ojo humano pueden percibir alrededor de cien matices de luminosidad y varios miles de diferencias de colores.</p>\r\n<p>Los colores con los que pintamos no son haces de luz, sino <strong>pigmentos</strong>: sustancias de colores que pueden mezclarse para producir diferentes composiciones cromáticas. Para que una composición resulte <strong>monocromática</strong> se usan todas las relaciones que pueden obtenerse con un solo color, con mezclas que alteren su valor y saturación (blanco, negro y grises): el resultado es una <strong>armonía monocromática</strong>, donde un color único actúa como armonizador.</p>\r\n<p>Es el trabajo más indicado para iniciarse en las mezclas en la paleta, porque el único cuidado es la gradación de valores del color elegido.</p>\r\n<p>📚 <strong>En el apunte de teoría:</strong> <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Apunte_teoria_Arte_plastica.pdf#page=26\" target=\"_blank\" rel=\"noopener\">Paletas: acromática, monocromática y policromática (pág. 26)</a> · <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Apunte_teoria_Arte_plastica.pdf#page=33\" target=\"_blank\" rel=\"noopener\">Prehistoria (pág. 33)</a>.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s4",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Artistas desde el principio</strong></p>\r\n<p>Las pinturas de animales y manos en las cuevas muestran que los primeros seres humanos ya eran artistas. La Biblia también muestra que la cultura (arte, música, herramientas) estuvo presente desde el comienzo (Génesis 4:20-22; HM 1, p. 4): el ser humano fue creado creativo.</p>\r\n<p>Dios llenó a Bezaleel “en sabiduría y en inteligencia, en ciencia y en todo arte, para inventar diseños” (Éxodo 31:3-4). La habilidad artística es un don de Dios. En la monocromía, un solo color con muchas variaciones crea armonía: la unidad no es aburrida.</p>\r\n<p><strong>Para conversar:</strong> Si dejaras una pintura en una cueva para que la vean dentro de miles de años, ¿qué pintarías?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "trabajo-s4",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajo práctico",
+     "html": "<p><strong>Soporte:</strong> Hoja blanca oficio · <strong>Técnica:</strong> Pintura monocromática (un color, más blanco y negro)</p>\r\n<p><strong>Consigna:</strong> realizar un dibujo y pintura usando la temática y la técnica del hombre del <strong>Paleolítico Superior</strong> (pintura lineal, formas planas y motivos como animales o manos), aplicando una <strong>armonía monocromática</strong>: elegir un único color y mezclar sus gradaciones de valor utilizando blanco y negro.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "ejemplo-s4",
+     "tipo": "otra",
+     "titulo": "🖼️ Ejemplo de referencia",
+     "html": "<figure style=\"margin:24px 0\"><img src=\"/archivos/bibliografia/secundaria/octavo/arte/img/ejemplo_semana_4.jpg\" alt=\"Manos y bisontes en tonos tierra al estilo paleolítico\" loading=\"lazy\" style=\"display:block;max-width:100%;max-height:420px;margin:0 auto;border-radius:12px\"><figcaption><strong>Ejemplo de referencia.</strong> Escena de estética paleolítica con formas planas y lineales resuelta mediante distintos valores de un mismo tono tierra. Es orientativo: sirve para entender la consigna, no para copiarlo.</figcaption></figure>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Génesis 4:20-22 · Éxodo 31:3-5 · HM 1, p. 4",
+    "titulo": "Artistas desde el principio",
+    "texto": [
+     "Las pinturas de animales y manos en las cuevas muestran que los primeros seres humanos ya eran artistas. La Biblia también muestra que la cultura (arte, música, herramientas) estuvo presente desde el comienzo (Génesis 4:20-22; HM 1, p. 4): el ser humano fue creado creativo.",
+     "Dios llenó a Bezaleel “en sabiduría y en inteligencia, en ciencia y en todo arte, para inventar diseños” (Éxodo 31:3-4). La habilidad artística es un don de Dios. En la monocromía, un solo color con muchas variaciones crea armonía: la unidad no es aburrida."
+    ],
+    "pregunta": "Si dejaras una pintura en una cueva para que la vean dentro de miles de años, ¿qué pintarías?"
+   }
+  },
+  {
+   "n": 5,
+   "unidad": "u2",
+   "orden": 1,
+   "palabra": "Semana",
+   "titulo": "Perspectiva central: el trazado",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Trabajo práctico</strong>",
+     "TP N.º 1: Perspectiva central (semanas 5 y 6)"
+    ],
+    [
+     "<strong>Temática</strong>",
+     "El cuarto o dormitorio"
+    ],
+    [
+     "<strong>Materiales</strong>",
+     "Hoja blanca oficio, regla, lápiz HB/2B, goma, microfibra o lapicera de tinta negra."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Isaías 55:8-9 · Hebreos 12:2"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-leer-s5",
+     "tipo": "leer",
+     "titulo": "📖 Para leer",
+     "html": "<p>Cuatro conceptos clave antes de empezar:</p>\r\n<ul>\r\n<li><strong>Perspectiva:</strong> es un método de dibujo que permite representar objetos y espacios tridimensionales (con alto, ancho y profundidad) sobre una superficie plana como la hoja.</li>\r\n<li><strong>Línea de horizonte (LH):</strong> es una línea horizontal imaginaria que representa la altura de los ojos de quien mira. Todo lo que está por encima de la LH se ve desde abajo; todo lo que está por debajo se ve desde arriba.</li>\r\n<li><strong>Punto de fuga (PF):</strong> es un punto ubicado sobre la línea de horizonte donde parecen juntarse todas las líneas paralelas que se alejan hacia el fondo (como las vías de un tren).</li>\r\n<li><strong>Líneas auxiliares y líneas definitivas:</strong> las líneas que van hacia los puntos de fuga son líneas de construcción y deben hacerse muy suaves con lápiz. Al pasar a tinta negra, solo se remarcan las aristas visibles.</li>\r\n</ul>\r\n<p><strong>Perspectiva central:</strong> se utiliza un único punto de fuga sobre la LH. Las líneas de ancho quedan horizontales, las de altura quedan verticales y todas las líneas de profundidad fugan hacia ese único PF.</p>\r\n<p>📚 <strong>En el apunte de teoría:</strong> <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Apunte_teoria_Arte_plastica.pdf#page=1\" target=\"_blank\" rel=\"noopener\">Volumetrías y perspectiva central (pág. 1)</a>.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s5",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>El punto de vista y el punto de fuga</strong></p>\r\n<p>En la perspectiva, todo depende de dónde está parado el que mira: la línea de horizonte es la altura de sus ojos. Dios tiene un punto de vista más alto que el nuestro: “Como son más altos los cielos que la tierra, así son mis caminos más altos que vuestros caminos” (Isaías 55:9).</p>\r\n<p>En la perspectiva central, todas las líneas de profundidad van a un solo punto de fuga. La Biblia nos invita a vivir así, con la mirada puesta en un punto: “puestos los ojos en Jesús, el autor y consumador de la fe” (Hebreos 12:2).</p>\r\n<p><strong>Para conversar:</strong> ¿Qué cambia en un dibujo si subís o bajás la línea de horizonte? ¿En qué «ponés los ojos» vos?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "trabajo-s5",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajo práctico · esta semana",
+     "html": "<p><strong>Consigna:</strong> realizar una ejercitación de <strong>perspectiva central</strong> —que ocupe gran parte de la hoja— con método, en lápiz y cuya temática sea el cuarto o dormitorio. Luego finalizar la obra pasándole tinta negra en las líneas de lápiz.</p>\r\n<p><strong>Esta semana:</strong> hacé primero un ensayo rápido en una hoja borrador para entender el recorrido de las líneas de fuga, y después empezá el trazado en la hoja oficio:</p>\r\n<ol>\r\n<li><strong>Horizonte y fuga:</strong> con la hoja oficio en posición horizontal, trazar suave la LH a mitad de altura y marcar el PF cerca del centro.</li>\r\n<li><strong>Pared del fondo:</strong> dibujar un rectángulo mediano alrededor del PF (con dos líneas horizontales y dos verticales).</li>\r\n<li><strong>Techo, piso y paredes laterales:</strong> unir las cuatro esquinas del rectángulo del fondo con el PF y prolongar esas líneas hasta los bordes de la hoja.</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Isaías 55:8-9 · Hebreos 12:2",
+    "titulo": "El punto de vista y el punto de fuga",
+    "texto": [
+     "En la perspectiva, todo depende de dónde está parado el que mira: la línea de horizonte es la altura de sus ojos. Dios tiene un punto de vista más alto que el nuestro: “Como son más altos los cielos que la tierra, así son mis caminos más altos que vuestros caminos” (Isaías 55:9).",
+     "En la perspectiva central, todas las líneas de profundidad van a un solo punto de fuga. La Biblia nos invita a vivir así, con la mirada puesta en un punto: “puestos los ojos en Jesús, el autor y consumador de la fe” (Hebreos 12:2)."
+    ],
+    "pregunta": "¿Qué cambia en un dibujo si subís o bajás la línea de horizonte? ¿En qué «ponés los ojos» vos?"
+   }
+  },
+  {
+   "n": 6,
+   "unidad": "u2",
+   "orden": 2,
+   "palabra": "Semana",
+   "titulo": "Perspectiva central: muebles y tinta",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Trabajo práctico</strong>",
+     "TP N.º 1: Perspectiva central (semanas 5 y 6)"
+    ],
+    [
+     "<strong>Temática</strong>",
+     "El cuarto o dormitorio"
+    ],
+    [
+     "<strong>Materiales</strong>",
+     "Hoja blanca oficio, regla, lápiz HB/2B, goma, microfibra o lapicera de tinta negra."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Lucas 14:28 · Mateo 7:24-25"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "trabajo-s6",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajo práctico · esta semana",
+     "html": "<p>Continuamos el dormitorio de la <a href=\"#s5\">semana 5</a> (repasá ahí la teoría):</p>\r\n<ol start=\"4\">\r\n<li><strong>Muebles simples:</strong> sobre el piso y hacia un costado, trazar la base y la altura de una cama usando líneas horizontales, verticales y fugadas al PF. En la pared opuesta, dibujar una ventana o un cuadro siguiendo las mismas líneas hacia el PF.</li>\r\n<li><strong>Terminación en tinta:</strong> verificar que ocupe gran parte de la hoja y repasar con tinta negra solo los contornos definitivos de la habitación y los muebles.</li>\r\n</ol>\r\n<p><strong>Para revisar:</strong> ¿las líneas de ancho son horizontales y las de altura verticales? ¿Todas las de profundidad van al mismo punto de fuga? ¿Quedaron suaves las líneas auxiliares?</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s6",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Las líneas que no se ven</strong></p>\r\n<p>En la perspectiva, primero se trazan líneas auxiliares muy suaves, y al final solo quedan en tinta las definitivas. Las auxiliares no se ven en la obra terminada, pero sin ellas nada estaría en su lugar.</p>\r\n<p>Jesús habló del hombre prudente que edificó su casa sobre la roca: los cimientos no se ven, pero sostienen todo cuando llega la tormenta (Mateo 7:24-25). Planificar con método, como pide Lucas 14:28, es parte de la sabiduría.</p>\r\n<p><strong>Para conversar:</strong> ¿Qué «líneas auxiliares» (hábitos, preparación) sostienen tu vida aunque no se vean?</p>\r\n</div>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Lucas 14:28 · Mateo 7:24-25",
+    "titulo": "Las líneas que no se ven",
+    "texto": [
+     "En la perspectiva, primero se trazan líneas auxiliares muy suaves, y al final solo quedan en tinta las definitivas. Las auxiliares no se ven en la obra terminada, pero sin ellas nada estaría en su lugar.",
+     "Jesús habló del hombre prudente que edificó su casa sobre la roca: los cimientos no se ven, pero sostienen todo cuando llega la tormenta (Mateo 7:24-25). Planificar con método, como pide Lucas 14:28, es parte de la sabiduría."
+    ],
+    "pregunta": "¿Qué «líneas auxiliares» (hábitos, preparación) sostienen tu vida aunque no se vean?"
+   }
+  },
+  {
+   "n": 7,
+   "unidad": "u2",
+   "orden": 3,
+   "palabra": "Semana",
+   "titulo": "Perspectiva angular: el trazado",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Trabajo práctico</strong>",
+     "TP N.º 2: Perspectiva angular (semanas 7 y 8)"
+    ],
+    [
+     "<strong>Temática</strong>",
+     "Seis cuerpos poliedros (prismas)"
+    ],
+    [
+     "<strong>Materiales</strong>",
+     "Hoja blanca oficio, regla, lápiz HB/2B, goma, microfibra o lapicera de tinta negra."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Proverbios 15:22 · Proverbios 18:17"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-leer-s7",
+     "tipo": "leer",
+     "titulo": "📖 Para leer",
+     "html": "<p><strong>Perspectiva angular:</strong> el observador mira los cuerpos desde una esquina. Se utilizan dos puntos de fuga (PF1 y PF2) bien separados sobre la LH. Las alturas se trazan siempre con líneas verticales, mientras que los dos lados de cada cuerpo fugan uno hacia PF1 y el otro hacia PF2.</p>\r\n<p>Repasá los conceptos de línea de horizonte y punto de fuga en la <a href=\"#para-leer-s5\">semana 5</a>.</p>\r\n<p>📚 <strong>En el apunte de teoría:</strong> <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Apunte_teoria_Arte_plastica.pdf#page=1\" target=\"_blank\" rel=\"noopener\">Volumetrías y perspectiva (pág. 1)</a>.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s7",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Dos puntos de fuga</strong></p>\r\n<p>En la perspectiva angular hay dos puntos de fuga: cada lado de un cuerpo va hacia uno distinto. Para ver bien un objeto hacen falta los dos.</p>\r\n<p>Con las personas pasa algo parecido: para entender una situación hay que mirar desde más de un lado. “Los pensamientos son frustrados donde no hay consejo; Mas en la multitud de consejeros se afirman” (Proverbios 15:22).</p>\r\n<p><strong>Para conversar:</strong> ¿Te pasó alguna vez entender algo distinto después de escuchar a la otra persona?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "trabajo-s7",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajo práctico · esta semana",
+     "html": "<p><strong>Consigna:</strong> realizar una ejercitación de <strong>perspectiva angular</strong> —que ocupe gran parte de la hoja— con método, en lápiz y cuya temática sean cuerpos poliedros (prismas): tres diferentes por encima de la LH y otros tres por debajo de ella. Luego finalizar la obra pasándole tinta negra en las líneas de lápiz.</p>\r\n<p><strong>Esta semana:</strong> ensayo rápido en hoja borrador y, en la hoja oficio:</p>\r\n<ol>\r\n<li><strong>LH y dos puntos de fuga:</strong> trazar la LH horizontal en el centro de la hoja. Ubicar PF1 cerca del borde izquierdo y PF2 cerca del borde derecho.</li>\r\n<li><strong>Tres prismas por encima de la LH:</strong> distribuir tres líneas verticales de distinta altura por arriba de la LH. Unir sus extremos con PF1 y PF2, y cerrar los costados con dos verticales más. Como están arriba de la LH, se verá la cara inferior (base) de cada prisma.</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Proverbios 15:22 · Proverbios 18:17",
+    "titulo": "Dos puntos de fuga",
+    "texto": [
+     "En la perspectiva angular hay dos puntos de fuga: cada lado de un cuerpo va hacia uno distinto. Para ver bien un objeto hacen falta los dos.",
+     "Con las personas pasa algo parecido: para entender una situación hay que mirar desde más de un lado. “Los pensamientos son frustrados donde no hay consejo; Mas en la multitud de consejeros se afirman” (Proverbios 15:22)."
+    ],
+    "pregunta": "¿Te pasó alguna vez entender algo distinto después de escuchar a la otra persona?"
+   }
+  },
+  {
+   "n": 8,
+   "unidad": "u2",
+   "orden": 4,
+   "palabra": "Semana",
+   "titulo": "Perspectiva angular: prismas y tinta",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Trabajo práctico</strong>",
+     "TP N.º 2: Perspectiva angular (semanas 7 y 8)"
+    ],
+    [
+     "<strong>Temática</strong>",
+     "Seis cuerpos poliedros (prismas)"
+    ],
+    [
+     "<strong>Materiales</strong>",
+     "Hoja blanca oficio, regla, lápiz HB/2B, goma, microfibra o lapicera de tinta negra."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "1 Pedro 2:5 · 1 Reyes 6:7"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "trabajo-s8",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajo práctico · esta semana",
+     "html": "<p>Continuamos los prismas de la <a href=\"#s7\">semana 7</a>:</p>\r\n<ol start=\"3\">\r\n<li><strong>Tres prismas por debajo de la LH:</strong> repetir el procedimiento en la mitad inferior de la hoja variando anchos y alturas (por ejemplo: uno alto y delgado, uno ancho y bajo, y uno mediano). Al estar debajo de la LH, se verá la cara superior (tapa) de cada cuerpo.</li>\r\n<li><strong>Terminación en tinta:</strong> pasar tinta negra únicamente a las aristas visibles de los seis prismas, dejando limpias las caras principales.</li>\r\n</ol>\r\n<p><strong>Para revisar:</strong> ¿cada lado de los prismas fuga hacia el punto que le corresponde? ¿Los de arriba muestran la base y los de abajo la tapa? ¿Son seis prismas distintos?</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s8",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Piedras vivas</strong></p>\r\n<p>Los prismas que dibujamos son como bloques de construcción. Para el templo de Salomón, las piedras se preparaban en la cantera, de modo que en la obra no se oía martillo (1 Reyes 6:7): cada piedra llegaba lista para su lugar.</p>\r\n<p>Pedro dice que los creyentes somos “piedras vivas”, edificadas “como casa espiritual” (1 Pedro 2:5). Cada uno, distinto, tiene un lugar en lo que Dios construye.</p>\r\n<p><strong>Para conversar:</strong> Si fueras una «piedra viva», ¿qué lugar te gustaría ocupar en tu familia o en tu escuela?</p>\r\n</div>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "1 Pedro 2:5 · 1 Reyes 6:7",
+    "titulo": "Piedras vivas",
+    "texto": [
+     "Los prismas que dibujamos son como bloques de construcción. Para el templo de Salomón, las piedras se preparaban en la cantera, de modo que en la obra no se oía martillo (1 Reyes 6:7): cada piedra llegaba lista para su lugar.",
+     "Pedro dice que los creyentes somos “piedras vivas”, edificadas “como casa espiritual” (1 Pedro 2:5). Cada uno, distinto, tiene un lugar en lo que Dios construye."
+    ],
+    "pregunta": "Si fueras una «piedra viva», ¿qué lugar te gustaría ocupar en tu familia o en tu escuela?"
+   }
+  },
+  {
+   "n": 9,
+   "unidad": "u3",
+   "orden": 1,
+   "palabra": "Semana",
+   "titulo": "La temperatura del color",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Objetivo</strong>",
+     "Comprender qué sensaciones transmiten los colores cálidos y los fríos, y reconocerlos en imágenes y objetos."
+    ],
+    [
+     "<strong>Trabajos</strong>",
+     "Ejercicio 1 (clase 1) y ejercicio 2 (clase 2)"
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Génesis 1:3-4 · Santiago 1:17"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-leer-s9",
+     "tipo": "teoria",
+     "titulo": "📖 Teoría para leer y copiar",
+     "html": "<p>La <strong>temperatura del color</strong> es una reacción subjetiva que percibimos visualmente. Los colores pueden producir sensaciones relacionadas con el calor o con el frío.</p>\r\n<p><strong>Colores cálidos:</strong> se relacionan con el rojo, el naranja y el amarillo. Expresan alegría, actividad, movimiento, calor, diversión y acción. También pueden transmitir energía, expansión e iniciativa. Parecen acercarse y expandirse.</p>\r\n<p><strong>Colores fríos:</strong> se relacionan con el azul, el verde y el violeta. Producen sensaciones de serenidad, recogimiento, pasividad y frío. También pueden evocar lejanía y amplitud.</p>\r\n<p>Estas asociaciones se relacionan con fenómenos naturales —por ejemplo, rojo con fuego y azul con agua o hielo— y con reacciones emocionales. En general, los cálidos tienen mayor poder de atracción visual que los fríos.</p>\r\n<p>📚 <strong>En el apunte de teoría:</strong> <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Apunte_teoria_Arte_plastica.pdf#page=27\" target=\"_blank\" rel=\"noopener\">Temperatura del color (pág. 27)</a> · <a href=\"/archivos/bibliografia/secundaria/octavo/arte/Apunte_teoria_Arte_plastica.pdf#page=24\" target=\"_blank\" rel=\"noopener\">Círculo cromático (pág. 24)</a>.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s9",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Los colores vienen de la luz</strong></p>\r\n<p>Sin luz no hay color. Lo primero que Dios creó fue la luz: “Y dijo Dios: Sea la luz; y fue la luz. Y vio Dios que la luz era buena” (Génesis 1:3-4). Todos los colores, cálidos y fríos, nacen de ella.</p>\r\n<p>“Toda buena dádiva y todo don perfecto desciende de lo alto, del Padre de las luces, en el cual no hay mudanza, ni sombra de variación” (Santiago 1:17). Los colores y las sensaciones que transmiten son regalos de Dios.</p>\r\n<p><strong>Para conversar:</strong> ¿Qué color te transmite alegría? ¿Y tranquilidad? ¿Por qué creés que Dios hizo un mundo con tantos colores?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "trabajo-s9",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajos de la semana",
+     "html": "<h4>Clase 1 · Ejercicio 1: clasificar colores</h4>\r\n<p><strong>Consigna:</strong> dividir una hoja en dos partes. Titular una «Colores cálidos» y la otra «Colores fríos». Dibujar cinco elementos en cada lado y pintarlos con la familia de colores correspondiente.</p>\r\n<ol>\r\n<li>Trazar una línea vertical.</li>\r\n<li>Escribir los títulos.</li>\r\n<li>Elegir cinco elementos para cada lado.</li>\r\n<li>Dibujarlos con lápiz.</li>\r\n<li>Pintarlos con témperas.</li>\r\n</ol>\r\n<p><em>Ejemplo: en cálidos, un sol, una fogata, una naranja, una flor roja y hojas de otoño; en fríos, un cubo de hielo, el mar, una luna, montañas y un lago. Se pueden elegir otros objetos que representen esas sensaciones.</em></p>\r\n<h4>Clase 2 · Ejercicio 2: una imagen, dos temperaturas</h4>\r\n<p><strong>Consigna:</strong> dibujar un paisaje sencillo y dividirlo en dos partes. Pintar una mitad con colores cálidos y la otra con colores fríos.</p>\r\n<ol>\r\n<li>Dibujar una casa, árboles, montañas y cielo.</li>\r\n<li>Dividir la hoja en dos zonas.</li>\r\n<li>Pintar una zona con rojos, naranjas y amarillos.</li>\r\n<li>Pintar la otra con azules, verdes y violetas.</li>\r\n<li>Comparar qué sensación transmite cada mitad.</li>\r\n</ol>\r\n<p><em>Ejemplo: el mismo paisaje puede parecer un atardecer activo y caluroso en la mitad cálida, y un lugar tranquilo y fresco en la mitad fría.</em></p>",
+     "videos": []
+    },
+    {
+     "ancla": "comprobar-s9",
+     "tipo": "preguntas",
+     "titulo": "❓ Para comprobar",
+     "html": "<ol>\r\n<li>¿Qué es la temperatura del color?</li>\r\n<li>¿Qué colores consideramos cálidos?</li>\r\n<li>¿Qué sensaciones producen los fríos?</li>\r\n<li>¿Por qué los cálidos suelen atraer más la mirada?</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Génesis 1:3-4 · Santiago 1:17",
+    "titulo": "Los colores vienen de la luz",
+    "texto": [
+     "Sin luz no hay color. Lo primero que Dios creó fue la luz: “Y dijo Dios: Sea la luz; y fue la luz. Y vio Dios que la luz era buena” (Génesis 1:3-4). Todos los colores, cálidos y fríos, nacen de ella.",
+     "“Toda buena dádiva y todo don perfecto desciende de lo alto, del Padre de las luces, en el cual no hay mudanza, ni sombra de variación” (Santiago 1:17). Los colores y las sensaciones que transmiten son regalos de Dios."
+    ],
+    "pregunta": "¿Qué color te transmite alegría? ¿Y tranquilidad? ¿Por qué creés que Dios hizo un mundo con tantos colores?"
+   }
+  },
+  {
+   "n": 10,
+   "unidad": "u3",
+   "orden": 2,
+   "palabra": "Semana",
+   "titulo": "El color en obras de arte",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Objetivo</strong>",
+     "Aplicar una familia de colores en la reproducción o ejercitación de una obra, observando sus formas y su composición."
+    ],
+    [
+     "<strong>Trabajos</strong>",
+     "Ejercicio 3: Frida Kahlo (cálidos) · Ejercicio 4: Antonio Berni (fríos)"
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Proverbios 31:8-9 · Romanos 12:15"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "trabajo-s10",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajos de la semana",
+     "html": "<h4>Clase 1 · Ejercicio 3: colores cálidos en un autorretrato</h4>\r\n<p><strong>Artista:</strong> Frida Kahlo. <strong>Obra:</strong> <em>Autorretrato</em>.</p>\r\n<p><strong>Consigna:</strong> realizar una ejercitación aplicando los <strong>colores cálidos</strong>, que ocupe gran parte de la hoja, en la obra pictórica de la pintora Frida Kahlo <em>Autorretrato</em>.</p>\r\n<ol>\r\n<li>Observar la obra y reconocer el rostro, el cabello, la ropa y el fondo.</li>\r\n<li>Realizar un dibujo de la composición.</li>\r\n<li>Elegir rojos, naranjas y amarillos.</li>\r\n<li>Aplicarlos en distintas zonas de la imagen.</li>\r\n<li>Procurar que la pintura ocupe gran parte de la hoja.</li>\r\n</ol>\r\n<p><em>Ejemplo: reproducir de manera sencilla el rostro y los elementos principales; usar naranja y amarillo en el fondo, rojo en algunas zonas de la ropa o los detalles. Lo importante es que predominen los cálidos.</em></p>\r\n<h4>Clase 2 · Ejercicio 4: colores fríos en «Manifestación»</h4>\r\n<p><strong>Artista:</strong> Antonio Berni. <strong>Obra:</strong> <em>Manifestación</em>.</p>\r\n<p><strong>Consigna:</strong> realizar una ejercitación aplicando los <strong>colores fríos</strong>, que ocupe gran parte de la hoja, en la obra pictórica del pintor Antonio Berni <em>Manifestación</em>.</p>\r\n<ol>\r\n<li>Observar la obra y reconocer las figuras, los rostros y el fondo.</li>\r\n<li>Realizar un dibujo de la composición.</li>\r\n<li>Seleccionar azules, verdes y violetas.</li>\r\n<li>Aplicarlos en la composición.</li>\r\n<li>Cubrir gran parte de la hoja con esos colores.</li>\r\n</ol>\r\n<p><em>Ejemplo: representar de manera simplificada varios rostros y figuras juntos; pintar algunas zonas con azul, otras con violeta y el fondo con verdes y azules. La condición principal es que predominen los fríos.</em></p>\r\n<p>Para ver las obras, buscalas en internet: <a href=\"https://www.google.com/search?tbm=isch&q=Frida%20Kahlo%20autorretrato\" target=\"_blank\" rel=\"noopener\">Frida Kahlo, <em>Autorretrato</em></a> · <a href=\"https://www.google.com/search?tbm=isch&q=Antonio%20Berni%20Manifestaci%C3%B3n%201934\" target=\"_blank\" rel=\"noopener\">Antonio Berni, <em>Manifestación</em></a>.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s10",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>El arte que da voz</strong></p>\r\n<p>Frida Kahlo pintó muchos autorretratos, a menudo en medio del dolor. Antonio Berni, en <em>Manifestación</em>, pintó a trabajadores que reclaman pan y trabajo. El arte puede expresar sufrimiento y dar voz a los que no son escuchados.</p>\r\n<p>La Biblia nos pide “gozaos con los que se gozan; llorad con los que lloran” (Romanos 12:15) y “Abre tu boca por el mudo En el juicio de todos los desvalidos” (Proverbios 31:8). El arte puede ser una forma de compasión.</p>\r\n<p><strong>Para conversar:</strong> Mirá las caras de <em>Manifestación</em>. ¿Qué sienten esas personas? ¿Qué colores usarías para expresarlo?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "comprobar-s10",
+     "tipo": "preguntas",
+     "titulo": "❓ Para comprobar",
+     "html": "<ol>\r\n<li>¿Qué artista corresponde a la actividad de colores cálidos?</li>\r\n<li>¿Qué obra se trabaja con colores fríos?</li>\r\n<li>¿Qué familia de colores debe predominar en cada trabajo?</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Proverbios 31:8-9 · Romanos 12:15",
+    "titulo": "El arte que da voz",
+    "texto": [
+     "Frida Kahlo pintó muchos autorretratos, a menudo en medio del dolor. Antonio Berni, en <em>Manifestación</em>, pintó a trabajadores que reclaman pan y trabajo. El arte puede expresar sufrimiento y dar voz a los que no son escuchados.",
+     "La Biblia nos pide “gozaos con los que se gozan; llorad con los que lloran” (Romanos 12:15) y “Abre tu boca por el mudo En el juicio de todos los desvalidos” (Proverbios 31:8). El arte puede ser una forma de compasión."
+    ],
+    "pregunta": "Mirá las caras de <em>Manifestación</em>. ¿Qué sienten esas personas? ¿Qué colores usarías para expresarlo?"
+   }
+  },
+  {
+   "n": 11,
+   "unidad": "u3",
+   "orden": 3,
+   "palabra": "Semana",
+   "titulo": "Composición cromática mixta",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Objetivo</strong>",
+     "Organizar una composición combinando colores cálidos y fríos según la ubicación indicada en la consigna."
+    ],
+    [
+     "<strong>Trabajo</strong>",
+     "Ejercicio 5: composición basada en <em>Estructura en gris y rojo</em>, de Gunther Gerzso (clases 1 y 2)"
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Éxodo 26:1 · 1 Corintios 12:4"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-leer-s11",
+     "tipo": "teoria",
+     "titulo": "📖 Teoría para leer y copiar",
+     "html": "<p>Una <strong>composición cromática mixta</strong> combina colores cálidos y fríos dentro de una misma imagen. Un color cálido puede parecer más cercano, pesado y atrayente cuando se coloca junto a uno frío. A su vez, el color frío refuerza características opuestas, como la sensación de lejanía o serenidad.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s11",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Los colores del tabernáculo</strong></p>\r\n<p>Dios eligió los colores del tabernáculo: cortinas de lino con “azul, púrpura y carmesí” y figuras bordadas (Éxodo 26:1). Combinó un color frío (el azul), uno intermedio (el púrpura) y uno cálido (el carmesí): una composición cromática mixta diseñada por Dios.</p>\r\n<p>En una composición mixta, cálidos y fríos se realzan entre sí. Lo mismo pasa con las personas: “hay diversidad de dones, pero el Espíritu es el mismo” (1 Corintios 12:4). La variedad, bien organizada, es bella.</p>\r\n<p><strong>Para conversar:</strong> ¿Por qué un color cálido parece más intenso al lado de uno frío? ¿En qué se parece a un grupo de personas distintas?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "trabajo-s11",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajo de la semana",
+     "html": "<p><strong>Artista:</strong> Gunther Gerzso. <strong>Obra:</strong> <em>Estructura en gris y rojo</em>.</p>\r\n<p><strong>Consigna:</strong> realizar una composición pictórica cromática mixta (cálidos + fríos). En los triángulos <strong>superior e inferior</strong> se pintará con colores <strong>cálidos</strong>, y en los triángulos <strong>laterales</strong>, con colores <strong>fríos</strong>.</p>\r\n<ol>\r\n<li>En una hoja blanca oficio, dibujar un rectángulo.</li>\r\n<li>Trazar las dos diagonales de esquina a esquina para formar cuatro triángulos.</li>\r\n<li>Pintar el triángulo superior con cálidos.</li>\r\n<li>Pintar el inferior también con cálidos.</li>\r\n<li>Pintar los dos laterales con fríos.</li>\r\n<li>Revisar que cada zona respete la consigna.</li>\r\n</ol>\r\n<p><em>Ejemplo: triángulo superior, amarillo y naranja; inferior, rojo y amarillo; izquierdo, azul y violeta; derecho, verde y azul. Son combinaciones posibles, no colores obligatorios.</em></p>",
+     "videos": []
+    },
+    {
+     "ancla": "comprobar-s11",
+     "tipo": "preguntas",
+     "titulo": "❓ Para comprobar",
+     "html": "<ol>\r\n<li>¿Qué significa composición cromática mixta?</li>\r\n<li>¿Qué zonas llevan colores cálidos?</li>\r\n<li>¿Qué zonas llevan colores fríos?</li>\r\n<li>¿Qué efecto puede producir la cercanía entre un color cálido y uno frío?</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Éxodo 26:1 · 1 Corintios 12:4",
+    "titulo": "Los colores del tabernáculo",
+    "texto": [
+     "Dios eligió los colores del tabernáculo: cortinas de lino con “azul, púrpura y carmesí” y figuras bordadas (Éxodo 26:1). Combinó un color frío (el azul), uno intermedio (el púrpura) y uno cálido (el carmesí): una composición cromática mixta diseñada por Dios.",
+     "En una composición mixta, cálidos y fríos se realzan entre sí. Lo mismo pasa con las personas: “hay diversidad de dones, pero el Espíritu es el mismo” (1 Corintios 12:4). La variedad, bien organizada, es bella."
+    ],
+    "pregunta": "¿Por qué un color cálido parece más intenso al lado de uno frío? ¿En qué se parece a un grupo de personas distintas?"
+   }
+  },
+  {
+   "n": 12,
+   "unidad": "u3",
+   "orden": 4,
+   "palabra": "Semana",
+   "titulo": "Boceto en perspectiva central",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Objetivo</strong>",
+     "Realizar un boceto de un ambiente interior y representar objetos a distintas profundidades mediante perspectiva central básica."
+    ],
+    [
+     "<strong>Trabajo</strong>",
+     "Ejercicio 6: boceto de un ambiente interior, a mano alzada y en tinta negra"
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Juan 14:2 · Efesios 2:10"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-leer-s12",
+     "tipo": "teoria",
+     "titulo": "📖 Teoría para leer y copiar",
+     "html": "<p>La <strong>perspectiva central</strong> es un recurso de representación que permite sugerir profundidad en una superficie plana. En este ejercicio se organiza el espacio interior de un ambiente y se usan líneas que se dirigen hacia un <strong>punto de fuga</strong>.</p>\r\n<p>Elementos que pide identificar la consigna: <strong>línea de horizonte</strong>, <strong>línea de tierra</strong> y <strong>líneas de profundidad</strong>. Para organizar el dibujo se marca también un punto de fuga, hacia el que se dirigen las líneas de profundidad. Repasá la <a href=\"#para-leer-s5\">semana 5</a>.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s12",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Una casa preparada</strong></p>\r\n<p>Esta semana dibujamos el interior de una habitación. Jesús habló de una casa preparada para los que lo siguen: “En la casa de mi Padre muchas moradas hay... voy, pues, a preparar lugar para vosotros” (Juan 14:2).</p>\r\n<p>Cerramos el trimestre recordando que nosotros también somos una obra de arte: “Porque somos hechura suya, creados en Cristo Jesús para buenas obras” (Efesios 2:10). La palabra griega para «hechura» es <em>poiema</em>, de donde viene «poema»: somos la obra de arte de Dios.</p>\r\n<p><strong>Para conversar:</strong> ¿Cuál de tus trabajos de este trimestre te gustó más? ¿Qué dice de vos? ¿Qué quiere decir que somos «obra de Dios»?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "trabajo-s12",
+     "tipo": "actividad",
+     "titulo": "✏️ Trabajo de la semana",
+     "html": "<p><strong>Consigna:</strong> realizar un boceto a mano alzada, en tinta negra, cuya temática compositiva sea el interior de un ambiente con objetos dispersos en diferentes profundidades. Utilizar una perspectiva central básica, indicando línea de horizonte, de tierra, de profundidad, etc.</p>\r\n<ol>\r\n<li>Dibujar suavemente el espacio de una habitación.</li>\r\n<li>Marcar la línea de horizonte.</li>\r\n<li>Elegir un punto de fuga sobre esa línea.</li>\r\n<li>Trazar líneas de profundidad que se dirijan al punto de fuga.</li>\r\n<li>Agregar objetos en distintas posiciones: por ejemplo, una cama, una mesa, una silla, una ventana o una lámpara.</li>\r\n<li>Revisar la sensación de profundidad.</li>\r\n<li>Repasar el boceto con tinta negra.</li>\r\n</ol>\r\n<p><em>Ejemplo: el interior de un dormitorio, con la cama en primer plano, un escritorio a media distancia y una ventana en la pared del fondo.</em></p>",
+     "videos": []
+    },
+    {
+     "ancla": "cierre-s12",
+     "tipo": "actividad",
+     "titulo": "✅ Cierre del trimestre",
+     "html": "<p>Revisá que estén hechos los cuatro trabajos prácticos obligatorios de la unidad: (1) Frida Kahlo con colores cálidos; (2) Antonio Berni con colores fríos; (3) composición mixta basada en Gunther Gerzso, con cálidos arriba y abajo y fríos a los lados; (4) boceto de interior con perspectiva central y tinta negra.</p>\r\n<h4>Preguntas para una evaluación oral o escrita</h4>\r\n<ol>\r\n<li>¿Qué es la temperatura del color?</li>\r\n<li>¿Qué sensaciones transmiten los colores cálidos?</li>\r\n<li>¿Qué sensaciones transmiten los colores fríos?</li>\r\n<li>¿Qué relación hay entre los colores cálidos y el poder de atracción visual?</li>\r\n<li>¿Qué obra se trabajó con colores cálidos?</li>\r\n<li>¿Qué obra se trabajó con colores fríos?</li>\r\n<li>¿Cómo se distribuyen los colores en la composición mixta?</li>\r\n<li>¿Qué es la perspectiva central?</li>\r\n<li>¿Qué función cumple el punto de fuga?</li>\r\n<li>¿Qué elementos deben aparecer en el boceto del ambiente interior?</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Juan 14:2 · Efesios 2:10",
+    "titulo": "Una casa preparada",
+    "texto": [
+     "Esta semana dibujamos el interior de una habitación. Jesús habló de una casa preparada para los que lo siguen: “En la casa de mi Padre muchas moradas hay... voy, pues, a preparar lugar para vosotros” (Juan 14:2).",
+     "Cerramos el trimestre recordando que nosotros también somos una obra de arte: “Porque somos hechura suya, creados en Cristo Jesús para buenas obras” (Efesios 2:10). La palabra griega para «hechura» es <em>poiema</em>, de donde viene «poema»: somos la obra de arte de Dios."
+    ],
+    "pregunta": "¿Cuál de tus trabajos de este trimestre te gustó más? ¿Qué dice de vos? ¿Qué quiere decir que somos «obra de Dios»?"
+   }
+  }
+ ],
+ "evaluaciones": [],
+ "clavesHtml": null,
+ "notaMenu": [],
+ "noMapeado": []
+}

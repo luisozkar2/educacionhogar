@@ -1,0 +1,126 @@
+{
+ "tutoras": [
+  {
+   "id": "loreS",
+   "orden": 1,
+   "nombre": "Lore Sosa",
+   "nombreCorto": "Lore",
+   "rol": "🏺 Profe de Historia",
+   "telefono": "5491166505315",
+   "foto": "recursos/tutoras/web/lorena-sosa.jpg",
+   "color": "#e0782f",
+   "suave": "#fff1e6"
+  },
+  {
+   "id": "loreT",
+   "orden": 2,
+   "nombre": "Lore Taibo",
+   "nombreCorto": "Lore",
+   "rol": "🌎 Facilitadora educativa · Profe de Ciencias Sociales",
+   "telefono": "5491133231132",
+   "foto": "recursos/tutoras/web/lorena-taibo.jpg",
+   "color": "#2e9b4e",
+   "suave": "#e5f6ea"
+  },
+  {
+   "id": "jesi",
+   "orden": 3,
+   "nombre": "Jesi Medina",
+   "nombreCorto": "Jesi",
+   "rol": "⚖️ Profe de FEC y Geografía",
+   "telefono": "5491158641170",
+   "foto": "recursos/tutoras/web/jesica-medina.jpg",
+   "color": "#6a4bc4",
+   "suave": "#efeafc"
+  },
+  {
+   "id": "noe",
+   "orden": 4,
+   "nombre": "Noe Ojeda",
+   "nombreCorto": "Noe",
+   "rol": "🧪 Profe de Física, Química y Biología",
+   "telefono": "5491166659548",
+   "foto": "recursos/tutoras/web/noelia-ojeda.jpg",
+   "color": "#139a8c",
+   "suave": "#e3f6f3"
+  },
+  {
+   "id": "lau",
+   "orden": 5,
+   "nombre": "Lau Divano",
+   "nombreCorto": "Lau",
+   "rol": "📖 Tutora de Lengua e Inglés",
+   "telefono": "5491166659542",
+   "foto": "recursos/tutoras/web/laura-divano.jpg",
+   "color": "#d23f7a",
+   "suave": "#fdeaf2"
+  },
+  {
+   "id": "ale",
+   "orden": 6,
+   "nombre": "Ale Fernández",
+   "nombreCorto": "Ale",
+   "rol": "📖 Tutora de Lengua e Inglés",
+   "telefono": "5491166645694",
+   "foto": "recursos/tutoras/web/alejandra-fernandez.jpg",
+   "color": "#d23f7a",
+   "suave": "#fdeaf2"
+  },
+  {
+   "id": "caro",
+   "orden": 7,
+   "nombre": "Caro Gauna",
+   "nombreCorto": "Caro",
+   "rol": "🧬 Profe de Biología",
+   "telefono": "5491168361486",
+   "foto": "recursos/tutoras/web/carolina-gauna.jpg",
+   "color": "#1d8f9a",
+   "suave": "#e2f5f6"
+  },
+  {
+   "id": "cris",
+   "orden": 8,
+   "nombre": "Cris Puccio",
+   "nombreCorto": "Cris",
+   "rol": "📐 Profe de Matemáticas",
+   "telefono": "5491135583855",
+   "foto": "recursos/tutoras/web/cristina-puccio.jpg",
+   "color": "#2f6fd6",
+   "suave": "#e7effd"
+  },
+  {
+   "id": "agus",
+   "orden": 9,
+   "nombre": "Agus Divano",
+   "nombreCorto": "Agus",
+   "rol": "💬 Profe de Inglés",
+   "telefono": "5491161366759",
+   "foto": "recursos/tutoras/web/agustina-divano.jpg",
+   "color": "#c7373f",
+   "suave": "#fdeaea"
+  },
+  {
+   "id": "andrea",
+   "orden": 10,
+   "nombre": "Andrea Guerrero",
+   "nombreCorto": "Andrea",
+   "rol": "🎨 Profe de Arte",
+   "telefono": "5491156194119",
+   "foto": "recursos/tutoras/web/andrea-guerrero.jpg",
+   "color": "#b8860b",
+   "suave": "#fff8e1"
+  },
+  {
+   "id": "debi",
+   "orden": 11,
+   "nombre": "Debi Gómez",
+   "nombreCorto": "Debi",
+   "rol": "🎵 Tutora de Música",
+   "telefono": "5491127031789",
+   "foto": "recursos/tutoras/web/debi-gomez.jpg",
+   "color": "#c7373f",
+   "suave": "#fdeaea"
+  }
+ ],
+ "whatsappGeneral": "5491158641170"
+}

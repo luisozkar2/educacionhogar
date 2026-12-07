@@ -240,6 +240,7 @@ export function sqlGrado(g: GradoJson): string[] {
 					materia_id: mid,
 					n: k + 1,
 					ancla: u.id,
+					etiqueta: `U${k + 1}`,
 					color: `u${k + 1}`,
 					titulo: u.titulo,
 					corto: u.corto,

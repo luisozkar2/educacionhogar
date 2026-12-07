@@ -1,0 +1,2540 @@
+{
+ "clave": "ingles",
+ "palabraSemana": "Week",
+ "titulo": "Inglés 1",
+ "icono": "💬",
+ "nombreLogo": "Inglés 1",
+ "subtitulo": "8.° grado · 30 semanas",
+ "tituloPagina": "Inglés 1 · Hello, world!",
+ "heroH1": "Hello, world!",
+ "heroP": "Saludos, la familia, la casa, los gustos, las rutinas y mucho más: 30 semanas para animarse a hablar, leer y escribir en inglés. Todo, mirado con los anteojos de la Biblia.",
+ "chip": "8.º grado · 1.º año NES · CABA",
+ "deco": "💬🌍🎧",
+ "stats": [
+  {
+   "n": "6",
+   "texto": "unidades"
+  },
+  {
+   "n": "30",
+   "texto": "semanas"
+  },
+  {
+   "n": "46",
+   "texto": "videos"
+  },
+  {
+   "n": "7",
+   "texto": "diagnósticos"
+  }
+ ],
+ "paleta": [
+  [
+   "#3b5bdb",
+   "#e8edfc"
+  ],
+  [
+   "#e0782f",
+   "#fff1e6"
+  ],
+  [
+   "#2e9b4e",
+   "#e5f6ea"
+  ],
+  [
+   "#d23f7a",
+   "#fdeaf2"
+  ],
+  [
+   "#6a4bc4",
+   "#efeafc"
+  ]
+ ],
+ "bienvenida": "Welcome to English!",
+ "bienvenidaMenu": "Welcome to English!",
+ "introHtml": "<p>En estas <strong>30 semanas</strong> vamos a aprender a presentarnos, hablar de nuestras cosas, nuestra familia y\r\nnuestra casa, contar lo que nos gusta y lo que hacemos todos los días. Las primeras 20 semanas siguen el programa de\r\nInglés de 1.er año de la escuela con el libro <em>On the Pulse Starter</em> (Macmillan); las últimas 10 repasan y amplían\r\ncon el Workbook de <em>iSucceed in English 2</em> (Pearson).</p>\r\n<section id=\"los-cuatro-anteojos-de-la-cosmovisión-bíblica\" class=\"level3\">\r\n<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>\r\n<p>En cada semana vas a encontrar un recuadro <strong>🕊️ Mirada bíblica</strong>. Aprender otro idioma es abrir una puerta hacia otras personas: la Biblia muestra a un Dios que habla a cada pueblo en su propia lengua. Para leerlo usamos cuatro «anteojos»:</p>\r\n<table>\r\n<thead>\r\n<tr class=\"header\">\r\n<th>Anteojo</th>\r\n<th>Qué pregunta hacemos</th>\r\n<th>Ejemplo en esta materia</th>\r\n</tr>\r\n</thead>\r\n<tbody>\r\n<tr class=\"odd\">\r\n<td>🌱 <strong>Creación</strong></td>\r\n<td>¿Qué hay de bueno en esto, que refleja que fuimos hechos a imagen de Dios?</td>\r\n<td>La variedad de lenguas y culturas de los pueblos (Hechos 17:26; HM 1, p. 6)</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td>💔 <strong>Caída</strong></td>\r\n<td>¿Dónde aparece el orgullo, el error o el mal uso de lo que Dios nos dio?</td>\r\n<td>Babel: el orgullo que dividió a la humanidad y la confusión de las lenguas (Génesis 11)</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td>✝️ <strong>Redención</strong></td>\r\n<td>¿Cómo obra Dios para rescatar y restaurar?</td>\r\n<td>Pentecostés: cada uno oyó el evangelio «en nuestra lengua en la que hemos nacido» (Hechos 2:8)</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td>👑 <strong>Propósito</strong></td>\r\n<td>¿Qué me enseña esto para vivir hoy?</td>\r\n<td>Aprender inglés para comunicarnos, servir y compartir la buena noticia con personas de otros países</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</section>\r\n<section id=\"cómo-está-organizada-cada-semana\" class=\"level3\">\r\n<h3>Cómo está organizada cada semana</h3>\r\n<ul>\r\n<li><strong>Ritmo sugerido: 3 encuentros por semana.</strong> 1) Video y vocabulario o gramática. 2) Ejercicios del libro.\r\n3) Lectura, escritura o la tarea final.</li>\r\n<li><strong>📖 Para trabajar:</strong> el tema y las páginas del libro. En <em>On the Pulse</em>, «SB» son las páginas de la\r\nunidad (pp. 4-83) y «WB» las del Workbook del final del libro (pp. 84-119).</li>\r\n<li><strong>🎬 Videos:</strong> uno a tres videos de YouTube por semana. Ninguno de los dos libros trae audio para usar en\r\ncasa: los videos sirven para escuchar inglés, y los ejercicios con auriculares se saltean o se leen en voz alta entre un\r\nadulto y el chico.</li>\r\n<li><strong>🎵 Song of the week:</strong> las canciones del programa de la escuela, en su semana.</li>\r\n<li><strong>✏️ Producción / tarea:</strong> al cierre de cada unidad hay una <em>final task</em>: un texto corto o un\r\nproyecto que junta lo aprendido.</li>\r\n<li><strong>🕊️ Mirada bíblica:</strong> un recuadro que relaciona el tema de la semana con la Biblia, y una pregunta para conversar en familia.</li>\r\n</ul>\r\n<p>Hay <strong>7 diagnósticos</strong> en el año, en las semanas 4, 8, 12, 16, 20, 25 y 30. Algunos ejercicios del iSucceed\r\ndicen «Student's Book page…»: no hace falta ese libro, el video de la semana reemplaza la explicación.</p>\r\n</section>\r\n<section id=\"mapa-del-año\" class=\"level3\">\r\n<h3>Mapa del año</h3>\r\n<table>\r\n<thead>\r\n<tr class=\"header\">\r\n<th>Week</th>\r\n<th>Tema</th>\r\n<th>Contenido</th>\r\n</tr>\r\n</thead>\r\n<tbody>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s1\">1</a></td>\r\n<td>Hello!</td>\r\n<td>Saludos, números, alfabeto (dar el mail deletreando), colores y días.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s2\">2</a></td>\r\n<td>Personal information</td>\r\n<td>Información personal (nombre, edad, nacionalidad, ciudad), países, continentes y nacionalidades; <em>to be</em> afirmativo y negativo.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s3\">3</a></td>\r\n<td>Questions and possessives</td>\r\n<td><em>To be</em> interrogativo; preguntas con <em>What, Who, Where, Where… from?, How old?</em>; adjetivos posesivos; adjetivos <em>small, big, nice, modern, old</em>.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s4\">4</a></td>\r\n<td>People from other countries</td>\r\n<td>Lecturas: personas de otros países que se presentan.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s5\">5</a></td>\r\n<td>Have got</td>\r\n<td><em>Have got / has got</em> afirmativo, negativo e interrogativo; reciclar <em>to be</em>.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s6\">6</a></td>\r\n<td>My things</td>\r\n<td>«Mis cosas» (<em>watch, trainers, cell phone, jacket…</em>); sustantivos en singular y plural.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s7\">7</a></td>\r\n<td>Describing things</td>\r\n<td>Adjetivos para cosas (<em>expensive, cheap, new, old, fast, slow…</em>), adjetivo + sustantivo, colores, <em>and</em> y <em>but</em>.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s8\">8</a></td>\r\n<td>An online catalogue</td>\r\n<td>Reading: un catálogo online y el vocabulario web (<em>home, favorites, image, print</em>).</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s9\">9</a></td>\r\n<td>My family</td>\r\n<td>La familia; reciclar <em>have got</em> y <em>to be</em>; <em>who / where / what</em>.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s10\">10</a></td>\r\n<td>My house</td>\r\n<td><em>There is / there are</em> afirmativo y negativo; ambientes de la casa.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s11\">11</a></td>\r\n<td>Where is it?</td>\r\n<td><em>There is / are</em> interrogativo; preposiciones <em>in, on, under</em>; cosas de la casa; <em>because</em>.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s12\">12</a></td>\r\n<td>Small homes in Tokyo</td>\r\n<td>Reading: casas compactas en Tokio.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s13\">13</a></td>\r\n<td>Free time</td>\r\n<td>Actividades de tiempo libre; <em>I like / I don't like</em>; presente simple afirmativo y negativo.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s14\">14</a></td>\r\n<td>Food and drinks</td>\r\n<td>Comidas y bebidas; expresar gustos y preferencias.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s15\">15</a></td>\r\n<td>Invitations</td>\r\n<td>Invitar, aceptar y rechazar (<em>Would you like…? / I'd love to / I'm sorry, I can't / Let's…</em>); pedir permiso (<em>Can I…?</em>).</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s16\">16</a></td>\r\n<td>Help, thanks and sorry</td>\r\n<td>Pedir y ofrecer ayuda, agradecer, disculparse.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s17\">17</a></td>\r\n<td>My day</td>\r\n<td>Rutinas (<em>get up, have breakfast, get dressed…</em>); días de la semana; la hora.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s18\">18</a></td>\r\n<td>He, she, it</td>\r\n<td>Presente simple con todas las personas (<em>he, she, it</em> con -s); preposiciones de tiempo (<em>on Sundays, at 7.00</em>).</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s19\">19</a></td>\r\n<td>Questions about routines</td>\r\n<td>Presente simple interrogativo, todas las personas.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s20\">20</a></td>\r\n<td>A typical school day</td>\r\n<td>Integración de la unidad.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s21\">21</a></td>\r\n<td>One world</td>\r\n<td><em>0 Introduction + 1 One world.</em> Repaso: alfabeto, números, <em>have got</em>, la hora, países y nacionalidades, <em>to be</em>, posesivos.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s22\">22</a></td>\r\n<td>Home</td>\r\n<td><em>2 Home.</em> Casa y muebles, <em>there is / there are</em>, preposiciones de lugar (<em>next to, behind, between, opposite…</em>).</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s23\">23</a></td>\r\n<td>John Lennon's house</td>\r\n<td><em>2 Home.</em> <em>There is / are</em> en preguntas, preguntar dónde está algo; la casa de John Lennon.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s24\">24</a></td>\r\n<td>Habits</td>\r\n<td><em>3 Habits.</em> Rutinas, presente simple y su ortografía, adverbios de frecuencia, preposiciones de tiempo, rutinas escolares.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s25\">25</a></td>\r\n<td>Our food</td>\r\n<td><em>4 Our food.</em> Comidas y bebidas, presente simple negativo e interrogativo, <em>how often</em>, preguntar por hábitos.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s26\">26</a></td>\r\n<td>Sport</td>\r\n<td><em>5 Sport.</em> Deportes con <em>play / go / do</em>, <em>can</em> para habilidad y permiso, adverbios de modo, <em>love / like / can't stand / hate</em>, pronombres objeto.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s27\">27</a></td>\r\n<td>Opinions and clothes</td>\r\n<td><em>5 Sport.</em> Pedir y dar opiniones; hobbies poco comunes. <em>6 Our clothes:</em> ropa y precios.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s28\">28</a></td>\r\n<td>What are you wearing?</td>\r\n<td><em>6 Our clothes.</em> Presente continuo (afirmativo, negativo, preguntas), comprar ropa, uniformes escolares.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s29\">29</a></td>\r\n<td>Music</td>\r\n<td><em>7 Music.</em> Géneros musicales y emociones, pasado de <em>to be</em> (<em>was / were</em>), <em>there was / there were</em>, hablar de emociones.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s30\">30</a></td>\r\n<td>Weather and holidays</td>\r\n<td><em>8 Weather.</em> El clima y la temperatura, pasado simple regular e irregular, hablar de las vacaciones.</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</section>\r\n<section id=\"notas-bibliográficas\" class=\"level3\">\r\n<h3>Notas bibliográficas</h3>\r\n<ul>\r\n<li><strong>On the Pulse Starter</strong> · 2.ª edición, Macmillan. Student's Book con el Workbook al final. Trae temas que el\r\nprograma no pide (estaciones, <em>can</em> para habilidades, animales, partes del cuerpo): quedan como optativos.</li>\r\n<li><strong>iSucceed in English 2</strong> · Workbook, Pearson. Las respuestas de los repasos están en las páginas 78-79.</li>\r\n<li><strong>Fichas propias</strong> · Los temas del programa que el libro no trae (continentes, plurales, ambientes de la\r\ncasa, preposiciones y muebles, comidas, la lectura de las casas de Tokio, el catálogo online y la lectura del voluntario)\r\nse trabajan con una ficha aparte, con su video.</li>\r\n<li><strong>Videos</strong> · Son públicos en YouTube. <strong>Conviene que el adulto que acompaña los mire antes</strong>.</li>\r\n<li><strong>Biblia</strong> · Las citas siguen la versión <strong>Reina-Valera 1960</strong>. Cuando no es cita textual, se indica la referencia para que el estudiante la busque y la lea.</li>\r\n<li><strong>HM</strong> · <em>Historia mundial</em>, Unidad 1 «Del Edén a Israel» (traducción al español de <em>History of the World in Christian Perspective</em>). Se cita por capítulo y página del archivo: <a href=\"/archivos/bibliografia/comun/HM_Cap1_El_comienzo.pdf\" target=\"_blank\" rel=\"noopener\">HM 1 «El comienzo»</a>, <a href=\"/archivos/bibliografia/comun/HM_Cap2_De_Sumeria_a_Canaan.pdf\" target=\"_blank\" rel=\"noopener\">HM 2 «De Sumeria a Canaán»</a>, <a href=\"/archivos/bibliografia/comun/HM_Cap3_Descenso_a_Egipto.pdf\" target=\"_blank\" rel=\"noopener\">HM 3 «Descenso a Egipto»</a> y <a href=\"/archivos/bibliografia/comun/HM_Cap4_Israel_en_su_tierra.pdf\" target=\"_blank\" rel=\"noopener\">HM 4 «Israel en su tierra»</a>. Esos capítulos usan una cronología corta, basada en las genealogías bíblicas; cuando una fecha no coincide con la de un libro de texto, conviene compararlas.</li>\r\n</ul>\r\n</section>",
+ "descargasTexto": "Acá están la planificación y los dos libros. Podés bajarlos de a uno o todos juntos con el botón. Si el navegador\r\npregunta si permitís <strong>descargar varios archivos</strong>, respondé que sí.",
+ "descargas": [
+  {
+   "ruta": "bibliografia/secundaria/octavo/ingles/Planificacion_anual_Ingles_8.pdf",
+   "urlExterna": null,
+   "etiqueta": "Planificación",
+   "tituloHtml": "Planificación anual de Inglés 8.° grado",
+   "detalle": "Las 30 semanas con los enlaces a los videos"
+  },
+  {
+   "ruta": "bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf",
+   "urlExterna": null,
+   "etiqueta": "Libro",
+   "tituloHtml": "On the Pulse Starter (Macmillan)",
+   "detalle": "Student's Book y Workbook, semanas 1 a 20"
+  },
+  {
+   "ruta": "bibliografia/secundaria/octavo/ingles/iSucceed_in_English_2_Workbook.pdf",
+   "urlExterna": null,
+   "etiqueta": "Workbook",
+   "tituloHtml": "iSucceed in English 2 (Pearson)",
+   "detalle": "Semanas 21 a 30"
+  }
+ ],
+ "unidades": [
+  {
+   "ancla": "u1",
+   "n": 1,
+   "color": "u1",
+   "etiqueta": "U1",
+   "titulo": "Unidad 1 · Hello",
+   "corto": "Hello",
+   "resumenHtml": "<p><em>Presentarse, saludar, deletrear, decir la edad y la nacionalidad, y hacer preguntas sobre otros.</em> <strong>Semanas 1 a 4.</strong> <strong>Versículo de la unidad:</strong> “Y de una sangre ha hecho todo el linaje de los hombres, para que habiten sobre toda la faz de la tierra” (Hechos 17:26).</p>",
+   "versiculoCita": "Y de una sangre ha hecho todo el linaje de los hombres, para que habiten sobre toda la faz de la tierra",
+   "versiculoRef": "Hechos 17:26",
+   "semanaDesde": 1,
+   "semanaHasta": 4
+  },
+  {
+   "ancla": "u2",
+   "n": 2,
+   "color": "u2",
+   "etiqueta": "U2",
+   "titulo": "Unidad 2 · My Things",
+   "corto": "My Things",
+   "resumenHtml": "<p><em>Hablar de lo que tenemos y describir objetos.</em> <strong>Semanas 5 a 8.</strong> <strong>Versículo de la unidad:</strong> “Mirad, y guardaos de toda avaricia; porque la vida del hombre no consiste en la abundancia de los bienes que posee” (Lucas 12:15).</p>",
+   "versiculoCita": "Mirad, y guardaos de toda avaricia; porque la vida del hombre no consiste en la abundancia de los bienes que posee",
+   "versiculoRef": "Lucas 12:15",
+   "semanaDesde": 5,
+   "semanaHasta": 8
+  },
+  {
+   "ancla": "u3",
+   "n": 3,
+   "color": "u3",
+   "etiqueta": "U3",
+   "titulo": "Unidad 3 · Family and Home",
+   "corto": "Family and Home",
+   "resumenHtml": "<p><em>Presentar a la familia y describir la casa: qué hay y dónde está.</em> <strong>Semanas 9 a 12.</strong> <strong>Versículo de la unidad:</strong> “Pero yo y mi casa serviremos a Jehová” (Josué 24:15).</p>",
+   "versiculoCita": "Pero yo y mi casa serviremos a Jehová",
+   "versiculoRef": "Josué 24:15",
+   "semanaDesde": 9,
+   "semanaHasta": 12
+  },
+  {
+   "ancla": "u4",
+   "n": 4,
+   "color": "u4",
+   "etiqueta": "U4",
+   "titulo": "Unidad 4 · Fun Time",
+   "corto": "Fun Time",
+   "resumenHtml": "<p><em>Hablar de gustos, comidas y tiempo libre; invitar, aceptar, rechazar y pedir permiso.</em> <strong>Semanas 13 a 16.</strong> <strong>Versículo de la unidad:</strong> “Este es el día que hizo Jehová; Nos gozaremos y alegraremos en él” (Salmo 118:24).</p>",
+   "versiculoCita": "Este es el día que hizo Jehová; Nos gozaremos y alegraremos en él",
+   "versiculoRef": "Salmo 118:24",
+   "semanaDesde": 13,
+   "semanaHasta": 16
+  },
+  {
+   "ancla": "u5",
+   "n": 5,
+   "color": "u5",
+   "etiqueta": "U5",
+   "titulo": "Unidad 5 · Everyday Life",
+   "corto": "Everyday Life",
+   "resumenHtml": "<p><em>Contar la rutina, decir la hora y usar el presente simple con todas las personas.</em> <strong>Semanas 17 a 20.</strong> <strong>Versículo de la unidad:</strong> “Oh Jehová, de mañana oirás mi voz; De mañana me presentaré delante de ti, y esperaré” (Salmo 5:3).</p>",
+   "versiculoCita": "Oh Jehová, de mañana oirás mi voz; De mañana me presentaré delante de ti, y esperaré",
+   "versiculoRef": "Salmo 5:3",
+   "semanaDesde": 17,
+   "semanaHasta": 20
+  },
+  {
+   "ancla": "u6",
+   "n": 6,
+   "color": "u1",
+   "etiqueta": "U6",
+   "titulo": "Repaso y ampliación · iSucceed in English 2",
+   "corto": "iSucceed 2",
+   "resumenHtml": "<p><em>Con el programa terminado, el Workbook de iSucceed repasa lo visto y suma ropa, presente continuo, pasado y clima. Las respuestas de los repasos están en sus páginas 78-79.</em> <strong>Semanas 21 a 30.</strong> <strong>Versículo de la unidad:</strong> “Por tanto, id, y haced discípulos a todas las naciones” (Mateo 28:19).</p>",
+   "versiculoCita": "Por tanto, id, y haced discípulos a todas las naciones",
+   "versiculoRef": "Mateo 28:19",
+   "semanaDesde": 21,
+   "semanaHasta": 30
+  }
+ ],
+ "semanas": [
+  {
+   "n": 1,
+   "unidad": "u1",
+   "orden": 1,
+   "palabra": "Week",
+   "titulo": "Hello!",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Saludos, números, alfabeto (dar el mail deletreando), colores y días."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "\"Hello!\" SB 4-7"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Deletrear su nombre y un mail inventado."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Génesis 11:1-9 · Hechos 2:1-11 · HM 1, p. 6"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s1",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Saludos, números, alfabeto (dar el mail deletreando), colores y días.</p>\r\n<p><strong>Páginas:</strong> \"Hello!\" SB 4-7.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s1",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>De Babel a Pentecostés</strong></p>\r\n<p>Después de Babel, los pueblos se dispersaron llevando idiomas distintos, y el idioma se volvió una fuente de división (HM 1, p. 6). Por eso aprender otra lengua es un pequeño puente entre personas.</p>\r\n<p>En Pentecostés pasó lo contrario de Babel: gente de muchos países escuchó a los apóstoles, y cada uno decía “¿Cómo, pues, les oímos nosotros hablar cada uno en nuestra lengua en la que hemos nacido?” (Hechos 2:8). Dios no borra los idiomas: los usa para que todos lo conozcan.</p>\r\n<p><strong>Para conversar:</strong> ¿Cómo se dice «hola» en los idiomas que conocés? ¿Por qué creés que Dios quiso hablar a cada pueblo en su lengua?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s1",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=I_tRSrPru94\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/I_tRSrPru94/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=I_tRSrPru94\"><small>YouTube</small>How to introduce yourself (BBC)</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=bGetqbqDVaA\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/bGetqbqDVaA/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=bGetqbqDVaA\"><small>YouTube</small>Big Numbers Song</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "I_tRSrPru94",
+       "url": "https://www.youtube.com/watch?v=I_tRSrPru94",
+       "titulo": "How to introduce yourself (BBC)",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "bGetqbqDVaA",
+       "url": "https://www.youtube.com/watch?v=bGetqbqDVaA",
+       "titulo": "Big Numbers Song",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "cancion-s1",
+     "tipo": "otra",
+     "titulo": "🎵 Song of the week",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=nwxTFO49Bwg\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/nwxTFO49Bwg/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=nwxTFO49Bwg\"><small>Canción</small>Hello, Goodbye</span></a></p>\r\n<p>Escuchala con la letra, buscá las palabras que ya conocés y cantala.</p>",
+     "videos": [
+      {
+       "youtubeId": "nwxTFO49Bwg",
+       "url": "https://www.youtube.com/watch?v=nwxTFO49Bwg",
+       "titulo": "Hello, Goodbye",
+       "canal": "Canción"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s1",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Deletrear su nombre y un mail inventado.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Génesis 11:1-9 · Hechos 2:1-11 · HM 1, p. 6",
+    "titulo": "De Babel a Pentecostés",
+    "texto": [
+     "Después de Babel, los pueblos se dispersaron llevando idiomas distintos, y el idioma se volvió una fuente de división (HM 1, p. 6). Por eso aprender otra lengua es un pequeño puente entre personas.",
+     "En Pentecostés pasó lo contrario de Babel: gente de muchos países escuchó a los apóstoles, y cada uno decía “¿Cómo, pues, les oímos nosotros hablar cada uno en nuestra lengua en la que hemos nacido?” (Hechos 2:8). Dios no borra los idiomas: los usa para que todos lo conozcan."
+    ],
+    "pregunta": "¿Cómo se dice «hola» en los idiomas que conocés? ¿Por qué creés que Dios quiso hablar a cada pueblo en su lengua?"
+   }
+  },
+  {
+   "n": 2,
+   "unidad": "u1",
+   "orden": 2,
+   "palabra": "Week",
+   "titulo": "Personal information",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Información personal (nombre, edad, nacionalidad, ciudad), países, continentes y nacionalidades; <em>to be</em> afirmativo y negativo."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U1 SB 8-11 · WB 84-86"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Ficha personal en inglés. Continentes: ficha propia."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Hechos 2:9-11 · Hechos 17:26"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s2",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Información personal (nombre, edad, nacionalidad, ciudad), países, continentes y nacionalidades; <em>to be</em> afirmativo y negativo.</p>\r\n<p><strong>Páginas:</strong> U1 SB 8-11 · WB 84-86.</p>\r\n<p><em>«Ficha propia»: este tema no está en el libro y se trabaja con una ficha aparte.</em></p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s2",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Todas las naciones</strong></p>\r\n<p>En Pentecostés había en Jerusalén gente de muchísimos lugares: partos, medos, elamitas, habitantes de Mesopotamia, de Egipto, de Roma, cretenses y árabes (Hechos 2:9-11). ¡Una lista de nacionalidades como la que estudiamos esta semana!</p>\r\n<p>Pablo enseñó que Dios “de una sangre ha hecho todo el linaje de los hombres” (Hechos 17:26). Distintos países y nacionalidades, pero una sola familia humana.</p>\r\n<p><strong>Para conversar:</strong> Elegí tres países y decí su nacionalidad en inglés. ¿Conocés a alguien de otro país?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s2",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=mKxKVi0N6yc\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/mKxKVi0N6yc/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=mKxKVi0N6yc\"><small>YouTube</small>Verb to be: am, is, are</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=6Co-P43_N-U\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/6Co-P43_N-U/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=6Co-P43_N-U\"><small>YouTube</small>Countries and nationalities</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "mKxKVi0N6yc",
+       "url": "https://www.youtube.com/watch?v=mKxKVi0N6yc",
+       "titulo": "Verb to be: am, is, are",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "6Co-P43_N-U",
+       "url": "https://www.youtube.com/watch?v=6Co-P43_N-U",
+       "titulo": "Countries and nationalities",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s2",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Ficha personal en inglés. Continentes: ficha propia.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Hechos 2:9-11 · Hechos 17:26",
+    "titulo": "Todas las naciones",
+    "texto": [
+     "En Pentecostés había en Jerusalén gente de muchísimos lugares: partos, medos, elamitas, habitantes de Mesopotamia, de Egipto, de Roma, cretenses y árabes (Hechos 2:9-11). ¡Una lista de nacionalidades como la que estudiamos esta semana!",
+     "Pablo enseñó que Dios “de una sangre ha hecho todo el linaje de los hombres” (Hechos 17:26). Distintos países y nacionalidades, pero una sola familia humana."
+    ],
+    "pregunta": "Elegí tres países y decí su nacionalidad en inglés. ¿Conocés a alguien de otro país?"
+   }
+  },
+  {
+   "n": 3,
+   "unidad": "u1",
+   "orden": 3,
+   "palabra": "Week",
+   "titulo": "Questions and possessives",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>To be</em> interrogativo; preguntas con <em>What, Who, Where, Where… from?, How old?</em>; adjetivos posesivos; adjetivos <em>small, big, nice, modern, old</em>."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U1 SB 12-15 · U2 SB 20-23 (posesivos) · WB 86-88"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Entrevista a un compañero con las 5 preguntas."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Génesis 3:9 · Mateo 16:15"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s3",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>To be</em> interrogativo; preguntas con <em>What, Who, Where, Where… from?, How old?</em>; adjetivos posesivos; adjetivos <em>small, big, nice, modern, old</em>.</p>\r\n<p><strong>Páginas:</strong> U1 SB 12-15 · U2 SB 20-23 (posesivos) · WB 86-88.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s3",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Las preguntas de Dios</strong></p>\r\n<p>La primera pregunta de la Biblia la hace Dios: “¿Dónde estás tú?” (Génesis 3:9). Es una pregunta con <em>Where</em>. Dios ya sabía dónde estaba Adán: la pregunta era una invitación a volver.</p>\r\n<p>Jesús también hacía preguntas. A sus discípulos les preguntó: “Y vosotros, ¿quién decís que soy yo?” (Mateo 16:15). Es la pregunta con <em>Who</em> más importante de la historia.</p>\r\n<p><strong>Para conversar:</strong> Traducí al inglés: «¿Dónde estás?» y «¿Quién soy yo?». ¿Cómo responderías vos la pregunta de Jesús?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s3",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=Dr8GIp94GgA\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/Dr8GIp94GgA/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=Dr8GIp94GgA\"><small>YouTube</small>Subject pronouns</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=rF070hPFbas\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/rF070hPFbas/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=rF070hPFbas\"><small>YouTube</small>Possessive adjectives</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "Dr8GIp94GgA",
+       "url": "https://www.youtube.com/watch?v=Dr8GIp94GgA",
+       "titulo": "Subject pronouns",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "rF070hPFbas",
+       "url": "https://www.youtube.com/watch?v=rF070hPFbas",
+       "titulo": "Possessive adjectives",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s3",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Entrevista a un compañero con las 5 preguntas.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Génesis 3:9 · Mateo 16:15",
+    "titulo": "Las preguntas de Dios",
+    "texto": [
+     "La primera pregunta de la Biblia la hace Dios: “¿Dónde estás tú?” (Génesis 3:9). Es una pregunta con <em>Where</em>. Dios ya sabía dónde estaba Adán: la pregunta era una invitación a volver.",
+     "Jesús también hacía preguntas. A sus discípulos les preguntó: “Y vosotros, ¿quién decís que soy yo?” (Mateo 16:15). Es la pregunta con <em>Who</em> más importante de la historia."
+    ],
+    "pregunta": "Traducí al inglés: «¿Dónde estás?» y «¿Quién soy yo?». ¿Cómo responderías vos la pregunta de Jesús?"
+   }
+  },
+  {
+   "n": 4,
+   "unidad": "u1",
+   "orden": 4,
+   "palabra": "Week",
+   "titulo": "People from other countries",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Lecturas: personas de otros países que se presentan."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U1 SB 16-19 (\"An online profile\", proyecto Trivia Quiz) · WB 88-89"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "<strong>Final task:</strong> un e-mail a un amigo imaginario de otro país con su información personal. Al terminar la semana: Diagnóstico 1."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Rut 1:16 · Hebreos 13:2"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s4",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Lecturas: personas de otros países que se presentan.</p>\r\n<p><strong>Páginas:</strong> U1 SB 16-19 (\"An online profile\", proyecto Trivia Quiz) · WB 88-89.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s4",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Recibir al que viene de otro país</strong></p>\r\n<p>Rut era moabita, de otro pueblo, y eligió quedarse con Noemí: “tu pueblo será mi pueblo, y tu Dios mi Dios” (Rut 1:16). Llegó a ser bisabuela del rey David.</p>\r\n<p>La Biblia pide tratar bien a los extranjeros: “No os olvidéis de la hospitalidad, porque por ella algunos, sin saberlo, hospedaron ángeles” (Hebreos 13:2). Escribirle a un amigo de otro país es una forma de abrir la puerta.</p>\r\n<p><strong>Para conversar:</strong> Si llegara a tu curso alguien que no habla español, ¿cómo lo harías sentir bienvenido?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s4",
+     "tipo": "videos",
+     "titulo": "🎬 Video",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=RLs9lIy5WT0\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/RLs9lIy5WT0/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=RLs9lIy5WT0\"><small>YouTube</small>Nice to meet you (A1)</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "RLs9lIy5WT0",
+       "url": "https://www.youtube.com/watch?v=RLs9lIy5WT0",
+       "titulo": "Nice to meet you (A1)",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s4",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p><strong>Final task:</strong> un e-mail a un amigo imaginario de otro país con su información personal.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Rut 1:16 · Hebreos 13:2",
+    "titulo": "Recibir al que viene de otro país",
+    "texto": [
+     "Rut era moabita, de otro pueblo, y eligió quedarse con Noemí: “tu pueblo será mi pueblo, y tu Dios mi Dios” (Rut 1:16). Llegó a ser bisabuela del rey David.",
+     "La Biblia pide tratar bien a los extranjeros: “No os olvidéis de la hospitalidad, porque por ella algunos, sin saberlo, hospedaron ángeles” (Hebreos 13:2). Escribirle a un amigo de otro país es una forma de abrir la puerta."
+    ],
+    "pregunta": "Si llegara a tu curso alguien que no habla español, ¿cómo lo harías sentir bienvenido?"
+   }
+  },
+  {
+   "n": 5,
+   "unidad": "u2",
+   "orden": 1,
+   "palabra": "Week",
+   "titulo": "Have got",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>Have got / has got</em> afirmativo, negativo e interrogativo; reciclar <em>to be</em>."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U2 SB 24-27 · WB 92-93"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Lista: qué tiene y qué no tiene."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "1 Corintios 4:7 · Santiago 1:17"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s5",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>Have got / has got</em> afirmativo, negativo e interrogativo; reciclar <em>to be</em>.</p>\r\n<p><strong>Páginas:</strong> U2 SB 24-27 · WB 92-93.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s5",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>¿Qué tenés que no hayas recibido?</strong></p>\r\n<p>Esta semana decimos lo que <em>have got</em>: lo que tenemos. Pablo hace una pregunta que da para pensar: “¿o qué tienes que no hayas recibido?” (1 Corintios 4:7).</p>\r\n<p>Todo lo que tenemos, de alguna manera, lo recibimos: de nuestra familia, de otros y, en último término, de Dios. “Toda buena dádiva y todo don perfecto desciende de lo alto” (Santiago 1:17). Por eso la respuesta es la gratitud.</p>\r\n<p><strong>Para conversar:</strong> Escribí tres oraciones con <em>I have got…</em> de cosas por las que estás agradecido.</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s5",
+     "tipo": "videos",
+     "titulo": "🎬 Video",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=t9MwMrawF_M\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/t9MwMrawF_M/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=t9MwMrawF_M\"><small>YouTube</small>Have got / Has got</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "t9MwMrawF_M",
+       "url": "https://www.youtube.com/watch?v=t9MwMrawF_M",
+       "titulo": "Have got / Has got",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s5",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Lista: qué tiene y qué no tiene.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "1 Corintios 4:7 · Santiago 1:17",
+    "titulo": "¿Qué tenés que no hayas recibido?",
+    "texto": [
+     "Esta semana decimos lo que <em>have got</em>: lo que tenemos. Pablo hace una pregunta que da para pensar: “¿o qué tienes que no hayas recibido?” (1 Corintios 4:7).",
+     "Todo lo que tenemos, de alguna manera, lo recibimos: de nuestra familia, de otros y, en último término, de Dios. “Toda buena dádiva y todo don perfecto desciende de lo alto” (Santiago 1:17). Por eso la respuesta es la gratitud."
+    ],
+    "pregunta": "Escribí tres oraciones con <em>I have got…</em> de cosas por las que estás agradecido."
+   }
+  },
+  {
+   "n": 6,
+   "unidad": "u2",
+   "orden": 2,
+   "palabra": "Week",
+   "titulo": "My things",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "«Mis cosas» (<em>watch, trainers, cell phone, jacket…</em>); sustantivos en singular y plural."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U4 SB 46-49 (tecnología) · \"Hello!\" SB 6 (útiles) · plurales: ficha propia"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Inventario de su mochila y su cuarto, en plural."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Mateo 6:19-21"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s6",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>«Mis cosas» (<em>watch, trainers, cell phone, jacket…</em>); sustantivos en singular y plural.</p>\r\n<p><strong>Páginas:</strong> U4 SB 46-49 (tecnología) · \"Hello!\" SB 6 (útiles) · plurales: ficha propia.</p>\r\n<p><em>«Ficha propia»: este tema no está en el libro y se trabaja con una ficha aparte.</em></p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s6",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>El tesoro y el corazón</strong></p>\r\n<p>Hacemos el inventario de la mochila y del cuarto. Jesús habló de otro tipo de inventario: “No os hagáis tesoros en la tierra, donde la polilla y el orín corrompen” (Mateo 6:19).</p>\r\n<p>Las cosas se rompen, se pierden o pasan de moda. Jesús concluye: “porque donde esté vuestro tesoro, allí estará también vuestro corazón” (Mateo 6:21). No está mal tener cosas; el problema es que se vuelvan lo más importante.</p>\r\n<p><strong>Para conversar:</strong> ¿Cuál es tu objeto favorito? ¿Hay algo que valga más que cualquier cosa que tengas?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s6",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=wFwosor2gsE\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/wFwosor2gsE/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=wFwosor2gsE\"><small>YouTube</small>Clothes in English</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=2ZrY25gl8Kw\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/2ZrY25gl8Kw/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=2ZrY25gl8Kw\"><small>YouTube</small>Classroom objects</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "wFwosor2gsE",
+       "url": "https://www.youtube.com/watch?v=wFwosor2gsE",
+       "titulo": "Clothes in English",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "2ZrY25gl8Kw",
+       "url": "https://www.youtube.com/watch?v=2ZrY25gl8Kw",
+       "titulo": "Classroom objects",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s6",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Inventario de su mochila y su cuarto, en plural.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Mateo 6:19-21",
+    "titulo": "El tesoro y el corazón",
+    "texto": [
+     "Hacemos el inventario de la mochila y del cuarto. Jesús habló de otro tipo de inventario: “No os hagáis tesoros en la tierra, donde la polilla y el orín corrompen” (Mateo 6:19).",
+     "Las cosas se rompen, se pierden o pasan de moda. Jesús concluye: “porque donde esté vuestro tesoro, allí estará también vuestro corazón” (Mateo 6:21). No está mal tener cosas; el problema es que se vuelvan lo más importante."
+    ],
+    "pregunta": "¿Cuál es tu objeto favorito? ¿Hay algo que valga más que cualquier cosa que tengas?"
+   }
+  },
+  {
+   "n": 7,
+   "unidad": "u2",
+   "orden": 3,
+   "palabra": "Week",
+   "titulo": "Describing things",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Adjetivos para cosas (<em>expensive, cheap, new, old, fast, slow…</em>), adjetivo + sustantivo, colores, <em>and</em> y <em>but</em>."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U2 SB 24-25 (adjetivos) · \"Hello!\" SB 5 (orden adjetivo + sustantivo)"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Describir 5 objetos con <em>and / but</em>."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Salmo 145:8 · Efesios 4:29"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s7",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Adjetivos para cosas (<em>expensive, cheap, new, old, fast, slow…</em>), adjetivo + sustantivo, colores, <em>and</em> y <em>but</em>.</p>\r\n<p><strong>Páginas:</strong> U2 SB 24-25 (adjetivos) · \"Hello!\" SB 5 (orden adjetivo + sustantivo).</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s7",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Adjetivos que describen a Dios</strong></p>\r\n<p>Los adjetivos describen cómo son las cosas y las personas. La Biblia usa muchos adjetivos para Dios: “Clemente y misericordioso es Jehová, Lento para la ira, y grande en misericordia” (Salmo 145:8).</p>\r\n<p>Los adjetivos que usamos para describir a otros pueden construir o lastimar: “Ninguna palabra corrompida salga de vuestra boca, sino la que sea buena para la necesaria edificación” (Efesios 4:29).</p>\r\n<p><strong>Para conversar:</strong> Escribí en inglés tres adjetivos que describan a Dios (por ejemplo, <em>good</em>, <em>kind</em>…) y tres para alguien de tu familia.</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s7",
+     "tipo": "videos",
+     "titulo": "🎬 Video",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=sEDy0wGaXJY\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/sEDy0wGaXJY/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=sEDy0wGaXJY\"><small>YouTube</small>Adjectives for kids</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "sEDy0wGaXJY",
+       "url": "https://www.youtube.com/watch?v=sEDy0wGaXJY",
+       "titulo": "Adjectives for kids",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "cancion-s7",
+     "tipo": "otra",
+     "titulo": "🎵 Song of the week",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=zIYOJ_hSs0o\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/zIYOJ_hSs0o/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=zIYOJ_hSs0o\"><small>Canción</small>You've Got a Friend in Me</span></a></p>\r\n<p>Escuchala con la letra, buscá las palabras que ya conocés y cantala.</p>",
+     "videos": [
+      {
+       "youtubeId": "zIYOJ_hSs0o",
+       "url": "https://www.youtube.com/watch?v=zIYOJ_hSs0o",
+       "titulo": "You've Got a Friend in Me",
+       "canal": "Canción"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s7",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Describir 5 objetos con <em>and / but</em>.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Salmo 145:8 · Efesios 4:29",
+    "titulo": "Adjetivos que describen a Dios",
+    "texto": [
+     "Los adjetivos describen cómo son las cosas y las personas. La Biblia usa muchos adjetivos para Dios: “Clemente y misericordioso es Jehová, Lento para la ira, y grande en misericordia” (Salmo 145:8).",
+     "Los adjetivos que usamos para describir a otros pueden construir o lastimar: “Ninguna palabra corrompida salga de vuestra boca, sino la que sea buena para la necesaria edificación” (Efesios 4:29)."
+    ],
+    "pregunta": "Escribí en inglés tres adjetivos que describan a Dios (por ejemplo, <em>good</em>, <em>kind</em>…) y tres para alguien de tu familia."
+   }
+  },
+  {
+   "n": 8,
+   "unidad": "u2",
+   "orden": 4,
+   "palabra": "Week",
+   "titulo": "An online catalogue",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Reading: un catálogo online y el vocabulario web (<em>home, favorites, image, print</em>)."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Ficha propia (catálogo) · U2 SB 30-31 Progress Check"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "<strong>Final task:</strong> escribir sobre su objeto favorito. Al terminar la semana: Diagnóstico 2."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Filipenses 4:11-12 · Hebreos 13:5"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s8",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Reading: un catálogo online y el vocabulario web (<em>home, favorites, image, print</em>).</p>\r\n<p><strong>Páginas:</strong> Ficha propia (catálogo) · U2 SB 30-31 Progress Check.</p>\r\n<p><em>«Ficha propia»: este tema no está en el libro y se trabaja con una ficha aparte.</em></p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s8",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Estar contentos con lo que tenemos</strong></p>\r\n<p>Un catálogo online está hecho para que queramos comprar más. Pablo aprendió otra cosa: “he aprendido a contentarme, cualquiera que sea mi situación” (Filipenses 4:11).</p>\r\n<p>“Sean vuestras costumbres sin avaricia, contentos con lo que tenéis ahora; porque él dijo: No te desampararé, ni te dejaré” (Hebreos 13:5). El contentamiento nace de saber que Dios está con nosotros.</p>\r\n<p><strong>Para conversar:</strong> ¿Por qué las publicidades nos hacen sentir que nos falta algo? ¿Qué te ayuda a estar contento?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "tarea-s8",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p><strong>Final task:</strong> escribir sobre su objeto favorito.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Filipenses 4:11-12 · Hebreos 13:5",
+    "titulo": "Estar contentos con lo que tenemos",
+    "texto": [
+     "Un catálogo online está hecho para que queramos comprar más. Pablo aprendió otra cosa: “he aprendido a contentarme, cualquiera que sea mi situación” (Filipenses 4:11).",
+     "“Sean vuestras costumbres sin avaricia, contentos con lo que tenéis ahora; porque él dijo: No te desampararé, ni te dejaré” (Hebreos 13:5). El contentamiento nace de saber que Dios está con nosotros."
+    ],
+    "pregunta": "¿Por qué las publicidades nos hacen sentir que nos falta algo? ¿Qué te ayuda a estar contento?"
+   }
+  },
+  {
+   "n": 9,
+   "unidad": "u3",
+   "orden": 1,
+   "palabra": "Week",
+   "titulo": "My family",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "La familia; reciclar <em>have got</em> y <em>to be</em>; <em>who / where / what</em>."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U2 SB 20-23 y 28-29 (\"A description of a family\") · WB 90-91, 94"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Proyecto «Family tree riddle» (U2 SB 30-31)."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Efesios 6:1-3 · Mateo 1:1-16"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s9",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>La familia; reciclar <em>have got</em> y <em>to be</em>; <em>who / where / what</em>.</p>\r\n<p><strong>Páginas:</strong> U2 SB 20-23 y 28-29 (\"A description of a family\") · WB 90-91, 94.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s9",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>La familia y el árbol genealógico</strong></p>\r\n<p>La familia es un diseño de Dios. Pablo escribe: “Hijos, obedeced en el Señor a vuestros padres, porque esto es justo. Honra a tu padre y a tu madre” (Efesios 6:1-2).</p>\r\n<p>El Nuevo Testamento empieza con un árbol genealógico: el de Jesús (Mateo 1:1-16), con abuelos, bisabuelos y hasta mujeres de otros pueblos, como Rut. Cada familia tiene una historia, y Dios obra a través de ella.</p>\r\n<p><strong>Para conversar:</strong> Armá tu <em>family tree</em> en inglés. ¿Qué historia de tu familia te gustaría que no se olvide?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s9",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=uqNzV213Wc8\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/uqNzV213Wc8/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=uqNzV213Wc8\"><small>YouTube</small>Members of the family</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=v9EU41cuhHY\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/v9EU41cuhHY/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=v9EU41cuhHY\"><small>YouTube</small>How to describe your family (BBC)</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "uqNzV213Wc8",
+       "url": "https://www.youtube.com/watch?v=uqNzV213Wc8",
+       "titulo": "Members of the family",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "v9EU41cuhHY",
+       "url": "https://www.youtube.com/watch?v=v9EU41cuhHY",
+       "titulo": "How to describe your family (BBC)",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s9",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Proyecto «Family tree riddle» (U2 SB 30-31).</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Efesios 6:1-3 · Mateo 1:1-16",
+    "titulo": "La familia y el árbol genealógico",
+    "texto": [
+     "La familia es un diseño de Dios. Pablo escribe: “Hijos, obedeced en el Señor a vuestros padres, porque esto es justo. Honra a tu padre y a tu madre” (Efesios 6:1-2).",
+     "El Nuevo Testamento empieza con un árbol genealógico: el de Jesús (Mateo 1:1-16), con abuelos, bisabuelos y hasta mujeres de otros pueblos, como Rut. Cada familia tiene una historia, y Dios obra a través de ella."
+    ],
+    "pregunta": "Armá tu <em>family tree</em> en inglés. ¿Qué historia de tu familia te gustaría que no se olvide?"
+   }
+  },
+  {
+   "n": 10,
+   "unidad": "u3",
+   "orden": 2,
+   "palabra": "Week",
+   "titulo": "My house",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>There is / there are</em> afirmativo y negativo; ambientes de la casa."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U5 SB 58-61 · WB 108-110 · ambientes: ficha propia"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Plano de su casa con los nombres en inglés."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Juan 14:2"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s10",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>There is / there are</em> afirmativo y negativo; ambientes de la casa.</p>\r\n<p><strong>Páginas:</strong> U5 SB 58-61 · WB 108-110 · ambientes: ficha propia.</p>\r\n<p><em>«Ficha propia»: este tema no está en el libro y se trabaja con una ficha aparte.</em></p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s10",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Una casa con muchas habitaciones</strong></p>\r\n<p>Esta semana usamos <em>there is / there are</em> para describir la casa. Jesús describió la casa de su Padre: “En la casa de mi Padre muchas moradas hay; si así no fuera, yo os lo hubiera dicho; voy, pues, a preparar lugar para vosotros” (Juan 14:2).</p>\r\n<p>Muchas biblias en inglés traducen «moradas» como <em>rooms</em>: en la casa de Dios hay lugar preparado para cada uno de los que lo siguen.</p>\r\n<p><strong>Para conversar:</strong> Describí tu casa con <em>there is / there are</em>. ¿Qué te dice que Jesús prepare un lugar para vos?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s10",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=j3llK722RVQ\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/j3llK722RVQ/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=j3llK722RVQ\"><small>YouTube</small>There is / there are (Mr Pea)</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=uGw2aFLry0s\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/uGw2aFLry0s/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=uGw2aFLry0s\"><small>YouTube</small>House vocabulary</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "j3llK722RVQ",
+       "url": "https://www.youtube.com/watch?v=j3llK722RVQ",
+       "titulo": "There is / there are (Mr Pea)",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "uGw2aFLry0s",
+       "url": "https://www.youtube.com/watch?v=uGw2aFLry0s",
+       "titulo": "House vocabulary",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s10",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Plano de su casa con los nombres en inglés.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Juan 14:2",
+    "titulo": "Una casa con muchas habitaciones",
+    "texto": [
+     "Esta semana usamos <em>there is / there are</em> para describir la casa. Jesús describió la casa de su Padre: “En la casa de mi Padre muchas moradas hay; si así no fuera, yo os lo hubiera dicho; voy, pues, a preparar lugar para vosotros” (Juan 14:2).",
+     "Muchas biblias en inglés traducen «moradas» como <em>rooms</em>: en la casa de Dios hay lugar preparado para cada uno de los que lo siguen."
+    ],
+    "pregunta": "Describí tu casa con <em>there is / there are</em>. ¿Qué te dice que Jesús prepare un lugar para vos?"
+   }
+  },
+  {
+   "n": 11,
+   "unidad": "u3",
+   "orden": 3,
+   "palabra": "Week",
+   "titulo": "Where is it?",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>There is / are</em> interrogativo; preposiciones <em>in, on, under</em>; cosas de la casa; <em>because</em>."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U5 SB 62-63 · preposiciones y muebles: ficha propia"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Juego: esconder un objeto y adivinar dónde está."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Mateo 5:15 · Lucas 15:8-9"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s11",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>There is / are</em> interrogativo; preposiciones <em>in, on, under</em>; cosas de la casa; <em>because</em>.</p>\r\n<p><strong>Páginas:</strong> U5 SB 62-63 · preposiciones y muebles: ficha propia.</p>\r\n<p><em>«Ficha propia»: este tema no está en el libro y se trabaja con una ficha aparte.</em></p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s11",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>On, in, under</strong></p>\r\n<p>Jesús usó las preposiciones para enseñar: “Ni se enciende una luz y se pone debajo de un almud, sino sobre el candelero, y alumbra a todos los que están en casa” (Mateo 5:15). La luz no va <em>under</em>, va <em>on</em>.</p>\r\n<p>También contó de una mujer que perdió una moneda y barrió la casa buscándola hasta encontrarla, y después hizo fiesta con sus vecinas (Lucas 15:8-9). Así busca Dios a cada persona.</p>\r\n<p><strong>Para conversar:</strong> Jugá a esconder un objeto y dar pistas en inglés con <em>in, on, under</em>. ¿Qué enseña la parábola de la moneda perdida?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s11",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=vLo9sD49CXo\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/vLo9sD49CXo/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=vLo9sD49CXo\"><small>YouTube</small>Where is my dinosaur? (preposiciones)</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=eUPOGjAEwqg\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/eUPOGjAEwqg/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=eUPOGjAEwqg\"><small>YouTube</small>There is / There are</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "vLo9sD49CXo",
+       "url": "https://www.youtube.com/watch?v=vLo9sD49CXo",
+       "titulo": "Where is my dinosaur? (preposiciones)",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "eUPOGjAEwqg",
+       "url": "https://www.youtube.com/watch?v=eUPOGjAEwqg",
+       "titulo": "There is / There are",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "cancion-s11",
+     "tipo": "otra",
+     "titulo": "🎵 Song of the week",
+     "html": "<p>🔎 <a href=\"https://www.youtube.com/results?search_query=Nick+Jonas+Who+I+Am+lyrics\" target=\"_blank\" rel=\"noopener\">Buscar en YouTube: <strong>Who I Am (Nick Jonas)</strong></a><br><em>Es una búsqueda: elegí un video con la letra, y conviene que un adulto lo mire antes.</em></p>\r\n<p>Escuchala con la letra, buscá las palabras que ya conocés y cantala.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "tarea-s11",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Juego: esconder un objeto y adivinar dónde está.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Mateo 5:15 · Lucas 15:8-9",
+    "titulo": "On, in, under",
+    "texto": [
+     "Jesús usó las preposiciones para enseñar: “Ni se enciende una luz y se pone debajo de un almud, sino sobre el candelero, y alumbra a todos los que están en casa” (Mateo 5:15). La luz no va <em>under</em>, va <em>on</em>.",
+     "También contó de una mujer que perdió una moneda y barrió la casa buscándola hasta encontrarla, y después hizo fiesta con sus vecinas (Lucas 15:8-9). Así busca Dios a cada persona."
+    ],
+    "pregunta": "Jugá a esconder un objeto y dar pistas en inglés con <em>in, on, under</em>. ¿Qué enseña la parábola de la moneda perdida?"
+   }
+  },
+  {
+   "n": 12,
+   "unidad": "u3",
+   "orden": 4,
+   "palabra": "Week",
+   "titulo": "Small homes in Tokyo",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Reading: casas compactas en Tokio."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Ficha propia (lectura)"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "<strong>Final task:</strong> describir su habitación favorita y lo que hay en ella. Al terminar la semana: Diagnóstico 3."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Proverbios 24:3 · Proverbios 15:16"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s12",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Reading: casas compactas en Tokio.</p>\r\n<p><strong>Páginas:</strong> Ficha propia (lectura).</p>\r\n<p><em>«Ficha propia»: este tema no está en el libro y se trabaja con una ficha aparte.</em></p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s12",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Una casa pequeña, un hogar grande</strong></p>\r\n<p>En Tokio muchas familias viven en casas muy pequeñas y aprovechan cada rincón. La Biblia dice que lo que sostiene una casa no es su tamaño: “Con sabiduría se edificará la casa, Y con prudencia se afirmará” (Proverbios 24:3).</p>\r\n<p>“Mejor es lo poco con el temor de Jehová, Que el gran tesoro donde hay turbación” (Proverbios 15:16). Un hogar con amor y paz vale más que una casa enorme.</p>\r\n<p><strong>Para conversar:</strong> ¿Qué hace que una casa sea un hogar? Escribí tres ideas en inglés.</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s12",
+     "tipo": "videos",
+     "titulo": "🎬 Video",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=aOSJZbHoiY8\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/aOSJZbHoiY8/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=aOSJZbHoiY8\"><small>YouTube</small>Rooms of the house</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "aOSJZbHoiY8",
+       "url": "https://www.youtube.com/watch?v=aOSJZbHoiY8",
+       "titulo": "Rooms of the house",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s12",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p><strong>Final task:</strong> describir su habitación favorita y lo que hay en ella.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Proverbios 24:3 · Proverbios 15:16",
+    "titulo": "Una casa pequeña, un hogar grande",
+    "texto": [
+     "En Tokio muchas familias viven en casas muy pequeñas y aprovechan cada rincón. La Biblia dice que lo que sostiene una casa no es su tamaño: “Con sabiduría se edificará la casa, Y con prudencia se afirmará” (Proverbios 24:3).",
+     "“Mejor es lo poco con el temor de Jehová, Que el gran tesoro donde hay turbación” (Proverbios 15:16). Un hogar con amor y paz vale más que una casa enorme."
+    ],
+    "pregunta": "¿Qué hace que una casa sea un hogar? Escribí tres ideas en inglés."
+   }
+  },
+  {
+   "n": 13,
+   "unidad": "u4",
+   "orden": 1,
+   "palabra": "Week",
+   "titulo": "Free time",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Actividades de tiempo libre; <em>I like / I don't like</em>; presente simple afirmativo y negativo."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U4 SB 46-47 · U3 SB 36-37 · WB 98, 102"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Encuesta: qué les gusta hacer a 5 personas."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Eclesiastés 3:4 · Génesis 2:2-3"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s13",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Actividades de tiempo libre; <em>I like / I don't like</em>; presente simple afirmativo y negativo.</p>\r\n<p><strong>Páginas:</strong> U4 SB 46-47 · U3 SB 36-37 · WB 98, 102.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s13",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Tiempo para disfrutar</strong></p>\r\n<p>La Biblia no está en contra del tiempo libre: hay “tiempo de llorar, y tiempo de reír; tiempo de endechar, y tiempo de bailar” (Eclesiastés 3:4). Hasta Dios descansó el séptimo día, y lo bendijo (Génesis 2:2-3).</p>\r\n<p>Jugar, hacer deporte, leer o dibujar son regalos para disfrutar. Lo importante es que el tiempo libre nos haga bien y no nos aleje de Dios ni de los demás.</p>\r\n<p><strong>Para conversar:</strong> Escribí en inglés tres cosas que te gusta hacer en tu tiempo libre (<em>I like…</em>). ¿Cuál hacés con tu familia?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s13",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=2p32l220EtU\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/2p32l220EtU/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=2p32l220EtU\"><small>YouTube</small>Free time activities</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=wUF33157hYI\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/wUF33157hYI/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=wUF33157hYI\"><small>YouTube</small>Likes and dislikes (BBC)</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "2p32l220EtU",
+       "url": "https://www.youtube.com/watch?v=2p32l220EtU",
+       "titulo": "Free time activities",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "wUF33157hYI",
+       "url": "https://www.youtube.com/watch?v=wUF33157hYI",
+       "titulo": "Likes and dislikes (BBC)",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s13",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Encuesta: qué les gusta hacer a 5 personas.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Eclesiastés 3:4 · Génesis 2:2-3",
+    "titulo": "Tiempo para disfrutar",
+    "texto": [
+     "La Biblia no está en contra del tiempo libre: hay “tiempo de llorar, y tiempo de reír; tiempo de endechar, y tiempo de bailar” (Eclesiastés 3:4). Hasta Dios descansó el séptimo día, y lo bendijo (Génesis 2:2-3).",
+     "Jugar, hacer deporte, leer o dibujar son regalos para disfrutar. Lo importante es que el tiempo libre nos haga bien y no nos aleje de Dios ni de los demás."
+    ],
+    "pregunta": "Escribí en inglés tres cosas que te gusta hacer en tu tiempo libre (<em>I like…</em>). ¿Cuál hacés con tu familia?"
+   }
+  },
+  {
+   "n": 14,
+   "unidad": "u4",
+   "orden": 2,
+   "palabra": "Week",
+   "titulo": "Food and drinks",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Comidas y bebidas; expresar gustos y preferencias."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Ficha propia (el libro no trae comidas)"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Su menú ideal: lo que le gusta y lo que no."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Salmo 34:8 · Juan 6:11"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s14",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Comidas y bebidas; expresar gustos y preferencias.</p>\r\n<p><strong>Páginas:</strong> Ficha propia (el libro no trae comidas).</p>\r\n<p><em>«Ficha propia»: este tema no está en el libro y se trabaja con una ficha aparte.</em></p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s14",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Gustad y ved</strong></p>\r\n<p>Esta semana decimos qué comidas nos gustan. La Biblia usa el gusto para hablar de Dios: “Gustad, y ved que es bueno Jehová” (Salmo 34:8). A Dios se lo conoce «probando», confiando en Él.</p>\r\n<p>Antes de repartir los panes, Jesús dio gracias (Juan 6:11). Agradecer la comida es reconocer que viene de Dios.</p>\r\n<p><strong>Para conversar:</strong> ¿Cómo se dice tu comida favorita en inglés? ¿En tu familia acostumbran dar gracias antes de comer?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s14",
+     "tipo": "videos",
+     "titulo": "🎬 Video",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=yezpvLy6eRM\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/yezpvLy6eRM/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=yezpvLy6eRM\"><small>YouTube</small>Food and drinks</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "yezpvLy6eRM",
+       "url": "https://www.youtube.com/watch?v=yezpvLy6eRM",
+       "titulo": "Food and drinks",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s14",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Su menú ideal: lo que le gusta y lo que no.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Salmo 34:8 · Juan 6:11",
+    "titulo": "Gustad y ved",
+    "texto": [
+     "Esta semana decimos qué comidas nos gustan. La Biblia usa el gusto para hablar de Dios: “Gustad, y ved que es bueno Jehová” (Salmo 34:8). A Dios se lo conoce «probando», confiando en Él.",
+     "Antes de repartir los panes, Jesús dio gracias (Juan 6:11). Agradecer la comida es reconocer que viene de Dios."
+    ],
+    "pregunta": "¿Cómo se dice tu comida favorita en inglés? ¿En tu familia acostumbran dar gracias antes de comer?"
+   }
+  },
+  {
+   "n": 15,
+   "unidad": "u4",
+   "orden": 3,
+   "palabra": "Week",
+   "titulo": "Invitations",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Invitar, aceptar y rechazar (<em>Would you like…? / I'd love to / I'm sorry, I can't / Let's…</em>); pedir permiso (<em>Can I…?</em>)."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U4 SB 52-53 (\"Inviting someone out\") · WB 106"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Diálogos cortos en pareja."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Lucas 14:16-24 · Apocalipsis 3:20"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s15",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Invitar, aceptar y rechazar (<em>Would you like…? / I'd love to / I'm sorry, I can't / Let's…</em>); pedir permiso (<em>Can I…?</em>).</p>\r\n<p><strong>Páginas:</strong> U4 SB 52-53 (\"Inviting someone out\") · WB 106.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s15",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Una invitación que no conviene rechazar</strong></p>\r\n<p>Jesús contó de un hombre que hizo una gran cena e invitó a muchos, pero todos pusieron excusas: uno compró un campo, otro bueyes, otro se había casado (Lucas 14:16-24). ¡Un montón de <em>I'm sorry, I can't</em>!</p>\r\n<p>Jesús también nos invita: “He aquí, yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él, y cenaré con él, y él conmigo” (Apocalipsis 3:20).</p>\r\n<p><strong>Para conversar:</strong> Escribí un diálogo en inglés: una invitación y una respuesta. ¿Qué respondés vos a la invitación de Jesús?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s15",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=_T-QqInTVAw\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/_T-QqInTVAw/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=_T-QqInTVAw\"><small>YouTube</small>Would you like…?</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=jkNt2LT2s-o\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/jkNt2LT2s-o/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=jkNt2LT2s-o\"><small>YouTube</small>Usos de can (permiso)</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "_T-QqInTVAw",
+       "url": "https://www.youtube.com/watch?v=_T-QqInTVAw",
+       "titulo": "Would you like…?",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "jkNt2LT2s-o",
+       "url": "https://www.youtube.com/watch?v=jkNt2LT2s-o",
+       "titulo": "Usos de can (permiso)",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "cancion-s15",
+     "tipo": "otra",
+     "titulo": "🎵 Song of the week",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=IcfIjfq_3Tk\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/IcfIjfq_3Tk/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=IcfIjfq_3Tk\"><small>Canción</small>I Want to Hold Your Hand</span></a></p>\r\n<p>Escuchala con la letra, buscá las palabras que ya conocés y cantala.</p>",
+     "videos": [
+      {
+       "youtubeId": "IcfIjfq_3Tk",
+       "url": "https://www.youtube.com/watch?v=IcfIjfq_3Tk",
+       "titulo": "I Want to Hold Your Hand",
+       "canal": "Canción"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s15",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Diálogos cortos en pareja.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Lucas 14:16-24 · Apocalipsis 3:20",
+    "titulo": "Una invitación que no conviene rechazar",
+    "texto": [
+     "Jesús contó de un hombre que hizo una gran cena e invitó a muchos, pero todos pusieron excusas: uno compró un campo, otro bueyes, otro se había casado (Lucas 14:16-24). ¡Un montón de <em>I'm sorry, I can't</em>!",
+     "Jesús también nos invita: “He aquí, yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él, y cenaré con él, y él conmigo” (Apocalipsis 3:20)."
+    ],
+    "pregunta": "Escribí un diálogo en inglés: una invitación y una respuesta. ¿Qué respondés vos a la invitación de Jesús?"
+   }
+  },
+  {
+   "n": 16,
+   "unidad": "u4",
+   "orden": 4,
+   "palabra": "Week",
+   "titulo": "Help, thanks and sorry",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Pedir y ofrecer ayuda, agradecer, disculparse."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Ficha propia · U4 SB 56-57 (Memory game)"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "<strong>Final task:</strong> representar una invitación completa (invitar, aceptar o rechazar, agradecer). Al terminar la semana: Diagnóstico 4."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Lucas 17:11-19 · 1 Tesalonicenses 5:18"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s16",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Pedir y ofrecer ayuda, agradecer, disculparse.</p>\r\n<p><strong>Páginas:</strong> Ficha propia · U4 SB 56-57 (Memory game).</p>\r\n<p><em>«Ficha propia»: este tema no está en el libro y se trabaja con una ficha aparte.</em></p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s16",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Thank you</strong></p>\r\n<p>Jesús sanó a diez leprosos, pero solo uno volvió a darle las gracias. Jesús preguntó: ¿y los otros nueve? (Lucas 17:11-19). Decir <em>thank you</em> parece poco, pero dice mucho.</p>\r\n<p>“Dad gracias en todo, porque esta es la voluntad de Dios para con vosotros en Cristo Jesús” (1 Tesalonicenses 5:18). Pedir ayuda, agradecer y pedir perdón (<em>sorry</em>) son palabras que sanan relaciones.</p>\r\n<p><strong>Para conversar:</strong> ¿A quién te gustaría decirle <em>thank you</em> esta semana? ¿Y <em>sorry</em>?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "tarea-s16",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p><strong>Final task:</strong> representar una invitación completa (invitar, aceptar o rechazar, agradecer).</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Lucas 17:11-19 · 1 Tesalonicenses 5:18",
+    "titulo": "Thank you",
+    "texto": [
+     "Jesús sanó a diez leprosos, pero solo uno volvió a darle las gracias. Jesús preguntó: ¿y los otros nueve? (Lucas 17:11-19). Decir <em>thank you</em> parece poco, pero dice mucho.",
+     "“Dad gracias en todo, porque esta es la voluntad de Dios para con vosotros en Cristo Jesús” (1 Tesalonicenses 5:18). Pedir ayuda, agradecer y pedir perdón (<em>sorry</em>) son palabras que sanan relaciones."
+    ],
+    "pregunta": "¿A quién te gustaría decirle <em>thank you</em> esta semana? ¿Y <em>sorry</em>?"
+   }
+  },
+  {
+   "n": 17,
+   "unidad": "u5",
+   "orden": 1,
+   "palabra": "Week",
+   "titulo": "My day",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Rutinas (<em>get up, have breakfast, get dressed…</em>); días de la semana; la hora."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U3 SB 34-35 · WB 96-97"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Reloj de su día con las horas."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Marcos 1:35 · Daniel 6:10 · Salmo 5:3"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s17",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Rutinas (<em>get up, have breakfast, get dressed…</em>); días de la semana; la hora.</p>\r\n<p><strong>Páginas:</strong> U3 SB 34-35 · WB 96-97.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s17",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Una rutina con lugar para Dios</strong></p>\r\n<p>Jesús tenía su rutina: “Levantándose muy de mañana, siendo aún muy oscuro, salió y se fue a un lugar desierto, y allí oraba” (Marcos 1:35). Daniel oraba tres veces al día, aun cuando estaba prohibido (Daniel 6:10).</p>\r\n<p>Las rutinas ordenan el día. Incluir un momento para hablar con Dios es una buena costumbre para empezar: “De mañana me presentaré delante de ti, y esperaré” (Salmo 5:3).</p>\r\n<p><strong>Para conversar:</strong> Escribí tu rutina de la mañana en inglés. ¿En qué momento podrías incluir un rato para orar o leer la Biblia?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s17",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=qD1pnquN_DM\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/qD1pnquN_DM/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=qD1pnquN_DM\"><small>YouTube</small>My Day: daily routine</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=4jn2-Jv7DoE\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/4jn2-Jv7DoE/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=4jn2-Jv7DoE\"><small>YouTube</small>How to tell the time (British Council)</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "qD1pnquN_DM",
+       "url": "https://www.youtube.com/watch?v=qD1pnquN_DM",
+       "titulo": "My Day: daily routine",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "4jn2-Jv7DoE",
+       "url": "https://www.youtube.com/watch?v=4jn2-Jv7DoE",
+       "titulo": "How to tell the time (British Council)",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s17",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Reloj de su día con las horas.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Marcos 1:35 · Daniel 6:10 · Salmo 5:3",
+    "titulo": "Una rutina con lugar para Dios",
+    "texto": [
+     "Jesús tenía su rutina: “Levantándose muy de mañana, siendo aún muy oscuro, salió y se fue a un lugar desierto, y allí oraba” (Marcos 1:35). Daniel oraba tres veces al día, aun cuando estaba prohibido (Daniel 6:10).",
+     "Las rutinas ordenan el día. Incluir un momento para hablar con Dios es una buena costumbre para empezar: “De mañana me presentaré delante de ti, y esperaré” (Salmo 5:3)."
+    ],
+    "pregunta": "Escribí tu rutina de la mañana en inglés. ¿En qué momento podrías incluir un rato para orar o leer la Biblia?"
+   }
+  },
+  {
+   "n": 18,
+   "unidad": "u5",
+   "orden": 2,
+   "palabra": "Week",
+   "titulo": "He, she, it",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Presente simple con todas las personas (<em>he, she, it</em> con -s); preposiciones de tiempo (<em>on Sundays, at 7.00</em>)."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U4 SB 48-51 · U3 SB 40 (\"at, in, from… to…\") · WB 102-104"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "La rutina de un familiar en tercera persona."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "1 Juan 4:8 · Lamentaciones 3:22-23"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s18",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Presente simple con todas las personas (<em>he, she, it</em> con -s); preposiciones de tiempo (<em>on Sundays, at 7.00</em>).</p>\r\n<p><strong>Páginas:</strong> U4 SB 48-51 · U3 SB 40 (\"at, in, from… to…\") · WB 102-104.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s18",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Verdades que siempre son ciertas</strong></p>\r\n<p>El presente simple se usa para rutinas y también para verdades generales, que siempre son ciertas. La Biblia tiene una así, cortita: “Dios es amor” (1 Juan 4:8). En inglés: <em>God is love</em>.</p>\r\n<p>Su cuidado también es una rutina que no falla: “Por la misericordia de Jehová no hemos sido consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad” (Lamentaciones 3:22-23).</p>\r\n<p><strong>Para conversar:</strong> Escribí en inglés tres verdades sobre Dios en presente simple (por ejemplo, <em>God loves us</em>).</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s18",
+     "tipo": "videos",
+     "titulo": "🎬 Video",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=o8xOJPKfraU\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/o8xOJPKfraU/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=o8xOJPKfraU\"><small>YouTube</small>Presente simple: s, es, ies</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "o8xOJPKfraU",
+       "url": "https://www.youtube.com/watch?v=o8xOJPKfraU",
+       "titulo": "Presente simple: s, es, ies",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s18",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>La rutina de un familiar en tercera persona.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "1 Juan 4:8 · Lamentaciones 3:22-23",
+    "titulo": "Verdades que siempre son ciertas",
+    "texto": [
+     "El presente simple se usa para rutinas y también para verdades generales, que siempre son ciertas. La Biblia tiene una así, cortita: “Dios es amor” (1 Juan 4:8). En inglés: <em>God is love</em>.",
+     "Su cuidado también es una rutina que no falla: “Por la misericordia de Jehová no hemos sido consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad” (Lamentaciones 3:22-23)."
+    ],
+    "pregunta": "Escribí en inglés tres verdades sobre Dios en presente simple (por ejemplo, <em>God loves us</em>)."
+   }
+  },
+  {
+   "n": 19,
+   "unidad": "u5",
+   "orden": 3,
+   "palabra": "Week",
+   "titulo": "Questions about routines",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Presente simple interrogativo, todas las personas."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U3 SB 36-39 (\"Online interviews\") · U4 SB 50-51 · WB 98-100"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Reading: «What does a teen volunteer do?» (ficha propia)."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Marcos 10:45 · 1 Timoteo 4:12"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s19",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Presente simple interrogativo, todas las personas.</p>\r\n<p><strong>Páginas:</strong> U3 SB 36-39 (\"Online interviews\") · U4 SB 50-51 · WB 98-100.</p>\r\n<p><em>«Ficha propia»: este tema no está en el libro y se trabaja con una ficha aparte.</em></p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s19",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Jóvenes que sirven</strong></p>\r\n<p>Esta semana leemos sobre un adolescente voluntario. Jesús dijo de sí mismo: “el Hijo del Hombre no vino para ser servido, sino para servir” (Marcos 10:45).</p>\r\n<p>Y Pablo le escribió a un joven, Timoteo: “Ninguno tenga en poco tu juventud, sino sé ejemplo de los creyentes en palabra, conducta, amor, espíritu, fe y pureza” (1 Timoteo 4:12). No hace falta ser adulto para ayudar.</p>\r\n<p><strong>Para conversar:</strong> ¿En qué podrías ayudar vos en tu barrio, tu iglesia o tu escuela?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s19",
+     "tipo": "videos",
+     "titulo": "🎬 Video",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=nvVdIJ0las0\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/nvVdIJ0las0/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=nvVdIJ0las0\"><small>YouTube</small>Simple Present (Ellii)</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "nvVdIJ0las0",
+       "url": "https://www.youtube.com/watch?v=nvVdIJ0las0",
+       "titulo": "Simple Present (Ellii)",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "cancion-s19",
+     "tipo": "otra",
+     "titulo": "🎵 Song of the week",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=QSwDEL2sssU\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/QSwDEL2sssU/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=QSwDEL2sssU\"><small>Canción</small>Island in the Sun</span></a></p>\r\n<p>Escuchala con la letra, buscá las palabras que ya conocés y cantala.</p>",
+     "videos": [
+      {
+       "youtubeId": "QSwDEL2sssU",
+       "url": "https://www.youtube.com/watch?v=QSwDEL2sssU",
+       "titulo": "Island in the Sun",
+       "canal": "Canción"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s19",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Reading: «What does a teen volunteer do?» (ficha propia).</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Marcos 10:45 · 1 Timoteo 4:12",
+    "titulo": "Jóvenes que sirven",
+    "texto": [
+     "Esta semana leemos sobre un adolescente voluntario. Jesús dijo de sí mismo: “el Hijo del Hombre no vino para ser servido, sino para servir” (Marcos 10:45).",
+     "Y Pablo le escribió a un joven, Timoteo: “Ninguno tenga en poco tu juventud, sino sé ejemplo de los creyentes en palabra, conducta, amor, espíritu, fe y pureza” (1 Timoteo 4:12). No hace falta ser adulto para ayudar."
+    ],
+    "pregunta": "¿En qué podrías ayudar vos en tu barrio, tu iglesia o tu escuela?"
+   }
+  },
+  {
+   "n": 20,
+   "unidad": "u5",
+   "orden": 4,
+   "palabra": "Week",
+   "titulo": "A typical school day",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "Integración de la unidad."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "U3 SB 40-45 (\"A typical school day\", Consolidation A)"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "<strong>Final task:</strong> su rutina diaria de lunes a viernes. Al terminar la semana: Diagnóstico 5."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Lucas 2:52 · Colosenses 3:23"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s20",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p>Integración de la unidad.</p>\r\n<p><strong>Páginas:</strong> U3 SB 40-45 (\"A typical school day\", Consolidation A).</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/On_the_Pulse_Starter_SB_WB.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · On the Pulse Starter (Macmillan)<small>Student's Book + Workbook · PDF · 18,2 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s20",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Crecer en todo</strong></p>\r\n<p>Un día de escuela tiene materias, recreos, amigos y tareas. De Jesús a nuestra edad dice la Biblia: “Y Jesús crecía en sabiduría y en estatura, y en gracia para con Dios y los hombres” (Lucas 2:52). Creció en todo.</p>\r\n<p>“Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres” (Colosenses 3:23). También aprender inglés.</p>\r\n<p><strong>Para conversar:</strong> Describí tu día de escuela en inglés. ¿En qué te gustaría crecer este año?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s20",
+     "tipo": "videos",
+     "titulo": "🎬 Video",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=wtTAdfyejH0\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/wtTAdfyejH0/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=wtTAdfyejH0\"><small>YouTube</small>Present simple (Mr Pea)</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "wtTAdfyejH0",
+       "url": "https://www.youtube.com/watch?v=wtTAdfyejH0",
+       "titulo": "Present simple (Mr Pea)",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s20",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p><strong>Final task:</strong> su rutina diaria de lunes a viernes.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Lucas 2:52 · Colosenses 3:23",
+    "titulo": "Crecer en todo",
+    "texto": [
+     "Un día de escuela tiene materias, recreos, amigos y tareas. De Jesús a nuestra edad dice la Biblia: “Y Jesús crecía en sabiduría y en estatura, y en gracia para con Dios y los hombres” (Lucas 2:52). Creció en todo.",
+     "“Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres” (Colosenses 3:23). También aprender inglés."
+    ],
+    "pregunta": "Describí tu día de escuela en inglés. ¿En qué te gustaría crecer este año?"
+   }
+  },
+  {
+   "n": 21,
+   "unidad": "u6",
+   "orden": 1,
+   "palabra": "Week",
+   "titulo": "One world",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>0 Introduction + 1 One world.</em> Repaso: alfabeto, números, <em>have got</em>, la hora, países y nacionalidades, <em>to be</em>, posesivos."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Workbook págs. 4-15"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Texto sobre una ciudad de Argentina (p. 14) y Review Unit 1 (p. 15)."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Salmo 24:1 · Jeremías 29:7"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s21",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>0 Introduction + 1 One world.</em> Repaso: alfabeto, números, <em>have got</em>, la hora, países y nacionalidades, <em>to be</em>, posesivos.</p>\r\n<p><strong>Páginas:</strong> Workbook págs. 4-15.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/iSucceed_in_English_2_Workbook.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · iSucceed in English 2 (Pearson)<small>Workbook · PDF · 14,5 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s21",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Un solo mundo</strong></p>\r\n<p>“De Jehová es la tierra y su plenitud; El mundo, y los que en él habitan” (Salmo 24:1). Todos los países y ciudades le pertenecen.</p>\r\n<p>A los israelitas que vivían lejos de su tierra, Dios les pidió: “procurad la paz de la ciudad... y rogad por ella a Jehová; porque en su paz tendréis vosotros paz” (Jeremías 29:7). Esta semana escribís sobre una ciudad argentina: también podés orar por ella.</p>\r\n<p><strong>Para conversar:</strong> ¿Qué ciudad argentina elegiste? Escribí una oración en inglés pidiendo algo bueno para ella.</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s21",
+     "tipo": "videos",
+     "titulo": "🎬 Video",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=6Co-P43_N-U\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/6Co-P43_N-U/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=6Co-P43_N-U\"><small>YouTube</small>Countries and nationalities</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "6Co-P43_N-U",
+       "url": "https://www.youtube.com/watch?v=6Co-P43_N-U",
+       "titulo": "Countries and nationalities",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s21",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Texto sobre una ciudad de Argentina (p. 14) y Review Unit 1 (p. 15).</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Salmo 24:1 · Jeremías 29:7",
+    "titulo": "Un solo mundo",
+    "texto": [
+     "“De Jehová es la tierra y su plenitud; El mundo, y los que en él habitan” (Salmo 24:1). Todos los países y ciudades le pertenecen.",
+     "A los israelitas que vivían lejos de su tierra, Dios les pidió: “procurad la paz de la ciudad... y rogad por ella a Jehová; porque en su paz tendréis vosotros paz” (Jeremías 29:7). Esta semana escribís sobre una ciudad argentina: también podés orar por ella."
+    ],
+    "pregunta": "¿Qué ciudad argentina elegiste? Escribí una oración en inglés pidiendo algo bueno para ella."
+   }
+  },
+  {
+   "n": 22,
+   "unidad": "u6",
+   "orden": 2,
+   "palabra": "Week",
+   "titulo": "Home",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>2 Home.</em> Casa y muebles, <em>there is / there are</em>, preposiciones de lugar (<em>next to, behind, between, opposite…</em>)."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Workbook págs. 16-19"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Ubicar los muebles de su cuarto con preposiciones."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "2 Reyes 4:8-10"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s22",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>2 Home.</em> Casa y muebles, <em>there is / there are</em>, preposiciones de lugar (<em>next to, behind, between, opposite…</em>).</p>\r\n<p><strong>Páginas:</strong> Workbook págs. 16-19.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/iSucceed_in_English_2_Workbook.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · iSucceed in English 2 (Pearson)<small>Workbook · PDF · 14,5 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s22",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Una habitación preparada</strong></p>\r\n<p>Una mujer de Sunem vio que el profeta Eliseo pasaba seguido por su casa y le dijo a su marido: hagamos “un pequeño aposento de paredes, y pongamos allí cama, mesa, silla y candelero” (2 Reyes 4:10). ¡Una lista de muebles en la Biblia!</p>\r\n<p>Preparar un lugar para alguien es una forma de cariño y de hospitalidad.</p>\r\n<p><strong>Para conversar:</strong> Ubicá los muebles de tu cuarto en inglés con <em>next to, behind, between</em>. ¿Para quién prepararías una habitación?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s22",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=aOSJZbHoiY8\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/aOSJZbHoiY8/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=aOSJZbHoiY8\"><small>YouTube</small>Rooms of the house</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=DHb4-CCif7U\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/DHb4-CCif7U/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=DHb4-CCif7U\"><small>YouTube</small>Prepositions: on, in, under, by</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "aOSJZbHoiY8",
+       "url": "https://www.youtube.com/watch?v=aOSJZbHoiY8",
+       "titulo": "Rooms of the house",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "DHb4-CCif7U",
+       "url": "https://www.youtube.com/watch?v=DHb4-CCif7U",
+       "titulo": "Prepositions: on, in, under, by",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s22",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Ubicar los muebles de su cuarto con preposiciones.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "2 Reyes 4:8-10",
+    "titulo": "Una habitación preparada",
+    "texto": [
+     "Una mujer de Sunem vio que el profeta Eliseo pasaba seguido por su casa y le dijo a su marido: hagamos “un pequeño aposento de paredes, y pongamos allí cama, mesa, silla y candelero” (2 Reyes 4:10). ¡Una lista de muebles en la Biblia!",
+     "Preparar un lugar para alguien es una forma de cariño y de hospitalidad."
+    ],
+    "pregunta": "Ubicá los muebles de tu cuarto en inglés con <em>next to, behind, between</em>. ¿Para quién prepararías una habitación?"
+   }
+  },
+  {
+   "n": 23,
+   "unidad": "u6",
+   "orden": 3,
+   "palabra": "Week",
+   "titulo": "John Lennon's house",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>2 Home.</em> <em>There is / are</em> en preguntas, preguntar dónde está algo; la casa de John Lennon."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Workbook págs. 19-23"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Describir su casa (p. 22) y Review Unit 2 (p. 23)."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Lucas 9:58"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s23",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>2 Home.</em> <em>There is / are</em> en preguntas, preguntar dónde está algo; la casa de John Lennon.</p>\r\n<p><strong>Páginas:</strong> Workbook págs. 19-23.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/iSucceed_in_English_2_Workbook.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · iSucceed in English 2 (Pearson)<small>Workbook · PDF · 14,5 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s23",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>El que no tenía dónde recostar la cabeza</strong></p>\r\n<p>Conocemos la casa de John Lennon, una de las estrellas de la música. Jesús, en cambio, dijo: “Las zorras tienen guaridas, y las aves de los cielos nidos; mas el Hijo del Hombre no tiene dónde recostar la cabeza” (Lucas 9:58).</p>\r\n<p>El Hijo de Dios vivió con sencillez y dependió de la hospitalidad de otros. Lo importante no era su casa, sino su misión: acercarnos a Dios.</p>\r\n<p><strong>Para conversar:</strong> Describí tu casa en inglés. ¿Por qué creés que Jesús eligió vivir con tan poco?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s23",
+     "tipo": "videos",
+     "titulo": "🎬 Video",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=uGw2aFLry0s\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/uGw2aFLry0s/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=uGw2aFLry0s\"><small>YouTube</small>House vocabulary</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "uGw2aFLry0s",
+       "url": "https://www.youtube.com/watch?v=uGw2aFLry0s",
+       "titulo": "House vocabulary",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s23",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Describir su casa (p. 22) y Review Unit 2 (p. 23).</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Lucas 9:58",
+    "titulo": "El que no tenía dónde recostar la cabeza",
+    "texto": [
+     "Conocemos la casa de John Lennon, una de las estrellas de la música. Jesús, en cambio, dijo: “Las zorras tienen guaridas, y las aves de los cielos nidos; mas el Hijo del Hombre no tiene dónde recostar la cabeza” (Lucas 9:58).",
+     "El Hijo de Dios vivió con sencillez y dependió de la hospitalidad de otros. Lo importante no era su casa, sino su misión: acercarnos a Dios."
+    ],
+    "pregunta": "Describí tu casa en inglés. ¿Por qué creés que Jesús eligió vivir con tan poco?"
+   }
+  },
+  {
+   "n": 24,
+   "unidad": "u6",
+   "orden": 4,
+   "palabra": "Week",
+   "titulo": "Habits",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>3 Habits.</em> Rutinas, presente simple y su ortografía, adverbios de frecuencia, preposiciones de tiempo, rutinas escolares."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Workbook págs. 24-31"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Su mañana antes de la escuela (p. 30) y Review Unit 3 (p. 31)."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "1 Tesalonicenses 5:16-17 · Hebreos 13:5"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s24",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>3 Habits.</em> Rutinas, presente simple y su ortografía, adverbios de frecuencia, preposiciones de tiempo, rutinas escolares.</p>\r\n<p><strong>Páginas:</strong> Workbook págs. 24-31.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/iSucceed_in_English_2_Workbook.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · iSucceed in English 2 (Pearson)<small>Workbook · PDF · 14,5 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s24",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Always, never</strong></p>\r\n<p>Los adverbios de frecuencia dicen cada cuánto hacemos algo: <em>always, usually, sometimes, never</em>. La Biblia usa un <em>always</em>: “Estad siempre gozosos. Orad sin cesar” (1 Tesalonicenses 5:16-17).</p>\r\n<p>Y un <em>never</em> que consuela: Dios dijo “No te desampararé, ni te dejaré” (Hebreos 13:5). Lo que Dios promete con «nunca» no falla.</p>\r\n<p><strong>Para conversar:</strong> Escribí en inglés tres hábitos tuyos con <em>always, sometimes</em> y <em>never</em>.</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s24",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=eUXkj6j6Ezw\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/eUXkj6j6Ezw/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=eUXkj6j6Ezw\"><small>YouTube</small>Wake Up! Daily routines</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=WC2tzXPIWMs\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/WC2tzXPIWMs/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=WC2tzXPIWMs\"><small>YouTube</small>Adverbios de frecuencia</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "eUXkj6j6Ezw",
+       "url": "https://www.youtube.com/watch?v=eUXkj6j6Ezw",
+       "titulo": "Wake Up! Daily routines",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "WC2tzXPIWMs",
+       "url": "https://www.youtube.com/watch?v=WC2tzXPIWMs",
+       "titulo": "Adverbios de frecuencia",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s24",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Su mañana antes de la escuela (p. 30) y Review Unit 3 (p. 31).</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "1 Tesalonicenses 5:16-17 · Hebreos 13:5",
+    "titulo": "Always, never",
+    "texto": [
+     "Los adverbios de frecuencia dicen cada cuánto hacemos algo: <em>always, usually, sometimes, never</em>. La Biblia usa un <em>always</em>: “Estad siempre gozosos. Orad sin cesar” (1 Tesalonicenses 5:16-17).",
+     "Y un <em>never</em> que consuela: Dios dijo “No te desampararé, ni te dejaré” (Hebreos 13:5). Lo que Dios promete con «nunca» no falla."
+    ],
+    "pregunta": "Escribí en inglés tres hábitos tuyos con <em>always, sometimes</em> y <em>never</em>."
+   }
+  },
+  {
+   "n": 25,
+   "unidad": "u6",
+   "orden": 5,
+   "palabra": "Week",
+   "titulo": "Our food",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>4 Our food.</em> Comidas y bebidas, presente simple negativo e interrogativo, <em>how often</em>, preguntar por hábitos."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Workbook págs. 32-39"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Un plato típico argentino (p. 38) y Review Unit 4 (p. 39). Al terminar la semana: Diagnóstico 6."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Mateo 6:11 · Hechos 2:46"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s25",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>4 Our food.</em> Comidas y bebidas, presente simple negativo e interrogativo, <em>how often</em>, preguntar por hábitos.</p>\r\n<p><strong>Páginas:</strong> Workbook págs. 32-39.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/iSucceed_in_English_2_Workbook.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · iSucceed in English 2 (Pearson)<small>Workbook · PDF · 14,5 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s25",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>El pan de cada día</strong></p>\r\n<p><em>How often?</em> En la oración que enseñó Jesús pedimos el pan “de cada día”: “El pan nuestro de cada día, dánoslo hoy” (Mateo 6:11). Dependemos de Dios todos los días, no una vez al año.</p>\r\n<p>Los primeros cristianos compartían la comida “con alegría y sencillez de corazón” (Hechos 2:46). Un plato típico argentino, compartido en familia, también puede ser un motivo de gratitud.</p>\r\n<p><strong>Para conversar:</strong> Describí en inglés tu plato argentino favorito. ¿Cada cuánto lo comés?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s25",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=yezpvLy6eRM\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/yezpvLy6eRM/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=yezpvLy6eRM\"><small>YouTube</small>Food and drinks</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=A_AJrtGtC3Y\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/A_AJrtGtC3Y/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=A_AJrtGtC3Y\"><small>YouTube</small>Drinks</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "yezpvLy6eRM",
+       "url": "https://www.youtube.com/watch?v=yezpvLy6eRM",
+       "titulo": "Food and drinks",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "A_AJrtGtC3Y",
+       "url": "https://www.youtube.com/watch?v=A_AJrtGtC3Y",
+       "titulo": "Drinks",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s25",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Un plato típico argentino (p. 38) y Review Unit 4 (p. 39).</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Mateo 6:11 · Hechos 2:46",
+    "titulo": "El pan de cada día",
+    "texto": [
+     "<em>How often?</em> En la oración que enseñó Jesús pedimos el pan “de cada día”: “El pan nuestro de cada día, dánoslo hoy” (Mateo 6:11). Dependemos de Dios todos los días, no una vez al año.",
+     "Los primeros cristianos compartían la comida “con alegría y sencillez de corazón” (Hechos 2:46). Un plato típico argentino, compartido en familia, también puede ser un motivo de gratitud."
+    ],
+    "pregunta": "Describí en inglés tu plato argentino favorito. ¿Cada cuánto lo comés?"
+   }
+  },
+  {
+   "n": 26,
+   "unidad": "u6",
+   "orden": 6,
+   "palabra": "Week",
+   "titulo": "Sport",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>5 Sport.</em> Deportes con <em>play / go / do</em>, <em>can</em> para habilidad y permiso, adverbios de modo, <em>love / like / can't stand / hate</em>, pronombres objeto."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Workbook págs. 40-43"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Lo que le gusta y lo que no soporta."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Filipenses 4:13 · 1 Corintios 9:24"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s26",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>5 Sport.</em> Deportes con <em>play / go / do</em>, <em>can</em> para habilidad y permiso, adverbios de modo, <em>love / like / can't stand / hate</em>, pronombres objeto.</p>\r\n<p><strong>Páginas:</strong> Workbook págs. 40-43.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/iSucceed_in_English_2_Workbook.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · iSucceed in English 2 (Pearson)<small>Workbook · PDF · 14,5 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s26",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>I can</strong></p>\r\n<p>Esta semana usamos <em>can</em> para hablar de lo que sabemos hacer. Pablo escribió: “Todo lo puedo en Cristo que me fortalece” (Filipenses 4:13). No quiere decir que vamos a ganar todos los partidos, sino que Dios nos da fuerzas para lo que nos toca vivir.</p>\r\n<p>Pablo también usó el deporte como ejemplo: “Corred de tal manera que lo obtengáis” (1 Corintios 9:24). La constancia y el esfuerzo valen en la cancha y en la vida.</p>\r\n<p><strong>Para conversar:</strong> Escribí en inglés tres cosas que <em>can</em> hacer y una que todavía <em>can't</em>. ¿Qué deporte te gusta?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s26",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=1vUTq-Pd4Vs\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/1vUTq-Pd4Vs/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=1vUTq-Pd4Vs\"><small>YouTube</small>Talking about ability (BBC)</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=wUF33157hYI\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/wUF33157hYI/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=wUF33157hYI\"><small>YouTube</small>Likes and dislikes (BBC)</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "1vUTq-Pd4Vs",
+       "url": "https://www.youtube.com/watch?v=1vUTq-Pd4Vs",
+       "titulo": "Talking about ability (BBC)",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "wUF33157hYI",
+       "url": "https://www.youtube.com/watch?v=wUF33157hYI",
+       "titulo": "Likes and dislikes (BBC)",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s26",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Lo que le gusta y lo que no soporta.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Filipenses 4:13 · 1 Corintios 9:24",
+    "titulo": "I can",
+    "texto": [
+     "Esta semana usamos <em>can</em> para hablar de lo que sabemos hacer. Pablo escribió: “Todo lo puedo en Cristo que me fortalece” (Filipenses 4:13). No quiere decir que vamos a ganar todos los partidos, sino que Dios nos da fuerzas para lo que nos toca vivir.",
+     "Pablo también usó el deporte como ejemplo: “Corred de tal manera que lo obtengáis” (1 Corintios 9:24). La constancia y el esfuerzo valen en la cancha y en la vida."
+    ],
+    "pregunta": "Escribí en inglés tres cosas que <em>can</em> hacer y una que todavía <em>can't</em>. ¿Qué deporte te gusta?"
+   }
+  },
+  {
+   "n": 27,
+   "unidad": "u6",
+   "orden": 7,
+   "palabra": "Week",
+   "titulo": "Opinions and clothes",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>5 Sport.</em> Pedir y dar opiniones; hobbies poco comunes. <em>6 Our clothes:</em> ropa y precios."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Workbook págs. 44-49"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Describir a un amigo o familiar (p. 46) y Review Unit 5 (p. 47)."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Santiago 1:19 · 1 Pedro 3:3-4"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s27",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>5 Sport.</em> Pedir y dar opiniones; hobbies poco comunes. <em>6 Our clothes:</em> ropa y precios.</p>\r\n<p><strong>Páginas:</strong> Workbook págs. 44-49.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/iSucceed_in_English_2_Workbook.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · iSucceed in English 2 (Pearson)<small>Workbook · PDF · 14,5 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s27",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Opinar y vestirse por dentro</strong></p>\r\n<p>Para dar una opinión, primero hay que escuchar: “todo hombre sea pronto para oír, tardo para hablar, tardo para airarse” (Santiago 1:19).</p>\r\n<p>Sobre la ropa, Pedro dice que la belleza más importante no es la del peinado ni la ropa, sino la del “interno, el del corazón”, con un espíritu afable y apacible (1 Pedro 3:3-4).</p>\r\n<p><strong>Para conversar:</strong> Describí en inglés a un amigo: cómo se viste y cómo es por dentro. ¿Qué dice más de él?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s27",
+     "tipo": "videos",
+     "titulo": "🎬 Video",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=wFwosor2gsE\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/wFwosor2gsE/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=wFwosor2gsE\"><small>YouTube</small>Clothes in English</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "wFwosor2gsE",
+       "url": "https://www.youtube.com/watch?v=wFwosor2gsE",
+       "titulo": "Clothes in English",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s27",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Describir a un amigo o familiar (p. 46) y Review Unit 5 (p. 47).</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Santiago 1:19 · 1 Pedro 3:3-4",
+    "titulo": "Opinar y vestirse por dentro",
+    "texto": [
+     "Para dar una opinión, primero hay que escuchar: “todo hombre sea pronto para oír, tardo para hablar, tardo para airarse” (Santiago 1:19).",
+     "Sobre la ropa, Pedro dice que la belleza más importante no es la del peinado ni la ropa, sino la del “interno, el del corazón”, con un espíritu afable y apacible (1 Pedro 3:3-4)."
+    ],
+    "pregunta": "Describí en inglés a un amigo: cómo se viste y cómo es por dentro. ¿Qué dice más de él?"
+   }
+  },
+  {
+   "n": 28,
+   "unidad": "u6",
+   "orden": 8,
+   "palabra": "Week",
+   "titulo": "What are you wearing?",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>6 Our clothes.</em> Presente continuo (afirmativo, negativo, preguntas), comprar ropa, uniformes escolares."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Workbook págs. 50-55"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Qué tiene puesto y qué está haciendo cada uno a las 7 p. m. (p. 54) y Review Unit 6 (p. 55)."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Colosenses 3:12 · Salmo 139:2-3"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s28",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>6 Our clothes.</em> Presente continuo (afirmativo, negativo, preguntas), comprar ropa, uniformes escolares.</p>\r\n<p><strong>Páginas:</strong> Workbook págs. 50-55.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/iSucceed_in_English_2_Workbook.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · iSucceed in English 2 (Pearson)<small>Workbook · PDF · 14,5 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s28",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>La ropa que nos ponemos</strong></p>\r\n<p><em>What are you wearing?</em> La Biblia usa la ropa como imagen del carácter: “Vestíos, pues, como escogidos de Dios, santos y amados, de entrañable misericordia, de benignidad, de humildad, de mansedumbre, de paciencia” (Colosenses 3:12).</p>\r\n<p>Y el presente continuo nos recuerda que Dios ve lo que estamos haciendo ahora: “Tú has conocido mi sentarme y mi levantarme” (Salmo 139:2).</p>\r\n<p><strong>Para conversar:</strong> Si la bondad y la paciencia fueran ropa, ¿cuál «te pondrías» hoy? Escribilo en inglés: <em>I'm wearing kindness…</em></p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s28",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=lGkxRXamy7Y\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/lGkxRXamy7Y/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=lGkxRXamy7Y\"><small>YouTube</small>Present continuous (Mr Pea)</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=2mnL9jPVzsk\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/2mnL9jPVzsk/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=2mnL9jPVzsk\"><small>YouTube</small>Shopping for clothes (BBC)</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "lGkxRXamy7Y",
+       "url": "https://www.youtube.com/watch?v=lGkxRXamy7Y",
+       "titulo": "Present continuous (Mr Pea)",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "2mnL9jPVzsk",
+       "url": "https://www.youtube.com/watch?v=2mnL9jPVzsk",
+       "titulo": "Shopping for clothes (BBC)",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s28",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Qué tiene puesto y qué está haciendo cada uno a las 7 p. m. (p. 54) y Review Unit 6 (p. 55).</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Colosenses 3:12 · Salmo 139:2-3",
+    "titulo": "La ropa que nos ponemos",
+    "texto": [
+     "<em>What are you wearing?</em> La Biblia usa la ropa como imagen del carácter: “Vestíos, pues, como escogidos de Dios, santos y amados, de entrañable misericordia, de benignidad, de humildad, de mansedumbre, de paciencia” (Colosenses 3:12).",
+     "Y el presente continuo nos recuerda que Dios ve lo que estamos haciendo ahora: “Tú has conocido mi sentarme y mi levantarme” (Salmo 139:2)."
+    ],
+    "pregunta": "Si la bondad y la paciencia fueran ropa, ¿cuál «te pondrías» hoy? Escribilo en inglés: <em>I'm wearing kindness…</em>"
+   }
+  },
+  {
+   "n": 29,
+   "unidad": "u6",
+   "orden": 9,
+   "palabra": "Week",
+   "titulo": "Music",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>7 Music.</em> Géneros musicales y emociones, pasado de <em>to be</em> (<em>was / were</em>), <em>there was / there were</em>, hablar de emociones."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Workbook págs. 56-63"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Un recital o festival que vio (p. 62) y Review Unit 7 (p. 63)."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Juan 9:25 · Salmo 30:5"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s29",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>7 Music.</em> Géneros musicales y emociones, pasado de <em>to be</em> (<em>was / were</em>), <em>there was / there were</em>, hablar de emociones.</p>\r\n<p><strong>Páginas:</strong> Workbook págs. 56-63.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/iSucceed_in_English_2_Workbook.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · iSucceed in English 2 (Pearson)<small>Workbook · PDF · 14,5 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s29",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>I was blind, but now I see</strong></p>\r\n<p>Un hombre que nació ciego fue sanado por Jesús y dijo: “habiendo yo sido ciego, ahora veo” (Juan 9:25). Esa frase inspiró uno de los himnos más famosos en inglés, <em>Amazing Grace</em>: «<em>I once was lost, but now am found; was blind, but now I see</em>». ¡Un ejemplo perfecto de <em>was / were</em>!</p>\r\n<p>La música expresa emociones, y los Salmos también: “Por la noche durará el lloro, Y a la mañana vendrá la alegría” (Salmo 30:5).</p>\r\n<p><strong>Para conversar:</strong> Escuchá <em>Amazing Grace</em> y buscá las palabras <em>was</em> y <em>now</em>. ¿Qué cambió en la vida del que canta?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s29",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=vusHILTxiGk\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/vusHILTxiGk/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=vusHILTxiGk\"><small>YouTube</small>Types of music</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=fsFPgAhDo4I\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/fsFPgAhDo4I/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=fsFPgAhDo4I\"><small>YouTube</small>Was / Were</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "vusHILTxiGk",
+       "url": "https://www.youtube.com/watch?v=vusHILTxiGk",
+       "titulo": "Types of music",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "fsFPgAhDo4I",
+       "url": "https://www.youtube.com/watch?v=fsFPgAhDo4I",
+       "titulo": "Was / Were",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s29",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Un recital o festival que vio (p. 62) y Review Unit 7 (p. 63).</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Juan 9:25 · Salmo 30:5",
+    "titulo": "I was blind, but now I see",
+    "texto": [
+     "Un hombre que nació ciego fue sanado por Jesús y dijo: “habiendo yo sido ciego, ahora veo” (Juan 9:25). Esa frase inspiró uno de los himnos más famosos en inglés, <em>Amazing Grace</em>: «<em>I once was lost, but now am found; was blind, but now I see</em>». ¡Un ejemplo perfecto de <em>was / were</em>!",
+     "La música expresa emociones, y los Salmos también: “Por la noche durará el lloro, Y a la mañana vendrá la alegría” (Salmo 30:5)."
+    ],
+    "pregunta": "Escuchá <em>Amazing Grace</em> y buscá las palabras <em>was</em> y <em>now</em>. ¿Qué cambió en la vida del que canta?"
+   }
+  },
+  {
+   "n": 30,
+   "unidad": "u6",
+   "orden": 10,
+   "palabra": "Week",
+   "titulo": "Weather and holidays",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenido</strong>",
+     "<em>8 Weather.</em> El clima y la temperatura, pasado simple regular e irregular, hablar de las vacaciones."
+    ],
+    [
+     "<strong>Libro</strong>",
+     "Workbook págs. 64-71"
+    ],
+    [
+     "<strong>Tarea</strong>",
+     "Biografía corta de un personaje (p. 70) y Review Unit 8 (p. 71). Extra: «Fun time» (pp. 72-75), «Sustainable Development Goals» (pp. 76-77) y la lista de verbos irregulares (p. 80). Al terminar la semana: Diagnóstico 7."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Marcos 4:35-41"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "para-trabajar-s30",
+     "tipo": "leer",
+     "titulo": "📖 Para trabajar",
+     "html": "<p><em>8 Weather.</em> El clima y la temperatura, pasado simple regular e irregular, hablar de las vacaciones.</p>\r\n<p><strong>Páginas:</strong> Workbook págs. 64-71.</p>\r\n<ul class=\"descargas\">\r\n<li><a href=\"/archivos/bibliografia/secundaria/octavo/ingles/iSucceed_in_English_2_Workbook.pdf\" target=\"_blank\" rel=\"noopener\"><b>Libro</b> · iSucceed in English 2 (Pearson)<small>Workbook · PDF · 14,5 MB</small></a></li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s30",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Aun el viento y el mar le obedecen</strong></p>\r\n<p>Esta semana hablamos del clima y usamos el pasado simple. La Biblia cuenta, en pasado, una tormenta: los discípulos tuvieron miedo, y Jesús “reprendió al viento, y dijo al mar: Calla, enmudece. Y cesó el viento, y se hizo grande bonanza” (Marcos 4:39).</p>\r\n<p>Ellos se preguntaron: “¿Quién es éste, que aun el viento y el mar le obedecen?” (Marcos 4:41). Terminamos el año sabiendo que el Señor del clima también nos acompaña a nosotros.</p>\r\n<p><strong>Para conversar:</strong> Contá en inglés, en pasado, algo que hiciste en tus últimas vacaciones. ¿Cómo estaba el clima?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s30",
+     "tipo": "videos",
+     "titulo": "🎬 Videos",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=KBL5aXSJTlE\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/KBL5aXSJTlE/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=KBL5aXSJTlE\"><small>YouTube</small>How's the weather?</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=aPgtdZ_urZk\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/aPgtdZ_urZk/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=aPgtdZ_urZk\"><small>YouTube</small>Past simple irregular verbs (British Council)</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=N2StxicQois\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/N2StxicQois/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=N2StxicQois\"><small>YouTube</small>Talking about holidays (BBC)</span></a></p>\r\n<p><em>Mirá cada video dos veces: la primera para entender la idea; la segunda, repitiendo en voz alta las palabras nuevas.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "KBL5aXSJTlE",
+       "url": "https://www.youtube.com/watch?v=KBL5aXSJTlE",
+       "titulo": "How's the weather?",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "aPgtdZ_urZk",
+       "url": "https://www.youtube.com/watch?v=aPgtdZ_urZk",
+       "titulo": "Past simple irregular verbs (British Council)",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "N2StxicQois",
+       "url": "https://www.youtube.com/watch?v=N2StxicQois",
+       "titulo": "Talking about holidays (BBC)",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "tarea-s30",
+     "tipo": "actividad",
+     "titulo": "✏️ Producción / tarea",
+     "html": "<p>Biografía corta de un personaje (p. 70) y Review Unit 8 (p. 71). Extra: «Fun time» (pp. 72-75), «Sustainable Development Goals» (pp. 76-77) y la lista de verbos irregulares (p. 80).</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Marcos 4:35-41",
+    "titulo": "Aun el viento y el mar le obedecen",
+    "texto": [
+     "Esta semana hablamos del clima y usamos el pasado simple. La Biblia cuenta, en pasado, una tormenta: los discípulos tuvieron miedo, y Jesús “reprendió al viento, y dijo al mar: Calla, enmudece. Y cesó el viento, y se hizo grande bonanza” (Marcos 4:39).",
+     "Ellos se preguntaron: “¿Quién es éste, que aun el viento y el mar le obedecen?” (Marcos 4:41). Terminamos el año sabiendo que el Señor del clima también nos acompaña a nosotros."
+    ],
+    "pregunta": "Contá en inglés, en pasado, algo que hiciste en tus últimas vacaciones. ¿Cómo estaba el clima?"
+   }
+  }
+ ],
+ "evaluaciones": [
+  {
+   "ancla": "p1",
+   "n": 1,
+   "tipo": "diagnostico",
+   "titulo": "📝 Diagnóstico 1 · Week 4",
+   "tituloMenu": "📝 Diagnóstico 1",
+   "despuesDeSemana": 4,
+   "unidad": "u1",
+   "html": "<p><strong>Evalúa:</strong> Unidad 1 «Hello»: <em>to be</em> en todas sus formas, posesivos, países y nacionalidades, preguntas con Wh-, números.</p>\r\n<p>Es una evaluación corta para hacer al terminar la semana. La prepara el docente o el adulto que acompaña, con los temas de arriba.</p>"
+  },
+  {
+   "ancla": "p2",
+   "n": 2,
+   "tipo": "diagnostico",
+   "titulo": "📝 Diagnóstico 2 · Week 8",
+   "tituloMenu": "📝 Diagnóstico 2",
+   "despuesDeSemana": 8,
+   "unidad": "u2",
+   "html": "<p><strong>Evalúa:</strong> Unidad 2 «My Things»: <em>have got</em>, plurales, adjetivos para objetos, <em>and / but</em>, colores.</p>\r\n<p>Es una evaluación corta para hacer al terminar la semana. La prepara el docente o el adulto que acompaña, con los temas de arriba.</p>"
+  },
+  {
+   "ancla": "p3",
+   "n": 3,
+   "tipo": "diagnostico",
+   "titulo": "📝 Diagnóstico 3 · Week 12",
+   "tituloMenu": "📝 Diagnóstico 3",
+   "despuesDeSemana": 12,
+   "unidad": "u3",
+   "html": "<p><strong>Evalúa:</strong> Unidad 3 «Family and Home»: familia, <em>there is / there are</em>, <em>in / on / under</em>, ambientes y cosas de la casa.</p>\r\n<p>Es una evaluación corta para hacer al terminar la semana. La prepara el docente o el adulto que acompaña, con los temas de arriba.</p>"
+  },
+  {
+   "ancla": "p4",
+   "n": 4,
+   "tipo": "diagnostico",
+   "titulo": "📝 Diagnóstico 4 · Week 16",
+   "tituloMenu": "📝 Diagnóstico 4",
+   "despuesDeSemana": 16,
+   "unidad": "u4",
+   "html": "<p><strong>Evalúa:</strong> Unidad 4 «Fun Time»: <em>like / don't like</em>, presente simple afirmativo y negativo, comidas, invitar y pedir permiso.</p>\r\n<p>Es una evaluación corta para hacer al terminar la semana. La prepara el docente o el adulto que acompaña, con los temas de arriba.</p>"
+  },
+  {
+   "ancla": "p5",
+   "n": 5,
+   "tipo": "diagnostico",
+   "titulo": "📝 Diagnóstico 5 · Week 20",
+   "tituloMenu": "📝 Diagnóstico 5",
+   "despuesDeSemana": 20,
+   "unidad": "u5",
+   "html": "<p><strong>Evalúa:</strong> Unidad 5 «Everyday Life»: rutinas, la hora, preposiciones de tiempo, presente simple completo.</p>\r\n<p>Es una evaluación corta para hacer al terminar la semana. La prepara el docente o el adulto que acompaña, con los temas de arriba.</p>"
+  },
+  {
+   "ancla": "p6",
+   "n": 6,
+   "tipo": "diagnostico",
+   "titulo": "📝 Diagnóstico 6 · Week 25",
+   "tituloMenu": "📝 Diagnóstico 6",
+   "despuesDeSemana": 25,
+   "unidad": "u6",
+   "html": "<p><strong>Evalúa:</strong> iSucceed 1-4: repaso del programa, más comidas y hábitos.</p>\r\n<p>Es una evaluación corta para hacer al terminar la semana. La prepara el docente o el adulto que acompaña, con los temas de arriba.</p>"
+  },
+  {
+   "ancla": "p7",
+   "n": 7,
+   "tipo": "diagnostico",
+   "titulo": "📝 Diagnóstico 7 · Week 30",
+   "tituloMenu": "📝 Diagnóstico 7",
+   "despuesDeSemana": 30,
+   "unidad": "u6",
+   "html": "<p><strong>Evalúa:</strong> Final: presente continuo, <em>was / were</em>, pasado simple, clima, ropa.</p>\r\n<p>Es una evaluación corta para hacer al terminar la semana. La prepara el docente o el adulto que acompaña, con los temas de arriba.</p>"
+  }
+ ],
+ "clavesHtml": null,
+ "notaMenu": [],
+ "noMapeado": []
+}

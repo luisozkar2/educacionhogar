@@ -96,6 +96,18 @@ Los textos que traen HTML inline (`<strong>`, `<em>`, enlaces) y los bloques de 
 
 Los JSON y el SQL generados se versionan: `npm run db:seed:local` no necesita Python, y los cambios de contenido se ven en el diff.
 
+## Importación de 8.º (fase 3)
+
+`npm run importar:octavo` corre [scripts/importar_octavo/](scripts/importar_octavo/) (TypeScript con `linkedom`) sobre `planificaciones/secundaria/octavo/` y escribe `seed/octavo/<materia>.json`, `seed/octavo/tutoras.json`, `seed/octavo.sql` y [seed/octavo/reporte.md](seed/octavo/reporte.md).
+
+- [parser.ts](scripts/importar_octavo/parser.ts) recorre la estructura común: menú lateral, portada (`header.hero`), introducción (sin `#descargas`, que pasa a la tabla `descarga`), unidades (`section.level1`, incluida `#final`), semanas (`h2`, el cuadro → `semana_dato`, cada `section.level3` → `semana_seccion`), pruebas (`section.prueba` → `evaluacion`, con la semana después de la que aparecen) y claves. Los `a.video` se copian a `semana_video` y quedan en su lugar dentro de la sección; los `div.biblia` de cada semana se copian a los campos `biblia_*`.
+- [reglas.ts](scripts/importar_octavo/reglas.ts) tiene las reglas por materia: cuántas semanas, unidades y pruebas se esperan, si hay `#final` y claves, y cómo se clasifican las subsecciones (por el emoji del título y, para los casos propios, por su texto: «📚 Notas bibliográficas» de Geografía, «✏️ Evaluación rápida» de Biología, «🖨️ Ficha» de Lengua, «🗓️ Clase a clase» de Matemática, «🎵 Song of the week» de Inglés…). Lo que no coincide con la regla va al reporte como «no mapeado».
+- [inicio.ts](scripts/importar_octavo/inicio.ts) lee los datos de las tarjetas (`MATERIAS` de `index.html`: nombre, subtítulo, descripción, colores, números y tutoras) y del staff (`TUTORAS` de `tutoras.html`). Los nombres completos de las tutoras se cruzan con los números de WhatsApp del inicio por el comentario de cada línea.
+- Las rutas relativas del sitio viejo se reescriben: `../../bibliografia/…` → `/archivos/bibliografia/…` (conserva `#page=N`), `historia.html#s3` → `/secundaria/octavo/historia#s3`, `index.html` → `/secundaria/octavo`.
+- Inglés titula las semanas «Week N ·»: la palabra queda en `materia.palabra_semana`. Los diagnósticos de Lengua e Inglés tienen en el menú un título más corto que en la página: el del menú queda en `evaluacion.titulo_menu`.
+
+**Verificación** ([tests/importadores/octavo.test.ts](tests/importadores/octavo.test.ts) y el reporte): por materia, semanas, enlaces a PDF, videos, miradas bíblicas, otros enlaces de YouTube e imágenes coinciden entre el HTML original y lo extraído, y la base cargada desde el SQL tiene las mismas semanas, videos, miradas bíblicas y pruebas. **Resultado: 0 diferencias y nada sin mapear en las 9 materias.** Las 11 tutoras tienen número.
+
 ## Decisiones
 
 - **Textos que arma `generar.py`.** Lo que depende solo de los datos del grado (rutina por defecto, «Para escribir en la carpeta/el cuaderno», texto de descargas por defecto, resumen y versículo de cada unidad, números de la portada) se calcula al exportar y se guarda; lo que depende del render (enlaces a los libros con su desfase, cuadro de la semana, mapa del año, tabla de los anteojos) se arma en los componentes con la misma lógica.
@@ -103,5 +115,8 @@ Los JSON y el SQL generados se versionan: `npm run db:seed:local` no necesita Py
 - **Ids de catálogo legibles** (`quinto/sociales/s3`): ver «Modelo de datos».
 
 ## Pendientes y dudas
+
+- **Mirada bíblica de Historia.** En 14 de las 16 semanas el recuadro no termina con «Para conversar» (en las demás materias, sí). Se muestra igual que hoy; solo queda vacío el campo `biblia_pregunta` de esas semanas.
+- **Contenido de 8.º como HTML.** Las subsecciones de 8.º se guardan como HTML (sanitizado al mostrar), no en campos tipados como primaria: las nueve plataformas usan títulos y estructuras distintas. Cuando se haga la edición desde formularios, habrá que decidir si se pasan a campos o se editan como texto enriquecido.
 
 - **Inglés de 5.º: `vocab` y `ejercicios`.** Las semanas de `quinto/ingles.py` tienen esas dos claves, que `generar.py` no muestra (las usa `libros_ingles.py` para armar los PDF). No se importan. Si se quiere mostrarlas en la web, hay que sumar campos.

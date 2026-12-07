@@ -61,11 +61,14 @@ export const materia = sqliteTable(
 		icono: text('icono').notNull(),
 		titulo: text('titulo').notNull(), // 'Ciencias Sociales 5' / 'Historia 1'
 		subtitulo: text('subtitulo'), // línea chica del logo del menú lateral
+		subtituloTarjeta: text('subtitulo_tarjeta'), // línea chica de la tarjeta (8.º), si es distinta
 		heroH1: text('hero_h1').notNull(),
 		heroP: text('hero_p').notNull(),
 		chip: text('chip'),
 		deco: text('deco'),
 		stats: json<{ n: string; texto: string }[]>('stats'), // números de la portada de la materia
+		statsTarjeta: json<{ n: string; texto: string }[]>('stats_tarjeta'), // números de la tarjeta (8.º)
+		palabraSemana: text('palabra_semana').notNull().default('Semana'), // 'Week' en Inglés de 8.º
 		descripcion: text('descripcion'), // texto de la tarjeta en la página del grado
 		color: text('color'), // color de la tarjeta
 		colorSuave: text('color_suave'),
@@ -101,7 +104,8 @@ export const unidad = sqliteTable(
 			.notNull()
 			.references(() => materia.id, { onDelete: 'cascade' }),
 		n: integer('n').notNull(), // orden dentro de la materia
-		ancla: text('ancla').notNull(), // 'u1'
+		ancla: text('ancla').notNull(), // 'u1' ('final' en 8.º: evaluación final y claves)
+		etiqueta: text('etiqueta'), // 'U1' en el menú lateral (null: sin etiqueta)
 		color: text('color').notNull(), // 'u1'…'u5'
 		titulo: text('titulo').notNull(),
 		corto: text('corto').notNull(), // texto del menú lateral
@@ -284,6 +288,7 @@ export const evaluacion = sqliteTable(
 		ancla: text('ancla').notNull(), // 'p1', 'pf'
 		tipo: text('tipo').notNull(), // primaria: mensual | trimestral | anual · 8.º: prueba | diagnostico | final
 		titulo: text('titulo').notNull(),
+		tituloMenu: text('titulo_menu'), // 8.º: texto del menú lateral, si es distinto del título
 		despuesDeSemana: integer('despues_de_semana'), // se muestra después de esta semana (null: en #final)
 		semanaDesde: integer('semana_desde'),
 		semanaHasta: integer('semana_hasta'),
@@ -302,7 +307,14 @@ export const tutora = sqliteTable('tutora', {
 	rol: text('rol').notNull(),
 	telefono: text('telefono'), // solo dígitos: 54 9 + característica + número
 	foto: text('foto'), // clave en R2 ('recursos/tutoras/web/…jpg')
-	color: text('color')
+	color: text('color'),
+	colorSuave: text('color_suave')
+});
+
+/** Ajustes sueltos editables (por ejemplo, el WhatsApp general de la página de tutoras). */
+export const ajuste = sqliteTable('ajuste', {
+	clave: text('clave').primaryKey(),
+	valor: text('valor').notNull()
 });
 
 export const tutoraMateria = sqliteTable(

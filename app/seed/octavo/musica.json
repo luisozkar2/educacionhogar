@@ -1,0 +1,844 @@
+{
+ "clave": "musica",
+ "palabraSemana": "Semana",
+ "titulo": "Música 1",
+ "icono": "🎵",
+ "nombreLogo": "Música 1",
+ "subtitulo": "12 semanas · 2 h por semana",
+ "tituloPagina": "Música 1 · Escuchar y entender la música",
+ "heroH1": "Escuchar y entender la música",
+ "heroP": "El sonido, el ritmo, la forma y la textura, y un viaje por el folklore argentino: 12 semanas para aprender a escuchar con atención. Todo, mirado con los anteojos de la Biblia.",
+ "chip": "1.º año · NES · CABA",
+ "deco": "🎵🥁🎸",
+ "stats": [
+  {
+   "n": "3",
+   "texto": "meses"
+  },
+  {
+   "n": "12",
+   "texto": "semanas"
+  },
+  {
+   "n": "24",
+   "texto": "horas"
+  },
+  {
+   "n": "36",
+   "texto": "ejercicios"
+  }
+ ],
+ "paleta": [
+  [
+   "#c7373f",
+   "#fdeaea"
+  ],
+  [
+   "#6a4bc4",
+   "#efeafc"
+  ],
+  [
+   "#2f6fd6",
+   "#e7effd"
+  ],
+  [
+   "#139a8c",
+   "#e3f6f3"
+  ],
+  [
+   "#e0782f",
+   "#fff1e6"
+  ]
+ ],
+ "bienvenida": "Bienvenidos a Música",
+ "bienvenidaMenu": "Bienvenidos a Música",
+ "introHtml": "<p>En estas <strong>12 semanas</strong> vamos a avanzar paso a paso por los contenidos del programa: comprender los\r\nconceptos musicales, <strong>desarrollar la escucha</strong> y la percepción auditiva, y aplicar lo aprendido al análisis de\r\nobras populares y folklóricas.</p>\r\n<section id=\"los-cuatro-anteojos-de-la-cosmovisión-bíblica\" class=\"level3\">\r\n<h3>Los cuatro anteojos de la cosmovisión bíblica</h3>\r\n<p>En cada semana vas a encontrar un recuadro <strong>🕊️ Mirada bíblica</strong>. La música aparece en la Biblia desde Génesis hasta Apocalipsis, y el libro más largo, los Salmos, es un libro de canciones. Para leerlo usamos cuatro «anteojos»:</p>\r\n<table>\r\n<thead>\r\n<tr class=\"header\">\r\n<th>Anteojo</th>\r\n<th>Qué pregunta hacemos</th>\r\n<th>Ejemplo en esta materia</th>\r\n</tr>\r\n</thead>\r\n<tbody>\r\n<tr class=\"odd\">\r\n<td>🌱 <strong>Creación</strong></td>\r\n<td>¿Qué hay de bueno en esto, que refleja que fuimos hechos a imagen de Dios?</td>\r\n<td>La música como parte de la cultura humana desde el principio (Génesis 4:21; HM 1, p. 4); los instrumentos y la voz</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td>💔 <strong>Caída</strong></td>\r\n<td>¿Dónde aparece el orgullo, el error o el mal uso de lo que Dios nos dio?</td>\r\n<td>La música usada para el orgullo o la idolatría; el ruido que daña y molesta al prójimo</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td>✝️ <strong>Redención</strong></td>\r\n<td>¿Cómo obra Dios para rescatar y restaurar?</td>\r\n<td>David, cuya música traía alivio (1 Samuel 16:23); el «cántico nuevo» de los redimidos</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td>👑 <strong>Propósito</strong></td>\r\n<td>¿Qué me enseña esto para vivir hoy?</td>\r\n<td>Cantar y tocar con excelencia, elegir con criterio lo que escuchamos y usar la música para alabar y edificar</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</section>\r\n<section id=\"cómo-está-organizada-cada-semana\" class=\"level3\">\r\n<h3>Cómo organizar las 2 horas semanales</h3>\r\n<table>\r\n<thead>\r\n<tr class=\"header\">\r\n<th>Tiempo</th>\r\n<th>Momento</th>\r\n<th>Qué se hace</th>\r\n</tr>\r\n</thead>\r\n<tbody>\r\n<tr class=\"odd\">\r\n<td>40 minutos</td>\r\n<td><strong>Teoría</strong></td>\r\n<td>Leer, comprender y resumir los conceptos.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td>50 minutos</td>\r\n<td><strong>Práctica auditiva</strong></td>\r\n<td>Escuchar canciones y reconocer sonidos, ritmos e instrumentos.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td>30 minutos</td>\r\n<td><strong>Actividades</strong></td>\r\n<td>Responder preguntas, hacer ejercicios y repasar.</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n\r\n<p>Cada semana tiene la teoría para estudiar, videos de apoyo y tres ejercicios prácticos. Al final de cada mes hay una\r\nactividad de cierre.</p>\r\n<p><strong>🕊️ Mirada bíblica:</strong> un recuadro que relaciona el tema de la semana con la Biblia, y una pregunta para conversar en familia.</p>\r\n</section>\r\n<section id=\"mapa-del-año\" class=\"level3\">\r\n<h3>Mapa de las 12 semanas</h3>\r\n<table>\r\n<thead>\r\n<tr class=\"header\">\r\n<th>Semana</th>\r\n<th>Contenidos</th>\r\n<th>Actividades</th>\r\n</tr>\r\n</thead>\r\n<tbody>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s1\">1</a></td>\r\n<td>Sonido, ruido y silencio. Contaminación sonora. Rango auditivo humano.</td>\r\n<td>Definiciones, ejemplos cotidianos y ejercicios de escucha.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s2\">2</a></td>\r\n<td>Cualidades del sonido: altura, intensidad, timbre y duración.</td>\r\n<td>Reconocer las cuatro cualidades escuchando distintos sonidos.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s3\">3</a></td>\r\n<td>Fuentes sonoras. Clasificación tradicional y Hornbostel-Sachs.</td>\r\n<td>Clasificar instrumentos y objetos según cómo producen el sonido.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s4\">4</a></td>\r\n<td>Nuevas tecnologías en la producción musical.</td>\r\n<td>Conocer recursos digitales para crear y modificar sonidos. Repaso del módulo 1.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s5\">5</a></td>\r\n<td>Pulso y compás. Ritmo libre y ritmo pulsado.</td>\r\n<td>Escuchar canciones, marcar el pulso con palmas y reconocer el compás.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s6\">6</a></td>\r\n<td>Compases de subdivisión binaria y ternaria.</td>\r\n<td>Escuchar ejemplos de distintos géneros. Practicar ritmos y frases rítmicas.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s7\">7</a></td>\r\n<td>Forma musical. Forma binaria y ternaria. Introducción, interludio y coda.</td>\r\n<td>Escuchar canciones e identificar sus partes: A, B y cierre.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s8\">8</a></td>\r\n<td>Textura musical: monodía y melodía acompañada. Tonalidad pentatónica y tonal.</td>\r\n<td>Comparar ejemplos musicales y aprender a distinguir las texturas y los contextos tonales.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s9\">9</a></td>\r\n<td>Percepción y diferenciación de timbres y texturas.</td>\r\n<td>Escuchar obras folklóricas y populares. Reconocer instrumentos y distinguir monodía de melodía acompañada.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s10\">10</a></td>\r\n<td>Trabajo rítmico y armónico. Pulso, compás, ritmo binario y diferenciación pentatónica/tonal.</td>\r\n<td>Imitar ritmos y frases rítmicas. Comparar canciones.</td>\r\n</tr>\r\n<tr class=\"odd\">\r\n<td><a href=\"#s11\">11</a></td>\r\n<td>Música folklórica argentina: región Noroeste y Noreste.</td>\r\n<td>Investigar dos obras, sus compositores, instrumentos, géneros y contexto cultural.</td>\r\n</tr>\r\n<tr class=\"even\">\r\n<td><a href=\"#s12\">12</a></td>\r\n<td>Análisis integral y preparación para el examen.</td>\r\n<td>Analizar canciones, reconocer sus elementos y realizar una práctica de examen.</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</section>\r\n<section id=\"notas-bibliográficas\" class=\"level3\">\r\n<h3>Bibliografía recomendada</h3>\r\n<ul>\r\n<li><strong>Texto principal</strong> · Agudelo, Graciela; Bárcena Alcaraz, Patricia, y Vellido Peralta, Graciela.\r\n<em>El mundo y la música 1</em>. Grupo Editorial Patria, 2011 (168 págs., ISBN 978-607-438-280-8). Aporta: de los sonidos\r\na la música; ritmo, cuerpo y movimiento; la voz y el canto; del objeto sonoro al instrumento. Acompaña especialmente\r\nsonido, ritmo, fuentes sonoras e instrumentos, con actividades de escucha y creación. No desarrolla en profundidad todos\r\nlos contenidos del plan (por ejemplo, cada sistema de clasificación o las escalas): para esos puntos vale la teoría de\r\nesta plataforma.</li>\r\n<li><strong>Complemento</strong> · Schafer, R. Murray. <em>Hacia una educación sonora: 100 ejercicios de audición y\r\nproducción sonora</em>. Pedagogías Musicales Abiertas, 1994 (147 págs., ISBN 978-987-950860-2). Ejercicios de percepción\r\nauditiva, escucha del entorno y paisaje sonoro, útiles para las actividades de escucha.</li>\r\n<li>Si se va a indicar un solo libro, conviene priorizar <em>El mundo y la música 1</em>. La disponibilidad de las\r\nediciones puede variar: conviene consultar bibliotecas o librerías antes de comprarlos.</li>\r\n<li><strong>Videos</strong> · Algunos enlaces son <strong>búsquedas de YouTube</strong> y no un video fijo. Conviene que\r\nun adulto elija y mire el video antes.</li>\r\n<li><strong>Biblia</strong> · Las citas siguen la versión <strong>Reina-Valera 1960</strong>. Cuando no es cita textual, se indica la referencia para que el estudiante la busque y la lea.</li>\r\n<li><strong>HM</strong> · <em>Historia mundial</em>, Unidad 1 «Del Edén a Israel» (traducción al español de <em>History of the World in Christian Perspective</em>). Se cita por capítulo y página del archivo: <a href=\"/archivos/bibliografia/comun/HM_Cap1_El_comienzo.pdf\" target=\"_blank\" rel=\"noopener\">HM 1 «El comienzo»</a>, <a href=\"/archivos/bibliografia/comun/HM_Cap2_De_Sumeria_a_Canaan.pdf\" target=\"_blank\" rel=\"noopener\">HM 2 «De Sumeria a Canaán»</a>, <a href=\"/archivos/bibliografia/comun/HM_Cap3_Descenso_a_Egipto.pdf\" target=\"_blank\" rel=\"noopener\">HM 3 «Descenso a Egipto»</a> y <a href=\"/archivos/bibliografia/comun/HM_Cap4_Israel_en_su_tierra.pdf\" target=\"_blank\" rel=\"noopener\">HM 4 «Israel en su tierra»</a>. Esos capítulos usan una cronología corta, basada en las genealogías bíblicas; cuando una fecha no coincide con la de un libro de texto, conviene compararlas.</li>\r\n</ul>\r\n</section>",
+ "descargasTexto": "Acá está el plan de estudio completo. Los libros recomendados no se pueden descargar: se consiguen en bibliotecas o librerías.",
+ "descargas": [
+  {
+   "ruta": "bibliografia/secundaria/octavo/musica/Plan_de_estudio_Musica_1.docx",
+   "urlExterna": null,
+   "etiqueta": "Plan",
+   "tituloHtml": "Plan de estudio de Música · 1.º año",
+   "detalle": "Documento de Word · 49 KB"
+  }
+ ],
+ "unidades": [
+  {
+   "ancla": "u1",
+   "n": 1,
+   "color": "u1",
+   "etiqueta": "U1",
+   "titulo": "Mes 1 · Módulo 1: El sonido y las fuentes sonoras",
+   "corto": "El sonido",
+   "resumenHtml": "<p><strong>Objetivo:</strong> Comprender qué es el sonido y reconocer sus características. <strong>Semanas 1 a 4</strong>, con 2 horas por semana. <strong>Versículo de la unidad:</strong> “Todo lo que respira alabe a JAH. Aleluya” (Salmo 150:6).</p>",
+   "versiculoCita": "Todo lo que respira alabe a JAH. Aleluya",
+   "versiculoRef": "Salmo 150:6",
+   "semanaDesde": 1,
+   "semanaHasta": 4
+  },
+  {
+   "ancla": "u2",
+   "n": 2,
+   "color": "u2",
+   "etiqueta": "U2",
+   "titulo": "Mes 2 · Módulos 2 y 3: Ritmo y discurso musical",
+   "corto": "Ritmo y discurso musical",
+   "resumenHtml": "<p><strong>Objetivo:</strong> Reconocer cómo se organiza la música y comprender sus elementos. <strong>Semanas 5 a 8</strong>, con 2 horas por semana. <strong>Versículo de la unidad:</strong> “pero hágase todo decentemente y con orden” (1 Corintios 14:40).</p>",
+   "versiculoCita": "pero hágase todo decentemente y con orden",
+   "versiculoRef": "1 Corintios 14:40",
+   "semanaDesde": 5,
+   "semanaHasta": 8
+  },
+  {
+   "ancla": "u3",
+   "n": 3,
+   "color": "u3",
+   "etiqueta": "U3",
+   "titulo": "Mes 3 · Módulo 4: Entrenamiento musical y análisis auditivo",
+   "corto": "Entrenamiento y análisis",
+   "resumenHtml": "<p><strong>Objetivo:</strong> Integrar todos los conocimientos mediante la escucha y el análisis de obras musicales. <strong>Semanas 9 a 12</strong>, con 2 horas por semana. <strong>Versículo de la unidad:</strong> “Cantad a Jehová cántico nuevo; Cantad a Jehová, toda la tierra” (Salmo 96:1).</p>",
+   "versiculoCita": "Cantad a Jehová cántico nuevo; Cantad a Jehová, toda la tierra",
+   "versiculoRef": "Salmo 96:1",
+   "semanaDesde": 9,
+   "semanaHasta": 12
+  }
+ ],
+ "semanas": [
+  {
+   "n": 1,
+   "unidad": "u1",
+   "orden": 1,
+   "palabra": "Semana",
+   "titulo": "Sonido, ruido y silencio",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Sonido, ruido y silencio. Contaminación sonora. Rango auditivo humano."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Definiciones, ejemplos cotidianos y ejercicios de escucha."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "1 Reyes 19:11-12 · Salmo 46:10 · Eclesiastés 3:7"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s1",
+     "tipo": "teoria",
+     "titulo": "📖 Teoría para estudiar",
+     "html": "<p><strong>¿Qué es el sonido?.</strong> El sonido es un fenómeno que se produce cuando un cuerpo vibra y esa vibración se transmite por un medio, como el aire, hasta llegar al oído. En música, los sonidos se organizan con una intención expresiva. El ruido suele percibirse como no deseado o desordenado, aunque también puede utilizarse con intención musical. El silencio es la ausencia de sonido perceptible o una pausa dentro de una obra. La contaminación sonora aparece cuando los sonidos del ambiente alcanzan niveles o duraciones que afectan el bienestar y la audición.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s1",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Dios habla en el silbo apacible</strong></p>\r\n<p>El profeta Elías esperaba encontrar a Dios en algo ruidoso. Pasó un viento fuerte, un terremoto y un fuego, pero Dios no estaba en ellos; “y tras el fuego un silbo apacible y delicado” (1 Reyes 19:12). Ahí le habló Dios.</p>\r\n<p>El silencio también es parte de la música y de la vida: hay “tiempo de callar, y tiempo de hablar” (Eclesiastés 3:7). “Estad quietos, y conoced que yo soy Dios” (Salmo 46:10). Cuidar el ambiente sonoro, sin ruidos que molesten a los demás, es una forma de amar al prójimo.</p>\r\n<p><strong>Para conversar:</strong> ¿Cuándo fue la última vez que estuviste en silencio de verdad? ¿Qué escuchaste?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "ejercicios-s1",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Exploradores de sonidos",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Anotá 8 sonidos que escuches en tu casa o en la calle. Clasificalos como sonidos musicales, ruidos o momentos de silencio.</li>\r\n<li>Escuchá el ambiente durante un minuto sin hablar. Escribí qué sonidos aparecieron y cuáles podrían considerarse contaminación sonora.</li>\r\n<li>Explicá con tus palabras por qué el silencio también puede ser importante en una canción.</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "1 Reyes 19:11-12 · Salmo 46:10 · Eclesiastés 3:7",
+    "titulo": "Dios habla en el silbo apacible",
+    "texto": [
+     "El profeta Elías esperaba encontrar a Dios en algo ruidoso. Pasó un viento fuerte, un terremoto y un fuego, pero Dios no estaba en ellos; “y tras el fuego un silbo apacible y delicado” (1 Reyes 19:12). Ahí le habló Dios.",
+     "El silencio también es parte de la música y de la vida: hay “tiempo de callar, y tiempo de hablar” (Eclesiastés 3:7). “Estad quietos, y conoced que yo soy Dios” (Salmo 46:10). Cuidar el ambiente sonoro, sin ruidos que molesten a los demás, es una forma de amar al prójimo."
+    ],
+    "pregunta": "¿Cuándo fue la última vez que estuviste en silencio de verdad? ¿Qué escuchaste?"
+   }
+  },
+  {
+   "n": 2,
+   "unidad": "u1",
+   "orden": 2,
+   "palabra": "Semana",
+   "titulo": "Las cualidades del sonido",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Cualidades del sonido: altura, intensidad, timbre y duración."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Reconocer las cuatro cualidades escuchando distintos sonidos."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Juan 10:27 · Salmo 33:3"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s2",
+     "tipo": "teoria",
+     "titulo": "📖 Teoría para estudiar",
+     "html": "<p><strong>Las cualidades del sonido.</strong> <strong>Altura:</strong> permite distinguir sonidos graves y agudos. Se relaciona con la frecuencia de vibración. <strong>Intensidad:</strong> permite distinguir sonidos fuertes y suaves; se relaciona con la amplitud de la vibración. <strong>Timbre:</strong> es la cualidad que permite reconocer qué voz, instrumento u objeto produce un sonido, incluso cuando interpreta la misma nota que otro. <strong>Duración:</strong> indica cuánto tiempo se mantiene un sonido, desde sonidos breves hasta sonidos largos.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s2",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Reconocer una voz</strong></p>\r\n<p>Gracias al timbre reconocemos quién habla sin verlo. Jesús usó esa experiencia: “Mis ovejas oyen mi voz, y yo las conozco, y me siguen” (Juan 10:27). Así como reconocemos la voz de alguien querido, podemos aprender a reconocer la voz de Dios en su Palabra.</p>\r\n<p>La Biblia pide hacer música con calidad: “Cantadle cántico nuevo; Hacedlo bien, tañendo con júbilo” (Salmo 33:3). Altura, intensidad, timbre y duración: conocer el sonido nos ayuda a hacerlo bien.</p>\r\n<p><strong>Para conversar:</strong> ¿Qué voces reconocés con los ojos cerrados? ¿Qué cualidad del sonido te lo permite?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s2",
+     "tipo": "videos",
+     "titulo": "🎬 Videos de apoyo",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=SNCRSaMgPIs\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/SNCRSaMgPIs/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=SNCRSaMgPIs\"><small>YouTube</small>Cualidades del sonido: altura, intensidad, timbre y duración</span></a></p>\r\n<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=2k8l3ZqVEtw\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/2k8l3ZqVEtw/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=2k8l3ZqVEtw\"><small>YouTube</small>Cualidades del sonido: explicación educativa</span></a></p>\r\n<p><em>Después de mirar cada video, dedicá entre 5 y 10 minutos a escribir tres conceptos importantes, anotar ejemplos musicales y explicar con tus palabras qué aprendiste.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "SNCRSaMgPIs",
+       "url": "https://www.youtube.com/watch?v=SNCRSaMgPIs",
+       "titulo": "Cualidades del sonido: altura, intensidad, timbre y duración",
+       "canal": "YouTube"
+      },
+      {
+       "youtubeId": "2k8l3ZqVEtw",
+       "url": "https://www.youtube.com/watch?v=2k8l3ZqVEtw",
+       "titulo": "Cualidades del sonido: explicación educativa",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "ejercicios-s2",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Detectives de las cualidades",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Escribí dos ejemplos de sonidos graves y dos de sonidos agudos. Luego, dos sonidos fuertes y dos suaves.</li>\r\n<li>Escuchá una guitarra y una flauta interpretando notas. ¿Qué cualidad te permite reconocer cuál es cuál?</li>\r\n<li>Buscá o producí un sonido breve y otro largo. Describí la diferencia de duración.</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Juan 10:27 · Salmo 33:3",
+    "titulo": "Reconocer una voz",
+    "texto": [
+     "Gracias al timbre reconocemos quién habla sin verlo. Jesús usó esa experiencia: “Mis ovejas oyen mi voz, y yo las conozco, y me siguen” (Juan 10:27). Así como reconocemos la voz de alguien querido, podemos aprender a reconocer la voz de Dios en su Palabra.",
+     "La Biblia pide hacer música con calidad: “Cantadle cántico nuevo; Hacedlo bien, tañendo con júbilo” (Salmo 33:3). Altura, intensidad, timbre y duración: conocer el sonido nos ayuda a hacerlo bien."
+    ],
+    "pregunta": "¿Qué voces reconocés con los ojos cerrados? ¿Qué cualidad del sonido te lo permite?"
+   }
+  },
+  {
+   "n": 3,
+   "unidad": "u1",
+   "orden": 3,
+   "palabra": "Semana",
+   "titulo": "Fuentes sonoras e instrumentos",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Fuentes sonoras. Clasificación tradicional y Hornbostel-Sachs."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Clasificar instrumentos y objetos según cómo producen el sonido."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Salmo 150:3-5 · Génesis 4:21 · HM 1, p. 4"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s3",
+     "tipo": "teoria",
+     "titulo": "📖 Teoría para estudiar",
+     "html": "<p><strong>Fuentes sonoras e instrumentos.</strong> Una fuente sonora es aquello que produce un sonido: puede ser una voz, un instrumento, un objeto cotidiano o un dispositivo electrónico. La clasificación tradicional suele agrupar los instrumentos en familias como cuerda, viento y percusión. La clasificación de Hornbostel-Sachs los organiza según el modo en que se produce la vibración: <strong>idiófonos</strong> (vibra el cuerpo del instrumento), <strong>membranófonos</strong> (vibra una membrana), <strong>cordófonos</strong> (vibran cuerdas), <strong>aerófonos</strong> (vibra una columna de aire) y <strong>electrófonos</strong> (intervienen circuitos o medios electrónicos).</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s3",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Una orquesta en el Salmo 150</strong></p>\r\n<p>En Génesis aparece el primer músico: Jubal, “padre de todos los que tocan arpa y flauta” (Génesis 4:21). Desde el comienzo, la cultura humana incluyó instrumentos musicales (HM 1, p. 4).</p>\r\n<p>El Salmo 150 nombra una orquesta completa: “Alabadle a son de bocina; Alabadle con salterio y arpa. Alabadle con pandero y danza; Alabadle con cuerdas y flautas. Alabadle con címbalos resonantes” (Salmo 150:3-5). ¡Están todas las familias de Hornbostel-Sachs!</p>\r\n<p><strong>Para conversar:</strong> Clasificá los instrumentos del Salmo 150: ¿cuáles son aerófonos, cordófonos, membranófonos e idiófonos?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s3",
+     "tipo": "videos",
+     "titulo": "🎬 Video de apoyo",
+     "html": "<p>🔎 <a href=\"https://www.youtube.com/results?search_query=clasificacion+de+instrumentos+musicales+Hornbostel+Sachs+espanol\" target=\"_blank\" rel=\"noopener\">Buscar en YouTube: <strong>Clasificación de instrumentos y fuentes sonoras</strong></a><br><em>Es una búsqueda: elegí un video corto y claro, y conviene que un adulto lo mire antes.</em></p>\r\n<p><em>Después de mirar cada video, dedicá entre 5 y 10 minutos a escribir tres conceptos importantes, anotar ejemplos musicales y explicar con tus palabras qué aprendiste.</em></p>",
+     "videos": []
+    },
+    {
+     "ancla": "ejercicios-s3",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Clasificación de instrumentos",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Clasificá estos instrumentos según la familia tradicional: guitarra, bombo, flauta, violín, piano y trompeta.</li>\r\n<li>Ubicá cinco instrumentos en las categorías de Hornbostel-Sachs: idiófonos, membranófonos, cordófonos, aerófonos o electrófonos.</li>\r\n<li>Dibujá o pegá imágenes de 10 instrumentos y escribí cómo producen el sonido.</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Salmo 150:3-5 · Génesis 4:21 · HM 1, p. 4",
+    "titulo": "Una orquesta en el Salmo 150",
+    "texto": [
+     "En Génesis aparece el primer músico: Jubal, “padre de todos los que tocan arpa y flauta” (Génesis 4:21). Desde el comienzo, la cultura humana incluyó instrumentos musicales (HM 1, p. 4).",
+     "El Salmo 150 nombra una orquesta completa: “Alabadle a son de bocina; Alabadle con salterio y arpa. Alabadle con pandero y danza; Alabadle con cuerdas y flautas. Alabadle con címbalos resonantes” (Salmo 150:3-5). ¡Están todas las familias de Hornbostel-Sachs!"
+    ],
+    "pregunta": "Clasificá los instrumentos del Salmo 150: ¿cuáles son aerófonos, cordófonos, membranófonos e idiófonos?"
+   }
+  },
+  {
+   "n": 4,
+   "unidad": "u1",
+   "orden": 4,
+   "palabra": "Semana",
+   "titulo": "Nuevas tecnologías en la música",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Nuevas tecnologías en la producción musical."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Conocer recursos digitales para crear y modificar sonidos. Repaso del módulo 1."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Éxodo 31:3 · Colosenses 3:17"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s4",
+     "tipo": "teoria",
+     "titulo": "📖 Teoría para estudiar",
+     "html": "<p><strong>Tecnología y producción musical.</strong> Las tecnologías permiten grabar, editar, combinar y transformar sonidos. Con micrófonos se captura el sonido; con programas o aplicaciones se pueden cortar fragmentos, modificar volumen, agregar efectos y superponer pistas. La tecnología amplía las posibilidades de creación y producción musical.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s4",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>La tecnología al servicio de lo bueno</strong></p>\r\n<p>Dios llenó al artesano Bezaleel “del Espíritu de Dios, en sabiduría y en inteligencia, en ciencia y en todo arte” (Éxodo 31:3). Las habilidades técnicas también son dones de Dios.</p>\r\n<p>Micrófonos, aplicaciones y programas son herramientas: pueden usarse para crear algo hermoso o para algo dañino. “Y todo lo que hacéis, sea de palabra o de hecho, hacedlo todo en el nombre del Señor Jesús” (Colosenses 3:17).</p>\r\n<p><strong>Para conversar:</strong> Si grabaras una canción en casa, ¿qué mensaje te gustaría que tuviera?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "ejercicios-s4",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Tecnología musical",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Nombrá tres dispositivos o tecnologías que se usan para grabar o producir música.</li>\r\n<li>Explicá tres acciones que se pueden realizar con una aplicación de edición de audio.</li>\r\n<li>Imaginá que vas a grabar una canción en casa. ¿Qué elementos necesitarías y en qué orden los usarías?</li>\r\n</ol>",
+     "videos": []
+    },
+    {
+     "ancla": "cierre-s4",
+     "tipo": "actividad",
+     "titulo": "🗂️ Actividad de cierre del mes",
+     "html": "<p>Realizar una ficha con las cualidades del sonido y la clasificación de al menos 10 instrumentos.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Éxodo 31:3 · Colosenses 3:17",
+    "titulo": "La tecnología al servicio de lo bueno",
+    "texto": [
+     "Dios llenó al artesano Bezaleel “del Espíritu de Dios, en sabiduría y en inteligencia, en ciencia y en todo arte” (Éxodo 31:3). Las habilidades técnicas también son dones de Dios.",
+     "Micrófonos, aplicaciones y programas son herramientas: pueden usarse para crear algo hermoso o para algo dañino. “Y todo lo que hacéis, sea de palabra o de hecho, hacedlo todo en el nombre del Señor Jesús” (Colosenses 3:17)."
+    ],
+    "pregunta": "Si grabaras una canción en casa, ¿qué mensaje te gustaría que tuviera?"
+   }
+  },
+  {
+   "n": 5,
+   "unidad": "u2",
+   "orden": 1,
+   "palabra": "Semana",
+   "titulo": "Pulso y compás",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Pulso y compás. Ritmo libre y ritmo pulsado."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Escuchar canciones, marcar el pulso con palmas y reconocer el compás."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Génesis 8:22 · Eclesiastés 3:1"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s5",
+     "tipo": "teoria",
+     "titulo": "📖 Teoría para estudiar",
+     "html": "<p><strong>Pulso, ritmo y compás.</strong> El <strong>pulso</strong> es una sucesión regular de tiempos que funciona como una referencia para organizar la música. El <strong>ritmo</strong> surge de la combinación de sonidos y silencios de distintas duraciones. El <strong>compás</strong> agrupa los pulsos en unidades que se repiten y se perciben mediante acentos. En el ritmo pulsado se reconoce una base regular; en el ritmo libre no se mantiene necesariamente una pulsación constante.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s5",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>El pulso de la creación</strong></p>\r\n<p>El pulso es una sucesión regular de tiempos. La creación tiene su propio pulso, que Dios prometió mantener: “Mientras la tierra permanezca, no cesarán la sementera y la siega, el frío y el calor, el verano y el invierno, y el día y la noche” (Génesis 8:22).</p>\r\n<p>Los latidos del corazón, la respiración, las estaciones: la vida tiene ritmo. “Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora” (Eclesiastés 3:1).</p>\r\n<p><strong>Para conversar:</strong> Tomá tu pulso con dos dedos en la muñeca. ¿Es regular? ¿Qué otros «pulsos» hay en la creación?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s5",
+     "tipo": "videos",
+     "titulo": "🎬 Video de apoyo",
+     "html": "<p>🔎 <a href=\"https://www.youtube.com/results?search_query=pulso+y+compas+binario+y+ternario+musica\" target=\"_blank\" rel=\"noopener\">Buscar en YouTube: <strong>Pulso y compás binario y ternario</strong></a><br><em>Es una búsqueda: elegí un video corto y claro, y conviene que un adulto lo mire antes.</em></p>\r\n<p><em>Después de mirar cada video, dedicá entre 5 y 10 minutos a escribir tres conceptos importantes, anotar ejemplos musicales y explicar con tus palabras qué aprendiste.</em></p>",
+     "videos": []
+    },
+    {
+     "ancla": "ejercicios-s5",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Encontrar el pulso",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Elegí una canción y marcá el pulso con palmas durante 30 segundos. ¿Pudiste mantenerlo de manera regular?</li>\r\n<li>Explicá con un ejemplo la diferencia entre pulso y ritmo.</li>\r\n<li>Buscá un ejemplo de ritmo libre y otro de ritmo pulsado. Escribí qué diferencias escuchás.</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Génesis 8:22 · Eclesiastés 3:1",
+    "titulo": "El pulso de la creación",
+    "texto": [
+     "El pulso es una sucesión regular de tiempos. La creación tiene su propio pulso, que Dios prometió mantener: “Mientras la tierra permanezca, no cesarán la sementera y la siega, el frío y el calor, el verano y el invierno, y el día y la noche” (Génesis 8:22).",
+     "Los latidos del corazón, la respiración, las estaciones: la vida tiene ritmo. “Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora” (Eclesiastés 3:1)."
+    ],
+    "pregunta": "Tomá tu pulso con dos dedos en la muñeca. ¿Es regular? ¿Qué otros «pulsos» hay en la creación?"
+   }
+  },
+  {
+   "n": 6,
+   "unidad": "u2",
+   "orden": 2,
+   "palabra": "Semana",
+   "titulo": "Subdivisión binaria y ternaria",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Compases de subdivisión binaria y ternaria."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Escuchar ejemplos de distintos géneros. Practicar ritmos y frases rítmicas."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Amós 3:3 · Gálatas 5:25"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s6",
+     "tipo": "teoria",
+     "titulo": "📖 Teoría para estudiar",
+     "html": "<p><strong>Subdivisión binaria y ternaria.</strong> La subdivisión indica en cuántas partes se divide cada pulso. En la subdivisión <strong>binaria</strong>, cada pulso se divide en dos partes; en la <strong>ternaria</strong>, en tres. Se puede practicar escuchando canciones y marcando el pulso con palmas o pasos, prestando atención a cómo se agrupan y subdividen los tiempos.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s6",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Caminar al mismo compás</strong></p>\r\n<p>Para tocar juntos, todos tienen que sentir el mismo pulso y la misma subdivisión: si uno va en binario y otro en ternario, la música se desarma. “¿Andarán dos juntos, si no estuvieren de acuerdo?” (Amós 3:3).</p>\r\n<p>Pablo usa una imagen parecida: “Si vivimos por el Espíritu, andemos también por el Espíritu” (Gálatas 5:25). La vida cristiana es como marchar al compás de Dios.</p>\r\n<p><strong>Para conversar:</strong> ¿Qué pasa cuando un grupo canta o aplaude sin un pulso común? ¿Dónde más hace falta «ir al mismo compás»?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s6",
+     "tipo": "videos",
+     "titulo": "🎬 Video de apoyo",
+     "html": "<p>🔎 <a href=\"https://www.youtube.com/results?search_query=pulso+y+compas+binario+y+ternario+musica\" target=\"_blank\" rel=\"noopener\">Buscar en YouTube: <strong>Pulso y compás binario y ternario</strong></a><br><em>Es una búsqueda: elegí un video corto y claro, y conviene que un adulto lo mire antes.</em></p>\r\n<p><em>Después de mirar cada video, dedicá entre 5 y 10 minutos a escribir tres conceptos importantes, anotar ejemplos musicales y explicar con tus palabras qué aprendiste.</em></p>",
+     "videos": []
+    },
+    {
+     "ancla": "ejercicios-s6",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Binario o ternario",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Escuchá dos canciones de distinto género y tratá de marcar el pulso. Anotá si percibís una subdivisión binaria o ternaria y explicá por qué.</li>\r\n<li>Inventá una frase rítmica breve con subdivisión binaria y otra con subdivisión ternaria. Escribilas con sílabas (TA, ta-ta) y ejecutalas con palmas.</li>\r\n<li>Imitá una frase rítmica que escuches en una canción y repetila tres veces manteniendo el pulso.</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Amós 3:3 · Gálatas 5:25",
+    "titulo": "Caminar al mismo compás",
+    "texto": [
+     "Para tocar juntos, todos tienen que sentir el mismo pulso y la misma subdivisión: si uno va en binario y otro en ternario, la música se desarma. “¿Andarán dos juntos, si no estuvieren de acuerdo?” (Amós 3:3).",
+     "Pablo usa una imagen parecida: “Si vivimos por el Espíritu, andemos también por el Espíritu” (Gálatas 5:25). La vida cristiana es como marchar al compás de Dios."
+    ],
+    "pregunta": "¿Qué pasa cuando un grupo canta o aplaude sin un pulso común? ¿Dónde más hace falta «ir al mismo compás»?"
+   }
+  },
+  {
+   "n": 7,
+   "unidad": "u2",
+   "orden": 3,
+   "palabra": "Semana",
+   "titulo": "La forma musical",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Forma musical. Forma binaria y ternaria. Introducción, interludio y coda."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Escuchar canciones e identificar sus partes: A, B y cierre."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Salmo 136 · Salmo 150"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s7",
+     "tipo": "teoria",
+     "titulo": "📖 Teoría para estudiar",
+     "html": "<p><strong>Forma musical.</strong> La forma musical es la organización de las partes de una obra. Una forma <strong>binaria</strong> presenta dos secciones principales, que pueden representarse como A-B. Una forma <strong>ternaria</strong> presenta tres secciones, frecuentemente A-B-A. La <strong>introducción</strong> aparece al comienzo y prepara la entrada de la canción; el <strong>interludio</strong> es un pasaje instrumental entre secciones; la <strong>coda</strong> es el fragmento final que da cierre a la obra. Al escuchar, se pueden reconocer cambios y repeticiones para identificar las partes.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s7",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Un salmo con estribillo</strong></p>\r\n<p>La forma musical organiza las partes de una obra. El Salmo 136 tiene un estribillo que se repite en los 26 versículos: “Alabad a Jehová, porque él es bueno, Porque para siempre es su misericordia” (Salmo 136:1). Un solista cantaba la primera parte y el pueblo respondía.</p>\r\n<p>El libro de los Salmos también tiene una «coda»: el Salmo 150, que cierra todo el libro con una gran alabanza.</p>\r\n<p><strong>Para conversar:</strong> Leé en voz alta el Salmo 136 con alguien de tu familia: uno lee la primera parte y el otro responde el estribillo.</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s7",
+     "tipo": "videos",
+     "titulo": "🎬 Video de apoyo",
+     "html": "<p><a class=\"video\" href=\"https://www.youtube.com/watch?v=SRMa3dLbUqM\" target=\"_blank\" rel=\"noopener\"><span class=\"vthumb\" style=\"background-image:url(https://img.youtube.com/vi/SRMa3dLbUqM/mqdefault.jpg)\"><b>▶</b></span><span class=\"vtxt\" data-url=\"https://www.youtube.com/watch?v=SRMa3dLbUqM\"><small>YouTube</small>Forma musical binaria y ternaria</span></a></p>\r\n<p><em>Después de mirar cada video, dedicá entre 5 y 10 minutos a escribir tres conceptos importantes, anotar ejemplos musicales y explicar con tus palabras qué aprendiste.</em></p>",
+     "videos": [
+      {
+       "youtubeId": "SRMa3dLbUqM",
+       "url": "https://www.youtube.com/watch?v=SRMa3dLbUqM",
+       "titulo": "Forma musical binaria y ternaria",
+       "canal": "YouTube"
+      }
+     ]
+    },
+    {
+     "ancla": "ejercicios-s7",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Armamos la forma",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Elegí una canción que conozcas. Identificá si escuchás secciones que se repiten o contrastan y representalas con letras A y B.</li>\r\n<li>Buscá en esa canción una posible introducción, un interludio y una coda. Si alguno no aparece, indicá que no lo encontraste.</li>\r\n<li>Explicá si la organización general se acerca más a una forma binaria o ternaria.</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Salmo 136 · Salmo 150",
+    "titulo": "Un salmo con estribillo",
+    "texto": [
+     "La forma musical organiza las partes de una obra. El Salmo 136 tiene un estribillo que se repite en los 26 versículos: “Alabad a Jehová, porque él es bueno, Porque para siempre es su misericordia” (Salmo 136:1). Un solista cantaba la primera parte y el pueblo respondía.",
+     "El libro de los Salmos también tiene una «coda»: el Salmo 150, que cierra todo el libro con una gran alabanza."
+    ],
+    "pregunta": "Leé en voz alta el Salmo 136 con alguien de tu familia: uno lee la primera parte y el otro responde el estribillo."
+   }
+  },
+  {
+   "n": 8,
+   "unidad": "u2",
+   "orden": 4,
+   "palabra": "Semana",
+   "titulo": "Textura y tonalidad",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Textura musical: monodía y melodía acompañada. Tonalidad pentatónica y tonal."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Comparar ejemplos musicales y aprender a distinguir las texturas y los contextos tonales."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Romanos 15:5-6 · Mateo 11:28"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s8",
+     "tipo": "teoria",
+     "titulo": "📖 Teoría para estudiar",
+     "html": "<p><strong>Textura musical.</strong> La textura describe cómo se relacionan las diferentes líneas o partes sonoras. En la <strong>monodía</strong> hay una sola línea melódica, sin acompañamiento armónico independiente. En la <strong>melodía acompañada</strong> se distingue una melodía principal sostenida por un acompañamiento, que puede estar realizado por acordes, bajo, ritmo u otros instrumentos.</p>\r\n<p><strong>Tonalidad pentatónica y tonal.</strong> Una escala <strong>pentatónica</strong> está formada por cinco sonidos diferentes dentro de la octava. La música basada en ella suele generar una sonoridad particular y puede reconocerse por el conjunto de notas que utiliza. En la música <strong>tonal</strong>, las notas se organizan alrededor de un centro tonal o nota principal, que produce una sensación de reposo y de tensión cuando la música se aleja de ese centro. Para diferenciarlas auditivamente, conviene escuchar melodías y comparar sus sonoridades, sin depender solamente de una explicación teórica.</p>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s8",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Una melodía, muchas voces; y el reposo</strong></p>\r\n<p>En la melodía acompañada, una línea principal se apoya en el acompañamiento. Pablo pide a la iglesia vivir unida “para que unánimes, a una voz, glorifiquéis al Dios y Padre de nuestro Señor Jesucristo” (Romanos 15:6).</p>\r\n<p>En la música tonal, las notas giran alrededor de un centro que da sensación de reposo. Jesús es ese centro para nuestra vida: “Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar” (Mateo 11:28).</p>\r\n<p><strong>Para conversar:</strong> Cantá una canción y pará antes de la última nota. ¿Qué sentís? ¿Por qué la música «quiere» volver al centro?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "videos-s8",
+     "tipo": "videos",
+     "titulo": "🎬 Video de apoyo",
+     "html": "<p>🔎 <a href=\"https://www.youtube.com/results?search_query=textura+musical+monodia+melodia+acompanada+explicacion\" target=\"_blank\" rel=\"noopener\">Buscar en YouTube: <strong>Textura musical: monodía y melodía acompañada</strong></a><br><em>Es una búsqueda: elegí un video corto y claro, y conviene que un adulto lo mire antes.</em></p>\r\n<p><em>Después de mirar cada video, dedicá entre 5 y 10 minutos a escribir tres conceptos importantes, anotar ejemplos musicales y explicar con tus palabras qué aprendiste.</em></p>",
+     "videos": []
+    },
+    {
+     "ancla": "ejercicios-s8",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Textura y tonalidad",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Escuchá un fragmento de voz sola y otro con voz e instrumentos. Indicá cuál presenta monodía y cuál melodía acompañada.</li>\r\n<li>Compará dos melodías: una que te parezca pentatónica y otra tonal. Anotá qué diferencias percibís al escucharlas.</li>\r\n<li>Explicá con tus palabras qué significa que una melodía tenga acompañamiento.</li>\r\n</ol>",
+     "videos": []
+    },
+    {
+     "ancla": "cierre-s8",
+     "tipo": "actividad",
+     "titulo": "🗂️ Actividad de cierre del mes",
+     "html": "<p>Elegir dos canciones y describir su ritmo, forma musical, textura y características tonales.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Romanos 15:5-6 · Mateo 11:28",
+    "titulo": "Una melodía, muchas voces; y el reposo",
+    "texto": [
+     "En la melodía acompañada, una línea principal se apoya en el acompañamiento. Pablo pide a la iglesia vivir unida “para que unánimes, a una voz, glorifiquéis al Dios y Padre de nuestro Señor Jesucristo” (Romanos 15:6).",
+     "En la música tonal, las notas giran alrededor de un centro que da sensación de reposo. Jesús es ese centro para nuestra vida: “Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar” (Mateo 11:28)."
+    ],
+    "pregunta": "Cantá una canción y pará antes de la última nota. ¿Qué sentís? ¿Por qué la música «quiere» volver al centro?"
+   }
+  },
+  {
+   "n": 9,
+   "unidad": "u3",
+   "orden": 1,
+   "palabra": "Semana",
+   "titulo": "Timbres y texturas",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Percepción y diferenciación de timbres y texturas."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Escuchar obras folklóricas y populares. Reconocer instrumentos y distinguir monodía de melodía acompañada."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "1 Samuel 16:23 · Filipenses 4:8"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s9",
+     "tipo": "leer",
+     "titulo": "📖 Para repasar",
+     "html": "<p>Esta semana no hay teoría nueva: se aplica lo aprendido escuchando obras. Antes de empezar, repasá:</p>\r\n<ul>\r\n<li><a href=\"#teoria-s2\">Semana 2</a>: las cualidades del sonido (timbre).</li>\r\n<li><a href=\"#teoria-s3\">Semana 3</a>: las fuentes sonoras e instrumentos.</li>\r\n<li><a href=\"#teoria-s8\">Semana 8</a>: la textura.</li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s9",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>La música de David</strong></p>\r\n<p>Cuando el rey Saúl estaba angustiado, “David tomaba el arpa y tocaba con su mano; y Saúl tenía alivio y estaba mejor” (1 Samuel 16:23). La música llega a nuestras emociones de una manera muy profunda. David escribió muchos de los Salmos (HM 4, p. 6).</p>\r\n<p>Por eso conviene elegir con criterio lo que escuchamos. Filipenses 4:8 sirve también para la música: lo verdadero, lo honesto, lo justo, lo puro, lo amable.</p>\r\n<p><strong>Para conversar:</strong> ¿Qué música te ayuda cuando estás triste o nervioso? ¿Qué mensaje tienen esas letras?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "ejercicios-s9",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Escucha atenta",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Elegí una canción folklórica y anotá todos los instrumentos o fuentes sonoras que logres reconocer.</li>\r\n<li>Indicá si la canción presenta monodía o melodía acompañada. ¿La textura se mantiene o cambia durante la obra?</li>\r\n<li>Describí el timbre de dos instrumentos que escuchaste.</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "1 Samuel 16:23 · Filipenses 4:8",
+    "titulo": "La música de David",
+    "texto": [
+     "Cuando el rey Saúl estaba angustiado, “David tomaba el arpa y tocaba con su mano; y Saúl tenía alivio y estaba mejor” (1 Samuel 16:23). La música llega a nuestras emociones de una manera muy profunda. David escribió muchos de los Salmos (HM 4, p. 6).",
+     "Por eso conviene elegir con criterio lo que escuchamos. Filipenses 4:8 sirve también para la música: lo verdadero, lo honesto, lo justo, lo puro, lo amable."
+    ],
+    "pregunta": "¿Qué música te ayuda cuando estás triste o nervioso? ¿Qué mensaje tienen esas letras?"
+   }
+  },
+  {
+   "n": 10,
+   "unidad": "u3",
+   "orden": 2,
+   "palabra": "Semana",
+   "titulo": "Ritmo y contexto tonal",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Trabajo rítmico y armónico. Pulso, compás, ritmo binario y diferenciación pentatónica/tonal."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Imitar ritmos y frases rítmicas. Comparar canciones."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "1 Corintios 11:1"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s10",
+     "tipo": "leer",
+     "titulo": "📖 Para repasar",
+     "html": "<p>Esta semana no hay teoría nueva: se aplica lo aprendido escuchando obras. Antes de empezar, repasá:</p>\r\n<ul>\r\n<li><a href=\"#teoria-s5\">Semana 5</a>: pulso, ritmo y compás.</li>\r\n<li><a href=\"#teoria-s6\">Semana 6</a>: la subdivisión binaria y ternaria.</li>\r\n<li><a href=\"#teoria-s8\">Semana 8</a>: la tonalidad pentatónica y tonal.</li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s10",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Aprender imitando</strong></p>\r\n<p>Esta semana imitamos ritmos y frases rítmicas. En música se aprende mucho imitando a quien sabe más. Pablo dijo: “Sed imitadores de mí, así como yo de Cristo” (1 Corintios 11:1).</p>\r\n<p>Imitar no es copiar sin pensar: es aprender de un buen modelo hasta poder crear algo propio. En la vida cristiana, el modelo es Jesús.</p>\r\n<p><strong>Para conversar:</strong> ¿A quién te gustaría imitar en algo? ¿Qué es lo que admirás de esa persona?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "ejercicios-s10",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Ritmo y contexto tonal",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Marcá el pulso de una canción y escribí si percibís subdivisión binaria o ternaria.</li>\r\n<li>Escuchá dos melodías contrastantes y anotá cuál te parece de contexto pentatónico y cuál tonal. Explicá qué escuchaste para diferenciarlas.</li>\r\n<li>Inventá una frase rítmica de cuatro pulsos, escribila con sílabas y ejecutala con palmas.</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "1 Corintios 11:1",
+    "titulo": "Aprender imitando",
+    "texto": [
+     "Esta semana imitamos ritmos y frases rítmicas. En música se aprende mucho imitando a quien sabe más. Pablo dijo: “Sed imitadores de mí, así como yo de Cristo” (1 Corintios 11:1).",
+     "Imitar no es copiar sin pensar: es aprender de un buen modelo hasta poder crear algo propio. En la vida cristiana, el modelo es Jesús."
+    ],
+    "pregunta": "¿A quién te gustaría imitar en algo? ¿Qué es lo que admirás de esa persona?"
+   }
+  },
+  {
+   "n": 11,
+   "unidad": "u3",
+   "orden": 3,
+   "palabra": "Semana",
+   "titulo": "Música folklórica argentina",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Música folklórica argentina: región Noroeste y Noreste."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Investigar dos obras, sus compositores, instrumentos, géneros y contexto cultural."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Apocalipsis 5:9 · Salmo 96:1 · HM 1, p. 6"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s11",
+     "tipo": "leer",
+     "titulo": "📖 Para repasar",
+     "html": "<p>Esta semana no hay teoría nueva: se aplica lo aprendido escuchando obras. Antes de empezar, repasá:</p>\r\n<ul>\r\n<li><a href=\"#teoria-s3\">Semana 3</a>: las fuentes sonoras e instrumentos.</li>\r\n<li><a href=\"#teoria-s8\">Semana 8</a>: la textura.</li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s11",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Cantos de toda nación</strong></p>\r\n<p>Desde Babel, cada pueblo desarrolló su idioma y su cultura (HM 1, p. 6), y con ellas su música: chacareras, zambas, chamamés y carnavalitos son parte de la riqueza de nuestro país. La <em>Misa Criolla</em> de Ariel Ramírez, por ejemplo, usa ritmos del folklore argentino para cantarle a Dios.</p>\r\n<p>La Biblia anuncia un cántico nuevo de gente “de todo linaje y lengua y pueblo y nación” (Apocalipsis 5:9). Dios no borra las culturas: las reúne para su alabanza. “Cantad a Jehová, toda la tierra” (Salmo 96:1).</p>\r\n<p><strong>Para conversar:</strong> ¿Qué ritmo folklórico argentino te gusta más? ¿Conocés alguna canción cristiana con ese ritmo?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "ejercicios-s11",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Investigación folklórica",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Elegí un estilo de música que te guste (a elección del alumno). Investigá cómo y dónde surgió.</li>\r\n<li>Describí sus características principales, los instrumentos más utilizados, artistas o referentes destacados y otros datos que te parezcan importantes.</li>\r\n<li>Presentá la investigación en una ficha, lámina o breve exposición. Incluí las fuentes consultadas.</li>\r\n</ol>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Apocalipsis 5:9 · Salmo 96:1 · HM 1, p. 6",
+    "titulo": "Cantos de toda nación",
+    "texto": [
+     "Desde Babel, cada pueblo desarrolló su idioma y su cultura (HM 1, p. 6), y con ellas su música: chacareras, zambas, chamamés y carnavalitos son parte de la riqueza de nuestro país. La <em>Misa Criolla</em> de Ariel Ramírez, por ejemplo, usa ritmos del folklore argentino para cantarle a Dios.",
+     "La Biblia anuncia un cántico nuevo de gente “de todo linaje y lengua y pueblo y nación” (Apocalipsis 5:9). Dios no borra las culturas: las reúne para su alabanza. “Cantad a Jehová, toda la tierra” (Salmo 96:1)."
+    ],
+    "pregunta": "¿Qué ritmo folklórico argentino te gusta más? ¿Conocés alguna canción cristiana con ese ritmo?"
+   }
+  },
+  {
+   "n": 12,
+   "unidad": "u3",
+   "orden": 4,
+   "palabra": "Semana",
+   "titulo": "Análisis integral",
+   "tituloMenu": null,
+   "datos": [
+    [
+     "<strong>Contenidos</strong>",
+     "Análisis integral y preparación para el examen."
+    ],
+    [
+     "<strong>Actividades</strong>",
+     "Analizar canciones, reconocer sus elementos y realizar una práctica de examen."
+    ],
+    [
+     "<strong>Mirada bíblica</strong>",
+     "Colosenses 3:16 · Efesios 5:19"
+    ]
+   ],
+   "secciones": [
+    {
+     "ancla": "teoria-s12",
+     "tipo": "leer",
+     "titulo": "📖 Para repasar",
+     "html": "<p>Esta semana no hay teoría nueva: se aplica lo aprendido escuchando obras. Antes de empezar, repasá:</p>\r\n<ul>\r\n<li><a href=\"#teoria-s2\">Semana 2</a>: las cualidades del sonido.</li>\r\n<li><a href=\"#teoria-s3\">Semana 3</a>: las fuentes sonoras.</li>\r\n<li><a href=\"#teoria-s5\">Semana 5</a>: pulso, ritmo y compás.</li>\r\n<li><a href=\"#teoria-s6\">Semana 6</a>: la subdivisión.</li>\r\n<li><a href=\"#teoria-s7\">Semana 7</a>: la forma.</li>\r\n<li><a href=\"#teoria-s8\">Semana 8</a>: la textura y la tonalidad.</li>\r\n</ul>",
+     "videos": []
+    },
+    {
+     "ancla": "mirada-biblica-s12",
+     "tipo": "biblia",
+     "titulo": "🕊️ Mirada bíblica",
+     "html": "<div class=\"biblia\">\r\n<p><strong>Cantar con entendimiento</strong></p>\r\n<p>Analizar una canción es escucharla con atención: su forma, su textura, su ritmo, su mensaje. Pablo anima a enseñarse unos a otros “cantando con gracia en vuestros corazones al Señor con salmos e himnos y cánticos espirituales” (Colosenses 3:16).</p>\r\n<p>La música puede enseñar, consolar y unir. “Hablando entre vosotros con salmos, con himnos y cánticos espirituales, cantando y alabando al Señor en vuestros corazones” (Efesios 5:19).</p>\r\n<p><strong>Para conversar:</strong> Elegí una canción cristiana y analizala: ¿qué forma tiene? ¿Qué textura? ¿Qué dice su letra?</p>\r\n</div>",
+     "videos": []
+    },
+    {
+     "ancla": "ejercicios-s12",
+     "tipo": "actividad",
+     "titulo": "✏️ Ejercicios · Simulacro de análisis",
+     "html": "<p>Resolvelos después de estudiar la teoría y hacer las escuchas. Escribí las respuestas en la carpeta.</p>\r\n<ol>\r\n<li>Escuchá una canción completa y describí: género, fuentes sonoras, timbres, pulso, compás o subdivisión que percibís, textura y forma.</li>\r\n<li>Buscá si aparecen tema A y tema B. Indicá qué parte se repite o contrasta.</li>\r\n<li>Realizá una exposición oral de dos minutos sobre la obra, utilizando vocabulario musical específico.</li>\r\n</ol>",
+     "videos": []
+    },
+    {
+     "ancla": "cierre-s12",
+     "tipo": "actividad",
+     "titulo": "🗂️ Actividad de cierre del mes",
+     "html": "<p>Preparar el análisis auditivo de obras folklóricas argentinas de dos regiones diferentes: Noroeste y Noreste.</p>",
+     "videos": []
+    }
+   ],
+   "biblia": {
+    "ref": "Colosenses 3:16 · Efesios 5:19",
+    "titulo": "Cantar con entendimiento",
+    "texto": [
+     "Analizar una canción es escucharla con atención: su forma, su textura, su ritmo, su mensaje. Pablo anima a enseñarse unos a otros “cantando con gracia en vuestros corazones al Señor con salmos e himnos y cánticos espirituales” (Colosenses 3:16).",
+     "La música puede enseñar, consolar y unir. “Hablando entre vosotros con salmos, con himnos y cánticos espirituales, cantando y alabando al Señor en vuestros corazones” (Efesios 5:19)."
+    ],
+    "pregunta": "Elegí una canción cristiana y analizala: ¿qué forma tiene? ¿Qué textura? ¿Qué dice su letra?"
+   }
+  }
+ ],
+ "evaluaciones": [],
+ "clavesHtml": null,
+ "notaMenu": [],
+ "noMapeado": []
+}
