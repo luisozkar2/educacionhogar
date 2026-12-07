@@ -1,0 +1,27 @@
+node_modules
+
+# Salida
+.output
+.wrangler
+.cloudflare
+/.svelte-kit
+/build
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Variables de entorno y secretos (solo se versiona el ejemplo)
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Capturas de comparación visual (fase 4)
+/comparacion
+/test-results
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*

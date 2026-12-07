@@ -1,0 +1,78 @@
+# Educación Libre · aplicación web
+
+Versión nueva del sitio www.educacionhogar.com.ar: SvelteKit + TypeScript en Cloudflare Workers, con el contenido en D1, los archivos en un bucket R2 privado y el ingreso con Better Auth. El sitio estático de `../planificaciones/` sigue publicándose desde `master` mientras tanto.
+
+Detalles de la migración, el modelo de datos, las decisiones y los pendientes: [MIGRACION.md](MIGRACION.md).
+
+## Requisitos
+
+- Node.js 22 o más nuevo (se probó con 26) y npm.
+- Python 3.10 o más nuevo (solo para `npm run importar:primaria`).
+- El repositorio completo: los importadores leen `../herramientas/generador_primaria/` y `../planificaciones/`.
+
+Todo corre en local: wrangler simula D1, R2 y Queues en `.wrangler/state/`. No hace falta cuenta de Cloudflare.
+
+## Levantar todo en local desde cero
+
+Desde esta carpeta (`app/`):
+
+```sh
+npm ci
+cp .dev.vars.example .dev.vars        # secretos de desarrollo (no se suben a git)
+
+npm run db:migrate:local              # crea las tablas en la D1 local
+npm run importar:primaria             # opcional: vuelve a exportar primaria desde los .py (los seeds ya están en git)
+npm run importar:octavo               # opcional: vuelve a leer los HTML de 8.º
+npm run db:seed:local                 # carga catálogo, planificaciones y usuarios de prueba
+npm run r2:seed:local                 # copia PDF, fotos y video de ../planificaciones al R2 local (1,6 GB; tarda unos minutos)
+
+npm run dev                           # http://localhost:5173
+```
+
+Usuarios de prueba: ver `.dev.vars.example`.
+
+Para cargar solo los PDF de un grado: `npm run r2:seed:local -- --solo bibliografia/primaria/quinto`.
+
+Para probar con el runtime real de Workers (en vez del servidor de Vite): `npm run preview` (http://localhost:4173).
+
+## Comandos
+
+| Comando                     | Qué hace                                                                                      |
+| --------------------------- | --------------------------------------------------------------------------------------------- |
+| `npm run dev`               | Servidor de desarrollo con D1/R2 locales                                                      |
+| `npm run build`             | Compila para Workers (`.svelte-kit/cloudflare`)                                               |
+| `npm run preview`           | Compila y levanta `wrangler dev --local`                                                      |
+| `npm run check`             | Tipos de wrangler + `svelte-check`                                                            |
+| `npm run lint`              | Prettier + ESLint                                                                             |
+| `npm test`                  | Vitest (reglas de acceso, importadores, endpoint de archivos…)                                |
+| `npm run gen`               | Regenera `worker-configuration.d.ts` después de cambiar `wrangler.jsonc`                      |
+| `npm run db:generate`       | Genera una migración SQL en `drizzle/` a partir de `src/lib/server/db/schema.ts`              |
+| `npm run db:migrate:local`  | Aplica las migraciones a la D1 local                                                          |
+| `npm run db:seed:local`     | Carga `seed/*.sql` y los usuarios de prueba en la D1 local                                    |
+| `npm run r2:seed:local`     | Copia los archivos de `../planificaciones/` al R2 local                                       |
+| `npm run importar:primaria` | Exporta primaria desde los `.py` del generador → `seed/primaria/*.json` y `seed/primaria.sql` |
+| `npm run importar:octavo`   | Lee los HTML de 8.º → `seed/octavo/*.json`, `seed/octavo.sql` y `seed/octavo/reporte.md`      |
+| `npm run comparar`          | Capturas lado a lado (original y nueva) en `comparacion/`                                     |
+
+Para empezar de cero la base local: borrá `.wrangler/state/v3/d1` y repetí `db:migrate:local` y `db:seed:local`.
+
+## Estructura
+
+```
+src/
+  hooks.server.ts            redirecciones viejas, sesión y control de acceso
+  lib/componentes/           componentes del diseño (Semana, MiradaBiblica, Video…)
+  lib/estilos/               CSS compartido (plantilla de 8.º y variante de primaria)
+  lib/server/db/             esquema Drizzle y consultas
+  lib/server/auth.ts         Better Auth (email y contraseña, plugin admin)
+  lib/server/acceso.ts       reglas de alcance por rol
+  lib/server/mail/           interfaz de mail (consola / Resend)
+  routes/                    páginas, /archivos/[...ruta], /admin
+drizzle/                     migraciones SQL (las aplica wrangler)
+scripts/                     importadores, seeds y utilidades
+seed/                        datos exportados (JSON y SQL) y reportes
+```
+
+## Despliegue
+
+Lo hace el workflow `.github/workflows/desplegar-app.yml` (solo a mano, con «Run workflow»). Los pasos para crear los recursos de Cloudflare y el pase a producción están en [MIGRACION.md](MIGRACION.md#pase-a-producción).

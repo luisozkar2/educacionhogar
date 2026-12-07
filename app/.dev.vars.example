@@ -1,0 +1,16 @@
+# Copiá este archivo a .dev.vars (que no se sube a git) antes de `npm run dev`.
+# `wrangler types` toma de acá los nombres de las variables: si agregás una, corré `npm run gen`.
+
+# Secreto de Better Auth: cualquier cadena larga y aleatoria. En producción va con `wrangler secret put BETTER_AUTH_SECRET`.
+BETTER_AUTH_SECRET=cambiame-por-una-cadena-larga-y-aleatoria-de-desarrollo
+BETTER_AUTH_URL=http://localhost:5173
+
+# Mails: "consola" imprime el mail en la terminal; "resend" usa la API de Resend (y necesita RESEND_API_KEY).
+MAILER=consola
+RESEND_API_KEY=
+
+# Usuarios de desarrollo (los crea `npm run db:seed:local`; solo existen en la base local):
+#   admin@local.test    Admin-Local-2026      admin
+#   docente@local.test  Docente-Local-2026    docente de Historia de 8.º
+#   familia@local.test  Familia-Local-2026    familia con un hijo en 5.º
+#   alumno@local.test   Alumno-Local-2026     alumno de 5.º (hijo de la familia)

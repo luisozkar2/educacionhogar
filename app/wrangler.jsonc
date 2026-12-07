@@ -1,0 +1,51 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "educacionhogar",
+	"compatibility_date": "2026-12-01",
+	"compatibility_flags": ["nodejs_compat"],
+	"main": ".svelte-kit/cloudflare/_worker.js",
+	"assets": {
+		"binding": "ASSETS",
+		"directory": ".svelte-kit/cloudflare"
+	},
+	"workers_dev": true,
+	"preview_urls": false,
+	"observability": { "enabled": true },
+
+	// Base de datos: contenido (catálogo y planificaciones) y usuarios.
+	// El database_id real se pega después de `wrangler d1 create educacionhogar` (ver MIGRACION.md).
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "educacionhogar",
+			"database_id": "00000000-0000-0000-0000-000000000000",
+			"migrations_dir": "drizzle"
+		}
+	],
+
+	// Bucket privado: PDF, fotos y video. Sin dominio público: se sirve solo por /archivos/… del Worker.
+	"r2_buckets": [
+		{
+			"binding": "ARCHIVOS",
+			"bucket_name": "educacionhogar-privado"
+		}
+	],
+
+	// Cola para la futura corrección con IA. Solo productor; el consumidor queda para más adelante.
+	"queues": {
+		"producers": [
+			{
+				"binding": "COLA_CORRECCION",
+				"queue": "educacionhogar-correccion"
+			}
+		]
+	},
+
+	// Tareas programadas: ninguna por ahora.
+	"triggers": { "crons": [] },
+
+	"vars": {
+		"MAILER": "consola",
+		"MAIL_REMITENTE": "Educación Libre <no-responder@educacionhogar.com.ar>"
+	}
+}
