@@ -20,7 +20,11 @@ export default defineConfig({
 	test: {
 		expect: { requireAssertions: true },
 		environment: 'node',
-		include: ['src/**/*.{test,spec}.ts', 'tests/**/*.{test,spec}.ts'],
+		include: [
+			'src/**/*.{test,spec}.ts',
+			'tests/**/*.{test,spec}.ts',
+			'scripts/**/*.{test,spec}.ts'
+		],
 		testTimeout: 60_000,
 		hookTimeout: 120_000
 	}

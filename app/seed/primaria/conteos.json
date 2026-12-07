@@ -1,0 +1,204 @@
+{
+ "segundo": {
+  "lengua": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 44,
+   "libros": 91,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "matematica": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 38,
+   "libros": 78,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "conocimiento": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 40,
+   "libros": 84,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "ingles": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 64,
+   "libros": 48,
+   "evaluaciones": 8,
+   "biblia": 32
+  }
+ },
+ "cuarto": {
+  "lengua": {
+   "unidades": 4,
+   "semanas": 32,
+   "videos": 62,
+   "libros": 79,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "matematica": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 64,
+   "libros": 99,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "sociales": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 66,
+   "libros": 51,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "naturales": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 64,
+   "libros": 52,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "ingles": {
+   "unidades": 6,
+   "semanas": 32,
+   "videos": 61,
+   "libros": 28,
+   "evaluaciones": 8,
+   "biblia": 32
+  }
+ },
+ "quinto": {
+  "lengua": {
+   "unidades": 4,
+   "semanas": 32,
+   "videos": 64,
+   "libros": 73,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "matematica": {
+   "unidades": 4,
+   "semanas": 32,
+   "videos": 64,
+   "libros": 82,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "sociales": {
+   "unidades": 4,
+   "semanas": 32,
+   "videos": 64,
+   "libros": 53,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "naturales": {
+   "unidades": 4,
+   "semanas": 32,
+   "videos": 64,
+   "libros": 57,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "ingles": {
+   "unidades": 4,
+   "semanas": 32,
+   "videos": 64,
+   "libros": 64,
+   "evaluaciones": 8,
+   "biblia": 32
+  }
+ },
+ "sexto": {
+  "lengua": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 62,
+   "libros": 69,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "matematica": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 63,
+   "libros": 96,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "sociales": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 47,
+   "libros": 61,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "naturales": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 59,
+   "libros": 58,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "ingles": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 47,
+   "libros": 33,
+   "evaluaciones": 8,
+   "biblia": 32
+  }
+ },
+ "septimo": {
+  "lengua": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 56,
+   "libros": 33,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "matematica": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 57,
+   "libros": 54,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "sociales": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 56,
+   "libros": 40,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "naturales": {
+   "unidades": 5,
+   "semanas": 32,
+   "videos": 56,
+   "libros": 35,
+   "evaluaciones": 8,
+   "biblia": 32
+  },
+  "ingles": {
+   "unidades": 4,
+   "semanas": 32,
+   "videos": 50,
+   "libros": 57,
+   "evaluaciones": 8,
+   "biblia": 32
+  }
+ }
+}

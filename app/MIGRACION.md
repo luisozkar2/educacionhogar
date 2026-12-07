@@ -88,10 +88,20 @@ Los ids del catálogo son texto legible y estable (`quinto`, `quinto/sociales`, 
 
 Los textos que traen HTML inline (`<strong>`, `<em>`, enlaces) y los bloques de 8.º se guardan tal cual y se **sanitizan al renderizar** con [src/lib/html.ts](src/lib/html.ts) (`sanitize-html` con lista blanca: formato de texto, listas, tablas, figuras y enlaces; las imágenes solo de Wikimedia Commons, YouTube o `/archivos/`; sin `script`, `style`, `iframe` ni atributos `on*`). El `onerror` de las fotos de Commons, que el sanitizador quita, lo reemplaza una acción de Svelte en el cliente.
 
+## Importación de primaria (fase 2)
+
+1. `npm run importar:primaria` corre `python -I scripts/exportar_primaria.py`, que **importa** `grado.py` y los módulos de materia de `../herramientas/generador_primaria/<grado>/` sin modificarlos (con `sys.dont_write_bytecode`, para no dejar `__pycache__`) y escribe `seed/primaria/<grado>.json` y `seed/primaria/conteos.json`.
+2. Después corre `scripts/seed_primaria.ts`, que escribe `seed/primaria.sql`. El SQL es idempotente: borra el contenido de primaria y lo vuelve a cargar, pero actualiza `grado` y `materia` con _upsert_ para no perder `alumno_grado` ni `docente_materia`.
+3. `tests/importadores/primaria.test.ts` carga el SQL en una base en memoria y compara, por grado y materia, unidades, semanas, videos, libros citados, evaluaciones y miradas bíblicas con `conteos.json` (contados directo de los `.py`) y con el HTML publicado en `planificaciones/primaria/`. **Resultado: 0 diferencias en las 24 materias.**
+
+Los JSON y el SQL generados se versionan: `npm run db:seed:local` no necesita Python, y los cambios de contenido se ven en el diff.
+
 ## Decisiones
 
-_(se completa en cada fase)_
+- **Textos que arma `generar.py`.** Lo que depende solo de los datos del grado (rutina por defecto, «Para escribir en la carpeta/el cuaderno», texto de descargas por defecto, resumen y versículo de cada unidad, números de la portada) se calcula al exportar y se guarda; lo que depende del render (enlaces a los libros con su desfase, cuadro de la semana, mapa del año, tabla de los anteojos) se arma en los componentes con la misma lógica.
+- **Modo de página de los libros `TR` y `BC`.** `generar.py` cita «pág. N del PDF» para esas dos claves aunque no tengan modo; al exportar se les asigna `modo = 'pdf'`, que da el mismo texto y la misma página.
+- **Ids de catálogo legibles** (`quinto/sociales/s3`): ver «Modelo de datos».
 
 ## Pendientes y dudas
 
-_(se completa en cada fase)_
+- **Inglés de 5.º: `vocab` y `ejercicios`.** Las semanas de `quinto/ingles.py` tienen esas dos claves, que `generar.py` no muestra (las usa `libros_ingles.py` para armar los PDF). No se importan. Si se quiere mostrarlas en la web, hay que sumar campos.
