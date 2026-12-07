@@ -56,6 +56,7 @@ Para probar con el runtime real de Workers (en vez del servidor de Vite): `npm r
 | `npm run importar:primaria` | Exporta primaria desde los `.py` del generador → `seed/primaria/*.json` y `seed/primaria.sql` |
 | `npm run importar:octavo`   | Lee los HTML de 8.º → `seed/octavo/*.json`, `seed/octavo.sql` y `seed/octavo/reporte.md`      |
 | `npm run importar:portada`  | Lee las tarjetas de `planificaciones/index.html` → `seed/portada.json` y `seed/portada.sql`   |
+| `npm run crear:admin`       | Crea una cuenta admin con contraseña generada (`-- --email … --nombre "…" [--remoto]`)        |
 | `npm run comparar`          | Con `npm run dev` corriendo: capturas lado a lado (original y nueva) en `comparacion/`        |
 
 En Windows, si Vitest falla con «Vitest failed to find the runner» en todos los archivos, cerrá `npm run dev` (bloquea archivos de caché) y repetí `npm test`.
@@ -84,4 +85,4 @@ static/js/                   JS chico del navegador (menú, progreso, desplegabl
 
 ## Despliegue
 
-Lo hace el workflow `.github/workflows/desplegar-app.yml` (solo a mano, con «Run workflow»). Los pasos para crear los recursos de Cloudflare y el pase a producción están en [MIGRACION.md](MIGRACION.md#pase-a-producción).
+Lo hace el workflow `.github/workflows/desplegar-app.yml` (solo a mano, con «Run workflow»). Los archivos se suben a R2 con `bash scripts/subir_archivos_r2.sh` (sin `--subir` solo lista lo que subiría). Los pasos para crear los recursos de Cloudflare y el pase a producción están en [MIGRACION.md](MIGRACION.md#pase-a-producción).

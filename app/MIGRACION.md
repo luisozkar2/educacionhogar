@@ -158,6 +158,40 @@ El catálogo hoy es de solo lectura y se carga con los importadores. Para editar
 4. Permisos: el admin edita todo; el docente, sus materias.
 5. Cuando la web pase a ser la fuente, dejar de usar `generar.py` y los importadores para ese grado (si no, una nueva importación pisaría lo editado).
 
+## Despliegue (fase 7)
+
+- **Workflow** [.github/workflows/desplegar-app.yml](../.github/workflows/desplegar-app.yml) («Desplegar app»): **solo a mano** (`workflow_dispatch`) y solo si se corre desde la rama `mig_nuevo_stack` (al pasar a `master`, cambiar el `if:` del job). Dentro de `app/`: `npm ci`, copia `.dev.vars.example` a `.dev.vars` (lo necesitan los tipos y los tests; no tiene secretos reales), `check`, `lint`, `test`, `build`, migraciones de D1 en remoto (se pueden saltear con la casilla «migrar») y `wrangler deploy`, con `cloudflare/wrangler-action` y los secrets del repositorio `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID` (los mismos que usa `publicar-sitio.yml`). `publicar-sitio.yml` no se tocó: el sitio viejo sigue publicándose igual hasta el corte.
+- **Archivos a R2** ([scripts/subir_archivos_r2.sh](scripts/subir_archivos_r2.sh)): recorre `planificaciones/bibliografia` y `planificaciones/recursos` con las mismas reglas que `r2:seed:local` (196 archivos, 1644 MB hoy) y sube cada uno con `wrangler r2 object put educacionhogar-privado/<ruta> --remote --content-type …`. Sin `--subir` solo lista (dry run). Acepta `--solo <prefijo>`. Los archivos de más de 300 MiB (hoy ninguno: el mayor tiene menos de 100 MB) no se suben y se avisan para hacerlos con rclone o la API S3 de R2.
+- **Primer admin** ([scripts/crear_admin.ts](scripts/crear_admin.ts)): `npm run crear:admin -- --email … --nombre "…" [--remoto]` crea una cuenta `admin` con contraseña generada, que se muestra una sola vez. El SQL con el hash va a un archivo temporal que se borra enseguida.
+
+### Pase a producción
+
+Lo corre el administrador, desde `app/`, con wrangler logueado (`npx wrangler login`) en la cuenta de Cloudflare donde hoy está Pages. Nada de esto se ejecutó durante la migración.
+
+1. **Crear los recursos:**
+   ```sh
+   npx wrangler d1 create educacionhogar
+   npx wrangler r2 bucket create educacionhogar-privado     # privado: no le actives dominio público ni r2.dev
+   npx wrangler queues create educacionhogar-correccion
+   ```
+2. **Pegar el `database_id`** que devuelve `d1 create` en `wrangler.jsonc` (reemplaza `00000000-…`), commitearlo en `mig_nuevo_stack` y subir la rama. Sin este paso, el workflow falla en las migraciones.
+3. **Primer despliegue:** GitHub → Actions → «Desplegar app» → Run workflow (rama `mig_nuevo_stack`). Crea las tablas y publica el Worker en `https://educacionhogar.<subdominio>.workers.dev`.
+4. **Secrets del Worker** (cada uno pide el valor; existen a partir del primer despliegue):
+   ```sh
+   npx wrangler secret put BETTER_AUTH_SECRET    # 32+ caracteres aleatorios: node -e "console.log(crypto.randomBytes(32).toString('base64url'))"
+   npx wrangler secret put BETTER_AUTH_URL       # primero la URL de workers.dev; en el paso 10, https://www.educacionhogar.com.ar
+   ```
+   Para mandar mails de verdad (reseteo de contraseña): verificar el dominio en Resend, `npx wrangler secret put RESEND_API_KEY`, cambiar `"MAILER": "consola"` por `"resend"` en `vars` de `wrangler.jsonc` y volver a desplegar. Mientras tanto los mails se escriben en los logs del Worker (`npx wrangler tail`).
+5. **Catálogo y planificaciones:** `npm run db:seed:local -- --remoto` (carga `seed/*.sql` en la D1 remota; los usuarios de prueba nunca van a remoto).
+6. **Archivos:** `bash scripts/subir_archivos_r2.sh` (revisar la lista) y después `bash scripts/subir_archivos_r2.sh --subir`. Son unos 1,6 GB: se puede ir por partes con `--solo bibliografia/primaria`, `--solo bibliografia/secundaria`, `--solo recursos`.
+7. **Primer admin:** `npm run crear:admin -- --email <tu email> --nombre "<tu nombre>" --remoto`. Guardar la contraseña y cambiarla en `/cuenta` al entrar.
+8. **Cuentas:** en `/admin/importar`, el CSV de familias (formato en «Administración (fase 6)»); las docentes, desde «Nueva cuenta». Entregar las contraseñas generadas.
+9. **Probar en workers.dev:** sin sesión todo va a `/ingresar`; una familia ve solo el grado de su hijo y recibe 403 en otro; un PDF con `#page=N` abre en esa página; el video de la portada se reproduce; `/admin` solo para admin; una cuenta dada de baja no entra; `npx wrangler tail` sin errores. Medir el CPU del ingreso (ver «Pendientes y dudas»).
+10. **Mover el dominio:** en el panel, Workers & Pages → proyecto Pages `educacionhogar` → Custom domains → quitar `www.educacionhogar.com.ar`; después Worker `educacionhogar` → Settings → Domains & Routes → Add → Custom domain `www.educacionhogar.com.ar` (crea el DNS solo). Actualizar `BETTER_AUTH_URL` (paso 4). Si el dominio sin `www` también apunta a Pages, hacer lo mismo con él o dejar una redirección a `www`. Las URL viejas (`*.html`, `/bibliografia/…`, las de antes de noviembre) las redirige el Worker.
+11. **Después del corte:** dejar de correr `publicar-sitio.yml` (desactivarlo en Actions) y, cuando no se use más, retirar `archivos.educacionhogar.com.ar` (dominio público del bucket `educacionhogar-archivos`). Pasar `mig_nuevo_stack` a `master` y cambiar el `if:` del workflow.
+
+**Vuelta atrás:** quitar el custom domain del Worker y volver a asignarlo al proyecto Pages `educacionhogar` (paso 10 al revés). El proyecto Pages, el bucket `educacionhogar-archivos` y su dominio no se borran hasta al menos 30 días después del corte, para poder volver en minutos. La D1 y el R2 nuevos no afectan al sitio viejo.
+
 ## Decisiones
 
 - **Textos que arma `generar.py`.** Lo que depende solo de los datos del grado (rutina por defecto, «Para escribir en la carpeta/el cuaderno», texto de descargas por defecto, resumen y versículo de cada unidad, números de la portada) se calcula al exportar y se guarda; lo que depende del render (enlaces a los libros con su desfase, cuadro de la semana, mapa del año, tabla de los anteojos) se arma en los componentes con la misma lógica.

@@ -23,29 +23,32 @@ export default defineConfig({
 	// El entorno ssr lo arma @cloudflare/vite-plugin y no hereda la exclusión que SvelteKit pone en el
 	// cliente: sin esto Vite pre-empaqueta una segunda copia de @sveltejs/kit y los redirect()/error()
 	// lanzados por la app no se reconocen (salen como 500 «[object Object]»).
-	environments: {
-		ssr: {
-			optimizeDeps: {
-				exclude: ['@sveltejs/kit'],
-				// Pre-empaquetadas al arrancar: si Vite las descubre en medio de un pedido, recarga y ese
-				// pedido falla («Cannot read properties of null (reading 'function')»).
-				include: [
-					'better-auth',
-					'better-auth/adapters/drizzle',
-					'better-auth/api',
-					'better-auth/plugins',
-					'better-auth/plugins/access',
-					'better-auth/plugins/admin/access',
-					'better-auth/svelte-kit',
-					'drizzle-orm',
-					'drizzle-orm/d1',
-					'drizzle-orm/sqlite-core',
-					'sanitize-html',
-					'valibot'
-				]
-			}
-		}
-	},
+	// En los tests no hace falta (y pre-empaquetar en medio de la corrida la rompe).
+	environments: enTests
+		? {}
+		: {
+				ssr: {
+					optimizeDeps: {
+						exclude: ['@sveltejs/kit'],
+						// Pre-empaquetadas al arrancar: si Vite las descubre en medio de un pedido, recarga y ese
+						// pedido falla («Cannot read properties of null (reading 'function')»).
+						include: [
+							'better-auth',
+							'better-auth/adapters/drizzle',
+							'better-auth/api',
+							'better-auth/plugins',
+							'better-auth/plugins/access',
+							'better-auth/plugins/admin/access',
+							'better-auth/svelte-kit',
+							'drizzle-orm',
+							'drizzle-orm/d1',
+							'drizzle-orm/sqlite-core',
+							'sanitize-html',
+							'valibot'
+						]
+					}
+				}
+			},
 	test: {
 		expect: { requireAssertions: true },
 		fsModuleCache: false,

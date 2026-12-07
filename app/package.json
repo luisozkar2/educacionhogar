@@ -26,6 +26,7 @@
 		"importar:primaria": "python -I scripts/exportar_primaria.py && tsx scripts/seed_primaria.ts",
 		"importar:octavo": "tsx scripts/importar_octavo/index.ts",
 		"importar:portada": "tsx scripts/importar_portada.ts",
+		"crear:admin": "tsx scripts/crear_admin.ts",
 		"comparar": "tsx scripts/comparar.ts"
 	},
 	"devDependencies": {

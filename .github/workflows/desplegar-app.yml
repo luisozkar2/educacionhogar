@@ -1,0 +1,76 @@
+# Despliega la aplicación nueva (app/) en Cloudflare Workers.
+# Solo se corre a mano (Actions → «Desplegar app» → Run workflow) y solo desde la rama mig_nuevo_stack.
+# No reemplaza a publicar-sitio.yml, que sigue publicando planificaciones/ en Cloudflare Pages.
+#
+# Antes de la primera corrida: crear la D1, el bucket R2 y la cola, pegar el database_id en
+# app/wrangler.jsonc y cargar los secrets del Worker (ver app/MIGRACION.md, «Pase a producción»).
+# Usa los secrets del repositorio CLOUDFLARE_API_TOKEN y CLOUDFLARE_ACCOUNT_ID.
+name: Desplegar app
+
+on:
+  workflow_dispatch:
+    inputs:
+      migrar:
+        description: "Aplicar las migraciones de D1 antes de desplegar"
+        type: boolean
+        default: true
+
+concurrency:
+  group: desplegar-app
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  desplegar:
+    if: github.ref == 'refs/heads/mig_nuevo_stack'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      # `npm run check` compara los tipos de wrangler con las variables de .dev.vars;
+      # en la CI alcanza con el ejemplo (no tiene secretos reales).
+      - name: Variables de desarrollo para los tipos y los tests
+        run: cp .dev.vars.example .dev.vars
+
+      - name: Tipos
+        run: npm run check
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Tests
+        run: npm test
+
+      - name: Compilar
+        run: npm run build
+
+      - name: Migraciones de D1 (remoto)
+        if: inputs.migrar
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: app
+          command: d1 migrations apply DB --remote
+
+      - name: Desplegar el Worker
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: app
+          command: deploy
