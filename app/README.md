@@ -32,6 +32,8 @@ npm run dev                           # http://localhost:5173
 
 Usuarios de prueba: ver `.dev.vars.example` (admin, docente de Historia de 8.º, familia con un hijo en 5.º, alumno de 5.º y una cuenta dada de baja). Los mails (reseteo de contraseña) se imprimen en la terminal de `npm run dev`.
 
+Panel de administración: `/admin` con el usuario admin (alta de cuentas, vínculos, bajas, importar familias por CSV con el ejemplo `seed/ejemplo_familias.csv`, tutoras).
+
 Para cargar solo los PDF de un grado: `npm run r2:seed:local -- --solo bibliografia/primaria/quinto`.
 
 Para probar con el runtime real de Workers (en vez del servidor de Vite): `npm run preview` (http://localhost:4173).
@@ -68,7 +70,9 @@ src/
   lib/componentes/           componentes del diseño (Semana, MiradaBiblica, Video…)
   lib/estilos/               CSS del sitio original, encapsulado por página (lo genera scripts/extraer_estilos.ts)
   lib/server/db/             esquema Drizzle y consultas
-  lib/server/auth.ts         Better Auth (email y contraseña, plugin admin)
+  lib/server/auth/           Better Auth (email y contraseña, plugin admin) y hash PBKDF2
+  lib/server/admin/          panel: usuarios, contraseñas generadas, importación CSV
+  lib/server/archivos/       servir archivos de R2 (Range, ETag, permisos)
   lib/server/acceso.ts       reglas de alcance por rol
   lib/server/mail/           interfaz de mail (consola / Resend)
   routes/                    páginas, /archivos/[...ruta], /admin

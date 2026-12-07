@@ -134,6 +134,30 @@ Los JSON y el SQL generados se versionan: `npm run db:seed:local` no necesita Py
 - **Tests:** reglas por rol y por carpeta (`acceso.test.ts`), endpoint de archivos contra el R2 de Miniflare (`tests/archivos.test.ts`: sin sesión → ingreso, familia de 5.º → 403 en un PDF de 8.º, Range, 416, HEAD, 304, adjunto), Better Auth sobre D1 en memoria (`tests/auth.test.ts`: ingreso, errores, cuenta dada de baja, baja que cierra sesiones abiertas, solo admin da de baja, reseteo por mail, destino seguro) y hash.
 - Probado a mano en `npm run dev`: sin sesión, `/`, las páginas y un PDF con link directo van a `/ingresar`; la familia de prueba entra y vuelve a donde iba, ve 5.º, recibe 403 en 8.º y en sus PDF, y el video responde 206; la cuenta dada de baja ve «Tu cuenta está dada de baja…»; `/salir` cierra la sesión.
 
+## Administración (fase 6)
+
+Todo bajo `/admin`, solo para el rol `admin` ([admin/+layout.server.ts](src/routes/admin/+layout.server.ts): 403 «Esta sección es solo para administradores.»). Son formularios comunes (sin JS) con validación `valibot`; el pie de la portada muestra «⚙️ Administración» solo al admin.
+
+- **Usuarios** (`/admin`): listado con búsqueda por nombre o email (con o sin tildes), filtro por rol y por estado (activas / dadas de baja), y una columna con los vínculos (grado y ciclo del alumno, hijos de la familia, materias del docente).
+- **Nueva cuenta** (`/admin/usuarios/nuevo`): nombre, rol, email; para alumnos, grado, ciclo lectivo y (opcional) email de la familia a la que se vincula; para docentes, sus materias. La contraseña se genera (`Abcd-efgh-2345`, [admin/claves.ts](src/lib/server/admin/claves.ts)) y **se muestra una sola vez** para entregarla; en la base solo queda el hash.
+- **Ficha de un usuario** (`/admin/usuarios/<id>`): cambiar nombre y rol (el admin no puede quitarse su propio rol), contraseña nueva generada (cierra las sesiones abiertas) o enlace de reseteo por mail, baja con motivo y alta (`banUser`/`unbanUser` de Better Auth: la baja corta también las sesiones abiertas; nadie se puede dar de baja a sí mismo), grados del alumno por ciclo lectivo, hijos de una familia y materias de un docente.
+- **Importar familias** (`/admin/importar`): CSV (archivo o pegado), separado por `,` o `;`, con o sin BOM, hasta 200 filas. Columnas: `familia_email,familia_nombre,alumno_nombre,alumno_email,grado,ciclo` (`alumno_email` y `ciclo` son opcionales, el ciclo por defecto es el año en curso; `grado` acepta la clave o el nombre: `quinto`, `5.º grado`). Ejemplo: [seed/ejemplo_familias.csv](seed/ejemplo_familias.csv). Paso 1: vista previa con los errores por fila (grado inexistente, email inválido o ya usado, duplicado dentro del archivo, ciclo fuera de rango, columnas faltantes). Paso 2: vuelve a validar, crea familias y alumnos con sus vínculos en **un solo `db.batch`** (si algo falla no queda nada a medias) y muestra las contraseñas, con un CSV para descargar.
+- **Catálogo** (`/admin/catalogo`): grados y materias con sus conteos de unidades, semanas, videos, libros y evaluaciones. Solo lectura: el contenido se sigue cargando con los importadores.
+- **Tutoras** (`/admin/tutoras`): datos de cada tutora (nombre, nombre corto, rol, teléfono con formato `54…`, colores) y su foto (JPG, PNG o WebP de hasta 3 MB, se guarda en R2 como `recursos/tutoras/web/<id>-<marca de tiempo>.<ext>`); el WhatsApp general queda en la tabla `ajuste` (`whatsapp_tutoras`).
+- **Cómo se crean las cuentas:** las altas (de a una o por CSV) escriben `user` y `account` directamente, con el mismo hash PBKDF2 de Better Auth, en el mismo batch que los vínculos. Better Auth no ofrece una alta en lote dentro de una transacción. El resto de las operaciones (rol, baja, alta, contraseña) pasan por la API del plugin `admin`.
+- **Tests** (`tests/admin.test.ts`): generador de contraseñas, lector de CSV (comillas, `;`, BOM), errores por fila, alta atómica e ingreso con la contraseña generada, filtros del listado y materias de docentes.
+- Probado a mano en `npm run dev`: la familia recibe 403 en `/admin`; alta de cuentas de cada rol; importación del CSV de ejemplo (5 cuentas, búsqueda «lópez» encuentra 3); baja que corta la sesión abierta; el admin no puede darse de baja.
+
+### Siguiente paso: edición de planificaciones desde formularios
+
+El catálogo hoy es de solo lectura y se carga con los importadores. Para editarlo desde la web:
+
+1. Primaria primero (campos tipados): formularios por semana (título, tema, para leer, actividades, carpeta, libros con página, videos con validación por oEmbed, imagen) y por evaluación.
+2. Decidir para 8.º si las secciones HTML pasan a campos tipados o se editan como texto enriquecido (ver «Pendientes y dudas»).
+3. Historial de cambios (tabla con autor, fecha y valor anterior) para poder volver atrás.
+4. Permisos: el admin edita todo; el docente, sus materias.
+5. Cuando la web pase a ser la fuente, dejar de usar `generar.py` y los importadores para ese grado (si no, una nueva importación pisaría lo editado).
+
 ## Decisiones
 
 - **Textos que arma `generar.py`.** Lo que depende solo de los datos del grado (rutina por defecto, «Para escribir en la carpeta/el cuaderno», texto de descargas por defecto, resumen y versículo de cada unidad, números de la portada) se calcula al exportar y se guarda; lo que depende del render (enlaces a los libros con su desfase, cuadro de la semana, mapa del año, tabla de los anteojos) se arma en los componentes con la misma lógica.
@@ -145,6 +169,9 @@ Los JSON y el SQL generados se versionan: `npm run db:seed:local` no necesita Py
 - **GoatCounter** sigue en la portada, igual que hoy (cuenta visitas sin cookies).
 
 ## Pendientes y dudas
+
+- **Alumnos sin email.** Better Auth exige un email único. Para alumnos sin correo se genera `<nombre>.<4 caracteres>@alumnos.educacionhogar.invalid` (el dominio `.invalid` no existe, así que nunca se manda un mail ahí; la ficha no ofrece el reseteo por mail para esas cuentas). El alumno ingresa con ese «email», que es largo de tipear. Alternativa: el plugin `username` de Better Auth (ingreso con usuario) y una migración que lo agregue.
+- **CPU de la importación masiva.** Cada cuenta nueva calcula un hash PBKDF2 (≈19 ms). Una importación de 200 filas (unas 300 cuentas) son ≈6 s de CPU en un solo pedido: entra en el plan pago (30 s), no en el gratuito. Si hiciera falta, partir el CSV o pasar la importación a la cola.
 
 - **CPU del hash en el plan gratuito de Workers.** En Workers el tiempo de WebCrypto cuenta como CPU, y el plan gratuito da 10 ms por pedido (el pago, 30 s). Con ≈19 ms por verificación, cada ingreso puede pasarse del límite del plan gratuito. Opciones: plan pago, o bajar las iteraciones (el formato guarda las iteraciones de cada hash, así que conviven hashes viejos y nuevos sin migrar). Hay que medirlo en el Worker real después del primer despliegue.
 - **Límite de intentos de ingreso.** Los formularios llaman a Better Auth desde el servidor, donde su limitador de pedidos no actúa. Conviene una regla de Rate Limiting de Cloudflare sobre `POST /ingresar` y `/olvide` (se configura en el panel, no en el código).

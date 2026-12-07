@@ -2,13 +2,11 @@
 <script lang="ts">
 	import { page } from '$app/state';
 
-	const titulo = $derived(
-		page.status === 404
-			? 'Página no encontrada'
-			: page.status === 403
-				? 'Sin acceso'
-				: 'Algo salió mal'
-	);
+	// Se lee una sola vez, durante el render: <title> se arma fuera de él y ahí `page` no está disponible.
+	const status = page.status;
+	const mensaje = page.error?.message ?? 'Puede que la dirección haya cambiado.';
+	const titulo =
+		status === 404 ? 'Página no encontrada' : status === 403 ? 'Sin acceso' : 'Algo salió mal';
 </script>
 
 <svelte:head><title>{titulo} · Educación Libre</title></svelte:head>
@@ -17,7 +15,7 @@
 	<main>
 		<img class="logo" src="/logo-blanco.svg" alt="Educación Libre" />
 		<h1>{titulo}</h1>
-		<p>{page.error?.message ?? 'Puede que la dirección haya cambiado.'}</p>
+		<p>{mensaje}</p>
 		<a href="/">Ir a la portada</a>
 	</main>
 </div>

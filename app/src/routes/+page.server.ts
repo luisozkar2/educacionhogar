@@ -20,6 +20,7 @@ export const load: PageServerLoad = async ({ locals }) => {
 			}))
 	}));
 	return {
+		admin: locals.usuario?.role === 'admin',
 		niveles: niveles.filter((n) => n.grados.length),
 		totalMaterias: niveles.reduce(
 			(s, n) => s + n.grados.reduce((s2, g) => s2 + g.materias.length, 0),

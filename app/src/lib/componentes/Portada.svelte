@@ -9,8 +9,13 @@
 
 	let {
 		niveles,
-		totalMaterias
-	}: { niveles: (Nivel & { grados: Grado[] })[]; totalMaterias: number } = $props();
+		totalMaterias,
+		admin = false
+	}: {
+		niveles: (Nivel & { grados: Grado[] })[];
+		totalMaterias: number;
+		admin?: boolean;
+	} = $props();
 
 	const VIDEO = '/archivos/recursos/video/Como_usar_la_plataforma.mp4';
 </script>
@@ -312,6 +317,8 @@
 	</main>
 	<footer>
 		<p style="margin:0 0 6px">Educación Libre · www.educacionhogar.com.ar</p>
+		<a href="/cuenta">👤 Mi cuenta</a> ·
+		{#if admin}<a href="/admin">⚙️ Administración</a> ·{/if}
 		<a href="/salir" data-sveltekit-reload>🔒 Cerrar sesión</a>
 	</footer>
 </div>
