@@ -14,3 +14,4 @@ RESEND_API_KEY=
 #   docente@local.test  Docente-Local-2026    docente de Historia de 8.º
 #   familia@local.test  Familia-Local-2026    familia con un hijo en 5.º
 #   alumno@local.test   Alumno-Local-2026     alumno de 5.º (hijo de la familia)
+#   baja@local.test     Baja-Local-2026       familia dada de baja (no puede ingresar)

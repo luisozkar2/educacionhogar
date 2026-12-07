@@ -42,11 +42,20 @@ interface Pagina {
 	archivo: string; // ruta absoluta del .html original
 	ruta: string; // /primaria/quinto/lengua
 	materia: boolean;
+	/** Se compara sin sesión (página de ingreso). */
+	anonima?: boolean;
 }
 
 function paginas(): Pagina[] {
 	const res: Pagina[] = [
-		{ nombre: 'portada', archivo: join(SITIO, 'index.html'), ruta: '/', materia: false }
+		{ nombre: 'portada', archivo: join(SITIO, 'index.html'), ruta: '/', materia: false },
+		{
+			nombre: 'ingresar',
+			archivo: join(SITIO, 'login.html'),
+			ruta: '/ingresar',
+			materia: false,
+			anonima: true
+		}
 	];
 	const carpetas = [
 		...readdirSync(join(SITIO, 'primaria')).map((g) => join('primaria', g)),
@@ -159,19 +168,22 @@ async function main() {
 		`try{sessionStorage.setItem('acceso8vo', JSON.stringify({h:'${hash}'}))}catch(e){}`
 	);
 	const nuevo = await browser.newContext();
-	const pv = await viejo.newPage();
-	const pn = await nuevo.newPage();
+	const pvSesion = await viejo.newPage();
+	const pnSesion = await nuevo.newPage();
+	const pvAnonima = await (await browser.newContext()).newPage();
+	const pnAnonima = await (await browser.newContext()).newPage();
 	const lienzo = await (await browser.newContext()).newPage();
 
 	const filas: string[] = [];
 	for (const p of paginas()) {
+		const [pv, pn] = p.anonima ? [pvAnonima, pnAnonima] : [pvSesion, pnSesion];
 		for (const v of VISTAS) {
 			await pv.setViewportSize({ width: v.ancho, height: v.alto });
 			await pn.setViewportSize({ width: v.ancho, height: v.alto });
 			await pv.goto(pathToFileURL(p.archivo).href);
 			const url = BASE + p.ruta;
 			const r = await pn.goto(url);
-			await ingresarSiHaceFalta(pn, url);
+			if (!p.anonima) await ingresarSiHaceFalta(pn, url);
 			await Promise.all([esperar(pv), esperar(pn)]);
 			const tomas: [string, () => Promise<boolean>][] = [['inicio', () => Promise.resolve(true)]];
 			if (p.materia)

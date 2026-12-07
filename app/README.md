@@ -30,7 +30,7 @@ npm run r2:seed:local                 # copia PDF, fotos y video de ../planifica
 npm run dev                           # http://localhost:5173
 ```
 
-Usuarios de prueba: ver `.dev.vars.example`.
+Usuarios de prueba: ver `.dev.vars.example` (admin, docente de Historia de 8.º, familia con un hijo en 5.º, alumno de 5.º y una cuenta dada de baja). Los mails (reseteo de contraseña) se imprimen en la terminal de `npm run dev`.
 
 Para cargar solo los PDF de un grado: `npm run r2:seed:local -- --solo bibliografia/primaria/quinto`.
 
@@ -55,6 +55,8 @@ Para probar con el runtime real de Workers (en vez del servidor de Vite): `npm r
 | `npm run importar:octavo`   | Lee los HTML de 8.º → `seed/octavo/*.json`, `seed/octavo.sql` y `seed/octavo/reporte.md`      |
 | `npm run importar:portada`  | Lee las tarjetas de `planificaciones/index.html` → `seed/portada.json` y `seed/portada.sql`   |
 | `npm run comparar`          | Con `npm run dev` corriendo: capturas lado a lado (original y nueva) en `comparacion/`        |
+
+En Windows, si Vitest falla con «Vitest failed to find the runner» en todos los archivos, cerrá `npm run dev` (bloquea archivos de caché) y repetí `npm test`.
 
 Para empezar de cero la base local: borrá `.wrangler/state/v3/d1` y repetí `db:migrate:local` y `db:seed:local`.
 

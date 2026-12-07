@@ -1,0 +1,26 @@
+/**
+ * Better Auth de la app: una instancia por isolate, con los bindings y secrets de cloudflare:workers.
+ * sveltekitCookies hace que las llamadas a auth.api desde form actions dejen la cookie de sesión.
+ */
+import { env } from 'cloudflare:workers';
+import { getRequestEvent } from '$app/server';
+import { sveltekitCookies } from 'better-auth/svelte-kit';
+import { db } from '../db';
+import { crearMailer } from '../mail';
+import { crearAuth, type Auth } from './crear';
+
+let instancia: Auth | undefined;
+
+export function auth(): Auth {
+	if (!env.BETTER_AUTH_SECRET)
+		throw new Error('Falta BETTER_AUTH_SECRET (copiá .dev.vars.example a .dev.vars)');
+	return (instancia ??= crearAuth({
+		db: db(),
+		secreto: env.BETTER_AUTH_SECRET,
+		url: env.BETTER_AUTH_URL,
+		mailer: crearMailer(env),
+		plugins: [sveltekitCookies(getRequestEvent)]
+	}));
+}
+
+export type { Auth } from './crear';

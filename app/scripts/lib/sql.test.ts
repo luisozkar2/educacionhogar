@@ -14,4 +14,10 @@ describe('sql de seed', () => {
 			"INSERT INTO t (id, n) VALUES ('x', 2) ON CONFLICT(id) DO UPDATE SET n = excluded.n;"
 		);
 	});
+
+	it('si todas las columnas son clave, no actualiza nada', () => {
+		expect(upsert('v', { a: 1, b: 2 }, ['a', 'b'])).toBe(
+			'INSERT INTO v (a, b) VALUES (1, 2) ON CONFLICT(a, b) DO NOTHING;'
+		);
+	});
 });

@@ -25,6 +25,8 @@ export function insertar(tabla: string, fila: Fila): string {
 export function upsert(tabla: string, fila: Fila, clave: string[] = ['id']): string {
 	const cols = Object.keys(fila);
 	const set = cols.filter((c) => !clave.includes(c)).map((c) => `${c} = excluded.${c}`);
+	if (!set.length)
+		return `${insertar(tabla, fila).slice(0, -1)} ON CONFLICT(${clave.join(', ')}) DO NOTHING;`;
 	return `${insertar(tabla, fila).slice(0, -1)} ON CONFLICT(${clave.join(', ')}) DO UPDATE SET ${set.join(', ')};`;
 }
 

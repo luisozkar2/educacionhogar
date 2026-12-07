@@ -119,8 +119,20 @@ Los JSON y el SQL generados se versionan: `npm run db:seed:local` no necesita Py
 - **Comparación visual:** `npm run comparar` ([scripts/comparar.ts](scripts/comparar.ts), Playwright con el Edge instalado) captura 41 páginas en 1280×900 y 390×844, arriba de todo y en la semana 1, y las une lado a lado en `comparacion/` con el % de píxeles distintos. Resultado (148 capturas):
   - 142 con menos de 0,5 % (texto antialiasado).
   - Matemática, Arte y Biología de 8.º en celular, 2–4 %: el cuadro de la semana queda 1 px más arriba desde la tercera fila. El marcado es el mismo; es redondeo subpíxel de la posición de desplazamiento.
-  - Tutoras, ~28 %: faltan las fotos porque `/archivos` llega en la fase 5 (se vuelve a comparar ahí).
+  - Tutoras, ~28 %: faltaban las fotos porque `/archivos` llega en la fase 5. Con la fase 5, menos de 0,5 %.
   - Corregido durante la comparación: el menú de primaria decía «¡Bienvenido a Lengua!» en lugar de «¡Bienvenido!», y el cuadro semanal de 8.º llevaba un `<colgroup>` 50/50 en todas las materias.
+
+## Autenticación y acceso (fase 5)
+
+- **Better Auth** ([auth/crear.ts](src/lib/server/auth/crear.ts)): email y contraseña sin registro abierto (las cuentas las crea el admin), plugin `admin` con los roles `admin`, `docente`, `familia` y `alumno` (solo `admin` tiene permisos del plugin), sesiones de 30 días («Recordarme» deja la cookie persistente; si no, dura hasta cerrar el navegador), reseteo de contraseña por mail con enlace de una hora. La API queda en `/api/auth/*` y la atiende el hook.
+- **Hash** ([auth/hash.ts](src/lib/server/auth/hash.ts)): PBKDF2-SHA256 de WebCrypto, 100 000 iteraciones (el máximo de Workers), sal de 16 bytes, formato `pbkdf2$iter$sal$hash`. Medido: **≈19 ms por verificación** en Node 26 (test `hash.test.ts`). El scrypt de Better Auth corre en JS y pasa holgado el límite de CPU del plan gratuito.
+- **Páginas:** `/ingresar` (con el diseño de `login.html`; ahora se ingresa con el email), `/olvide`, `/restablecer`, `/cuenta` (cambio de contraseña, cierra las otras sesiones) y `/salir`. Son formularios comunes (sin JS), con mensajes en castellano ([auth/errores.ts](src/lib/server/auth/errores.ts)). Después de ingresar se vuelve a `?volver=` solo si es una ruta interna.
+- **Hook** ([hooks.server.ts](src/hooks.server.ts)): 1) redirecciones viejas; 2) `/api/auth/*`; 3) sesión y alcance (`locals.usuario`, `locals.alcance`); 4) sin sesión, todo salvo `/ingresar`, `/olvide`, `/restablecer` y `/api/auth` va a `/ingresar?volver=…` (303). Las respuestas llevan `Cache-Control: private, no-store`.
+- **Reglas** ([acceso.ts](src/lib/server/acceso.ts), funciones puras con tests): admin ve todo; docente, sus materias (y en el inicio del grado solo esas tarjetas); familia, los grados de sus hijos; alumno, su grado. Del alumno se toma el ciclo lectivo más reciente cargado. La portada muestra solo las tarjetas de los grados permitidos. Sin permiso: 403 «No tenés acceso a este grado.» (o «…a esta materia.»).
+- **Archivos** (`/archivos/<ruta>`, [archivos/endpoint.ts](src/lib/server/archivos/endpoint.ts) y [servir.ts](src/lib/server/archivos/servir.ts)): pide sesión (si no, al ingreso y de vuelta al archivo), valida la ruta (sin `..`, solo `bibliografia/` y `recursos/`), comprueba el alcance y sirve desde R2 con `Range` (206 y 416), `HEAD`, `ETag`/`If-None-Match` (304), `Content-Type` por extensión, `Content-Disposition` inline (o adjunto con `?descargar=1`), `Cache-Control: private` y `X-Content-Type-Options: nosniff`; los SVG van con una CSP que no deja ejecutar scripts. Permisos por carpeta: `recursos/` cualquier sesión; `bibliografia/primaria/<grado>/` quien ve el grado; `bibliografia/secundaria/<grado>/<materia>/` quien ve la materia; las carpetas compartidas (`comun/`) quien vea algún grado o materia que cite el archivo en `libro` o `descarga`.
+- **Usuarios de prueba:** `scripts/seed_usuarios.ts` → `seed/usuarios_dev.sql` (no se versiona: la sal cambia en cada corrida), cargado por `db:seed:local` y nunca en remoto.
+- **Tests:** reglas por rol y por carpeta (`acceso.test.ts`), endpoint de archivos contra el R2 de Miniflare (`tests/archivos.test.ts`: sin sesión → ingreso, familia de 5.º → 403 en un PDF de 8.º, Range, 416, HEAD, 304, adjunto), Better Auth sobre D1 en memoria (`tests/auth.test.ts`: ingreso, errores, cuenta dada de baja, baja que cierra sesiones abiertas, solo admin da de baja, reseteo por mail, destino seguro) y hash.
+- Probado a mano en `npm run dev`: sin sesión, `/`, las páginas y un PDF con link directo van a `/ingresar`; la familia de prueba entra y vuelve a donde iba, ve 5.º, recibe 403 en 8.º y en sus PDF, y el video responde 206; la cuenta dada de baja ve «Tu cuenta está dada de baja…»; `/salir` cierra la sesión.
 
 ## Decisiones
 
@@ -133,6 +145,10 @@ Los JSON y el SQL generados se versionan: `npm run db:seed:local` no necesita Py
 - **GoatCounter** sigue en la portada, igual que hoy (cuenta visitas sin cookies).
 
 ## Pendientes y dudas
+
+- **CPU del hash en el plan gratuito de Workers.** En Workers el tiempo de WebCrypto cuenta como CPU, y el plan gratuito da 10 ms por pedido (el pago, 30 s). Con ≈19 ms por verificación, cada ingreso puede pasarse del límite del plan gratuito. Opciones: plan pago, o bajar las iteraciones (el formato guarda las iteraciones de cada hash, así que conviven hashes viejos y nuevos sin migrar). Hay que medirlo en el Worker real después del primer despliegue.
+- **Límite de intentos de ingreso.** Los formularios llaman a Better Auth desde el servidor, donde su limitador de pedidos no actúa. Conviene una regla de Rate Limiting de Cloudflare sobre `POST /ingresar` y `/olvide` (se configura en el panel, no en el código).
+- **Número de WhatsApp de la página de ingreso** (`5491158641170`): quedó fijo en [Ingreso.svelte](src/lib/componentes/Ingreso.svelte), como en `login.html`. Si cambia seguido, pasarlo a la tabla `ajuste`.
 
 - **Mirada bíblica de Historia.** En 14 de las 16 semanas el recuadro no termina con «Para conversar» (en las demás materias, sí). Se muestra igual que hoy; solo queda vacío el campo `biblia_pregunta` de esas semanas.
 - **Contenido de 8.º como HTML.** Las subsecciones de 8.º se guardan como HTML (sanitizado al mostrar), no en campos tipados como primaria: las nueve plataformas usan títulos y estructuras distintas. Cuando se haga la edición desde formularios, habrá que decidir si se pasan a campos o se editan como texto enriquecido.
