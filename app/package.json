@@ -27,6 +27,8 @@
 		"importar:octavo": "tsx scripts/importar_octavo/index.ts",
 		"importar:portada": "tsx scripts/importar_portada.ts",
 		"crear:admin": "tsx scripts/crear_admin.ts",
+		"admin:quitar-dos-pasos": "tsx scripts/quitar_dos_pasos.ts",
+		"base:copiar": "tsx scripts/copiar_base.ts",
 		"comparar": "tsx scripts/comparar.ts"
 	},
 	"devDependencies": {
@@ -58,6 +60,7 @@
 	"dependencies": {
 		"better-auth": "^1.7.29",
 		"sanitize-html": "^2.18.2",
+		"uqr": "^0.1.3",
 		"valibot": "^1.6.0"
 	},
 	"allowScripts": {

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { enlaceWhatsApp, formatoCelular } from '#lib/personas.ts';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
@@ -10,7 +11,12 @@
 <form class="fila" method="GET">
 	<div>
 		<label for="q">Buscar</label>
-		<input id="q" name="q" value={data.filtro.texto} placeholder="nombre o email" />
+		<input
+			id="q"
+			name="q"
+			value={data.filtro.texto}
+			placeholder="nombre, apellido, email o celular"
+		/>
 	</div>
 	<div>
 		<label for="rol">Rol</label>
@@ -23,7 +29,8 @@
 		<label for="estado">Estado</label>
 		<select id="estado" name="estado">
 			<option value="activos" selected={data.filtro.estado === 'activos'}>Activos</option>
-			<option value="baja" selected={data.filtro.estado === 'baja'}>Dados de baja</option>
+			<option value="pendientes" selected={data.filtro.estado === 'pendientes'}>Pendientes</option>
+			<option value="baja" selected={data.filtro.estado === 'baja'}>Deshabilitados</option>
 			<option value="todos" selected={data.filtro.estado === 'todos'}>Todos</option>
 		</select>
 	</div>
@@ -39,21 +46,33 @@
 </p>
 
 <table>
-	<thead><tr><th>Nombre</th><th>Email</th><th>Rol</th><th>Vínculos</th><th></th></tr></thead>
+	<thead>
+		<tr>
+			<th>Apellido</th><th>Nombre</th><th>Email</th><th>Celular</th><th>Rol</th><th>Vínculos</th><th
+			></th>
+		</tr>
+	</thead>
 	<tbody>
 		{#each data.usuarios as u (u.id)}
 			<tr class:baja={u.banned}>
+				<td>{u.apellido ?? ''}</td>
 				<td>{u.name}</td>
 				<td>{u.email}</td>
 				<td>
+					{#if u.celular}<a href={enlaceWhatsApp(u.celular)} target="_blank" rel="noopener">
+							{formatoCelular(u.celular)}
+						</a>{/if}
+				</td>
+				<td>
 					<span class="etiqueta">{u.role}</span>{#if u.banned}
-						<span class="etiqueta baja">baja</span>{/if}
+						<span class="etiqueta baja">deshabilitada</span>{/if}{#if u.estado === 'pendiente'}
+						<span class="etiqueta pendiente">pendiente</span>{/if}
 				</td>
 				<td>{u.vinculos.join(' · ')}</td>
 				<td><a href="/admin/usuarios/{u.id}">Editar</a></td>
 			</tr>
 		{:else}
-			<tr><td colspan="5">No hay cuentas con ese filtro.</td></tr>
+			<tr><td colspan="7">No hay cuentas con ese filtro.</td></tr>
 		{/each}
 	</tbody>
 </table>

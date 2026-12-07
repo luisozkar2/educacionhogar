@@ -19,7 +19,8 @@
 		anchos,
 		donde,
 		evaluacion,
-		estilo
+		estilo,
+		hecha = null
 	}: {
 		s: SemanaCompleta;
 		formato: 'primaria' | 'octavo';
@@ -28,11 +29,18 @@
 		donde: string;
 		evaluacion: Evaluacion | undefined;
 		estilo: string;
+		/** null: el grado no tiene seguimiento de semanas */
+		hecha?: boolean | null;
 	} = $props();
 </script>
 
-<section id="s{s.n}" class="level2" style={estilo}>
-	<h2>{palabra} {s.n} · {s.titulo}</h2>
+<section id="s{s.n}" class="level2" class:hecha style={estilo}>
+	<h2>
+		{palabra}
+		{s.n} · {s.titulo}{#if hecha !== null}<span class="marca-hecha" title="Semana hecha">
+				✅
+			</span>{/if}
+	</h2>
 	{#if formato === 'primaria'}
 		<table>
 			<tbody>
@@ -101,5 +109,15 @@
 				<Html html={x.html} />
 			</section>
 		{/each}
+	{/if}
+	{#if hecha !== null}
+		<form class="semana-hecha" method="POST" action="?/hecha">
+			<input type="hidden" name="semana" value={s.id} />
+			<input type="hidden" name="hecha" value={hecha ? '0' : '1'} />
+			<button type="submit" aria-pressed={hecha}>
+				<span class="caja" aria-hidden="true">{hecha ? '✅' : '⬜'}</span>
+				<span class="texto">{hecha ? '¡Semana hecha!' : 'Marcar la semana como hecha'}</span>
+			</button>
+		</form>
 	{/if}
 </section>

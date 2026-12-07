@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { formatoCelular } from '#lib/personas.ts';
 	import type { PageProps } from './$types';
 
 	let { form }: PageProps = $props();
@@ -40,16 +41,20 @@
 			Un archivo CSV (se puede guardar así desde Excel o Google Sheets) con una fila por alumno. La
 			primera fila es el encabezado:
 		</p>
-		<pre>familia_email,familia_nombre,alumno_nombre,alumno_email,grado,ciclo
-lopez@ejemplo.com,Familia López,Ana López,,quinto,2027
-lopez@ejemplo.com,Familia López,Beto López,beto.lopez@ejemplo.com,octavo,2027</pre>
+		<pre>familia_email,familia_nombre,familia_apellido,familia_celular,alumno_nombre,alumno_apellido,alumno_email,grado,ciclo
+lopez@ejemplo.com,Laura,López,11 5864-1170,Ana,López,,quinto,2027
+lopez@ejemplo.com,Laura,López,11 5864-1170,Beto,López,beto.lopez@ejemplo.com,octavo,2027</pre>
 		<ul>
 			<li>
 				Los hermanos repiten la familia. Si la familia ya tiene cuenta, se le suman los hijos.
 			</li>
 			<li>
-				<code>alumno_email</code> es opcional: si falta, se genera uno interno (el alumno ingresa con
-				ese).
+				Obligatorias: <code>familia_email</code>, <code>familia_nombre</code>,
+				<code>alumno_nombre</code> y <code>grado</code>. Las demás se pueden dejar vacías u omitir.
+			</li>
+			<li>
+				<code>alumno_email</code>: si falta, se genera uno interno (el alumno ingresa con ese).
+				<code>familia_celular</code>: con código de área, sin 0 ni 15.
 			</li>
 			<li>
 				<code>grado</code>: <code>quinto</code>, <code>5.º grado</code> o <code>5</code>.
@@ -90,11 +95,16 @@ lopez@ejemplo.com,Familia López,Beto López,beto.lopez@ejemplo.com,octavo,2027<
 						<tr>
 							<td>{f.linea}</td>
 							<td>
-								{f.familiaNombre}<br /><small>
+								{f.familiaNombre}
+								{f.familiaApellido}<br /><small>
 									{f.familiaEmail}{f.familiaExistente ? ' (ya existe)' : ''}
+									{#if f.familiaCelular}· {formatoCelular(f.familiaCelular)}{/if}
 								</small>
 							</td>
-							<td>{f.alumnoNombre}<br /><small>{f.alumnoEmail || '(email interno)'}</small></td>
+							<td>
+								{f.alumnoNombre}
+								{f.alumnoApellido}<br /><small>{f.alumnoEmail || '(email interno)'}</small>
+							</td>
 							<td>{f.gradoId}</td>
 							<td>{f.ciclo}</td>
 							<td style="color:#c92a2a">{f.errores.join(' ')}</td>

@@ -41,6 +41,29 @@
 		]
 	},
 
+	// Límite de intentos (Rate Limiting de Workers; ver src/lib/server/limites.ts). No es un recurso que haya que
+	// crear: `namespace_id` es un número propio que separa los contadores. `period` solo puede ser 10 o 60 s.
+	"ratelimits": [
+		{
+			// ingreso y contraseña nueva: por IP + email
+			"name": "LIMITE_INGRESO",
+			"namespace_id": "1001",
+			"simple": { "limit": 5, "period": 60 }
+		},
+		{
+			// cualquier formulario de ingreso o cuenta, por IP (frena el probar muchos emails)
+			"name": "LIMITE_IP",
+			"namespace_id": "1002",
+			"simple": { "limit": 20, "period": 60 }
+		},
+		{
+			// pedir cuenta y «olvidé mi contraseña»: mandan mails
+			"name": "LIMITE_MAILS",
+			"namespace_id": "1003",
+			"simple": { "limit": 3, "period": 60 }
+		}
+	],
+
 	// Tareas programadas: ninguna por ahora.
 	"triggers": { "crons": [] },
 

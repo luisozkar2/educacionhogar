@@ -18,11 +18,15 @@ import {
 	buscarPorEmails,
 	cargarUsuario,
 	crearUsuarios,
+	darTodasLasMaterias,
 	fijarMaterias,
-	listarUsuarios
+	resumenMaterias,
+	listarUsuarios,
+	actualizarDatos
 } from '../src/lib/server/admin/usuarios';
 import { crearAuth } from '../src/lib/server/auth/crear';
 import { getDb, type Db } from '../src/lib/server/db/cliente';
+import * as t from '../src/lib/server/db/schema';
 import { D1Memoria } from './d1_memoria';
 
 const APP = join(import.meta.dirname, '..');
@@ -91,7 +95,42 @@ describe('CSV de familias', () => {
 			['Ana López', 'quinto', 2027],
 			['Beto López', 'segundo', 2026]
 		]);
-		expect([...a.familiasNuevas]).toEqual([['lopez@mail.com', 'Familia López']]);
+		expect([...a.familiasNuevas]).toEqual([
+			['lopez@mail.com', { nombre: 'Familia López', apellido: '', celular: null }]
+		]);
+	});
+
+	it('formato nuevo: apellidos y celular de la familia (el formato anterior sigue sirviendo)', () => {
+		const a = analizarCsv(
+			readFileSync(join(APP, 'seed', 'ejemplo_familias.csv'), 'utf8'),
+			GRADOS,
+			new Map(),
+			2026
+		);
+		expect(a.valido).toBe(true);
+		expect(a.filas.map((f) => [f.alumnoNombre, f.alumnoApellido, f.gradoId])).toEqual([
+			['Ana', 'López', 'quinto'],
+			['Beto', 'López', 'octavo'],
+			['Carla', 'García', 'segundo']
+		]);
+		expect(a.familiasNuevas.get('lopez@ejemplo.com')).toEqual({
+			nombre: 'Laura',
+			apellido: 'López',
+			celular: '5491158641170'
+		});
+		expect(a.familiasNuevas.get('garcia@ejemplo.com')?.celular).toBe('5493514123456');
+
+		const mal = analizarCsv(
+			[
+				'familia_email,familia_nombre,familia_celular,alumno_nombre,grado',
+				'x@mail.com,Ana,11 15 5864 1170,Juan,quinto'
+			].join('\n'),
+			GRADOS,
+			new Map(),
+			2026
+		);
+		expect(mal.valido).toBe(false);
+		expect(mal.filas[0].errores.join(' ')).toMatch(/Celular de la familia: .*código de área/);
 	});
 
 	it('errores por fila', () => {
@@ -162,7 +201,11 @@ describe('altas y vínculos en D1', () => {
 		await crearUsuarios(
 			db,
 			[],
-			[{ familia: { familiaId, alumnoId } }, { grado: { alumnoId, gradoId: 'sexto', ciclo: 2026 } }]
+			[
+				{ familia: { familiaId, alumnoId } },
+				{ grado: { alumnoId, gradoId: 'sexto', ciclo: 2026 } },
+				{ todasLasMaterias: familiaId }
+			]
 		);
 
 		const auth = crearAuth({
@@ -176,15 +219,23 @@ describe('altas y vínculos en D1', () => {
 			asResponse: true
 		});
 		expect(r.status).toBe(200);
+		// arranca con todas las materias; el admin le deja solo las de 6.º
+		expect(
+			puedeVerGrado(await cargarAlcance(db, { id: familiaId, role: 'familia' }), 'quinto')
+		).toBe(true);
+		await fijarMaterias(db, familiaId, ['sexto/lengua', 'sexto/matematica']);
 		const a = await cargarAlcance(db, { id: familiaId, role: 'familia' });
 		expect(puedeVerGrado(a, 'sexto')).toBe(true);
 		expect(puedeVerGrado(a, 'quinto')).toBe(false);
 
 		const u = await cargarUsuario(db, familiaId);
 		expect(u?.hijos.map((h) => h.name)).toEqual(['Lucas Gómez']);
-		const lista = await listarUsuarios(db, { texto: 'gómez' });
+		// «gómez» también encuentra a la docente de prueba por el apellido: se miran solo las dos nuevas
+		const lista = (await listarUsuarios(db, { texto: 'gómez' })).filter((x) =>
+			[familiaId, alumnoId].includes(x.id)
+		);
 		expect(lista.map((x) => [x.name, x.vinculos])).toEqual([
-			['Familia Gómez', ['hijos: Lucas Gómez']],
+			['Familia Gómez', ['hijos: Lucas Gómez', 'sexto/lengua, sexto/matematica']],
 			['Lucas Gómez', ['6.º grado (2026)']]
 		]);
 	});
@@ -201,6 +252,62 @@ describe('altas y vínculos en D1', () => {
 		expect((await buscarPorEmails(db, ['nueva@mail.com'])).size).toBe(0);
 	});
 
+	it('datos personales: editar, buscar por apellido o celular, y la sesión los trae', async () => {
+		const [id] = await crearUsuarios(db, [
+			{
+				nombre: 'Rosa',
+				apellido: 'Ibáñez',
+				celular: '5491144445555',
+				email: 'rosa@mail.com',
+				rol: 'familia',
+				clave: 'Rosa-clave-2026'
+			}
+		]);
+		expect((await listarUsuarios(db, { texto: 'ibáñez' })).map((u) => u.id)).toEqual([id]);
+		expect((await listarUsuarios(db, { texto: '11 4444-5555' })).map((u) => u.id)).toEqual([id]);
+
+		// el email no puede ser el de otra cuenta
+		expect(
+			await actualizarDatos(db, id, {
+				nombre: 'Rosa',
+				apellido: null,
+				celular: null,
+				email: 'familia@local.test'
+			})
+		).toBe(false);
+		expect(
+			await actualizarDatos(db, id, {
+				nombre: 'Rosa María',
+				apellido: 'Ibáñez',
+				celular: '5493514123456',
+				email: 'Rosa.Ibanez@Mail.com'
+			})
+		).toBe(true);
+		const u = (await cargarUsuario(db, id))?.usuario;
+		expect([u?.name, u?.apellido, u?.celular, u?.email]).toEqual([
+			'Rosa María',
+			'Ibáñez',
+			'5493514123456',
+			'rosa.ibanez@mail.com'
+		]);
+
+		// Better Auth devuelve apellido y celular en la sesión (y el nuevo email sirve para entrar)
+		const auth = crearAuth({
+			db,
+			secreto: 'secreto-de-prueba-de-al-menos-32-caracteres!!',
+			url: 'http://localhost',
+			mailer: { enviar: () => Promise.resolve() }
+		});
+		const r = await auth.api.signInEmail({
+			body: { email: 'rosa.ibanez@mail.com', password: 'Rosa-clave-2026' },
+			asResponse: true
+		});
+		expect(r.status).toBe(200);
+		const cookie = r.headers.get('set-cookie')?.split(';')[0] ?? '';
+		const s = await auth.api.getSession({ headers: new Headers({ cookie }) });
+		expect([s?.user.name, s?.user.apellido]).toEqual(['Rosa María', 'Ibáñez']);
+	});
+
 	it('filtros del listado y materias del docente', async () => {
 		expect((await listarUsuarios(db, { estado: 'baja' })).map((u) => u.email)).toEqual([
 			'baja@local.test'
@@ -213,5 +320,24 @@ describe('altas y vínculos en D1', () => {
 			'octavo/geografia',
 			'octavo/historia'
 		]);
+	});
+
+	it('habilitar marca todas las materias (sin tocar admins) y el listado lo resume', async () => {
+		await darTodasLasMaterias(db, 'dev-docente', 'docente');
+		await darTodasLasMaterias(db, 'dev-docente', 'docente'); // dos veces no duplica
+		await darTodasLasMaterias(db, 'dev-admin', 'admin');
+		const total = (await db.select({ id: t.materia.id }).from(t.materia)).length;
+		expect((await cargarUsuario(db, 'dev-docente'))?.materias).toHaveLength(total);
+		expect((await cargarUsuario(db, 'dev-admin'))?.materias).toEqual([]);
+		expect((await listarUsuarios(db, { rol: 'docente' })).map((u) => u.vinculos)).toEqual([
+			['todas las materias']
+		]);
+		await fijarMaterias(db, 'dev-docente', ['octavo/historia']);
+	});
+
+	it('resumen de materias', () => {
+		expect(resumenMaterias(['a/x'], 10)).toBe('a/x');
+		expect(resumenMaterias(['a/x', 'a/y', 'a/z', 'b/x'], 10)).toBe('4 materias');
+		expect(resumenMaterias(['a/x', 'a/y'], 2)).toBe('todas las materias');
 	});
 });

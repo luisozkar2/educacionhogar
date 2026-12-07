@@ -2,17 +2,16 @@
  * Reglas de acceso (funciones puras; los vínculos los lee cargarAlcance()).
  *
  * - admin: todo.
- * - docente: las materias que tiene asignadas (y la página de sus grados, que lista solo esas).
- * - familia: los grados de sus hijos.
- * - alumno: su grado.
- * Para alumnos se toma el ciclo lectivo más reciente cargado (así no se corta el acceso si el admin
- * todavía no pasó a los chicos de año).
+ * - docente, familia y alumno: las materias que tiene marcadas su cuenta (tabla docente_materia) y la
+ *   página de esos grados, que lista solo esas. Al aprobar o habilitar una cuenta se le marcan todas;
+ *   el admin destilda las que no correspondan. El grado del alumno y los hijos de la familia se
+ *   guardan aparte (datos y seguimiento), pero no deciden qué se ve.
  *
  * Archivos: `recursos/…` (video, fotos de tutoras, marca) los ve cualquier sesión; `bibliografia/primaria/<grado>/…`
  * quien ve el grado; `bibliografia/secundaria/<grado>/<materia>/…` quien ve la materia; el resto (carpetas
  * `comun/`) quien vea algún grado o materia que lo cite en `libro` o `descarga` (`usos`).
  */
-import { desc, eq, inArray } from 'drizzle-orm';
+import { eq } from 'drizzle-orm';
 import type { Db } from './db/cliente';
 import * as t from './db/schema';
 
@@ -24,16 +23,14 @@ export type Alcance =
 			todo: false;
 			/** Grados cuyo inicio puede ver. */
 			grados: ReadonlySet<string>;
-			/** Materias permitidas ('octavo/historia'); null = todas las de sus grados. */
-			materias: ReadonlySet<string> | null;
+			/** Materias permitidas ('octavo/historia'). */
+			materias: ReadonlySet<string>;
 	  };
 
 export const SIN_ACCESO: Alcance = { todo: false, grados: new Set(), materias: new Set() };
 
 export interface Vinculos {
-	/** Grado actual del alumno (o de cada hijo, para familia). */
-	grados: string[];
-	/** Materias del docente ('grado/clave'). */
+	/** Materias marcadas en la cuenta ('grado/clave'). */
 	materias: string[];
 }
 
@@ -42,14 +39,13 @@ export function calcularAlcance(rol: string | null | undefined, v: Vinculos): Al
 		case 'admin':
 			return { todo: true };
 		case 'docente':
+		case 'familia':
+		case 'alumno':
 			return {
 				todo: false,
 				grados: new Set(v.materias.map((m) => m.split('/')[0])),
 				materias: new Set(v.materias)
 			};
-		case 'familia':
-		case 'alumno':
-			return { todo: false, grados: new Set(v.grados), materias: null };
 		default:
 			return SIN_ACCESO;
 	}
@@ -62,7 +58,7 @@ export function puedeVerGrado(a: Alcance, gradoId: string): boolean {
 export function puedeVerMateria(a: Alcance, gradoId: string, clave: string): boolean {
 	if (a.todo) return true;
 	if (!a.grados.has(gradoId)) return false;
-	return a.materias === null || a.materias.has(`${gradoId}/${clave}`);
+	return a.materias.has(`${gradoId}/${clave}`);
 }
 
 /** Lo que pide un archivo según su carpeta. `usos` solo hace falta para las carpetas compartidas. */
@@ -125,42 +121,19 @@ export function puedeVerArchivo(a: Alcance, ruta: string, usos: Uso[] = []): boo
 
 // ───────────────────────────────────────────── lectura de vínculos (D1)
 
-/** Lee los vínculos del usuario y calcula su alcance. Una o dos consultas según el rol. */
+/** Lee las materias marcadas en la cuenta y calcula su alcance (una consulta; ninguna para admin). */
 export async function cargarAlcance(
 	db: Db,
 	usuario: { id: string; role?: string | null }
 ): Promise<Alcance> {
 	const rol = usuario.role;
 	if (rol === 'admin') return { todo: true };
-	if (rol === 'docente') {
-		const filas = await db
-			.select({ materiaId: t.docenteMateria.materiaId })
-			.from(t.docenteMateria)
-			.where(eq(t.docenteMateria.docenteId, usuario.id));
-		return calcularAlcance(rol, { grados: [], materias: filas.map((f) => f.materiaId) });
-	}
-	if (rol === 'familia' || rol === 'alumno') {
-		const alumnos =
-			rol === 'alumno'
-				? [usuario.id]
-				: (
-						await db
-							.select({ id: t.familiaAlumno.alumnoId })
-							.from(t.familiaAlumno)
-							.where(eq(t.familiaAlumno.familiaId, usuario.id))
-					).map((f) => f.id);
-		if (!alumnos.length) return calcularAlcance(rol, { grados: [], materias: [] });
-		const filas = await db
-			.select({ alumnoId: t.alumnoGrado.alumnoId, gradoId: t.alumnoGrado.gradoId })
-			.from(t.alumnoGrado)
-			.where(inArray(t.alumnoGrado.alumnoId, alumnos))
-			.orderBy(desc(t.alumnoGrado.cicloLectivo));
-		// el ciclo más reciente de cada alumno (vienen ordenados de más nuevo a más viejo)
-		const actual = new Map<string, string>();
-		for (const f of filas) if (!actual.has(f.alumnoId)) actual.set(f.alumnoId, f.gradoId);
-		return calcularAlcance(rol, { grados: [...actual.values()], materias: [] });
-	}
-	return SIN_ACCESO;
+	if (rol !== 'docente' && rol !== 'familia' && rol !== 'alumno') return SIN_ACCESO;
+	const filas = await db
+		.select({ materiaId: t.docenteMateria.materiaId })
+		.from(t.docenteMateria)
+		.where(eq(t.docenteMateria.docenteId, usuario.id));
+	return calcularAlcance(rol, { materias: filas.map((f) => f.materiaId) });
 }
 
 /** Grados y materias del catálogo que citan un archivo (para las carpetas compartidas). */

@@ -17,7 +17,36 @@ export default defineConfig({
 						runes: ({ filename }) =>
 							filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 					},
-					adapter: adapter({ platformProxy: { persist: true } })
+					adapter: adapter({ platformProxy: { persist: true } }),
+					// Política de contenido (CSP): solo scripts propios y de GoatCounter, ningún sitio puede mostrar la
+					// app dentro de un iframe (clickjacking) y los formularios solo se mandan a la app.
+					// SvelteKit agrega solo un nonce a sus <script>/<style> en línea. Los atributos style="…" del
+					// contenido necesitan 'unsafe-inline' en style-src (no da acceso a scripts).
+					csp: {
+						mode: 'nonce',
+						directives: {
+							'default-src': ['self'],
+							'script-src': ['self', 'https://gc.zgo.at'],
+							'connect-src': ['self', 'https://educacionhogar.goatcounter.com'],
+							'img-src': [
+								'self',
+								'data:',
+								'https://img.youtube.com',
+								'https://i.ytimg.com',
+								// imágenes de Commons: redirigen a upload. o thumb.wikimedia.org
+								'https://*.wikimedia.org',
+								'https://educacionhogar.goatcounter.com'
+							],
+							'style-src': ['self', 'unsafe-inline', 'https://fonts.googleapis.com'],
+							'font-src': ['self', 'https://fonts.gstatic.com'],
+							'media-src': ['self'],
+							'frame-src': ['https://www.youtube-nocookie.com', 'https://www.youtube.com'],
+							'object-src': ['none'],
+							'base-uri': ['self'],
+							'form-action': ['self'],
+							'frame-ancestors': ['none']
+						}
+					}
 				})
 			],
 	// El entorno ssr lo arma @cloudflare/vite-plugin y no hereda la exclusión que SvelteKit pone en el

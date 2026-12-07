@@ -21,8 +21,29 @@
 {#if form && 'error' in form && form.error}<div class="aviso error">{form.error}</div>{/if}
 
 <form method="POST" class="tarjeta">
-	<label for="nombre">Nombre</label>
-	<input id="nombre" name="nombre" value={val('nombre')} required size="40" />
+	<div style="display:flex;gap:16px;flex-wrap:wrap">
+		<div>
+			<label for="nombre">Nombre</label>
+			<input id="nombre" name="nombre" value={val('nombre')} required size="22" />
+		</div>
+		<div>
+			<label for="apellido">Apellido</label>
+			<input id="apellido" name="apellido" value={val('apellido')} size="22" />
+		</div>
+	</div>
+
+	<label for="celular">
+		Celular <small>(con código de área, sin 0 ni 15: 11 5864-1170)</small>
+	</label>
+	<input
+		id="celular"
+		name="celular"
+		type="tel"
+		inputmode="tel"
+		autocomplete="tel"
+		value={val('celular')}
+		size="22"
+	/>
 
 	<label for="email">
 		Email <small>(para un alumno sin correo, dejalo vacío: se genera uno interno)</small>
@@ -58,7 +79,11 @@
 	</label>
 	<input id="familia" name="familia" type="email" value={val('familia')} size="40" />
 
-	<h2>Si es docente: materias</h2>
+	<h2>Materias que puede ver</h2>
+	<p class="apagado">
+		Si no marcás ninguna, se le marcan todas (salvo a un admin, que ve todo). Después se cambian
+		desde su ficha.
+	</p>
 	{#each data.grados as g (g.id)}
 		<p style="margin:6px 0">
 			<strong>{g.nombre}:</strong>

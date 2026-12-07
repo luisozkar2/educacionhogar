@@ -20,7 +20,8 @@
 		donde,
 		materia,
 		grado,
-		clavesHtml
+		clavesHtml,
+		marcadas = null
 	}: {
 		u: Unidad;
 		semanas: SemanaCompleta[];
@@ -32,6 +33,7 @@
 		materia: string;
 		grado: string;
 		clavesHtml: string | null;
+		marcadas?: Set<string> | null;
 	} = $props();
 
 	const estilo = $derived(estiloUnidad(u.color));
@@ -56,6 +58,7 @@
 			{donde}
 			evaluacion={formato === 'primaria' ? evs[0] : undefined}
 			{estilo}
+			hecha={marcadas ? marcadas.has(s.id) : null}
 		/>
 		{#each evs as ev (ev.id)}<Evaluacion_ {ev} {materia} {grado} {donde} {estilo} />{/each}
 	{/each}

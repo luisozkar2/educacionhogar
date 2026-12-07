@@ -1,22 +1,30 @@
-import { error, fail } from '@sveltejs/kit';
+import { error, fail, redirect } from '@sveltejs/kit';
 import { anioActual, gradosYMaterias } from '#lib/server/admin/catalogo.ts';
-import { generarClave, sinEmailReal } from '#lib/server/admin/claves.ts';
+import { emailValido, generarClave, sinEmailReal } from '#lib/server/admin/claves.ts';
+import { normalizarCelular } from '#lib/personas.ts';
 import {
 	buscarPorEmails,
 	cargarUsuario,
 	desvincularHijo,
+	darTodasLasMaterias,
 	fijarMaterias,
+	ROLES_CON_MATERIAS,
 	quitarGrado,
-	renombrar,
+	actualizarDatos,
+	quitarDosPasos,
 	vincular
 } from '#lib/server/admin/usuarios.ts';
 import { auth } from '#lib/server/auth/index.ts';
 import { mensajeDeError } from '#lib/server/auth/errores.ts';
 import { db } from '#lib/server/db/index.ts';
+import { env } from 'cloudflare:workers';
+import { crearMailer } from '#lib/server/mail/index.ts';
+import { aprobarSolicitud, avisarAprobacion, rechazarSolicitud } from '#lib/server/registro.ts';
 import { campo } from '#lib/server/formularios.ts';
+import { soloAdmin } from '#lib/server/admin/guardia.ts';
 import type { Actions, PageServerLoad } from './$types';
 
-export const load: PageServerLoad = async ({ params }) => {
+export const load: PageServerLoad = async ({ params, locals }) => {
 	const u = await cargarUsuario(db(), params.id);
 	if (!u) error(404, 'No existe esa cuenta.');
 	return {
@@ -27,11 +35,15 @@ export const load: PageServerLoad = async ({ params }) => {
 		materias: u.materias,
 		sinEmail: sinEmailReal(u.usuario.email),
 		catalogo: await gradosYMaterias(db()),
-		anio: anioActual()
+		anio: anioActual(),
+		yo: locals.usuario?.id
 	};
 };
 
 const ROLES = ['admin', 'docente', 'familia', 'alumno'] as const;
+
+const conMaterias = (rol: string) =>
+	ROLES_CON_MATERIAS.includes(rol) ? ', con todas las materias marcadas' : '';
 
 /** Envuelve una acción: errores de Better Auth → mensaje en castellano. */
 async function intentar(f: () => Promise<Record<string, unknown> | void>) {
@@ -44,12 +56,26 @@ async function intentar(f: () => Promise<Record<string, unknown> | void>) {
 	}
 }
 
-export const actions: Actions = {
-	nombre: async ({ request, params }) => {
-		const nombre = campo(await request.formData(), 'nombre').trim();
+export const actions: Actions = soloAdmin({
+	datos: async ({ request, params }) => {
+		const f = await request.formData();
+		const nombre = campo(f, 'nombre').trim();
+		const apellido = campo(f, 'apellido').trim();
+		const email = campo(f, 'email').trim().toLowerCase();
 		if (!nombre) return fail(400, { error: 'Falta el nombre.' });
-		await renombrar(db(), params.id, nombre);
-		return { ok: 'Nombre actualizado.' };
+		if (nombre.length > 80 || apellido.length > 80)
+			return fail(400, { error: 'El nombre o el apellido son demasiado largos.' });
+		if (!emailValido(email)) return fail(400, { error: 'El email está mal escrito.' });
+		const celular = normalizarCelular(campo(f, 'celular'));
+		if (!celular.ok) return fail(400, { error: celular.error });
+		const ok = await actualizarDatos(db(), params.id, {
+			nombre,
+			apellido: apellido || null,
+			celular: celular.valor,
+			email
+		});
+		if (!ok) return fail(400, { error: `Ya existe otra cuenta con ${email}.` });
+		return { ok: 'Datos actualizados.' };
 	},
 
 	rol: async ({ request, params, locals }) => {
@@ -62,7 +88,13 @@ export const actions: Actions = {
 				body: { userId: params.id, role: rol as (typeof ROLES)[number] },
 				headers: request.headers
 			});
-			return { ok: `Rol cambiado a ${rol}.` };
+			// Que el cambio rija ya: se cierran sus sesiones abiertas (vuelve a ingresar con el rol nuevo).
+			if (params.id !== locals.usuario?.id)
+				await auth().api.revokeUserSessions({
+					body: { userId: params.id },
+					headers: request.headers
+				});
+			return { ok: `Rol cambiado a ${rol}. Se cerraron sus sesiones abiertas.` };
 		});
 	},
 
@@ -94,24 +126,71 @@ export const actions: Actions = {
 		});
 	},
 
+	aprobar: async ({ request, params, url }) => {
+		const rol = campo(await request.formData(), 'rol');
+		if (!(ROLES as readonly string[]).includes(rol)) return fail(400, { error: 'Elegí un rol.' });
+		const u = await aprobarSolicitud(db(), params.id, rol as (typeof ROLES)[number]);
+		if (!u) return fail(400, { error: 'Esta cuenta ya no está pendiente.' });
+		try {
+			await avisarAprobacion(crearMailer(env), u, url.origin);
+			return {
+				ok: `Cuenta aprobada como ${rol}${conMaterias(rol)}. Le avisamos por mail a ${u.email}.`
+			};
+		} catch (e) {
+			console.error('No se pudo avisar la aprobación:', e);
+			return {
+				ok: `Cuenta aprobada como ${rol}${conMaterias(rol)}. No se pudo mandar el mail: avisale vos.`
+			};
+		}
+	},
+
+	rechazar: async ({ params }) => {
+		if (!(await rechazarSolicitud(db(), params.id)))
+			return fail(400, { error: 'Esta cuenta ya no está pendiente.' });
+		redirect(303, '/admin/solicitudes');
+	},
+
+	dosPasos: async ({ params, locals }) => {
+		if (params.id === locals.usuario?.id)
+			return fail(400, { error: 'La tuya la manejás desde «Mi cuenta».' });
+		await quitarDosPasos(db(), params.id);
+		return {
+			ok: 'Se quitó la verificación en dos pasos y se cerraron sus sesiones. Si es admin, al entrar se le va a pedir activarla de nuevo.'
+		};
+	},
+
 	baja: async ({ request, params, locals }) => {
 		if (params.id === locals.usuario?.id)
-			return fail(400, { error: 'No podés darte de baja a vos mismo.' });
+			return fail(400, { error: 'No podés deshabilitar tu propia cuenta.' });
 		const motivo = campo(await request.formData(), 'motivo').trim() || undefined;
 		return intentar(async () => {
 			await auth().api.banUser({
 				body: { userId: params.id, banReason: motivo },
 				headers: request.headers
 			});
-			return { ok: 'Cuenta dada de baja: no puede ingresar y se cerraron sus sesiones.' };
+			return { ok: 'Cuenta deshabilitada: no puede ingresar y se cerraron sus sesiones.' };
 		});
 	},
 
 	alta: async ({ request, params }) =>
 		intentar(async () => {
 			await auth().api.unbanUser({ body: { userId: params.id }, headers: request.headers });
-			return { ok: 'Cuenta dada de alta otra vez.' };
+			const u = await cargarUsuario(db(), params.id);
+			await darTodasLasMaterias(db(), params.id, u?.usuario.role);
+			return {
+				ok: ROLES_CON_MATERIAS.includes(u?.usuario.role ?? '')
+					? 'Cuenta habilitada otra vez, con todas las materias marcadas: destildá las que no correspondan.'
+					: 'Cuenta habilitada otra vez.'
+			};
 		}),
+
+	todasMaterias: async ({ params }) => {
+		const u = await cargarUsuario(db(), params.id);
+		if (!u || !ROLES_CON_MATERIAS.includes(u.usuario.role))
+			return fail(400, { error: 'Esta cuenta no tiene materias para marcar.' });
+		await darTodasLasMaterias(db(), params.id, u.usuario.role);
+		return { ok: 'Todas las materias marcadas.' };
+	},
 
 	grado: async ({ request, params }) => {
 		const f = await request.formData();
@@ -150,4 +229,4 @@ export const actions: Actions = {
 		await fijarMaterias(db(), params.id, materias);
 		return { ok: 'Materias guardadas.' };
 	}
-};
+});

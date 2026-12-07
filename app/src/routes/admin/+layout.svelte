@@ -5,11 +5,13 @@
 	let { data, children }: LayoutProps = $props();
 
 	const SECCIONES = [
+		['/admin/solicitudes', 'Solicitudes'],
 		['/admin', 'Usuarios'],
 		['/admin/usuarios/nuevo', 'Nueva cuenta'],
 		['/admin/importar', 'Importar familias'],
 		['/admin/catalogo', 'Catálogo'],
-		['/admin/tutoras', 'Tutoras']
+		['/admin/tutoras', 'Tutoras'],
+		['/admin/auditoria', 'Auditoría']
 	];
 	const actual = $derived(page.url.pathname);
 </script>
@@ -28,11 +30,12 @@
 							(actual.startsWith('/admin/usuarios/') && actual !== '/admin/usuarios/nuevo')
 						: actual.startsWith(href)}
 				>
-					{texto}
+					{texto}{#if href === '/admin/solicitudes' && data.pendientes}
+						<span class="cuenta">{data.pendientes}</span>{/if}
 				</a>
 			{/each}
 		</nav>
-		<span class="quien">{data.admin?.name} · <a href="/salir">Salir</a></span>
+		<span class="quien">{data.conectado?.nombre} · <a href="/salir">Salir</a></span>
 	</header>
 	<main>{@render children()}</main>
 </div>
@@ -92,6 +95,21 @@
 	}
 	.quien a {
 		color: #f2b632;
+	}
+	.cuenta {
+		display: inline-block;
+		min-width: 20px;
+		margin-left: 4px;
+		padding: 1px 6px;
+		border-radius: 99px;
+		background: #e03131;
+		color: #fff;
+		font-size: 12px;
+		text-align: center;
+	}
+	main :global(.etiqueta.pendiente) {
+		background: #fff3bf;
+		color: #8a6100;
 	}
 	main {
 		max-width: 1150px;

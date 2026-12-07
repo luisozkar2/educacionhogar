@@ -6,15 +6,18 @@
 	import '#lib/estilos/portada.css';
 	import type { Grado, Nivel } from '#lib/server/consultas.ts';
 	import TarjetaGrado from './TarjetaGrado.svelte';
+	import UsuarioConectado from './UsuarioConectado.svelte';
 
 	let {
 		niveles,
 		totalMaterias,
-		admin = false
+		admin = false,
+		conectado = null
 	}: {
 		niveles: (Nivel & { grados: Grado[] })[];
 		totalMaterias: number;
 		admin?: boolean;
+		conectado?: { nombre: string; corto: string; panel?: number | null } | null;
 	} = $props();
 
 	const VIDEO = '/archivos/recursos/video/Como_usar_la_plataforma.mp4';
@@ -26,7 +29,7 @@
 	<script
 		data-goatcounter="https://educacionhogar.goatcounter.com/count"
 		async
-		src="//gc.zgo.at/count.js"
+		src="https://gc.zgo.at/count.js"
 	></script>
 </svelte:head>
 
@@ -39,7 +42,13 @@
 			<a class="it" href="#semana">Cómo trabajamos</a>
 			<a class="it" href="#acompanamiento">Acompañamiento</a>
 			<a class="it" href="#preguntas">Preguntas</a>
-			<a class="it entrar" href="#niveles">Entrar</a>
+			<!-- con sesión, «Entrar» sobra (lleva a Niveles, que ya está en el menú): va el usuario conectado -->
+			{#if conectado}<UsuarioConectado {...conectado} variante="menu" />{:else}<a
+					class="it entrar"
+					href="#niveles"
+				>
+					Entrar
+				</a>{/if}
 		</div>
 	</nav>
 

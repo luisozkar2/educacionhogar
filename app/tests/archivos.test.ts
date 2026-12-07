@@ -23,8 +23,10 @@ const BYTES = Uint8Array.from({ length: 1000 }, (_, i) => i % 256);
 let proxy: PlatformProxy<Env>;
 let db: Db;
 
-const familia5 = calcularAlcance('familia', { grados: ['quinto'], materias: [] });
-const admin = calcularAlcance('admin', { grados: [], materias: [] });
+const familia5 = calcularAlcance('familia', {
+	materias: ['quinto/lengua', 'quinto/matematica', 'quinto/sociales', 'quinto/naturales']
+});
+const admin = calcularAlcance('admin', { materias: [] });
 
 function pedir(ruta: string, alcance: Alcance | null, init: RequestInit = {}, query = '') {
 	const url = new URL(`http://localhost/archivos/${ruta}${query}`);
@@ -74,8 +76,8 @@ describe('control de acceso', () => {
 	});
 
 	it('el video y las fotos, con cualquier sesión', async () => {
-		const sinGrados = calcularAlcance('familia', { grados: [], materias: [] });
-		expect((await pedir(VIDEO, sinGrados)).status).toBe(200);
+		const sinMaterias = calcularAlcance('familia', { materias: [] });
+		expect((await pedir(VIDEO, sinMaterias)).status).toBe(200);
 	});
 
 	it('rutas inválidas o inexistentes: 404', async () => {

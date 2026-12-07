@@ -1,0 +1,102 @@
+/* Seguimiento de semanas hechas (por ahora solo 2.º grado). Escrito a mano, no lo genera extraer_estilos.ts. */
+
+.plataforma form.semana-hecha {
+	margin: 22px 0 6px;
+	display: flex;
+	justify-content: flex-end;
+}
+.plataforma form.semana-hecha button {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	font: inherit;
+	font-weight: 700;
+	padding: 10px 18px;
+	border-radius: 999px;
+	border: 2px dashed var(--c, #5b8def);
+	background: #fff;
+	color: #303750;
+	cursor: pointer;
+	transition:
+		background 0.15s,
+		transform 0.1s;
+}
+.plataforma form.semana-hecha button:hover {
+	background: #f4f7ff;
+}
+.plataforma form.semana-hecha button:active {
+	transform: scale(0.97);
+}
+.plataforma form.semana-hecha button:focus-visible {
+	outline: 3px solid #ffd43b;
+	outline-offset: 2px;
+}
+.plataforma form.semana-hecha button[aria-pressed='true'] {
+	border-style: solid;
+	border-color: #2f9e44;
+	background: #ebfbee;
+	color: #2b8a3e;
+}
+.plataforma form.semana-hecha button[disabled] {
+	opacity: 0.6;
+	cursor: progress;
+}
+.plataforma form.semana-hecha .caja {
+	font-size: 1.3em;
+	line-height: 1;
+}
+
+/* ✅ junto al título de la semana, solo cuando está hecha */
+.plataforma section.level2 .marca-hecha {
+	display: none;
+	margin-left: 8px;
+	font-size: 0.85em;
+}
+.plataforma section.level2.hecha .marca-hecha {
+	display: inline;
+}
+
+/* Menú lateral: contador y semanas hechas */
+.plataforma #side .avance {
+	margin: 4px 12px 10px;
+	padding: 8px 12px;
+	border-radius: 10px;
+	background: rgba(255, 255, 255, 0.12);
+	color: #fff;
+	font-size: 13px;
+}
+.plataforma #side .nav-s.hecha i {
+	background: #2f9e44;
+	color: transparent;
+	position: relative;
+}
+.plataforma #side .nav-s.hecha i::after {
+	content: '✓';
+	position: absolute;
+	inset: 0;
+	display: grid;
+	place-items: center;
+	color: #fff;
+}
+
+/* Página del grado: avance en cada tarjeta de materia */
+.pgrado .materia .avance {
+	margin: 4px 0 10px;
+	font-size: 14px;
+	font-weight: 700;
+	color: #2b8a3e;
+}
+.pgrado .materia .avance .barra {
+	display: block;
+	height: 8px;
+	margin-bottom: 6px;
+	border-radius: 99px;
+	background: var(--cs, #eee);
+	overflow: hidden;
+}
+.pgrado .materia .avance .barra span {
+	display: block;
+	height: 100%;
+	background: #2f9e44;
+	border-radius: 99px;
+}

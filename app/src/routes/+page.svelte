@@ -7,4 +7,9 @@
 
 <svelte:head><title>Educación Libre</title></svelte:head>
 
-<Portada niveles={data.niveles} totalMaterias={data.totalMaterias} admin={data.admin} />
+<Portada
+	niveles={data.niveles}
+	totalMaterias={data.totalMaterias}
+	admin={data.admin}
+	conectado={data.conectado}
+/>

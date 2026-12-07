@@ -22,6 +22,48 @@
       "when": 1796610447576,
       "tag": "0002_portada",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1796619540307,
+      "tag": "0003_seguimiento",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796659787290,
+      "tag": "0004_datos_personales",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1796663247314,
+      "tag": "0005_registro",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1796665581749,
+      "tag": "0006_auditoria",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1796666896569,
+      "tag": "0007_dos_factores",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1796672294309,
+      "tag": "0008_materias_por_cuenta",
+      "breakpoints": true
     }
   ]
 }

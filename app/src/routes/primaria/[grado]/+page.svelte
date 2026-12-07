@@ -1,6 +1,7 @@
 <!-- Página de un grado de primaria: tarjetas de las materias (como pagina_grado() de generar.py). -->
 <script lang="ts">
 	import '#lib/estilos/grado-primaria.css';
+	import '#lib/estilos/seguimiento.css';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
@@ -36,6 +37,15 @@
 						<div class="ico">{m.icono}</div>
 						<h2>{m.nombre}</h2>
 						<p class="desc">{m.descripcion}</p>
+						{#if data.avance?.[m.id]}
+							{@const av = data.avance[m.id]}
+							<p class="avance" title="Semanas marcadas como hechas">
+								<span class="barra">
+									<span style="width:{(100 * av.hechas) / av.total}%"></span>
+								</span>
+								✅ {av.hechas} de {av.total} semanas
+							</p>
+						{/if}
 						<span class="ir">¡Entrar! →</span>
 					</a>
 				{:else}

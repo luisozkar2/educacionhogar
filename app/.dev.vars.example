@@ -10,7 +10,7 @@ MAILER=consola
 RESEND_API_KEY=
 
 # Usuarios de desarrollo (los crea `npm run db:seed:local`; solo existen en la base local):
-#   admin@local.test    Admin-Local-2026      admin
+#   admin@local.test    Admin-Local-2026      admin  (el panel pide activar la verificación en dos pasos)
 #   docente@local.test  Docente-Local-2026    docente de Historia de 8.º
 #   familia@local.test  Familia-Local-2026    familia con un hijo en 5.º
 #   alumno@local.test   Alumno-Local-2026     alumno de 5.º (hijo de la familia)

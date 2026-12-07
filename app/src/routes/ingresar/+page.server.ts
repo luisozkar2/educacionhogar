@@ -19,8 +19,9 @@ export const actions: Actions = {
 		const recordar = f.get('recordar') === 'on';
 		if (!email || !password)
 			return fail(400, { email, mensaje: 'Escribí tu email y tu contraseña.' });
+		let r: unknown;
 		try {
-			await auth().api.signInEmail({
+			r = await auth().api.signInEmail({
 				body: { email, password, rememberMe: recordar },
 				headers: request.headers
 			});
@@ -29,6 +30,11 @@ export const actions: Actions = {
 			if (mensaje) return fail(400, { email, mensaje });
 			throw e;
 		}
-		redirect(303, destinoSeguro(url.searchParams.get('volver')));
+		const volver = destinoSeguro(url.searchParams.get('volver'));
+		// Con verificación en dos pasos, Better Auth no abre la sesión: deja una cookie de 10 minutos y espera el
+		// código de la app de autenticación.
+		if (r && typeof r === 'object' && 'twoFactorRedirect' in r)
+			redirect(303, `/ingresar/codigo?volver=${encodeURIComponent(volver)}`);
+		redirect(303, volver);
 	}
 };

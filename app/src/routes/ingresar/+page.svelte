@@ -35,6 +35,7 @@
 		<div class="error" class:on={form?.mensaje} role="alert">{form?.mensaje ?? ''}</div>
 	</form>
 	<p class="otra-accion">
-		<a href="/olvide">¿Te olvidaste la contraseña?</a>
+		<a href="/olvide">¿Te olvidaste la contraseña?</a><br />
+		¿No tenés cuenta? <a href="/registrarse">Pedila acá</a>
 	</p>
 </Ingreso>

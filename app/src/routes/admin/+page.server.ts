@@ -6,7 +6,8 @@ export const load: PageServerLoad = async ({ url }) => {
 	const filtro = {
 		texto: url.searchParams.get('q') ?? '',
 		rol: url.searchParams.get('rol') ?? '',
-		estado: (url.searchParams.get('estado') ?? 'activos') as 'activos' | 'baja' | 'todos'
+		estado: (url.searchParams.get('estado') ?? 'activos') as
+			'activos' | 'baja' | 'pendientes' | 'todos'
 	};
 	return { filtro, usuarios: await listarUsuarios(db(), filtro) };
 };

@@ -2,10 +2,13 @@
  * Importación de familias por CSV.
  *
  * Formato (con encabezado; separador coma o punto y coma, como lo exporta Excel en castellano):
- *   familia_email,familia_nombre,alumno_nombre,alumno_email,grado,ciclo
- *   perez@mail.com,Familia Pérez,Juana Pérez,,quinto,2027
+ *   familia_email,familia_nombre,familia_apellido,familia_celular,alumno_nombre,alumno_apellido,alumno_email,grado,ciclo
+ *   perez@mail.com,Marta,Pérez,11 5864-1170,Juana,Pérez,,quinto,2027
  *
  * - Una fila por hijo. La familia se repite en cada fila de sus hijos.
+ * - Obligatorias: familia_email, familia_nombre, alumno_nombre, grado. Las demás se pueden omitir
+ *   (también la columna entera: los CSV con el formato anterior siguen sirviendo).
+ * - familia_celular: con código de área, sin 0 ni 15 (ver normalizarCelular en src/lib/personas.ts).
  * - alumno_email es opcional: si falta, se genera uno en @alumnos.educacionhogar.invalid.
  * - grado: el id del grado (segundo, cuarto, quinto, sexto, septimo, octavo) o su nombre («5.º grado», «5»).
  * - ciclo: año lectivo; si falta, el año en curso.
@@ -13,16 +16,22 @@
  *
  * Paso 1: analizarCsv() arma la vista previa con los errores por fila. Paso 2: el panel graba todo junto.
  */
+import { normalizarCelular } from '../../personas';
 import { emailValido } from './claves';
 
 export const COLUMNAS = [
 	'familia_email',
 	'familia_nombre',
+	'familia_apellido',
+	'familia_celular',
 	'alumno_nombre',
+	'alumno_apellido',
 	'alumno_email',
 	'grado',
 	'ciclo'
 ] as const;
+
+const OBLIGATORIAS = ['familia_email', 'familia_nombre', 'alumno_nombre', 'grado'];
 
 /** Parser de CSV (RFC 4180): comillas dobles, comillas escapadas y saltos de línea dentro de comillas. */
 export function leerCsv(texto: string): string[][] {
@@ -74,7 +83,11 @@ export interface FilaImportada {
 	linea: number; // número de línea en el archivo (1 = encabezado)
 	familiaEmail: string;
 	familiaNombre: string;
+	familiaApellido: string;
+	/** normalizado, o null si no vino */
+	familiaCelular: string | null;
 	alumnoNombre: string;
+	alumnoApellido: string;
 	alumnoEmail: string; // '' = se genera
 	gradoId: string;
 	ciclo: number;
@@ -87,8 +100,8 @@ export interface Analisis {
 	filas: FilaImportada[];
 	/** Errores del archivo entero (encabezado, vacío). */
 	errores: string[];
-	/** Familias nuevas a crear (por email), con su nombre. */
-	familiasNuevas: Map<string, string>;
+	/** Familias nuevas a crear (por email), con sus datos. */
+	familiasNuevas: Map<string, { nombre: string; apellido: string; celular: string | null }>;
 	valido: boolean;
 }
 
@@ -117,14 +130,15 @@ export function analizarCsv(
 		return res;
 	}
 	const encabezado = filas[0].map((c) => c.trim().toLowerCase());
-	const faltan = COLUMNAS.filter(
-		(c) => c !== 'alumno_email' && c !== 'ciclo' && !encabezado.includes(c)
-	);
+	const faltan = OBLIGATORIAS.filter((c) => !encabezado.includes(c));
 	if (faltan.length) {
 		res.errores.push(`Faltan columnas en el encabezado: ${faltan.join(', ')}.`);
 		return res;
 	}
-	const col = (f: string[], nombre: string) => (f[encabezado.indexOf(nombre)] ?? '').trim();
+	const col = (f: string[], nombre: string) => {
+		const i = encabezado.indexOf(nombre);
+		return i < 0 ? '' : (f[i] ?? '').trim();
+	};
 
 	const alumnosEnArchivo = new Map<string, number>();
 	const nombresDeFamilia = new Map<string, string>();
@@ -132,7 +146,10 @@ export function analizarCsv(
 		const errores: string[] = [];
 		const familiaEmail = col(f, 'familia_email').toLowerCase();
 		const familiaNombre = col(f, 'familia_nombre');
+		const familiaApellido = col(f, 'familia_apellido');
+		const celular = normalizarCelular(col(f, 'familia_celular'));
 		const alumnoNombre = col(f, 'alumno_nombre');
+		const alumnoApellido = col(f, 'alumno_apellido');
 		const alumnoEmail = col(f, 'alumno_email').toLowerCase();
 		const gradoTexto = col(f, 'grado');
 		const cicloTexto = col(f, 'ciclo');
@@ -140,6 +157,9 @@ export function analizarCsv(
 		if (!emailValido(familiaEmail)) errores.push('Email de la familia vacío o mal escrito.');
 		if (!familiaNombre) errores.push('Falta el nombre de la familia.');
 		if (!alumnoNombre) errores.push('Falta el nombre del alumno.');
+		if (!celular.ok) errores.push(`Celular de la familia: ${celular.error}`);
+		if ([familiaNombre, familiaApellido, alumnoNombre, alumnoApellido].some((x) => x.length > 80))
+			errores.push('Algún nombre o apellido es demasiado largo (más de 80 letras).');
 		if (alumnoEmail && !emailValido(alumnoEmail)) errores.push('Email del alumno mal escrito.');
 		if (alumnoEmail && alumnoEmail === familiaEmail)
 			errores.push('El alumno no puede tener el mismo email que la familia.');
@@ -172,7 +192,10 @@ export function analizarCsv(
 			linea: i + 2,
 			familiaEmail,
 			familiaNombre,
+			familiaApellido,
+			familiaCelular: celular.ok ? celular.valor : null,
 			alumnoNombre,
+			alumnoApellido,
 			alumnoEmail,
 			gradoId: gradoId ?? '',
 			ciclo,
@@ -183,7 +206,11 @@ export function analizarCsv(
 
 	for (const f of res.filas)
 		if (!f.familiaExistente && !res.familiasNuevas.has(f.familiaEmail))
-			res.familiasNuevas.set(f.familiaEmail, f.familiaNombre);
+			res.familiasNuevas.set(f.familiaEmail, {
+				nombre: f.familiaNombre,
+				apellido: f.familiaApellido,
+				celular: f.familiaCelular
+			});
 	res.valido = res.filas.every((f) => !f.errores.length);
 	return res;
 }
@@ -192,7 +219,11 @@ export function analizarCsv(
 export function csvDeClaves(
 	filas: { nombre: string; email: string; rol: string; clave: string }[]
 ): string {
-	const celda = (s: string) => (/[",;\n]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s);
+	const celda = (valor: string) => {
+		// Una celda que empieza con = + - @ (o tab/retorno) es una fórmula para Excel: se le antepone «'».
+		const s = /^[=+\-@\t\r]/.test(valor) ? `'${valor}` : valor;
+		return /[",;\n]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s;
+	};
 	return [
 		'nombre,email,rol,clave',
 		...filas.map((f) => [f.nombre, f.email, f.rol, f.clave].map(celda).join(','))

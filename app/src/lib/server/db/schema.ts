@@ -353,7 +353,20 @@ export type Rol = (typeof ROLES)[number];
 
 export const user = sqliteTable('user', {
 	id: text('id').primaryKey(),
+	/** Nombre de pila (Better Auth lo usa en los mails). El nombre completo es name + apellido. */
 	name: text('name').notNull(),
+	apellido: text('apellido'),
+	/** Normalizado para WhatsApp: solo dígitos con código de país (549 + área + número). Ver src/lib/personas.ts. */
+	celular: text('celular'),
+	/**
+	 * 'pendiente': se registró sola en /registrarse y espera que un admin la apruebe (no puede ingresar).
+	 * 'activa': aprobada o creada por un admin. Deshabilitar una cuenta es aparte: banned (plugin admin).
+	 */
+	estado: text('estado', { enum: ['pendiente', 'activa'] })
+		.notNull()
+		.default('activa'),
+	/** Lo que escribió la persona al registrarse (hijos, grados…), para el admin. */
+	mensajeRegistro: text('mensaje_registro'),
 	email: text('email').notNull().unique(),
 	emailVerified: integer('email_verified', { mode: 'boolean' }).notNull().default(false),
 	image: text('image'),
@@ -362,8 +375,30 @@ export const user = sqliteTable('user', {
 	role: text('role').default('familia'),
 	banned: integer('banned', { mode: 'boolean' }).default(false),
 	banReason: text('ban_reason'),
-	banExpires: fecha('ban_expires')
+	banExpires: fecha('ban_expires'),
+	/** Verificación en dos pasos (plugin twoFactor): obligatoria para entrar al panel de administración. */
+	twoFactorEnabled: integer('two_factor_enabled', { mode: 'boolean' }).default(false)
 });
+
+/**
+ * Secreto de la app de autenticación (cifrado con BETTER_AUTH_SECRET) y códigos de respaldo (cifrados) de
+ * cada cuenta con verificación en dos pasos. Lo maneja el plugin twoFactor de Better Auth.
+ */
+export const twoFactor = sqliteTable(
+	'two_factor',
+	{
+		id: text('id').primaryKey(),
+		secret: text('secret').notNull(),
+		backupCodes: text('backup_codes').notNull(),
+		userId: text('user_id')
+			.notNull()
+			.references(() => user.id, { onDelete: 'cascade' }),
+		verified: integer('verified', { mode: 'boolean' }).default(true),
+		failedVerificationCount: integer('failed_verification_count').default(0),
+		lockedUntil: fecha('locked_until')
+	},
+	(t) => [index('two_factor_user').on(t.userId), index('two_factor_secret').on(t.secret)]
+);
 
 export const session = sqliteTable(
 	'session',
@@ -450,6 +485,10 @@ export const alumnoGrado = sqliteTable(
 	(t) => [primaryKey({ columns: [t.alumnoId, t.cicloLectivo] })]
 );
 
+/**
+ * Materias que puede ver una cuenta de docente, familia o alumno (ver src/lib/server/acceso.ts).
+ * El nombre (docente_materia, docente_id) es histórico: al principio solo los docentes tenían materias.
+ */
 export const docenteMateria = sqliteTable(
 	'docente_materia',
 	{
@@ -461,4 +500,46 @@ export const docenteMateria = sqliteTable(
 			.references(() => materia.id, { onDelete: 'cascade' })
 	},
 	(t) => [primaryKey({ columns: [t.docenteId, t.materiaId] })]
+);
+
+/**
+ * Seguimiento: semanas que una cuenta marcó como hechas (por ahora solo en los grados de
+ * GRADOS_CON_SEGUIMIENTO, ver src/lib/server/seguimiento.ts). Es por cuenta, no por alumno.
+ * semana_id es el id legible de la semana (`segundo/lengua/s3`).
+ */
+export const semanaHecha = sqliteTable(
+	'semana_hecha',
+	{
+		usuarioId: text('usuario_id')
+			.notNull()
+			.references(() => user.id, { onDelete: 'cascade' }),
+		// Sin clave foránea a semana a propósito: el seed borra y vuelve a insertar las semanas de cada
+		// grado (con los mismos ids), y una cascada borraría el progreso de las familias en cada recarga.
+		semanaId: text('semana_id').notNull(),
+		hechaEn: integer('hecha_en', { mode: 'timestamp_ms' }).notNull().default(ahora)
+	},
+	(t) => [primaryKey({ columns: [t.usuarioId, t.semanaId] })]
+);
+
+// ───────────────────────────────────────────── auditoría
+
+/**
+ * Registro de lo que se hace en el panel de administración (quién, qué acción, sobre qué cuenta, cuándo).
+ * Sin claves foráneas a propósito: el registro tiene que sobrevivir aunque se borre la cuenta.
+ * Nunca guarda contraseñas (ver src/lib/server/auditoria.ts).
+ */
+export const auditoria = sqliteTable(
+	'auditoria',
+	{
+		id: integer('id').primaryKey({ autoIncrement: true }),
+		fecha: integer('fecha', { mode: 'timestamp_ms' }).notNull().default(ahora),
+		actorId: text('actor_id'),
+		actorEmail: text('actor_email'),
+		accion: text('accion').notNull(),
+		objetivo: text('objetivo'),
+		detalle: text('detalle'),
+		resultado: integer('resultado').notNull(),
+		ip: text('ip')
+	},
+	(t) => [index('auditoria_fecha').on(t.fecha)]
 );

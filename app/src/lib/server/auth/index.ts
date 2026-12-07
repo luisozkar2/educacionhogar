@@ -8,12 +8,18 @@ import { sveltekitCookies } from 'better-auth/svelte-kit';
 import { db } from '../db';
 import { crearMailer } from '../mail';
 import { crearAuth, type Auth } from './crear';
+import { esProduccion, problemaDelSecreto } from './secreto';
 
 let instancia: Auth | undefined;
 
 export function auth(): Auth {
-	if (!env.BETTER_AUTH_SECRET)
-		throw new Error('Falta BETTER_AUTH_SECRET (copiá .dev.vars.example a .dev.vars)');
+	if (!instancia) {
+		const problema = problemaDelSecreto(env.BETTER_AUTH_SECRET);
+		if (problema && (esProduccion(env.BETTER_AUTH_URL) || !env.BETTER_AUTH_SECRET))
+			throw new Error(`${problema} Generá uno con: openssl rand -base64 32`);
+		if (problema)
+			console.warn(`⚠️  ${problema} Sirve para desarrollo; en producción la app no arranca.`);
+	}
 	return (instancia ??= crearAuth({
 		db: db(),
 		secreto: env.BETTER_AUTH_SECRET,

@@ -1,0 +1,46 @@
+# Ambiente de pruebas en Docker. Ver docker/LEEME.md.
+#   docker compose up --build            → app en http://localhost:8787
+#   docker compose run --rm tests        → check, lint, test y build
+name: educacionhogar
+
+services:
+  app:
+    build:
+      context: .
+      target: app
+    ports:
+      - '127.0.0.1:${PUERTO:-8787}:8787'
+    environment:
+      # Tiene que ser la dirección con la que se entra desde el navegador (Better Auth valida el origen).
+      BETTER_AUTH_URL: http://localhost:${PUERTO:-8787}
+      RESEMBRAR: ${RESEMBRAR:-0}
+      CARGAR_ARCHIVOS: ${CARGAR_ARCHIVOS:-1}
+    volumes:
+      - estado:/app/.wrangler
+      # Solo lectura: de acá salen los PDF, fotos y video para el R2 local. Nada se escribe en planificaciones/.
+      - ../planificaciones:/planificaciones:ro
+    healthcheck:
+      test:
+        [
+          'CMD',
+          'node',
+          '-e',
+          "fetch('http://localhost:8787/ingresar').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 15m
+
+  tests:
+    profiles: [tests]
+    build:
+      context: .
+      target: base
+    command: ['bash', 'docker/verificar.sh']
+    volumes:
+      # Los tests de importadores comparan contra el sitio publicado.
+      - ../planificaciones:/planificaciones:ro
+
+volumes:
+  estado:

@@ -1,4 +1,4 @@
-familia_email,familia_nombre,alumno_nombre,alumno_email,grado,ciclo
-lopez@ejemplo.com,Familia López,Ana López,,quinto,2027
-lopez@ejemplo.com,Familia López,Beto López,beto.lopez@ejemplo.com,octavo,2027
-garcia@ejemplo.com,Familia García,Carla García,,2.º grado,2027
+familia_email,familia_nombre,familia_apellido,familia_celular,alumno_nombre,alumno_apellido,alumno_email,grado,ciclo
+lopez@ejemplo.com,Laura,López,11 5864-1170,Ana,López,,quinto,2027
+lopez@ejemplo.com,Laura,López,11 5864-1170,Beto,López,beto.lopez@ejemplo.com,octavo,2027
+garcia@ejemplo.com,Pablo,García,+54 9 351 412-3456,Carla,García,,2.º grado,2027

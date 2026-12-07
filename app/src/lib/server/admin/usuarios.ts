@@ -4,8 +4,22 @@
  * transacción: una importación de CSV queda entera o no queda. Rol, baja y contraseña de cuentas existentes
  * pasan por Better Auth (que además cierra las sesiones al dar de baja).
  */
-import { and, asc, desc, eq, inArray, isNull, like, or, type SQL } from 'drizzle-orm';
+import {
+	and,
+	asc,
+	count,
+	desc,
+	eq,
+	inArray,
+	isNull,
+	like,
+	ne,
+	or,
+	sql,
+	type SQL
+} from 'drizzle-orm';
 import type { BatchItem } from 'drizzle-orm/batch';
+import { nombreCompleto } from '../../personas';
 import { hashear } from '../auth/hash';
 import type { Db } from '../db/cliente';
 import * as t from '../db/schema';
@@ -15,15 +29,19 @@ export type Rol = t.Rol;
 export interface FiltroUsuarios {
 	texto?: string;
 	rol?: string;
-	estado?: 'activos' | 'baja' | 'todos';
+	/** activos: habilitados y aprobados; baja: deshabilitados; pendientes: solicitudes sin aprobar */
+	estado?: 'activos' | 'baja' | 'pendientes' | 'todos';
 }
 
 export interface UsuarioListado {
 	id: string;
 	name: string;
+	apellido: string | null;
+	celular: string | null;
 	email: string;
 	role: string;
 	banned: boolean;
+	estado: 'pendiente' | 'activa';
 	createdAt: Date;
 	/** Texto corto con los vínculos: «5.º grado (2026)», «hijos: Juana, Tomás», «octavo/historia». */
 	vinculos: string[];
@@ -33,43 +51,56 @@ export async function listarUsuarios(db: Db, f: FiltroUsuarios = {}): Promise<Us
 	const condiciones: SQL[] = [];
 	if (f.texto) {
 		const q = `%${f.texto.trim().toLowerCase()}%`;
-		condiciones.push(or(like(t.user.email, q), like(t.user.name, q))!);
+		const por: SQL[] = [like(t.user.email, q), like(t.user.name, q), like(t.user.apellido, q)];
+		// el celular se guarda solo con dígitos: «11 5864-1170» encuentra 5491158641170
+		const digitos = f.texto.replace(/\D/g, '');
+		if (digitos.length >= 4) por.push(like(t.user.celular, `%${digitos}%`));
+		condiciones.push(or(...por)!);
 	}
 	if (f.rol && (t.ROLES as readonly string[]).includes(f.rol))
 		condiciones.push(eq(t.user.role, f.rol));
+	const habilitada = or(eq(t.user.banned, false), isNull(t.user.banned))!;
 	if (f.estado === 'baja') condiciones.push(eq(t.user.banned, true));
-	else if (f.estado !== 'todos')
-		condiciones.push(or(eq(t.user.banned, false), isNull(t.user.banned))!);
+	else if (f.estado === 'pendientes') condiciones.push(eq(t.user.estado, 'pendiente'));
+	else if (f.estado !== 'todos') condiciones.push(habilitada, eq(t.user.estado, 'activa'));
 
 	const usuarios = await db
 		.select({
 			id: t.user.id,
 			name: t.user.name,
+			apellido: t.user.apellido,
+			celular: t.user.celular,
 			email: t.user.email,
 			role: t.user.role,
 			banned: t.user.banned,
+			estado: t.user.estado,
 			createdAt: t.user.createdAt
 		})
 		.from(t.user)
 		.where(condiciones.length ? and(...condiciones) : undefined)
-		.orderBy(asc(t.user.name))
+		.orderBy(sql`lower(coalesce(${t.user.apellido}, ${t.user.name}))`, asc(t.user.name))
 		.limit(500);
 	const ids = usuarios.map((u) => u.id);
 	if (!ids.length) return [];
 
-	const [grados, hijos, materias, nombresGrado] = await Promise.all([
+	const [grados, hijos, materias, nombresGrado, [{ totalMaterias }]] = await Promise.all([
 		db
 			.select()
 			.from(t.alumnoGrado)
 			.where(inArray(t.alumnoGrado.alumnoId, ids))
 			.orderBy(desc(t.alumnoGrado.cicloLectivo)),
 		db
-			.select({ familiaId: t.familiaAlumno.familiaId, nombre: t.user.name })
+			.select({
+				familiaId: t.familiaAlumno.familiaId,
+				name: t.user.name,
+				apellido: t.user.apellido
+			})
 			.from(t.familiaAlumno)
 			.innerJoin(t.user, eq(t.user.id, t.familiaAlumno.alumnoId))
 			.where(inArray(t.familiaAlumno.familiaId, ids)),
 		db.select().from(t.docenteMateria).where(inArray(t.docenteMateria.docenteId, ids)),
-		db.select({ id: t.grado.id, nombre: t.grado.nombre }).from(t.grado)
+		db.select({ id: t.grado.id, nombre: t.grado.nombre }).from(t.grado),
+		db.select({ totalMaterias: count() }).from(t.materia)
 	]);
 	const nombreGrado = new Map(nombresGrado.map((g) => [g.id, g.nombre]));
 
@@ -77,10 +108,10 @@ export async function listarUsuarios(db: Db, f: FiltroUsuarios = {}): Promise<Us
 		const v: string[] = [];
 		const g = grados.find((x) => x.alumnoId === u.id); // el más reciente
 		if (g) v.push(`${nombreGrado.get(g.gradoId) ?? g.gradoId} (${g.cicloLectivo})`);
-		const h = hijos.filter((x) => x.familiaId === u.id).map((x) => x.nombre);
+		const h = hijos.filter((x) => x.familiaId === u.id).map((x) => nombreCompleto(x));
 		if (h.length) v.push(`hijos: ${h.join(', ')}`);
 		const m = materias.filter((x) => x.docenteId === u.id).map((x) => x.materiaId);
-		if (m.length) v.push(m.join(', '));
+		if (m.length) v.push(resumenMaterias(m, totalMaterias));
 		return {
 			...u,
 			role: u.role ?? 'familia',
@@ -88,6 +119,13 @@ export async function listarUsuarios(db: Db, f: FiltroUsuarios = {}): Promise<Us
 			vinculos: v
 		};
 	});
+}
+
+/** «todas las materias», o la lista si son pocas, o cuántas. */
+export function resumenMaterias(materias: string[], total: number): string {
+	if (total > 0 && materias.length >= total) return 'todas las materias';
+	if (materias.length <= 3) return materias.join(', ');
+	return `${materias.length} materias`;
 }
 
 export async function cargarUsuario(db: Db, id: string) {
@@ -100,12 +138,12 @@ export async function cargarUsuario(db: Db, id: string) {
 			.where(eq(t.alumnoGrado.alumnoId, id))
 			.orderBy(desc(t.alumnoGrado.cicloLectivo)),
 		db
-			.select({ id: t.user.id, name: t.user.name, email: t.user.email })
+			.select({ id: t.user.id, name: t.user.name, apellido: t.user.apellido, email: t.user.email })
 			.from(t.familiaAlumno)
 			.innerJoin(t.user, eq(t.user.id, t.familiaAlumno.alumnoId))
 			.where(eq(t.familiaAlumno.familiaId, id)),
 		db
-			.select({ id: t.user.id, name: t.user.name, email: t.user.email })
+			.select({ id: t.user.id, name: t.user.name, apellido: t.user.apellido, email: t.user.email })
 			.from(t.familiaAlumno)
 			.innerJoin(t.user, eq(t.user.id, t.familiaAlumno.familiaId))
 			.where(eq(t.familiaAlumno.alumnoId, id)),
@@ -136,16 +174,25 @@ export async function buscarPorEmails(db: Db, emails: string[]) {
 
 export interface Alta {
 	id?: string;
+	/** nombre de pila */
 	nombre: string;
+	apellido?: string | null;
+	/** ya normalizado con normalizarCelular() */
+	celular?: string | null;
 	email: string;
 	rol: Rol;
 	clave: string;
+	/** 'pendiente' para las que se piden en /registrarse; por defecto 'activa' */
+	estado?: 'pendiente' | 'activa';
+	mensajeRegistro?: string | null;
 }
 
 export interface Vinculo {
 	familia?: { familiaId: string; alumnoId: string };
 	grado?: { alumnoId: string; gradoId: string; ciclo: number };
 	materia?: { docenteId: string; materiaId: string };
+	/** id de una cuenta a la que se le marcan todas las materias del catálogo (una sola sentencia) */
+	todasLasMaterias?: string;
 }
 
 /** Sentencias de un alta (user + account con la contraseña hasheada). */
@@ -155,9 +202,13 @@ async function sentenciasDeAlta(db: Db, a: Alta & { id: string }) {
 		db.insert(t.user).values({
 			id: a.id,
 			name: a.nombre,
+			apellido: a.apellido || null,
+			celular: a.celular || null,
 			email: a.email.toLowerCase(),
 			emailVerified: false,
 			role: a.rol,
+			estado: a.estado ?? 'activa',
+			mensajeRegistro: a.mensajeRegistro || null,
 			banned: false,
 			createdAt: ahora,
 			updatedAt: ahora
@@ -192,6 +243,22 @@ function sentenciasDeVinculo(db: Db, v: Vinculo) {
 				})
 		);
 	if (v.materia) s.push(db.insert(t.docenteMateria).values(v.materia).onConflictDoNothing());
+	if (v.todasLasMaterias)
+		s.push(
+			db
+				.insert(t.docenteMateria)
+				.select(
+					db
+						.select({
+							docenteId: sql<string>`${v.todasLasMaterias}`.as('docente_id'),
+							materiaId: t.materia.id
+						})
+						.from(t.materia)
+						// SQLite necesita un WHERE para distinguir el ON CONFLICT del INSERT de un JOIN … ON
+						.where(sql`true`)
+				)
+				.onConflictDoNothing()
+		);
 	return s;
 }
 
@@ -211,8 +278,8 @@ export async function crearUsuarios(
 
 // ───────────────────────────────────────────── vínculos de cuentas existentes
 
-export async function vincular(db: Db, v: Vinculo) {
-	const s = sentenciasDeVinculo(db, v);
+export async function vincular(db: Db, ...vinculos: Vinculo[]) {
+	const s = vinculos.flatMap((v) => sentenciasDeVinculo(db, v));
 	if (s.length) await db.batch(s as [BatchItem<'sqlite'>, ...BatchItem<'sqlite'>[]]);
 }
 
@@ -228,7 +295,23 @@ export async function quitarGrado(db: Db, alumnoId: string, ciclo: number) {
 		.where(and(eq(t.alumnoGrado.alumnoId, alumnoId), eq(t.alumnoGrado.cicloLectivo, ciclo)));
 }
 
-/** Reemplaza las materias de un docente. */
+/** Roles que tienen materias marcadas (el admin ve todo). */
+export const ROLES_CON_MATERIAS: readonly string[] = ['docente', 'familia', 'alumno'];
+
+/**
+ * Marca todas las materias del catálogo en la cuenta, sin quitar nada (al aprobarla o habilitarla).
+ * No hace nada con los admins ni con roles sin materias.
+ */
+export async function darTodasLasMaterias(
+	db: Db,
+	usuarioId: string,
+	rol: string | null | undefined
+) {
+	if (!rol || !ROLES_CON_MATERIAS.includes(rol)) return;
+	await vincular(db, { todasLasMaterias: usuarioId });
+}
+
+/** Reemplaza las materias de una cuenta. */
 export async function fijarMaterias(db: Db, docenteId: string, materias: string[]) {
 	await db.batch([
 		db.delete(t.docenteMateria).where(eq(t.docenteMateria.docenteId, docenteId)),
@@ -238,6 +321,49 @@ export async function fijarMaterias(db: Db, docenteId: string, materias: string[
 	]);
 }
 
-export async function renombrar(db: Db, id: string, nombre: string) {
-	await db.update(t.user).set({ name: nombre, updatedAt: new Date() }).where(eq(t.user.id, id));
+export interface DatosPersonales {
+	nombre: string;
+	apellido: string | null;
+	/** ya normalizado con normalizarCelular() */
+	celular: string | null;
+	/** solo lo cambia el admin; undefined = no se toca */
+	email?: string;
+}
+
+/** Actualiza nombre, apellido, celular (y email, si viene). Devuelve false si el email ya es de otra cuenta. */
+export async function actualizarDatos(db: Db, id: string, d: DatosPersonales): Promise<boolean> {
+	const email = d.email?.trim().toLowerCase();
+	if (email) {
+		const [otra] = await db
+			.select({ id: t.user.id })
+			.from(t.user)
+			.where(and(eq(t.user.email, email), ne(t.user.id, id)));
+		if (otra) return false;
+	}
+	await db
+		.update(t.user)
+		.set({
+			name: d.nombre,
+			apellido: d.apellido || null,
+			celular: d.celular || null,
+			...(email ? { email } : {}),
+			updatedAt: new Date()
+		})
+		.where(eq(t.user.id, id));
+	return true;
+}
+
+/**
+ * Quita la verificación en dos pasos de una cuenta (perdió el celular y los códigos de respaldo) y cierra sus
+ * sesiones. Si es admin, al volver a ingresar el panel le pide activarla otra vez.
+ */
+export async function quitarDosPasos(db: Db, id: string): Promise<void> {
+	await db.batch([
+		db.delete(t.twoFactor).where(eq(t.twoFactor.userId, id)),
+		db.delete(t.session).where(eq(t.session.userId, id)),
+		db
+			.update(t.user)
+			.set({ twoFactorEnabled: false, updatedAt: new Date() })
+			.where(eq(t.user.id, id))
+	]);
 }

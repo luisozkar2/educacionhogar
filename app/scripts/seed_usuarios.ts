@@ -11,6 +11,9 @@ import { archivoSql, upsert } from './lib/sql';
 export interface UsuarioDev {
 	id: string;
 	nombre: string;
+	apellido: string;
+	/** normalizado (549 + área + número) */
+	celular: string | null;
 	email: string;
 	clave: string;
 	rol: 'admin' | 'docente' | 'familia' | 'alumno';
@@ -20,35 +23,45 @@ export interface UsuarioDev {
 export const USUARIOS_DEV: UsuarioDev[] = [
 	{
 		id: 'dev-admin',
-		nombre: 'Admin local',
+		nombre: 'Admin',
+		apellido: 'Local',
+		celular: null,
 		email: 'admin@local.test',
 		clave: 'Admin-Local-2026',
 		rol: 'admin'
 	},
 	{
 		id: 'dev-docente',
-		nombre: 'Docente de Historia',
+		nombre: 'Laura',
+		apellido: 'Gómez',
+		celular: '5491100000002',
 		email: 'docente@local.test',
 		clave: 'Docente-Local-2026',
 		rol: 'docente'
 	},
 	{
 		id: 'dev-familia',
-		nombre: 'Familia Pérez',
+		nombre: 'Marta',
+		apellido: 'Pérez',
+		celular: '5491100000001',
 		email: 'familia@local.test',
 		clave: 'Familia-Local-2026',
 		rol: 'familia'
 	},
 	{
 		id: 'dev-alumno',
-		nombre: 'Juana Pérez',
+		nombre: 'Juana',
+		apellido: 'Pérez',
+		celular: null,
 		email: 'alumno@local.test',
 		clave: 'Alumno-Local-2026',
 		rol: 'alumno'
 	},
 	{
 		id: 'dev-baja',
-		nombre: 'Familia dada de baja',
+		nombre: 'Cuenta',
+		apellido: 'Dada de baja',
+		celular: null,
 		email: 'baja@local.test',
 		clave: 'Baja-Local-2026',
 		rol: 'familia',
@@ -66,6 +79,8 @@ export async function sqlUsuariosDev(): Promise<string> {
 			upsert('user', {
 				id: u.id,
 				name: u.nombre,
+				apellido: u.apellido,
+				celular: u.celular,
 				email: u.email,
 				email_verified: true,
 				role: u.rol,
@@ -101,6 +116,11 @@ export async function sqlUsuariosDev(): Promise<string> {
 			'alumno_grado',
 			{ alumno_id: 'dev-alumno', grado_id: 'quinto', ciclo_lectivo: CICLO_DEV },
 			['alumno_id', 'ciclo_lectivo']
+		),
+		// la familia y el alumno de prueba ven las materias de 5.º (lo que se ve sale de docente_materia)
+		...['dev-familia', 'dev-alumno'].map(
+			(id) =>
+				`INSERT OR IGNORE INTO docente_materia (docente_id, materia_id) SELECT '${id}', id FROM materia WHERE grado_id = 'quinto';`
 		)
 	);
 	return archivoSql('Usuarios de desarrollo (solo base local)', s);

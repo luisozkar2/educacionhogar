@@ -3,8 +3,9 @@
  * cuando todavía no hay nadie que pueda entrar a /admin). La contraseña se muestra una sola vez.
  *
  * Uso (desde app/):
- *   npm run crear:admin -- --email vos@ejemplo.com --nombre "Tu nombre"            # base local
- *   npm run crear:admin -- --email vos@ejemplo.com --nombre "Tu nombre" --remoto   # D1 de producción
+ *   npm run crear:admin -- --email vos@ejemplo.com --nombre "Tu nombre" --apellido "Tu apellido"
+ *   npm run crear:admin -- --email vos@ejemplo.com --nombre "Tu nombre" --apellido "…" --remoto   # producción
+ * Opcional: --celular "11 5864-1170".
  *
  * Con --remoto lo corre el administrador con wrangler logueado; la CI no lo usa.
  */
@@ -13,6 +14,7 @@ import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { emailValido, generarClave } from '../src/lib/server/admin/claves';
+import { normalizarCelular } from '../src/lib/personas';
 import { hashear } from '../src/lib/server/auth/hash';
 import { archivoSql, insertar } from './lib/sql';
 
@@ -20,10 +22,15 @@ const args = process.argv.slice(2);
 const opcion = (n: string) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
 const email = opcion('--email')?.trim().toLowerCase();
 const nombre = opcion('--nombre')?.trim();
+const apellido = opcion('--apellido')?.trim() || null;
+const celular = normalizarCelular(opcion('--celular') ?? '');
 const remoto = args.includes('--remoto');
 
-if (!email || !emailValido(email) || !nombre) {
-	console.error('Uso: npm run crear:admin -- --email <email> --nombre "<nombre>" [--remoto]');
+if (!email || !emailValido(email) || !nombre || !celular.ok) {
+	if (!celular.ok) console.error(celular.error);
+	console.error(
+		'Uso: npm run crear:admin -- --email <email> --nombre "<nombre>" [--apellido "<apellido>"] [--celular "<celular>"] [--remoto]'
+	);
 	process.exit(2);
 }
 
@@ -34,6 +41,8 @@ const sql = archivoSql(`Cuenta de administrador ${email}`, [
 	insertar('user', {
 		id,
 		name: nombre,
+		apellido,
+		celular: celular.valor,
 		email,
 		email_verified: true,
 		role: 'admin',

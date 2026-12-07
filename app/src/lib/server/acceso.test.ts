@@ -10,13 +10,15 @@ import {
 	type Alcance
 } from './acceso';
 
-const admin = calcularAlcance('admin', { grados: [], materias: [] });
-const docente = calcularAlcance('docente', { grados: [], materias: ['octavo/historia'] });
-const familia5 = calcularAlcance('familia', { grados: ['quinto'], materias: [] });
-const familia5y8 = calcularAlcance('familia', { grados: ['quinto', 'octavo'], materias: [] });
-const alumno5 = calcularAlcance('alumno', { grados: ['quinto'], materias: [] });
-const sinHijos = calcularAlcance('familia', { grados: [], materias: [] });
-const rolRaro = calcularAlcance('otro', { grados: ['quinto'], materias: ['octavo/historia'] });
+const QUINTO = ['quinto/lengua', 'quinto/matematica', 'quinto/ingles'];
+const admin = calcularAlcance('admin', { materias: [] });
+const docente = calcularAlcance('docente', { materias: ['octavo/historia'] });
+const familia5 = calcularAlcance('familia', { materias: QUINTO });
+const familia5y8 = calcularAlcance('familia', { materias: [...QUINTO, 'octavo/historia'] });
+const alumno5 = calcularAlcance('alumno', { materias: QUINTO });
+const alumnoSinIngles = calcularAlcance('alumno', { materias: ['quinto/lengua'] });
+const sinMaterias = calcularAlcance('familia', { materias: [] });
+const rolRaro = calcularAlcance('otro', { materias: ['octavo/historia'] });
 
 describe('alcance por rol', () => {
 	const casos: [string, Alcance, string, string, boolean, boolean][] = [
@@ -26,13 +28,14 @@ describe('alcance por rol', () => {
 		['docente de Historia 8.º', docente, 'octavo', 'historia', true, true],
 		['docente de Historia 8.º', docente, 'octavo', 'lengua', true, false],
 		['docente de Historia 8.º', docente, 'quinto', 'sociales', false, false],
-		['familia con hijo en 5.º', familia5, 'quinto', 'lengua', true, true],
-		['familia con hijo en 5.º', familia5, 'octavo', 'historia', false, false],
-		['familia con hijo en 5.º', familia5, 'sexto', 'lengua', false, false],
-		['familia con hijos en 5.º y 8.º', familia5y8, 'octavo', 'historia', true, true],
-		['alumno de 5.º', alumno5, 'quinto', 'ingles', true, true],
-		['alumno de 5.º', alumno5, 'octavo', 'ingles', false, false],
-		['familia sin hijos cargados', sinHijos, 'quinto', 'lengua', false, false],
+		['familia con materias de 5.º', familia5, 'quinto', 'lengua', true, true],
+		['familia con materias de 5.º', familia5, 'octavo', 'historia', false, false],
+		['familia con materias de 5.º', familia5, 'sexto', 'lengua', false, false],
+		['familia con materias de 5.º y 8.º', familia5y8, 'octavo', 'historia', true, true],
+		['alumno con materias de 5.º', alumno5, 'quinto', 'ingles', true, true],
+		['alumno con materias de 5.º', alumno5, 'octavo', 'ingles', false, false],
+		['alumno al que le quitaron Inglés', alumnoSinIngles, 'quinto', 'ingles', true, false],
+		['familia sin materias', sinMaterias, 'quinto', 'lengua', false, false],
 		['rol desconocido', rolRaro, 'quinto', 'lengua', false, false]
 	];
 	it.each(casos)('%s · %s/%s', (_n, a, grado, materia, verGrado, verMateria) => {
@@ -108,7 +111,7 @@ describe('acceso a archivos', () => {
 	});
 
 	it('recursos (video, fotos de tutoras) con cualquier sesión, salvo rutas inválidas', () => {
-		expect(puedeVerArchivo(sinHijos, 'recursos/video/Como_usar_la_plataforma.mp4')).toBe(true);
+		expect(puedeVerArchivo(sinMaterias, 'recursos/video/Como_usar_la_plataforma.mp4')).toBe(true);
 		expect(puedeVerArchivo(admin, 'recursos/../wrangler.jsonc')).toBe(false);
 	});
 });

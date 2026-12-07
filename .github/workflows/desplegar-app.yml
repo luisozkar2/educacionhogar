@@ -14,6 +14,10 @@ on:
         description: "Aplicar las migraciones de D1 antes de desplegar"
         type: boolean
         default: true
+      copia:
+        description: "Solo bajar una copia de la base (no despliega)"
+        type: boolean
+        default: false
 
 concurrency:
   group: desplegar-app
@@ -23,8 +27,36 @@ permissions:
   contents: read
 
 jobs:
+  # Copia de la base remota como artefacto privado de la corrida (se guarda 30 días). Además de esto, D1 guarda
+  # 30 días de historial («Time Travel»): ver «Copias y recuperación» en app/MIGRACION.md.
+  copia:
+    if: github.ref == 'refs/heads/mig_nuevo_stack' && inputs.copia
+    runs-on: ubuntu-latest
+    environment: produccion
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Exportar la D1 remota
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: app
+          command: d1 export DB --remote --output copia-educacionhogar.sql
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: copia-educacionhogar-${{ github.run_number }}
+          path: app/copia-educacionhogar.sql
+          retention-days: 30
+
   desplegar:
-    if: github.ref == 'refs/heads/mig_nuevo_stack'
+    if: github.ref == 'refs/heads/mig_nuevo_stack' && !inputs.copia
+    # Environment de GitHub «produccion»: configurarlo con aprobación manual (Settings → Environments).
+    environment: produccion
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -40,6 +72,10 @@ jobs:
 
       - name: Instalar dependencias
         run: npm ci
+
+      # Frena el despliegue si una dependencia que llega al Worker tiene una vulnerabilidad alta o crítica.
+      - name: Auditoría de dependencias
+        run: npm audit --omit=dev --audit-level=high
 
       # `npm run check` compara los tipos de wrangler con las variables de .dev.vars;
       # en la CI alcanza con el ejemplo (no tiene secretos reales).

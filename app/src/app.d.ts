@@ -9,7 +9,16 @@ declare global {
 		}
 		interface Locals {
 			/** Usuario con sesión, o null en las páginas públicas (/ingresar, /olvide, /restablecer). */
-			usuario: { id: string; name: string; email: string; role: string } | null;
+			usuario: {
+				id: string;
+				/** nombre de pila; el completo es nombreCompleto() de #lib/personas.ts */
+				name: string;
+				apellido: string | null;
+				email: string;
+				role: string;
+				/** verificación en dos pasos activada (obligatoria para usar el panel de administración) */
+				dosFactores: boolean;
+			} | null;
 			/** Qué grados y materias puede ver; null sin sesión. */
 			alcance: Alcance | null;
 		}

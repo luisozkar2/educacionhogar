@@ -30,7 +30,7 @@ npm run r2:seed:local                 # copia PDF, fotos y video de ../planifica
 npm run dev                           # http://localhost:5173
 ```
 
-Usuarios de prueba: ver `.dev.vars.example` (admin, docente de Historia de 8.º, familia con un hijo en 5.º, alumno de 5.º y una cuenta dada de baja). Los mails (reseteo de contraseña) se imprimen en la terminal de `npm run dev`.
+Usuarios de prueba: ver `.dev.vars.example` (admin, docente de Historia de 8.º, familia con un hijo en 5.º, alumno de 5.º y una cuenta deshabilitada). Para probar el registro, pedí una cuenta en `/registrarse` y aprobala desde `/admin/solicitudes`. El panel `/admin` exige la verificación en dos pasos: la primera vez que entres como admin te pide activarla en «Mi cuenta» con una app de autenticación del celular (queda guardada mientras no se vuelva a crear la base local). Si la perdés: `npm run admin:quitar-dos-pasos -- --email admin@local.test`. Los mails (reseteo de contraseña) se imprimen en la terminal de `npm run dev`.
 
 Panel de administración: `/admin` con el usuario admin (alta de cuentas, vínculos, bajas, importar familias por CSV con el ejemplo `seed/ejemplo_familias.csv`, tutoras).
 
@@ -38,26 +38,31 @@ Para cargar solo los PDF de un grado: `npm run r2:seed:local -- --solo bibliogra
 
 Para probar con el runtime real de Workers (en vez del servidor de Vite): `npm run preview` (http://localhost:4173).
 
+## Con Docker
+
+Sin instalar Node: `docker compose up --build -d` y abrir http://localhost:8787 (la primera vez tarda unos minutos en copiar los archivos). Verificaciones: `docker compose run --rm tests`. Detalles en [docker/LEEME.md](docker/LEEME.md).
+
 ## Comandos
 
-| Comando                     | Qué hace                                                                                      |
-| --------------------------- | --------------------------------------------------------------------------------------------- |
-| `npm run dev`               | Servidor de desarrollo con D1/R2 locales                                                      |
-| `npm run build`             | Compila para Workers (`.svelte-kit/cloudflare`)                                               |
-| `npm run preview`           | Compila y levanta `wrangler dev --local`                                                      |
-| `npm run check`             | Tipos de wrangler + `svelte-check`                                                            |
-| `npm run lint`              | Prettier + ESLint                                                                             |
-| `npm test`                  | Vitest (reglas de acceso, importadores, endpoint de archivos…)                                |
-| `npm run gen`               | Regenera `worker-configuration.d.ts` después de cambiar `wrangler.jsonc`                      |
-| `npm run db:generate`       | Genera una migración SQL en `drizzle/` a partir de `src/lib/server/db/schema.ts`              |
-| `npm run db:migrate:local`  | Aplica las migraciones a la D1 local                                                          |
-| `npm run db:seed:local`     | Carga `seed/*.sql` y los usuarios de prueba en la D1 local                                    |
-| `npm run r2:seed:local`     | Copia los archivos de `../planificaciones/` al R2 local                                       |
-| `npm run importar:primaria` | Exporta primaria desde los `.py` del generador → `seed/primaria/*.json` y `seed/primaria.sql` |
-| `npm run importar:octavo`   | Lee los HTML de 8.º → `seed/octavo/*.json`, `seed/octavo.sql` y `seed/octavo/reporte.md`      |
-| `npm run importar:portada`  | Lee las tarjetas de `planificaciones/index.html` → `seed/portada.json` y `seed/portada.sql`   |
-| `npm run crear:admin`       | Crea una cuenta admin con contraseña generada (`-- --email … --nombre "…" [--remoto]`)        |
-| `npm run comparar`          | Con `npm run dev` corriendo: capturas lado a lado (original y nueva) en `comparacion/`        |
+| Comando                     | Qué hace                                                                                                   |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `npm run dev`               | Servidor de desarrollo con D1/R2 locales                                                                   |
+| `npm run build`             | Compila para Workers (`.svelte-kit/cloudflare`)                                                            |
+| `npm run preview`           | Compila y levanta `wrangler dev --local`                                                                   |
+| `npm run check`             | Tipos de wrangler + `svelte-check`                                                                         |
+| `npm run lint`              | Prettier + ESLint                                                                                          |
+| `npm test`                  | Vitest (reglas de acceso, importadores, endpoint de archivos…)                                             |
+| `npm run gen`               | Regenera `worker-configuration.d.ts` después de cambiar `wrangler.jsonc`                                   |
+| `npm run db:generate`       | Genera una migración SQL en `drizzle/` a partir de `src/lib/server/db/schema.ts`                           |
+| `npm run db:migrate:local`  | Aplica las migraciones a la D1 local                                                                       |
+| `npm run db:seed:local`     | Carga `seed/*.sql` y los usuarios de prueba en la D1 local                                                 |
+| `npm run r2:seed:local`     | Copia los archivos de `../planificaciones/` al R2 local                                                    |
+| `npm run importar:primaria` | Exporta primaria desde los `.py` del generador → `seed/primaria/*.json` y `seed/primaria.sql`              |
+| `npm run importar:octavo`   | Lee los HTML de 8.º → `seed/octavo/*.json`, `seed/octavo.sql` y `seed/octavo/reporte.md`                   |
+| `npm run importar:portada`  | Lee las tarjetas de `planificaciones/index.html` → `seed/portada.json` y `seed/portada.sql`                |
+| `npm run crear:admin`       | Crea una cuenta admin con contraseña generada (`-- --email … --nombre "…" --apellido "…" [--remoto]`)      |
+| `npm run base:copiar`       | Copia la D1 local (Docker, o `-- --dev` la de `npm run dev`) a `copias/*.sqlite`, para abrirla con DBeaver |
+| `npm run comparar`          | Con `npm run dev` corriendo: capturas lado a lado (original y nueva) en `comparacion/`                     |
 
 En Windows, si Vitest falla con «Vitest failed to find the runner» en todos los archivos, cerrá `npm run dev` (bloquea archivos de caché) y repetí `npm test`.
 

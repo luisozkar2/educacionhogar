@@ -7,6 +7,7 @@
 <script lang="ts">
 	import '#lib/estilos/plataforma.css';
 	import '#lib/estilos/primaria.css';
+	import '#lib/estilos/seguimiento.css';
 	import type { MateriaCompleta } from '#lib/server/consultas.ts';
 	import { dondeEscribir, estiloUnidad } from '#lib/textos.ts';
 	import CabeceraMateria from './CabeceraMateria.svelte';
@@ -17,7 +18,9 @@
 	import MenuLateral from './MenuLateral.svelte';
 	import Unidad from './Unidad.svelte';
 
-	let { d }: { d: MateriaCompleta } = $props();
+	// hechas: ids de las semanas marcadas como hechas, o null si el grado no tiene seguimiento.
+	let { d, hechas = null }: { d: MateriaCompleta; hechas?: string[] | null } = $props();
+	const marcadas = $derived(hechas ? new Set(hechas) : null);
 	const m = $derived(d.materia);
 	const primaria = $derived(m.formato === 'primaria');
 	const donde = $derived(dondeEscribir(d.grado.cuaderno));
@@ -32,13 +35,14 @@
 <svelte:head>
 	<title>{tituloPagina}</title>
 	<script src="/js/plataforma.js" defer></script>
+	{#if marcadas}<script src="/js/seguimiento.js" defer></script>{/if}
 </svelte:head>
 
 <div class="plataforma" class:primaria style={paleta}>
 	<button id="burger" aria-label="Menú">☰</button>
 	<div id="mtop">{m.icono} {m.titulo}</div>
 	<div id="progress"><div></div></div>
-	<MenuLateral {d} />
+	<MenuLateral {d} {marcadas} />
 	<main>
 		<CabeceraMateria {m} grado={d.grado} />
 		<div class="wrap">
@@ -63,6 +67,7 @@
 					materia={m.nombre}
 					grado={d.grado.nombre}
 					clavesHtml={m.clavesHtml}
+					{marcadas}
 				/>
 			{/each}
 			{#if primaria}

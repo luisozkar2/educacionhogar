@@ -1,15 +1,19 @@
 /**
- * Configuración de Better Auth: email y contraseña (sin registro abierto: las cuentas las crea el admin),
- * hash PBKDF2 de WebCrypto, plugin admin con los cuatro roles, y reseteo de contraseña por mail.
+ * Configuración de Better Auth: email y contraseña (sin el registro de Better Auth: las cuentas las crea el admin
+ * o se piden en /registrarse y quedan «pendientes» hasta que un admin las aprueba),
+ * hash PBKDF2 de WebCrypto, plugin admin con los cuatro roles, verificación en dos pasos (obligatoria para admins)
+ * y reseteo de contraseña por mail.
  * No depende de SvelteKit ni de cloudflare:workers, para poder usarla en tests y scripts.
  */
 import { betterAuth, type BetterAuthPlugin } from 'better-auth';
+import { APIError } from 'better-auth/api';
+import { eq } from 'drizzle-orm';
 import { drizzleAdapter } from 'better-auth/adapters/drizzle';
-import { admin } from 'better-auth/plugins';
+import { admin, twoFactor as dosFactores } from 'better-auth/plugins';
 import { createAccessControl } from 'better-auth/plugins/access';
 import { adminAc, defaultStatements } from 'better-auth/plugins/admin/access';
 import type { Db } from '../db/cliente';
-import { account, session, user, verification } from '../db/schema';
+import { account, session, twoFactor, user, verification } from '../db/schema';
 import type { Mailer } from '../mail';
 import { hashear, verificar } from './hash';
 
@@ -33,6 +37,10 @@ export interface OpcionesAuth {
 }
 
 export const DIAS_SESION = 30;
+export const MENSAJE_DESHABILITADA =
+	'Tu cuenta está deshabilitada. Si creés que es un error, escribinos.';
+export const MENSAJE_PENDIENTE =
+	'Tu cuenta todavía no fue aprobada. Te avisamos por mail cuando esté lista.';
 
 export function crearAuth({ db, secreto, url, mailer, plugins = [] }: OpcionesAuth) {
 	return betterAuth({
@@ -42,7 +50,7 @@ export function crearAuth({ db, secreto, url, mailer, plugins = [] }: OpcionesAu
 		basePath: '/api/auth',
 		database: drizzleAdapter(db, {
 			provider: 'sqlite',
-			schema: { user, session, account, verification },
+			schema: { user, session, account, verification, twoFactor },
 			transaction: false // D1 no tiene transacciones interactivas
 		}),
 		emailAndPassword: {
@@ -73,7 +81,28 @@ export function crearAuth({ db, secreto, url, mailer, plugins = [] }: OpcionesAu
 		},
 		user: {
 			additionalFields: {
-				role: { type: 'string', required: false, defaultValue: 'familia', input: false }
+				role: { type: 'string', required: false, defaultValue: 'familia', input: false },
+				apellido: { type: 'string', required: false, input: false },
+				celular: { type: 'string', required: false, input: false },
+				estado: { type: 'string', required: false, defaultValue: 'activa', input: false }
+			}
+		},
+		databaseHooks: {
+			session: {
+				create: {
+					// Las cuentas que se registraron solas no entran hasta que un admin las apruebe.
+					before: async (s) => {
+						const [u] = await db
+							.select({ estado: user.estado })
+							.from(user)
+							.where(eq(user.id, s.userId));
+						if (u?.estado === 'pendiente')
+							throw new APIError('FORBIDDEN', {
+								code: 'CUENTA_PENDIENTE',
+								message: MENSAJE_PENDIENTE
+							});
+					}
+				}
 			}
 		},
 		plugins: [
@@ -82,8 +111,11 @@ export function crearAuth({ db, secreto, url, mailer, plugins = [] }: OpcionesAu
 				roles: rolesAuth,
 				defaultRole: 'familia',
 				adminRoles: ['admin'],
-				bannedUserMessage: 'Tu cuenta está dada de baja. Si creés que es un error, escribinos.'
+				bannedUserMessage: MENSAJE_DESHABILITADA
 			}),
+			// Verificación en dos pasos con app de autenticación (TOTP, 6 dígitos cada 30 s) y 10 códigos de
+			// respaldo. Obligatoria para el rol admin (lo exige hooks.server.ts); se activa en /cuenta.
+			dosFactores({ issuer: 'Educación Libre' }),
 			...plugins
 		]
 	});

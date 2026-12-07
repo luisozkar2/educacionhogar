@@ -79,7 +79,7 @@ describe('ingreso', () => {
 			await errorDe(
 				auth.api.signInEmail({ body: { email: 'baja@local.test', password: 'Baja-Local-2026' } })
 			)
-		).toBe('Tu cuenta está dada de baja. Si creés que es un error, escribinos.');
+		).toBe('Tu cuenta está deshabilitada. Si creés que es un error, escribinos.');
 	});
 
 	it('no hay registro abierto', async () => {
@@ -136,7 +136,7 @@ describe('baja y reseteo', () => {
 					body: { email: 'alumno@local.test', password: 'Alumno-Local-2026' }
 				})
 			)
-		).toMatch(/dada de baja/);
+		).toMatch(/deshabilitada/);
 
 		await auth.api.unbanUser({ body: { userId: 'dev-alumno' }, headers: hAdmin });
 		await expect(ingresar('alumno@local.test', 'Alumno-Local-2026')).resolves.toBeInstanceOf(

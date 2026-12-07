@@ -3,7 +3,8 @@
 	import type { MateriaCompleta } from '#lib/server/consultas.ts';
 	import { EMOJI_EVALUACION } from '#lib/textos.ts';
 
-	let { d }: { d: MateriaCompleta } = $props();
+	let { d, marcadas = null }: { d: MateriaCompleta; marcadas?: Set<string> | null } = $props();
+	const cuantas = $derived(marcadas ? d.semanas.filter((s) => marcadas.has(s.id)).length : 0);
 	const m = $derived(d.materia);
 	const primaria = $derived(m.formato === 'primaria');
 	const semanasDe = (u: string) => d.semanas.filter((s) => s.unidadId === u);
@@ -27,6 +28,11 @@
 		<span>{m.icono}</span>
 		<div><b>{m.nombre}</b><small>{m.subtitulo}</small></div>
 	</div>
+	{#if marcadas}
+		<div class="avance" data-total={d.semanas.length}>
+			✅ <b>{cuantas}</b> de {d.semanas.length} semanas hechas
+		</div>
+	{/if}
 	{#if primaria}
 		<a href="/primaria/{d.grado.id}">🎒 Materias de {d.grado.nombre}</a>
 	{:else}
@@ -41,7 +47,9 @@
 			{/if}{u.corto}
 		</a>
 		{#each semanasDe(u.id) as s (s.id)}
-			<a class="nav-s" href="#s{s.n}"><i>{s.n}</i>{textoSemana(s)}</a>
+			<a class="nav-s" class:hecha={marcadas?.has(s.id)} href="#s{s.n}">
+				<i>{s.n}</i>{textoSemana(s)}
+			</a>
 			{#each evalsDespues(s.n) as e (e.id)}<a class="nav-s nav-x" href="#{e.ancla}">
 					{textoEval(e)}
 				</a>{/each}

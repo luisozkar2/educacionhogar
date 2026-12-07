@@ -5,6 +5,7 @@ import { listarTutoras } from '#lib/server/consultas.ts';
 import { db } from '#lib/server/db/index.ts';
 import * as t from '#lib/server/db/schema.ts';
 import { campo } from '#lib/server/formularios.ts';
+import { soloAdmin } from '#lib/server/admin/guardia.ts';
 import type { Actions, PageServerLoad } from './$types';
 
 export const load: PageServerLoad = async () => listarTutoras(db());
@@ -17,7 +18,7 @@ const TIPOS_FOTO: Record<string, string> = {
 const MAX_FOTO = 3 * 1024 * 1024;
 const soloDigitos = (s: string) => s.replace(/\D/g, '');
 
-export const actions: Actions = {
+export const actions: Actions = soloAdmin({
 	guardar: async ({ request }) => {
 		const f = await request.formData();
 		const id = campo(f, 'id');
@@ -67,4 +68,4 @@ export const actions: Actions = {
 			.onConflictDoUpdate({ target: t.ajuste.clave, set: { valor: numero } });
 		return { ok: 'Número general guardado.' };
 	}
-};
+});

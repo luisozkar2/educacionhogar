@@ -12,7 +12,7 @@ body:has(.ingreso){margin:0;min-height:100vh;background:var(--bg);color:var(--in
 .ingreso .caja .sub{color:var(--muted);font-size:15px;margin:0 0 18px}
 .ingreso label{display:block;font-weight:800;font-size:15px;margin:14px 0 6px}
 .ingreso .campo{position:relative}
-.ingreso input[type=text],.ingreso input[type=password]{width:100%;font:inherit;padding:11px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);outline:none;transition:.15s}
+.ingreso input:not([type]),.ingreso input[type=text],.ingreso input[type=email],.ingreso input[type=tel],.ingreso input[type=password]{width:100%;font:inherit;padding:11px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);outline:none;transition:.15s}
 .ingreso input:focus{border-color:var(--acc)}
 .ingreso .ver{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:none;font-size:20px;cursor:pointer;padding:4px 6px}
 .ingreso .recordar{display:flex;align-items:center;gap:8px;font-size:15px;margin:16px 0 4px;color:var(--muted);cursor:pointer}
