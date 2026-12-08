@@ -9,5 +9,5 @@ export const load: PageServerLoad = async ({ url }) => {
 		estado: (url.searchParams.get('estado') ?? 'activos') as
 			'activos' | 'baja' | 'pendientes' | 'todos'
 	};
-	return { filtro, usuarios: await listarUsuarios(db(), filtro) };
+	return { filtro, usuarios: await listarUsuarios(db(), filtro), ahora: Date.now() };
 };

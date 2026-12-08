@@ -1,5 +1,7 @@
 <script lang="ts">
+	import { EN_LINEA_MS } from '#lib/actividad.ts';
 	import { enlaceWhatsApp, formatoCelular } from '#lib/personas.ts';
+	import { haceCuanto } from '#lib/tiempo.ts';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
@@ -48,8 +50,9 @@
 <table>
 	<thead>
 		<tr>
-			<th>Apellido</th><th>Nombre</th><th>Email</th><th>Celular</th><th>Rol</th><th>Vínculos</th><th
-			></th>
+			<th>Apellido</th><th>Nombre</th><th>Email</th><th>Celular</th><th>Rol</th><th>
+				Vínculos
+			</th><th>Última vez</th><th></th>
 		</tr>
 	</thead>
 	<tbody>
@@ -69,10 +72,16 @@
 						<span class="etiqueta pendiente">pendiente</span>{/if}
 				</td>
 				<td>{u.vinculos.join(' · ')}</td>
+				<td class="ultima">
+					{#if u.ultimaActividad && u.ultimaActividad.getTime() > data.ahora - EN_LINEA_MS}🟢 en
+						línea
+					{:else if u.ultimaActividad}{haceCuanto(u.ultimaActividad, data.ahora)}
+					{:else}<span class="apagado">—</span>{/if}
+				</td>
 				<td><a href="/admin/usuarios/{u.id}">Editar</a></td>
 			</tr>
 		{:else}
-			<tr><td colspan="7">No hay cuentas con ese filtro.</td></tr>
+			<tr><td colspan="8">No hay cuentas con ese filtro.</td></tr>
 		{/each}
 	</tbody>
 </table>

@@ -28,7 +28,8 @@ describe('esquema y migraciones', () => {
 			'verification',
 			'familia_alumno',
 			'alumno_grado',
-			'docente_materia'
+			'docente_materia',
+			'actividad'
 		]) {
 			expect(tablas).toContain(t);
 		}

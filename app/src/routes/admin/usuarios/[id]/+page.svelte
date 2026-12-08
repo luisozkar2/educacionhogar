@@ -1,5 +1,7 @@
 <script lang="ts">
+	import { EN_LINEA_MS } from '#lib/actividad.ts';
 	import { enlaceWhatsApp, formatoCelular, nombreCompleto } from '#lib/personas.ts';
+	import { fechaHora, haceCuanto } from '#lib/tiempo.ts';
 	import type { PageProps } from './$types';
 
 	let { data, form }: PageProps = $props();
@@ -235,6 +237,47 @@
 			<button class="secundario" type="submit">Mandarle un enlace por mail</button>
 			<span class="apagado">Para que elija una contraseña nueva (vale una hora).</span>
 		</form>
+	{/if}
+</div>
+
+<div class="tarjeta">
+	<h2 style="margin-top:0">Actividad y sesiones</h2>
+	<p style="margin:0 0 8px">
+		{#if data.actividad && data.actividad.en.getTime() > data.ahora - EN_LINEA_MS}
+			🟢 <b>En línea</b> · {data.actividad.pagina}
+		{:else if data.actividad}
+			Última vez: <b>{haceCuanto(data.actividad.en, data.ahora)}</b> ({fechaHora(
+				data.actividad.en
+			)}) ·
+			{data.actividad.pagina}
+		{:else}
+			<span class="apagado">Todavía no tiene actividad registrada.</span>
+		{/if}
+	</p>
+	{#if data.sesiones.length}
+		<table>
+			<thead><tr><th>Dispositivo</th><th>Ingresó</th><th>Vence</th><th>IP</th></tr></thead>
+			<tbody>
+				{#each data.sesiones as s, i (i)}
+					<tr>
+						<td>{s.dispositivo}</td>
+						<td>{fechaHora(s.creada)}</td>
+						<td>{fechaHora(s.vence)}</td>
+						<td>{s.ip ?? ''}</td>
+					</tr>
+				{/each}
+			</tbody>
+		</table>
+		{#if u.id !== data.yo}
+			<form class="fila" method="POST" action="?/cerrarSesiones" style="margin-top:10px">
+				<button class="peligro" type="submit">Cerrar todas sus sesiones</button>
+				<span class="apagado">
+					Por ejemplo, si entró en una compu ajena. Tiene que volver a ingresar.
+				</span>
+			</form>
+		{/if}
+	{:else}
+		<p class="apagado" style="margin:0">No tiene sesiones abiertas.</p>
 	{/if}
 </div>
 

@@ -7,6 +7,7 @@
 	const SECCIONES = [
 		['/admin/solicitudes', 'Solicitudes'],
 		['/admin', 'Usuarios'],
+		['/admin/en-linea', 'En línea'],
 		['/admin/usuarios/nuevo', 'Nueva cuenta'],
 		['/admin/importar', 'Importar familias'],
 		['/admin/catalogo', 'Catálogo'],
@@ -31,7 +32,12 @@
 						: actual.startsWith(href)}
 				>
 					{texto}{#if href === '/admin/solicitudes' && data.pendientes}
-						<span class="cuenta">{data.pendientes}</span>{/if}
+						<span class="cuenta">
+							{data.pendientes}
+						</span>{/if}{#if href === '/admin/en-linea' && data.enLinea}
+						<span class="cuenta en-linea" title="Conectados en los últimos 5 minutos">
+							{data.enLinea}
+						</span>{/if}
 				</a>
 			{/each}
 		</nav>
@@ -106,6 +112,9 @@
 		color: #fff;
 		font-size: 12px;
 		text-align: center;
+	}
+	.cuenta.en-linea {
+		background: #2f9e44;
 	}
 	main :global(.etiqueta.pendiente) {
 		background: #fff3bf;

@@ -1,4 +1,5 @@
 import { error, fail, redirect } from '@sveltejs/kit';
+import { actividadDe, sesionesAbiertas } from '#lib/server/actividad.ts';
 import { anioActual, gradosYMaterias } from '#lib/server/admin/catalogo.ts';
 import { emailValido, generarClave, sinEmailReal } from '#lib/server/admin/claves.ts';
 import { normalizarCelular } from '#lib/personas.ts';
@@ -27,7 +28,14 @@ import type { Actions, PageServerLoad } from './$types';
 export const load: PageServerLoad = async ({ params, locals }) => {
 	const u = await cargarUsuario(db(), params.id);
 	if (!u) error(404, 'No existe esa cuenta.');
+	const [actividad, sesiones] = await Promise.all([
+		actividadDe(db(), params.id),
+		sesionesAbiertas(db(), params.id)
+	]);
 	return {
+		actividad,
+		sesiones,
+		ahora: Date.now(),
 		usuario: u.usuario,
 		gradosAlumno: u.grados,
 		hijos: u.hijos,
@@ -148,6 +156,18 @@ export const actions: Actions = soloAdmin({
 		if (!(await rechazarSolicitud(db(), params.id)))
 			return fail(400, { error: 'Esta cuenta ya no está pendiente.' });
 		redirect(303, '/admin/solicitudes');
+	},
+
+	cerrarSesiones: async ({ request, params, locals }) => {
+		if (params.id === locals.usuario?.id)
+			return fail(400, { error: 'Para cerrar tus propias sesiones usá «Salir».' });
+		return intentar(async () => {
+			await auth().api.revokeUserSessions({
+				body: { userId: params.id },
+				headers: request.headers
+			});
+			return { ok: 'Se cerraron todas sus sesiones: tiene que volver a ingresar.' };
+		});
 	},
 
 	dosPasos: async ({ params, locals }) => {

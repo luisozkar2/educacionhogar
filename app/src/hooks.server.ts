@@ -1,6 +1,7 @@
 import { redirect } from '@sveltejs/kit';
 import type { Handle } from '@sveltejs/kit/hooks';
 import { cargarAlcance } from '#lib/server/acceso.ts';
+import { anotarActividad, cuentaComoActividad } from '#lib/server/actividad.ts';
 import { aIngresar } from '#lib/server/archivos/endpoint.ts';
 import { env } from 'cloudflare:workers';
 import {
@@ -126,6 +127,14 @@ export const handle: Handle = async ({ event, resolve }) => {
 			});
 		} catch (e) {
 			console.error('No se pudo grabar la auditoría:', e);
+		}
+	}
+	// 8. «En línea» del panel: hora y página de la última visita (como mucho cada 2 minutos por cuenta).
+	if (event.locals.usuario && cuentaComoActividad(event.request.method, pathname)) {
+		try {
+			await anotarActividad(db(), event.locals.usuario.id, pathname);
+		} catch (e) {
+			console.error('No se pudo anotar la actividad:', e);
 		}
 	}
 	try {

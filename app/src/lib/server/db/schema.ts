@@ -381,6 +381,23 @@ export const user = sqliteTable('user', {
 });
 
 /**
+ * Última actividad de cada cuenta, para «En línea» del panel: una sola fila por cuenta (la hora y la página de
+ * la última visita), nunca un historial. Se escribe como mucho cada 2 minutos por cuenta (ver
+ * src/lib/server/actividad.ts). Se borra con la cuenta.
+ */
+export const actividad = sqliteTable(
+	'actividad',
+	{
+		usuarioId: text('usuario_id')
+			.primaryKey()
+			.references(() => user.id, { onDelete: 'cascade' }),
+		en: fecha('en').notNull(),
+		pagina: text('pagina').notNull()
+	},
+	(t) => [index('actividad_en').on(t.en)]
+);
+
+/**
  * Secreto de la app de autenticación (cifrado con BETTER_AUTH_SECRET) y códigos de respaldo (cifrados) de
  * cada cuenta con verificación en dos pasos. Lo maneja el plugin twoFactor de Better Auth.
  */

@@ -1,4 +1,4 @@
-/** Seguimiento de semanas hechas (2.º grado): marcar, desmarcar, validación y que una recarga del catálogo no lo borre. */
+/** Seguimiento de semanas hechas (todos los grados): marcar, desmarcar, validación y que una recarga del catálogo no lo borre. */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';

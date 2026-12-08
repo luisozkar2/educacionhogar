@@ -45,6 +45,8 @@ export interface UsuarioListado {
 	createdAt: Date;
 	/** Texto corto con los vínculos: «5.º grado (2026)», «hijos: Juana, Tomás», «octavo/historia». */
 	vinculos: string[];
+	/** Última página abierta (tabla actividad); null si no entró desde que se anota. */
+	ultimaActividad: Date | null;
 }
 
 export async function listarUsuarios(db: Db, f: FiltroUsuarios = {}): Promise<UsuarioListado[]> {
@@ -83,25 +85,32 @@ export async function listarUsuarios(db: Db, f: FiltroUsuarios = {}): Promise<Us
 	const ids = usuarios.map((u) => u.id);
 	if (!ids.length) return [];
 
-	const [grados, hijos, materias, nombresGrado, [{ totalMaterias }]] = await Promise.all([
-		db
-			.select()
-			.from(t.alumnoGrado)
-			.where(inArray(t.alumnoGrado.alumnoId, ids))
-			.orderBy(desc(t.alumnoGrado.cicloLectivo)),
-		db
-			.select({
-				familiaId: t.familiaAlumno.familiaId,
-				name: t.user.name,
-				apellido: t.user.apellido
-			})
-			.from(t.familiaAlumno)
-			.innerJoin(t.user, eq(t.user.id, t.familiaAlumno.alumnoId))
-			.where(inArray(t.familiaAlumno.familiaId, ids)),
-		db.select().from(t.docenteMateria).where(inArray(t.docenteMateria.docenteId, ids)),
-		db.select({ id: t.grado.id, nombre: t.grado.nombre }).from(t.grado),
-		db.select({ totalMaterias: count() }).from(t.materia)
-	]);
+	const [grados, hijos, materias, nombresGrado, [{ totalMaterias }], actividad] = await Promise.all(
+		[
+			db
+				.select()
+				.from(t.alumnoGrado)
+				.where(inArray(t.alumnoGrado.alumnoId, ids))
+				.orderBy(desc(t.alumnoGrado.cicloLectivo)),
+			db
+				.select({
+					familiaId: t.familiaAlumno.familiaId,
+					name: t.user.name,
+					apellido: t.user.apellido
+				})
+				.from(t.familiaAlumno)
+				.innerJoin(t.user, eq(t.user.id, t.familiaAlumno.alumnoId))
+				.where(inArray(t.familiaAlumno.familiaId, ids)),
+			db.select().from(t.docenteMateria).where(inArray(t.docenteMateria.docenteId, ids)),
+			db.select({ id: t.grado.id, nombre: t.grado.nombre }).from(t.grado),
+			db.select({ totalMaterias: count() }).from(t.materia),
+			db
+				.select({ id: t.actividad.usuarioId, en: t.actividad.en })
+				.from(t.actividad)
+				.where(inArray(t.actividad.usuarioId, ids))
+		]
+	);
+	const ultima = new Map(actividad.map((a) => [a.id, a.en]));
 	const nombreGrado = new Map(nombresGrado.map((g) => [g.id, g.nombre]));
 
 	return usuarios.map((u) => {
@@ -116,7 +125,8 @@ export async function listarUsuarios(db: Db, f: FiltroUsuarios = {}): Promise<Us
 			...u,
 			role: u.role ?? 'familia',
 			banned: Boolean(u.banned),
-			vinculos: v
+			vinculos: v,
+			ultimaActividad: ultima.get(u.id) ?? null
 		};
 	});
 }

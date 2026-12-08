@@ -230,6 +230,18 @@ Agregado a pedido, después del seguimiento de semanas.
   - En la portada va dentro de su menú, en el lugar del botón «Entrar» (con sesión ese botón sobra: solo llevaba a Niveles). En la compu el nombre se achica y se corta con «…» para no superponerse con los otros botones del menú; en el celular queda pegado a la derecha y el menú se desplaza por debajo.
   - En `/admin` lo muestra la barra del panel.
 
+## En línea (actividad de las cuentas)
+
+Agregado a pedido: el admin ve quién está usando el sitio.
+
+- **Qué se guarda:** tabla `actividad` (migración `0009_actividad`), **una fila por cuenta** con la hora y la ruta de la última página abierta. No hay historial de navegación. Se borra con la cuenta (`ON DELETE CASCADE`).
+- **Cuándo se anota:** en [hooks.server.ts](src/hooks.server.ts), en cada página que se abre con sesión (GET; no cuentan `/archivos`, `/api`, los recursos de la app ni `/salir`). Para no escribir en D1 en cada clic, se anota como mucho cada 2 minutos por cuenta: un mapa en memoria del isolate evita la consulta y la condición del UPSERT lo garantiza aunque haya varios isolates ([actividad.ts](src/lib/server/actividad.ts)).
+- **«En línea»** = alguna página abierta en los últimos 5 minutos. Es en vivo con unos minutos de margen y se ve al recargar.
+- **Dónde se ve:**
+  - **Panel → En línea** (`/admin/en-linea`; el menú muestra cuántos hay ahora): quién está conectado ahora y quién entró en las últimas 24 horas, con su rol y la página («Historia 1 · 8.º grado · Semana 4»).
+  - **Listado de usuarios:** columna «Última vez» («🟢 en línea», «hace 3 días»).
+  - **Ficha de cada cuenta:** «Actividad y sesiones», con la última actividad y las sesiones abiertas (dispositivo, fecha de ingreso, vencimiento e IP) y el botón **Cerrar todas sus sesiones** (no para la cuenta propia: para eso está «Salir»). Queda en la auditoría.
+
 ## Registro individual con aprobación
 
 Agregado a pedido, después de los datos personales.
@@ -288,7 +300,7 @@ Revisión hecha a pedido, después del registro. Se probó atacando el ambiente 
 
 ## Pendientes y dudas
 
-- **Datos personales de menores.** Hay cuentas de alumnos (menores) con nombre, apellido y, si se carga, celular. Rige la Ley 25.326 de protección de datos personales: conviene sumar a la página de ingreso o a «Mi cuenta» una nota breve sobre para qué se usan los datos y a quién escribir para pedir que se borren. Hoy no hay forma de exportar ni de borrar una cuenta desde el panel (solo darla de baja).
+- **Datos personales de menores.** Hay cuentas de alumnos (menores) con nombre, apellido y, si se carga, celular. Rige la Ley 25.326 de protección de datos personales: conviene sumar a la página de ingreso o a «Mi cuenta» una nota breve sobre para qué se usan los datos y a quién escribir para pedir que se borren. Hoy no hay forma de exportar ni de borrar una cuenta desde el panel (solo darla de baja). La nota también debería mencionar que se guarda la hora y la página de la última visita de cada cuenta (para «En línea» del panel) y la IP y el navegador de las sesiones abiertas.
 
 - **Seguimiento por cuenta, no por alumno.** Una familia con dos hijos en el mismo grado comparte las mismas marcas. Si pasa, habría que guardar el alumno en `semana_hecha` y elegirlo en la página.
 
