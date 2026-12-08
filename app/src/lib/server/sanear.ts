@@ -1,14 +1,18 @@
 /**
  * Sanitiza todo el HTML de una materia antes de mandarlo a los componentes (que lo muestran con {@html}).
  * Se hace en el servidor para no mandar el sanitizador al navegador.
+ * `despues` se aplica a cada HTML ya saneado (por ejemplo, para reescribir los enlaces internos).
  */
-import { preparar } from '#lib/html.ts';
+import { preparar as prepararHtml } from '#lib/html.ts';
 import type { MateriaCompleta } from './consultas';
 
-const p = (h: string | null | undefined) => (h == null ? h : preparar(h));
-const lista = (l: string[] | null) => (l ? l.map((x) => preparar(x)) : l);
-
-export function sanearMateria(d: MateriaCompleta): MateriaCompleta {
+export function sanearMateria(
+	d: MateriaCompleta,
+	despues: (html: string) => string = (h) => h
+): MateriaCompleta {
+	const preparar = (h: string) => despues(prepararHtml(h));
+	const p = (h: string | null | undefined) => (h == null ? h : preparar(h));
+	const lista = (l: string[] | null) => (l ? l.map((x) => preparar(x)) : l);
 	const m = d.materia;
 	return {
 		...d,

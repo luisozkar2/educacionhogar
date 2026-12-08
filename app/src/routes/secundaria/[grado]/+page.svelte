@@ -1,6 +1,7 @@
 <!-- Inicio de un grado de secundaria (hoy, 8.º): tarjetas de materias con los botones de WhatsApp de sus tutoras. -->
 <script lang="ts">
 	import '#lib/estilos/grado-octavo.css';
+	import '#lib/estilos/seguimiento.css';
 	import IconoWhatsapp from '#lib/componentes/IconoWhatsapp.svelte';
 	import type { PageProps } from './$types';
 
@@ -43,6 +44,15 @@
 						<div class="stats">
 							{#each m.statsTarjeta as st, i (i)}<span><b>{st.n}</b>{st.texto}</span>{/each}
 						</div>
+					{/if}
+					{#if data.avance?.[m.id]}
+						{@const av = data.avance[m.id]}
+						<p class="avance" title="Semanas marcadas como hechas">
+							<span class="barra">
+								<span style="width:{(100 * av.hechas) / av.total}%"></span>
+							</span>
+							✅ {av.hechas} de {av.total} semanas
+						</p>
 					{/if}
 					<div class="acciones">
 						{#if m.disponible}

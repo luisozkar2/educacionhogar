@@ -26,10 +26,11 @@ beforeAll(async () => {
 });
 
 describe('seguimiento de semanas', () => {
-	it('solo 2.º grado tiene seguimiento', () => {
+	it('tienen seguimiento todos los grados con contenido', () => {
 		expect(conSeguimiento('segundo')).toBe(true);
-		expect(conSeguimiento('quinto')).toBe(false);
-		expect(conSeguimiento('octavo')).toBe(false);
+		for (const g of ['cuarto', 'quinto', 'sexto', 'septimo']) expect(conSeguimiento(g)).toBe(true);
+		expect(conSeguimiento('octavo')).toBe(true);
+		expect(conSeguimiento('noveno')).toBe(false);
 	});
 
 	it('marca, es idempotente y desmarca', async () => {

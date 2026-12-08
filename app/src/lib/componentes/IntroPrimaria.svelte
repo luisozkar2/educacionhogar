@@ -4,6 +4,7 @@
 	import { ANTEOJOS } from '#lib/textos.ts';
 	import Descargas from './Descargas.svelte';
 	import Html from './Html.svelte';
+	import { urlMateria, urlSemana } from '#lib/rutas.ts';
 
 	let { d }: { d: MateriaCompleta } = $props();
 	const m = $derived(d.materia);
@@ -21,6 +22,10 @@
 			<strong>integradoras trimestrales</strong>, y la de la semana 32 es la
 			<strong>integradora anual</strong>. Las respuestas están al final, en «Claves de corrección»,
 			para el adulto que acompaña.
+		</p>
+		<p>
+			Cada semana tiene su propia página: entrá desde el mapa del año, desde las tarjetas de cada
+			unidad o desde el menú.
 		</p>
 	</section>
 	<section id="los-cuatro-anteojos-de-la-cosmovisión-bíblica" class="level3">
@@ -57,7 +62,11 @@
 			<tbody>
 				{#each d.semanas as s, k (s.id)}
 					<tr class={k % 2 ? 'even' : 'odd'}>
-						<td><a href="#s{s.n}">{s.n}</a></td><td>{s.titulo}</td><td>{s.tema}</td><td>
+						<td>
+							<a href={urlSemana(urlMateria(d.grado.nivelId, d.grado.id, m.clave), s.n)}>{s.n}</a>
+						</td><td>{s.titulo}</td><td>
+							{s.tema}
+						</td><td>
 							{evalDe(s.n)?.titulo ?? ''}
 						</td>
 					</tr>

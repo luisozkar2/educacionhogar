@@ -1,12 +1,19 @@
 /**
  * Seguimiento de semanas hechas: cada cuenta marca las semanas que ya terminó. El estado es por cuenta
- * (la familia ve sus marcas en cualquier dispositivo). Por ahora solo en los grados de GRADOS_CON_SEGUIMIENTO.
+ * (la familia ve sus marcas en cualquier dispositivo). Está en todos los grados (GRADOS_CON_SEGUIMIENTO).
  */
 import { and, eq, inArray } from 'drizzle-orm';
 import type { Db } from './db/cliente';
 import { semana, semanaHecha } from './db/schema';
 
-export const GRADOS_CON_SEGUIMIENTO: ReadonlySet<string> = new Set(['segundo']);
+export const GRADOS_CON_SEGUIMIENTO: ReadonlySet<string> = new Set([
+	'segundo',
+	'cuarto',
+	'quinto',
+	'sexto',
+	'septimo',
+	'octavo'
+]);
 
 export function conSeguimiento(gradoId: string): boolean {
 	return GRADOS_CON_SEGUIMIENTO.has(gradoId);

@@ -80,13 +80,15 @@
 }
 
 /* Página del grado: avance en cada tarjeta de materia */
-.pgrado .materia .avance {
+.pgrado .materia .avance,
+.pgrado8 .materia .avance {
 	margin: 4px 0 10px;
 	font-size: 14px;
 	font-weight: 700;
 	color: #2b8a3e;
 }
-.pgrado .materia .avance .barra {
+.pgrado .materia .avance .barra,
+.pgrado8 .materia .avance .barra {
 	display: block;
 	height: 8px;
 	margin-bottom: 6px;
@@ -94,7 +96,8 @@
 	background: var(--cs, #eee);
 	overflow: hidden;
 }
-.pgrado .materia .avance .barra span {
+.pgrado .materia .avance .barra span,
+.pgrado8 .materia .avance .barra span {
 	display: block;
 	height: 100%;
 	background: #2f9e44;

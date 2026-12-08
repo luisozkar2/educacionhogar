@@ -9,6 +9,11 @@ import { join } from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { sqlUsuariosDev } from '../scripts/seed_usuarios';
 import { quitarDosPasos } from '../src/lib/server/admin/usuarios';
+import {
+	confianzaVigente,
+	sinCookieDeConfianza,
+	valorConfianza
+} from '../src/lib/server/auth/confianza';
 import { crearAuth, type Auth } from '../src/lib/server/auth/crear';
 import { esUriTotp, qrComoImagen, secretoDeUri } from '../src/lib/server/auth/dos_pasos';
 import { mensajeDeError } from '../src/lib/server/auth/errores';
@@ -61,8 +66,8 @@ const cookiesDe = (r: Response) =>
 			.join('; ')
 	});
 
-async function ingresar() {
-	const r = await auth.api.signInEmail({ body: ADMIN, asResponse: true });
+async function ingresar(headers?: Headers) {
+	const r = await auth.api.signInEmail({ body: ADMIN, headers, asResponse: true });
 	return { r, cuerpo: await r.clone().json<Record<string, unknown>>(), h: cookiesDe(r) };
 }
 
@@ -148,10 +153,27 @@ describe('verificación en dos pasos', () => {
 		).toMatch(/respaldo no es válido/);
 	});
 
-	it('quitarla desde el panel: vuelve a entrar con la contraseña sola', async () => {
+	it('dispositivo de confianza: no pide el código, salvo que se le saque la cookie', async () => {
 		const { h } = await ingresar();
 		const r = await auth.api.verifyTOTP({
-			body: { code: totp(secreto, Date.now() - 30_000) },
+			body: { code: totp(secreto, Date.now() - 30_000), trustDevice: true },
+			headers: h,
+			asResponse: true
+		});
+		const confianza = r.headers.getSetCookie().find((c) => /trust_device=/.test(c)) ?? '';
+		expect(confianza).toMatch(new RegExp(`Max-Age=${15 * 24 * 60 * 60}`));
+		const conCookie = new Headers({ cookie: confianza.split(';')[0] });
+		const a = await ingresar(conCookie);
+		expect(a.cuerpo.twoFactorRedirect).toBeUndefined();
+		expect((await auth.api.getSession({ headers: a.h }))?.user.email).toBe(ADMIN.email);
+		// vencido el plazo propio (confianza.ts), el ingreso va sin esa cookie y vuelve a pedir el código
+		expect((await ingresar(sinCookieDeConfianza(conCookie))).cuerpo.twoFactorRedirect).toBe(true);
+	});
+
+	it('quitarla desde el panel: vuelve a entrar con la contraseña sola', async () => {
+		const { h } = await ingresar();
+		const r = await auth.api.verifyBackupCode({
+			body: { code: respaldo[1] },
 			headers: h,
 			asResponse: true
 		});
@@ -161,5 +183,37 @@ describe('verificación en dos pasos', () => {
 		const otra = await ingresar();
 		expect(otra.cuerpo.twoFactorRedirect).toBeUndefined();
 		expect((await auth.api.getSession({ headers: otra.h }))?.user.twoFactorEnabled).toBe(false);
+	});
+});
+
+describe('plazo fijo del dispositivo de confianza', () => {
+	const S = 'secreto-de-prueba-de-al-menos-32-caracteres!!';
+	const DIA = 24 * 60 * 60 * 1000;
+
+	it('vale 15 días desde el código, sin renovarse', async () => {
+		const t = Date.UTC(2026, 11, 1);
+		const v = await valorConfianza(S, t);
+		expect(await confianzaVigente(S, v, t + 14 * DIA)).toBe(true);
+		expect(await confianzaVigente(S, v, t + 15 * DIA)).toBe(false);
+	});
+
+	it('rechaza la cookie que falta, está alterada o la firmó otro secreto', async () => {
+		const t = Date.now();
+		const v = await valorConfianza(S, t);
+		const [hasta, firma] = v.split('.');
+		expect(await confianzaVigente(S, undefined, t)).toBe(false);
+		expect(await confianzaVigente(S, `${Number(hasta) + 30 * DIA}.${firma}`, t)).toBe(false);
+		expect(await confianzaVigente('otro-secreto-de-al-menos-32-caracteres!!', v, t)).toBe(false);
+		expect(await confianzaVigente(S, 'basura', t)).toBe(false);
+	});
+
+	it('saca solo la cookie trust_device, con o sin prefijo', () => {
+		const h = new Headers({
+			cookie: 'a=1; better-auth.trust_device=x; __Secure-better-auth.trust_device=y; b=2'
+		});
+		expect(sinCookieDeConfianza(h).get('cookie')).toBe('a=1; b=2');
+		expect(
+			sinCookieDeConfianza(new Headers({ cookie: 'better-auth.trust_device=x' })).has('cookie')
+		).toBe(false);
 	});
 });

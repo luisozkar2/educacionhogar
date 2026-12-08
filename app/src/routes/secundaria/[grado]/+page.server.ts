@@ -3,6 +3,7 @@ import { cargarGrado } from '#lib/server/consultas.ts';
 import { db } from '#lib/server/db/index.ts';
 import { puedeVerMateria } from '#lib/server/acceso.ts';
 import { alcanceDe, exigirGrado } from '#lib/server/guardas.ts';
+import { avancePorMateria, conSeguimiento } from '#lib/server/seguimiento.ts';
 import type { PageServerLoad } from './$types';
 
 export const csr = false;
@@ -13,5 +14,15 @@ export const load: PageServerLoad = async ({ params, locals }) => {
 	if (!r) error(404, 'No encontramos ese grado');
 	// un docente ve solo las tarjetas de sus materias
 	const a = alcanceDe(locals);
-	return { ...r, materias: r.materias.filter((m) => puedeVerMateria(a, m.gradoId, m.clave)) };
+	const materias = r.materias.filter((m) => puedeVerMateria(a, m.gradoId, m.clave));
+	// semanas hechas por materia, en los grados con seguimiento
+	const avance =
+		conSeguimiento(params.grado) && locals.usuario
+			? await avancePorMateria(
+					db(),
+					locals.usuario.id,
+					materias.map((m) => m.id)
+				)
+			: null;
+	return { ...r, materias, avance };
 };

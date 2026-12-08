@@ -28,6 +28,10 @@
 				autocomplete="off"
 				required
 			/>
+			<label class="recordar">
+				<input type="checkbox" name="confiar" checked /> Confiar en este dispositivo ({data.dias} días
+				sin pedir el código)
+			</label>
 			<button type="submit" class="ingresar">Entrar</button>
 			<div class="error" class:on={form?.mensaje} role="alert">{form?.mensaje ?? ''}</div>
 		</form>
@@ -55,6 +59,10 @@
 				placeholder="123456"
 				required
 			/>
+			<label class="recordar">
+				<input type="checkbox" name="confiar" checked /> Confiar en este dispositivo ({data.dias} días
+				sin pedir el código)
+			</label>
 			<button type="submit" class="ingresar">Entrar</button>
 			<div class="error" class:on={form?.mensaje} role="alert">{form?.mensaje ?? ''}</div>
 		</form>

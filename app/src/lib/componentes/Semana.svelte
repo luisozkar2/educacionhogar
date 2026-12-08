@@ -29,7 +29,7 @@
 		donde: string;
 		evaluacion: Evaluacion | undefined;
 		estilo: string;
-		/** null: el grado no tiene seguimiento de semanas */
+		/** null: el grado no tiene seguimiento de semanas (el botón para marcarla está en MarcarSemana) */
 		hecha?: boolean | null;
 	} = $props();
 </script>
@@ -109,15 +109,5 @@
 				<Html html={x.html} />
 			</section>
 		{/each}
-	{/if}
-	{#if hecha !== null}
-		<form class="semana-hecha" method="POST" action="?/hecha">
-			<input type="hidden" name="semana" value={s.id} />
-			<input type="hidden" name="hecha" value={hecha ? '0' : '1'} />
-			<button type="submit" aria-pressed={hecha}>
-				<span class="caja" aria-hidden="true">{hecha ? '✅' : '⬜'}</span>
-				<span class="texto">{hecha ? '¡Semana hecha!' : 'Marcar la semana como hecha'}</span>
-			</button>
-		</form>
 	{/if}
 </section>

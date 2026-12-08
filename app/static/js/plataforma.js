@@ -9,6 +9,19 @@
 	var raiz = document.querySelector('.plataforma');
 	if (!raiz) return;
 
+	// cada semana tiene su página: los enlaces viejos a la página única (materia#s3, materia#p1, materia#teoria-s2)
+	// van a la página de la semana donde quedó esa ancla (la tarjeta del índice las lista en data-anclas)
+	var ancla = decodeURIComponent(location.hash.slice(1));
+	if (ancla && !document.getElementById(ancla)) {
+		var tarjetas = document.querySelectorAll('ul.semanas-indice li[data-anclas]');
+		for (var t = 0; t < tarjetas.length; t++) {
+			if (tarjetas[t].getAttribute('data-anclas').split(' ').indexOf(ancla) < 0) continue;
+			var ir = tarjetas[t].querySelector('a');
+			location.replace(ir.href + (/^s\d+$/.test(ancla) ? '' : '#' + ancla));
+			return;
+		}
+	}
+
 	// menú en el celular
 	var burger = document.getElementById('burger');
 	if (burger) burger.addEventListener('click', function () { raiz.classList.toggle('menu'); });

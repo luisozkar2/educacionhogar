@@ -4,7 +4,8 @@
 	'use strict';
 
 	function pintar(form, hecha) {
-		var seccion = form.closest('section.level2');
+		var semana = form.getAttribute('data-semana');
+		var seccion = document.querySelector('.pagina-semana section.level2');
 		var boton = form.querySelector('button');
 		form.querySelector('input[name="hecha"]').value = hecha ? '0' : '1';
 		boton.setAttribute('aria-pressed', hecha ? 'true' : 'false');
@@ -12,11 +13,9 @@
 		boton.querySelector('.texto').textContent = hecha
 			? '¡Semana hecha!'
 			: 'Marcar la semana como hecha';
-		if (seccion) {
-			seccion.classList.toggle('hecha', hecha);
-			var link = document.querySelector('#side a.nav-s[href="#' + seccion.id + '"]');
-			if (link) link.classList.toggle('hecha', hecha);
-		}
+		if (seccion) seccion.classList.toggle('hecha', hecha);
+		var link = document.querySelector('#side a.nav-s[data-semana="' + semana + '"]');
+		if (link) link.classList.toggle('hecha', hecha);
 		var cuenta = document.querySelector('#side .avance b');
 		if (cuenta) cuenta.textContent = String(document.querySelectorAll('#side a.nav-s.hecha').length);
 	}

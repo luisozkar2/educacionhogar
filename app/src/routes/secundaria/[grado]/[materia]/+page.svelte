@@ -5,4 +5,4 @@
 	let { data }: PageProps = $props();
 </script>
 
-<Plataforma d={data.d} />
+<Plataforma d={data.d} hechas={data.hechas} />

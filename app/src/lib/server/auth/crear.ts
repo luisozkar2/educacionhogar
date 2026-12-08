@@ -15,6 +15,7 @@ import { adminAc, defaultStatements } from 'better-auth/plugins/admin/access';
 import type { Db } from '../db/cliente';
 import { account, session, twoFactor, user, verification } from '../db/schema';
 import type { Mailer } from '../mail';
+import { CONFIANZA_SEGUNDOS } from './confianza';
 import { hashear, verificar } from './hash';
 
 const ac = createAccessControl(defaultStatements);
@@ -115,7 +116,7 @@ export function crearAuth({ db, secreto, url, mailer, plugins = [] }: OpcionesAu
 			}),
 			// Verificación en dos pasos con app de autenticación (TOTP, 6 dígitos cada 30 s) y 10 códigos de
 			// respaldo. Obligatoria para el rol admin (lo exige hooks.server.ts); se activa en /cuenta.
-			dosFactores({ issuer: 'Educación Libre' }),
+			dosFactores({ issuer: 'Educación Libre', trustDeviceMaxAge: CONFIANZA_SEGUNDOS }),
 			...plugins
 		]
 	});
