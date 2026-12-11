@@ -31,11 +31,17 @@ if (!archivo || !existsSync(archivo)) {
 	process.exit(2);
 }
 
+const windows = process.platform === 'win32';
+// En Windows `npx` es un .cmd y hay que pasar por la shell, que parte los argumentos en los espacios:
+// se entrecomillan (las consultas solo llevan comillas simples).
+const argumento = (a: string) =>
+	windows && /[\s"&|<>^]/.test(a) ? `"${a.replace(/"/g, '""')}"` : a;
+
 function wrangler(extra: string[]): string {
 	return execFileSync(
 		'npx',
-		['wrangler', 'd1', 'execute', 'DB', remoto ? '--remote' : '--local', ...extra],
-		{ encoding: 'utf8', shell: process.platform === 'win32', maxBuffer: 64 * 1024 * 1024 }
+		['wrangler', 'd1', 'execute', 'DB', remoto ? '--remote' : '--local', ...extra].map(argumento),
+		{ encoding: 'utf8', shell: windows, maxBuffer: 64 * 1024 * 1024 }
 	);
 }
 

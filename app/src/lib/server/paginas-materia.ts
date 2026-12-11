@@ -4,7 +4,8 @@
  */
 import { error, fail, redirect, type RequestEvent } from '@sveltejs/kit';
 import { numeroDeSemana, urlMateria, urlSemana } from '#lib/rutas.ts';
-import { cargarMateria } from './consultas';
+import { soloServidor } from '#lib/solo-servidor.ts';
+import { contenido } from './consultas';
 import { db } from './db/index';
 import { reescribirEnlaces } from './enlaces';
 import { campo } from './formularios';
@@ -16,7 +17,7 @@ type Params = { grado: string; materia: string; n?: string };
 
 async function cargar(nivelId: string, params: Params, locals: App.Locals, n: number | null) {
 	exigirMateria(locals, params.grado, params.materia);
-	const d = await cargarMateria(db(), params.grado, params.materia);
+	const d = await contenido.materia(db(), params.grado, params.materia);
 	if (!d || d.grado.nivelId !== nivelId) error(404, 'No encontramos esa materia');
 	if (n !== null && !d.semanas.some((s) => s.n === n)) error(404, 'No encontramos esa semana');
 	const base = urlMateria(nivelId, params.grado, params.materia);
@@ -25,7 +26,7 @@ async function cargar(nivelId: string, params: Params, locals: App.Locals, n: nu
 			? await semanasHechas(db(), locals.usuario.id, d.materia.id)
 			: null;
 	// el HTML ya viene sanitizado del seed: solo se reescriben los enlaces internos
-	return { d: mapearHtml(d, reescribirEnlaces(d, base, n)), hechas };
+	return { d: soloServidor(mapearHtml(d, reescribirEnlaces(d, base, n))), hechas };
 }
 
 /** Índice de la materia: introducción, una tarjeta por semana y las claves. */

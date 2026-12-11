@@ -6,6 +6,7 @@ import { and, asc, eq, inArray, isNull } from 'drizzle-orm';
 import type { Libro } from '#lib/libros.ts';
 import type { Db } from './db/cliente';
 import * as t from './db/schema';
+import { enMemoria } from './memoria';
 
 export type Nivel = typeof t.nivel.$inferSelect;
 export type Grado = typeof t.grado.$inferSelect;
@@ -248,3 +249,16 @@ export async function listarTutoras(db: Db) {
 	]);
 	return { tutoras, whatsappGeneral: ajuste[0]?.valor ?? null };
 }
+
+/**
+ * Las mismas lecturas con el caché del isolate (ver memoria.ts): las usan las páginas. El panel lee
+ * directo de la base y, después de editar, vacía el caché (`olvidarContenido`).
+ */
+export const contenido = {
+	niveles: (db: Db) => enMemoria(db, 'niveles', () => listarNiveles(db)),
+	grado: (db: Db, nivelId: string, gradoId: string) =>
+		enMemoria(db, `grado:${nivelId}/${gradoId}`, () => cargarGrado(db, nivelId, gradoId)),
+	materia: (db: Db, gradoId: string, clave: string) =>
+		enMemoria(db, `materia:${gradoId}/${clave}`, () => cargarMateria(db, gradoId, clave)),
+	tutoras: (db: Db) => enMemoria(db, 'tutoras', () => listarTutoras(db))
+};

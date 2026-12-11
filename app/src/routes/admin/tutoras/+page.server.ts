@@ -3,6 +3,7 @@ import { fail } from '@sveltejs/kit';
 import { eq } from 'drizzle-orm';
 import { listarTutoras } from '#lib/server/consultas.ts';
 import { db } from '#lib/server/db/index.ts';
+import { olvidarContenido } from '#lib/server/memoria.ts';
 import * as t from '#lib/server/db/schema.ts';
 import { campo } from '#lib/server/formularios.ts';
 import { soloAdmin } from '#lib/server/admin/guardia.ts';
@@ -55,6 +56,7 @@ export const actions: Actions = soloAdmin({
 			datos.foto = clave;
 		}
 		await db().update(t.tutora).set(datos).where(eq(t.tutora.id, id));
+		olvidarContenido(db()); // los demás isolates lo ven en a lo sumo 5 minutos
 		return { id, ok: `Guardado: ${datos.nombre}.` };
 	},
 
@@ -66,6 +68,7 @@ export const actions: Actions = soloAdmin({
 			.insert(t.ajuste)
 			.values({ clave: 'whatsapp_tutoras', valor: numero })
 			.onConflictDoUpdate({ target: t.ajuste.clave, set: { valor: numero } });
+		olvidarContenido(db());
 		return { ok: 'Número general guardado.' };
 	}
 });

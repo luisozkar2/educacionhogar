@@ -1,5 +1,6 @@
 import { error } from '@sveltejs/kit';
-import { cargarGrado } from '#lib/server/consultas.ts';
+import { contenido } from '#lib/server/consultas.ts';
+import { datosDelServidor } from '#lib/solo-servidor.ts';
 import { db } from '#lib/server/db/index.ts';
 import { puedeVerMateria } from '#lib/server/acceso.ts';
 import { alcanceDe, exigirGrado } from '#lib/server/guardas.ts';
@@ -10,7 +11,7 @@ export const csr = false;
 
 export const load: PageServerLoad = async ({ params, locals }) => {
 	exigirGrado(locals, params.grado);
-	const r = await cargarGrado(db(), 'primaria', params.grado);
+	const r = await contenido.grado(db(), 'primaria', params.grado);
 	if (!r) error(404, 'No encontramos ese grado');
 	// un docente ve solo las tarjetas de sus materias
 	const a = alcanceDe(locals);
@@ -24,5 +25,5 @@ export const load: PageServerLoad = async ({ params, locals }) => {
 					materias.map((m) => m.id)
 				)
 			: null;
-	return { ...r, materias, avance };
+	return datosDelServidor({ ...r, materias, avance });
 };
