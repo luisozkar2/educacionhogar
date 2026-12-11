@@ -9,6 +9,11 @@
 		"directory": ".svelte-kit/cloudflare"
 	},
 	"workers_dev": true,
+	// Dominio propio (corte de diciembre de 2026). El dominio sin www redirige a www (src/hooks.server.ts).
+	"routes": [
+		{ "pattern": "www.educacionhogar.com.ar", "custom_domain": true },
+		{ "pattern": "educacionhogar.com.ar", "custom_domain": true }
+	],
 	"preview_urls": false,
 	"observability": { "enabled": true },
 	// El Worker corre cerca de la D1 (enam) y no en el borde más cercano a quien pide: cada página hace

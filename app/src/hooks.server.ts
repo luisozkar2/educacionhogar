@@ -35,6 +35,14 @@ const esPublica = (ruta: string) =>
 export const handle: Handle = async ({ event, resolve }) => {
 	const { pathname, search } = event.url;
 
+	// 0. El dominio sin www lleva a www (la sesión y BETTER_AUTH_URL son de www).
+	// (SvelteKit no deja usar redirect() hacia otro dominio: se arma la respuesta a mano)
+	if (event.url.hostname === 'educacionhogar.com.ar')
+		return new Response(null, {
+			status: 301,
+			headers: { location: `https://www.educacionhogar.com.ar${pathname}${search}` }
+		});
+
 	// 1. Direcciones del sitio estático → app (301), antes de pedir sesión.
 	const nueva = redireccion(pathname);
 	if (nueva) redirect(301, nueva + search);
