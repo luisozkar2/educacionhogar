@@ -2,7 +2,7 @@
 	import Ingreso from '#lib/componentes/Ingreso.svelte';
 	import type { PageProps } from './$types';
 
-	let { form }: PageProps = $props();
+	let { data, form }: PageProps = $props();
 	const val = (k: string): string =>
 		(form as { valores?: Record<string, string> } | null)?.valores?.[k] ?? '';
 	const error = $derived((form as { mensaje?: string } | null)?.mensaje ?? '');
@@ -12,13 +12,16 @@
 
 <Ingreso
 	titulo="✍️ Pedir una cuenta"
-	sub="Completá tus datos. Revisamos cada pedido y te avisamos por mail cuando tu cuenta esté lista."
+	sub="Completá tus datos. Revisamos cada pedido y te avisamos{data.mails
+		? ' por mail'
+		: ''} cuando tu cuenta esté lista."
 	ayuda={false}
 >
 	{#if form && 'enviada' in form}
 		<p class="hecho">
-			¡Gracias! Recibimos tu pedido. Cuando lo aprobemos te llega un mail y vas a poder entrar con
-			tu email y la contraseña que elegiste.
+			¡Gracias! Recibimos tu pedido. Cuando lo aprobemos {data.mails
+				? 'te llega un mail y'
+				: 'te avisamos y'} vas a poder entrar con tu email y la contraseña que elegiste.
 		</p>
 		<p class="otra-accion"><a href="/ingresar">← Volver a «Ingresar»</a></p>
 	{:else}

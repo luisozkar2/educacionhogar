@@ -1,6 +1,6 @@
 # Despliega la aplicación nueva (app/) en Cloudflare Workers.
-# Solo se corre a mano (Actions → «Desplegar app» → Run workflow) y solo desde la rama mig_nuevo_stack.
-# No reemplaza a publicar-sitio.yml, que sigue publicando planificaciones/ en Cloudflare Pages.
+# Solo se corre a mano (Actions → «Desplegar app» → Run workflow) y solo desde master.
+# Desde el corte, la app es el sitio: publicar-sitio.yml (Pages) queda desactivado en Actions.
 #
 # Antes de la primera corrida: crear la D1, el bucket R2 y la cola, pegar el database_id en
 # app/wrangler.jsonc y cargar los secrets del Worker (ver app/MIGRACION.md, «Pase a producción»).
@@ -30,7 +30,7 @@ jobs:
   # Copia de la base remota como artefacto privado de la corrida (se guarda 30 días). Además de esto, D1 guarda
   # 30 días de historial («Time Travel»): ver «Copias y recuperación» en app/MIGRACION.md.
   copia:
-    if: github.ref == 'refs/heads/mig_nuevo_stack' && inputs.copia
+    if: github.ref == 'refs/heads/master' && inputs.copia
     runs-on: ubuntu-latest
     environment: produccion
     defaults:
@@ -54,7 +54,7 @@ jobs:
           retention-days: 30
 
   desplegar:
-    if: github.ref == 'refs/heads/mig_nuevo_stack' && !inputs.copia
+    if: github.ref == 'refs/heads/master' && !inputs.copia
     # Environment de GitHub «produccion»: configurarlo con aprobación manual (Settings → Environments).
     environment: produccion
     runs-on: ubuntu-latest

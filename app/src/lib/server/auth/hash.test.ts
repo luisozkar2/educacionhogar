@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { hashear, ITERACIONES, verificar } from './hash';
+import { hashear, ITERACIONES, MAX_ITERACIONES, verificar } from './hash';
 
 describe('hash de contraseñas (PBKDF2)', () => {
 	it('verifica la contraseña correcta y rechaza otra', async () => {
@@ -9,6 +9,29 @@ describe('hash de contraseñas (PBKDF2)', () => {
 		);
 		expect(await verificar({ hash, password: 'Familia-Local-2026' })).toBe(true);
 		expect(await verificar({ hash, password: 'familia-local-2026' })).toBe(false);
+	});
+
+	it('sigue verificando hashes hechos con otra cantidad de iteraciones (hasta 100 000)', async () => {
+		const sal = crypto.getRandomValues(new Uint8Array(16));
+		const llave = await crypto.subtle.importKey(
+			'raw',
+			new TextEncoder().encode('vieja'),
+			'PBKDF2',
+			false,
+			['deriveBits']
+		);
+		const bits = new Uint8Array(
+			await crypto.subtle.deriveBits(
+				{ name: 'PBKDF2', hash: 'SHA-256', salt: sal, iterations: 100_000 },
+				llave,
+				256
+			)
+		);
+		const b64 = (b: Uint8Array) => btoa(String.fromCharCode(...b));
+		const viejo = ['pbkdf2', '100000', b64(sal), b64(bits)].join('$');
+		expect(await verificar({ hash: viejo, password: 'vieja' })).toBe(true);
+		expect(await verificar({ hash: viejo, password: 'otra' })).toBe(false);
+		expect(ITERACIONES).toBeLessThanOrEqual(MAX_ITERACIONES);
 	});
 
 	it('usa una sal distinta cada vez', async () => {

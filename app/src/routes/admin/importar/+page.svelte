@@ -8,6 +8,11 @@
 </script>
 
 <h1>Importar familias</h1>
+<p class="apagado">
+	Desde acá se crean hasta 2 cuentas por vez (una familia y un hijo): es el límite del plan gratuito
+	de Cloudflare. Para una lista grande, el mismo CSV se importa desde la PC con
+	<code>npm run importar:familias</code> (ver MIGRACION.md).
+</p>
 
 {#if form && 'error' in form && form.error}<div class="aviso error">{form.error}</div>{/if}
 
@@ -113,7 +118,7 @@ lopez@ejemplo.com,Laura,López,11 5864-1170,Beto,López,beto.lopez@ejemplo.com,o
 				</tbody>
 			</table>
 		{/if}
-		{#if analisis.valido}
+		{#if analisis.valido && !(form && 'error' in form && form.error)}
 			<form method="POST" action="?/grabar" style="margin-top:14px">
 				<input type="hidden" name="texto" value={texto} />
 				<button type="submit">Crear las cuentas</button>

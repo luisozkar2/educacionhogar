@@ -9,7 +9,8 @@ Carpeta de trabajo del proyecto «Educación Libre» (antes «Educación en el H
 Es **un solo repositorio**: `C:\wks_homeschool\educacionhogar\` → `github.com/luisozkar2/educacionhogar` (privado), rama `master`.
 
 - `planificaciones/` es **una carpeta común** con el sitio, no un repositorio aparte (no tiene `.git` propio). Su historial anterior, del repo `planificaciones-8vo`, se incorporó con `git subtree`.
-- **Publicación:** la Action [.github/workflows/publicar-sitio.yml](.github/workflows/publicar-sitio.yml) publica en **Cloudflare Pages** (proyecto `educacionhogar`) **solo** `planificaciones/` cada vez que hay un push a `master` que la toca. Cloudflare Pages no acepta archivos de más de 25 MiB: la Action sube esos PDF al bucket R2 `educacionhogar-archivos` (servido en `archivos.educacionhogar.com.ar`) y genera un `_redirects` que manda la URL vieja ahí, conservando el `#page=N`. En un push sube solo los PDF grandes que cambiaron; corrida a mano (Run workflow) los sube todos. Necesita los secrets `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`. El repo sigue en GitHub; los DNS están en Cloudflare. `herramientas/`, `material_original/` y `documentos/` no se publican.
+- **Publicación (app nueva, desde diciembre de 2026):** `app/` es una aplicación SvelteKit en **Cloudflare Workers** (D1, R2 privado, Better Auth) que sirve `www.educacionhogar.com.ar` con ingreso por cuenta. Se despliega a mano con la Action [.github/workflows/desplegar-app.yml](.github/workflows/desplegar-app.yml) («Desplegar app», desde `master`) o con `npx wrangler deploy` desde `app/`. El contenido sale de `planificaciones/` por los importadores de `app/` (los HTML de `planificaciones/` siguen siendo la fuente). Todo el detalle —pase a producción, cómo actualizar contenido, plan gratuito, seguridad— está en [app/MIGRACION.md](app/MIGRACION.md).
+- **Publicación anterior:** [.github/workflows/publicar-sitio.yml](.github/workflows/publicar-sitio.yml) publicaba `planificaciones/` en **Cloudflare Pages** (proyecto `educacionhogar`; los PDF de más de 25 MiB, en el bucket R2 `educacionhogar-archivos` / `archivos.educacionhogar.com.ar`). Desde el corte queda desactivado en Actions; se conserva para poder volver atrás. Necesita los secrets `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`. Los DNS están en Cloudflare. `herramientas/`, `material_original/` y `documentos/` no se publican.
 - `.gitignore` excluye el perfil de Edge del video tutorial (`capturar.mjs` lo vuelve a crear) y `__pycache__/`; `planificaciones/.gitignore` excluye las fotos originales de las tutoras.
 - GitHub rechaza archivos de más de 100 MB: los PDF más pesados se comprimen con PyMuPDF (ver `planificaciones/CLAUDE.md`).
 - La carpeta vieja `C:\wks_planificacion\` es un backup: no se modifica. El repo `planificaciones-8vo` quedó en desuso.
@@ -20,7 +21,9 @@ Hacé commit o push solo cuando el usuario lo pida explícitamente para ese camb
 
 ## Comandos
 
-No hay compilación, gestor de paquetes, linter ni tests. Las páginas se ven abriendo el `.html` en el navegador (o con captura de Edge headless, ver `planificaciones/CLAUDE.md`).
+**App (`app/`):** Node + npm. Desde `app/`: `npm run check`, `npm run lint`, `npm test` (tienen que quedar en verde), `npm run dev`, o el ambiente de pruebas en Docker (`docker compose up -d --build`, ver `app/docker/LEEME.md`). Después de regenerar `planificaciones/`, actualizar el contenido de la app: `npm run importar:primaria` / `importar:octavo`, commitear `app/seed/` y `npm run db:seed:local -- --remoto` (ver «Actualizar contenido después del corte» en `app/MIGRACION.md`).
+
+**Sitio estático (`planificaciones/`):** sin compilación; las páginas se ven abriendo el `.html` en el navegador (o con captura de Edge headless, ver `planificaciones/CLAUDE.md`).
 
 Generador de primaria (desde `herramientas/generador_primaria/`; `<grado>` = `segundo`, `cuarto`, `quinto`, `sexto` o `septimo`; 2.º tiene `lengua matematica conocimiento ingles`):
 

@@ -9,7 +9,7 @@ import { db } from './db/index';
 import { reescribirEnlaces } from './enlaces';
 import { campo } from './formularios';
 import { exigirMateria } from './guardas';
-import { sanearMateria } from './sanear';
+import { mapearHtml } from './mapear-html';
 import { conSeguimiento, marcarSemana, semanasHechas } from './seguimiento';
 
 type Params = { grado: string; materia: string; n?: string };
@@ -24,7 +24,8 @@ async function cargar(nivelId: string, params: Params, locals: App.Locals, n: nu
 		conSeguimiento(params.grado) && locals.usuario
 			? await semanasHechas(db(), locals.usuario.id, d.materia.id)
 			: null;
-	return { d: sanearMateria(d, reescribirEnlaces(d, base, n)), hechas };
+	// el HTML ya viene sanitizado del seed: solo se reescriben los enlaces internos
+	return { d: mapearHtml(d, reescribirEnlaces(d, base, n)), hechas };
 }
 
 /** Índice de la materia: introducción, una tarjeta por semana y las claves. */

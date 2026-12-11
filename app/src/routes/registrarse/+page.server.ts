@@ -2,7 +2,7 @@ import { fail, redirect } from '@sveltejs/kit';
 import { env } from 'cloudflare:workers';
 import { db } from '#lib/server/db/index.ts';
 import { campo } from '#lib/server/formularios.ts';
-import { crearMailer } from '#lib/server/mail/index.ts';
+import { crearMailer, mailsActivos } from '#lib/server/mail/index.ts';
 import {
 	avisarCuentaExistente,
 	avisarSolicitudNueva,
@@ -15,7 +15,7 @@ export const csr = false;
 
 export const load: PageServerLoad = ({ locals }) => {
 	if (locals.usuario) redirect(303, '/');
-	return {};
+	return { mails: mailsActivos(env) };
 };
 
 export const actions: Actions = {

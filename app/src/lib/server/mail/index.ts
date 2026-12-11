@@ -62,6 +62,14 @@ export interface EnvMail {
 	RESEND_API_KEY?: string;
 }
 
+/**
+ * Si los mails salen de verdad (Resend). Con «consola» (desarrollo, y producción hasta configurar Resend) solo se
+ * escriben en el log: las páginas no dicen «te mandamos un mail» y el admin avisa a mano.
+ */
+export function mailsActivos(env: EnvMail): boolean {
+	return env.MAILER === 'resend';
+}
+
 export function crearMailer(env: EnvMail): Mailer {
 	if (env.MAILER === 'resend') {
 		if (!env.RESEND_API_KEY) throw new Error('MAILER=resend pero falta el secret RESEND_API_KEY');

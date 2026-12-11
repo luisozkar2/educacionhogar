@@ -1,6 +1,6 @@
 # Migración al nuevo stack
 
-Rama `mig_nuevo_stack`. El sitio estático (`../planificaciones/`) pasa a ser una aplicación SvelteKit en Cloudflare Workers con D1, R2 privado y Better Auth. Las carpetas de origen (`planificaciones/`, `herramientas/`, `material_original/`, `documentos/`) no se modifican.
+Hecho en la rama `mig_nuevo_stack` y pasado a `master` para publicar. El sitio estático (`../planificaciones/`) pasa a ser una aplicación SvelteKit en Cloudflare Workers con D1, R2 privado y Better Auth. Las carpetas de origen (`planificaciones/`, `herramientas/`, `material_original/`, `documentos/`) no se modifican.
 
 ## Stack
 
@@ -125,7 +125,7 @@ Los JSON y el SQL generados se versionan: `npm run db:seed:local` no necesita Py
 ## Autenticación y acceso (fase 5)
 
 - **Better Auth** ([auth/crear.ts](src/lib/server/auth/crear.ts)): email y contraseña sin registro abierto (las cuentas las crea el admin), plugin `admin` con los roles `admin`, `docente`, `familia` y `alumno` (solo `admin` tiene permisos del plugin), sesiones de 30 días («Recordarme» deja la cookie persistente; si no, dura hasta cerrar el navegador), reseteo de contraseña por mail con enlace de una hora. La API queda en `/api/auth/*` y la atiende el hook.
-- **Hash** ([auth/hash.ts](src/lib/server/auth/hash.ts)): PBKDF2-SHA256 de WebCrypto, 100 000 iteraciones (el máximo de Workers), sal de 16 bytes, formato `pbkdf2$iter$sal$hash`. Medido: **≈19 ms por verificación** en Node 26 (test `hash.test.ts`). El scrypt de Better Auth corre en JS y pasa holgado el límite de CPU del plan gratuito.
+- **Hash** ([auth/hash.ts](src/lib/server/auth/hash.ts)): PBKDF2-SHA256 de WebCrypto, 20 000 iteraciones para entrar en el plan gratuito (ver «Despliegue»; 100 000, el máximo de Workers, son ≈19 ms), sal de 16 bytes, formato `pbkdf2$iter$sal$hash`. El scrypt de Better Auth corre en JS y pasa holgado el límite de CPU del plan gratuito.
 - **Páginas:** `/ingresar` (con el diseño de `login.html`; ahora se ingresa con el email), `/olvide`, `/restablecer`, `/cuenta` (cambio de contraseña, cierra las otras sesiones) y `/salir`. Son formularios comunes (sin JS), con mensajes en castellano ([auth/errores.ts](src/lib/server/auth/errores.ts)). Después de ingresar se vuelve a `?volver=` solo si es una ruta interna.
 - **Hook** ([hooks.server.ts](src/hooks.server.ts)): 1) redirecciones viejas; 2) `/api/auth/*`; 3) sesión y alcance (`locals.usuario`, `locals.alcance`); 4) sin sesión, todo salvo `/ingresar`, `/olvide`, `/restablecer` y `/api/auth` va a `/ingresar?volver=…` (303). Las respuestas llevan `Cache-Control: private, no-store`.
 - **Reglas** ([acceso.ts](src/lib/server/acceso.ts), funciones puras con tests): admin ve todo; docente, familia y alumno, las materias marcadas en su cuenta (tabla `docente_materia`; en el inicio del grado solo esas tarjetas). Al aprobar una solicitud, al habilitar una cuenta y al crearla (a mano o por CSV) se le marcan todas; el admin destilda en la ficha las que no correspondan («Marcar todas» las vuelve a marcar). Una materia nueva del catálogo no se agrega sola a las cuentas existentes. El grado del alumno y los hijos de la familia quedan como datos, pero ya no deciden el acceso; la migración `0008_materias_por_cuenta` les marcó a las cuentas existentes las materias de los grados que veían. La portada muestra solo las tarjetas de los grados permitidos. Sin permiso: 403 «No tenés acceso a este grado.» (o «…a esta materia.»).
@@ -158,47 +158,46 @@ El catálogo hoy es de solo lectura y se carga con los importadores. Para editar
 4. Permisos: el admin edita todo; el docente, sus materias.
 5. Cuando la web pase a ser la fuente, dejar de usar `generar.py` y los importadores para ese grado (si no, una nueva importación pisaría lo editado).
 
-## Despliegue (fase 7)
+## Despliegue (fase 7) y plan gratuito de Workers
 
-- **Workflow** [.github/workflows/desplegar-app.yml](../.github/workflows/desplegar-app.yml) («Desplegar app»): **solo a mano** (`workflow_dispatch`) y solo si se corre desde la rama `mig_nuevo_stack` (al pasar a `master`, cambiar el `if:` del job). Dentro de `app/`: `npm ci`, copia `.dev.vars.example` a `.dev.vars` (lo necesitan los tipos y los tests; no tiene secretos reales), `check`, `lint`, `test`, `build`, migraciones de D1 en remoto (se pueden saltear con la casilla «migrar») y `wrangler deploy`, con `cloudflare/wrangler-action` y los secrets del repositorio `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID` (los mismos que usa `publicar-sitio.yml`). `publicar-sitio.yml` no se tocó: el sitio viejo sigue publicándose igual hasta el corte.
-- **Archivos a R2** ([scripts/subir_archivos_r2.sh](scripts/subir_archivos_r2.sh)): recorre `planificaciones/bibliografia` y `planificaciones/recursos` con las mismas reglas que `r2:seed:local` (196 archivos, 1644 MB hoy) y sube cada uno con `wrangler r2 object put educacionhogar-privado/<ruta> --remote --content-type …`. Sin `--subir` solo lista (dry run). Acepta `--solo <prefijo>`. Los archivos de más de 300 MiB (hoy ninguno: el mayor tiene menos de 100 MB) no se suben y se avisan para hacerlos con rclone o la API S3 de R2.
-- **Primer admin** ([scripts/crear_admin.ts](scripts/crear_admin.ts)): `npm run crear:admin -- --email … --nombre "…" --apellido "…" [--celular "…"] [--remoto]` crea una cuenta `admin` con contraseña generada, que se muestra una sola vez. El SQL con el hash va a un archivo temporal que se borra enseguida.
+- **Workflow** [.github/workflows/desplegar-app.yml](../.github/workflows/desplegar-app.yml) («Desplegar app»): **solo a mano** (`workflow_dispatch`) y solo desde `master`. Dentro de `app/`: `npm ci`, `npm audit`, copia `.dev.vars.example` a `.dev.vars` (lo necesitan los tipos y los tests; no tiene secretos reales), `check`, `lint`, `test`, `build`, migraciones de D1 en remoto (casilla «migrar») y `wrangler deploy`. Usa el environment `produccion` (aprobación manual) con el secret `CLOUDFLARE_API_TOKEN` de ese environment (pisa al del repositorio, que es el de Pages) y `CLOUDFLARE_ACCOUNT_ID`. La casilla «copia» solo baja una copia de la base como artefacto.
+- **Plan gratuito de Workers (10 ms de CPU por pedido).** Lo que se ajustó para entrar:
+  - **Contraseñas:** PBKDF2 con 20 000 iteraciones (≈4 ms) en vez de 100 000 (≈19 ms). `verificar` acepta hasta 100 000, así que si se pasa al plan pago se puede subir `ITERACIONES` en [hash.ts](src/lib/server/auth/hash.ts) sin migrar nada.
+  - **HTML del contenido:** se sanitiza **al generar los seed** ([scripts/lib/sql.ts](scripts/lib/sql.ts), `COLUMNAS_HTML`), no en cada pedido (eran 14–17 ms por materia de 8.º). Las páginas solo reescriben los enlaces internos ([mapear-html.ts](src/lib/server/mapear-html.ts)); `sanitize-html` no entra al Worker. Un test ([contenido_saneado.test.ts](tests/contenido_saneado.test.ts)) falla si algún HTML del seed no está limpio.
+  - **Importar familias:** desde el panel, hasta 2 cuentas por vez. Para listas grandes, desde la PC: `npm run importar:familias -- --csv familias.csv --remoto` ([importar_familias.ts](scripts/importar_familias.ts); `--previa` solo muestra qué haría). Calcula los hashes en la PC, ejecuta el SQL con wrangler y deja las contraseñas en `familias-claves.csv` al lado del CSV (fuera del repositorio: borrarlo después de entregarlas).
+  - Si algo igual se pasa de 10 ms (error 1102 en `wrangler tail`), la salida sin tocar código es Workers Paid (USD 5/mes).
+- **Mails (Resend) para más adelante.** Mientras `MAILER` sea `consola`, `mailsActivos()` es falso: el registro dice «te avisamos» (sin «por mail»), `/olvide` explica que hay que pedirle una contraseña nueva a quien administra, al aprobar el panel dice «avisale vos» y la ficha no ofrece «mandar enlace por mail». Para activarlos: verificar el dominio en Resend (registros DNS en Cloudflare), `npx wrangler secret put RESEND_API_KEY`, `"MAILER": "resend"` en `vars` de `wrangler.jsonc` y desplegar.
+- **Archivos a R2** ([scripts/subir_archivos_r2.sh](scripts/subir_archivos_r2.sh)): recorre `planificaciones/bibliografia` y `planificaciones/recursos` con las mismas reglas que `r2:seed:local` (≈1,6 GB) y sube cada uno con `wrangler r2 object put educacionhogar-privado/<ruta> --remote`. Sin `--subir` solo lista; acepta `--solo <prefijo>`.
+- **Primer admin** ([scripts/crear_admin.ts](scripts/crear_admin.ts)): `npm run crear:admin -- --email … --nombre "…" --apellido "…" [--celular "…"] [--remoto]`; la contraseña se muestra una sola vez.
 
 ### Pase a producción
 
-Lo corre el administrador, desde `app/`, con wrangler logueado (`npx wrangler login`) en la cuenta de Cloudflare donde hoy está Pages. Nada de esto se ejecutó durante la migración.
+Desde `app/`, con `npx wrangler login` hecho en la cuenta de Cloudflare donde está Pages.
 
-1. **Crear los recursos:**
-   ```sh
-   npx wrangler d1 create educacionhogar
-   npx wrangler r2 bucket create educacionhogar-privado     # privado: no le actives dominio público ni r2.dev
-   npx wrangler queues create educacionhogar-correccion
-   ```
-2. **Pegar el `database_id`** que devuelve `d1 create` en `wrangler.jsonc` (reemplaza `00000000-…`), commitearlo en `mig_nuevo_stack` y subir la rama. Sin este paso, el workflow falla en las migraciones.
-3. **Primer despliegue:** GitHub → Actions → «Desplegar app» → Run workflow (rama `mig_nuevo_stack`). Crea las tablas y publica el Worker en `https://educacionhogar.<subdominio>.workers.dev`.
-4. **Secrets del Worker** (cada uno pide el valor; existen a partir del primer despliegue):
-   ```sh
-   npx wrangler secret put BETTER_AUTH_SECRET    # 32+ caracteres aleatorios: node -e "console.log(crypto.randomBytes(32).toString('base64url'))"
-   npx wrangler secret put BETTER_AUTH_URL       # primero la URL de workers.dev; en el paso 10, https://www.educacionhogar.com.ar
-   ```
-   Para mandar mails de verdad (reseteo de contraseña): verificar el dominio en Resend, `npx wrangler secret put RESEND_API_KEY`, cambiar `"MAILER": "consola"` por `"resend"` en `vars` de `wrangler.jsonc` y volver a desplegar. Mientras tanto los mails se escriben en los logs del Worker (`npx wrangler tail`).
-5. **Catálogo y planificaciones:** `npm run db:seed:local -- --remoto` (carga `seed/*.sql` en la D1 remota; los usuarios de prueba nunca van a remoto).
-6. **Archivos:** `bash scripts/subir_archivos_r2.sh` (revisar la lista) y después `bash scripts/subir_archivos_r2.sh --subir`. Son unos 1,6 GB: se puede ir por partes con `--solo bibliografia/primaria`, `--solo bibliografia/secundaria`, `--solo recursos`.
-7. **Primer admin:** `npm run crear:admin -- --email <tu email> --nombre "<tu nombre>" --apellido "<tu apellido>" --remoto`. Guardar la contraseña, cambiarla en `/cuenta` al entrar y activar ahí la verificación en dos pasos (sin ella el panel no se abre).
-8. **Cuentas:** en `/admin/importar`, el CSV de familias (formato en «Administración (fase 6)»); las docentes, desde «Nueva cuenta». Entregar las contraseñas generadas.
-9. **Probar en workers.dev:** sin sesión todo va a `/ingresar`; una familia ve solo las materias marcadas y recibe 403 en otra; un PDF con `#page=N` abre en esa página; el video de la portada se reproduce; `/admin` solo para admin; una cuenta deshabilitada no entra; una familia recibe 403 al mandar un formulario a `/admin`; 10 ingresos fallidos seguidos dan «Probaste muchas veces»; `npx wrangler tail` sin errores. Medir el CPU del ingreso (ver «Pendientes y dudas»).
-10. **Mover el dominio:** en el panel, Workers & Pages → proyecto Pages `educacionhogar` → Custom domains → quitar `www.educacionhogar.com.ar`; después Worker `educacionhogar` → Settings → Domains & Routes → Add → Custom domain `www.educacionhogar.com.ar` (crea el DNS solo). Actualizar `BETTER_AUTH_URL` (paso 4). Si el dominio sin `www` también apunta a Pages, hacer lo mismo con él o dejar una redirección a `www`. Las URL viejas (`*.html`, `/bibliografia/…`, las de antes de noviembre) las redirige el Worker.
-11. **Después del corte:** dejar de correr `publicar-sitio.yml` (desactivarlo en Actions) y, cuando no se use más, retirar `archivos.educacionhogar.com.ar` (dominio público del bucket `educacionhogar-archivos`). Pasar `mig_nuevo_stack` a `master` y cambiar el `if:` del workflow.
+1. **Recursos:** `npx wrangler d1 create educacionhogar --location enam`, `npx wrangler r2 bucket create educacionhogar-privado --location enam` (privado: sin dominio público ni r2.dev) y `npx wrangler queues create educacionhogar-correccion` (si el plan no lo permite, quitar el binding `COLA_CORRECCION`, que todavía no se usa).
+2. **`database_id`** en `wrangler.jsonc`, commit en `master`.
+3. **Secrets:** `BETTER_AUTH_SECRET` (32+ bytes aleatorios, generados sin mostrarlos: `node -e "process.stdout.write(require('crypto').randomBytes(32).toString('base64url'))" | npx wrangler secret put BETTER_AUTH_SECRET`) y `BETTER_AUTH_URL` (primero la URL de workers.dev).
+4. **Primer despliegue:** `npm run build`, `npx wrangler d1 migrations apply DB --remote`, `npx wrangler deploy` (el plan gratuito admite hasta 3 MB comprimidos de Worker).
+5. **Contenido:** `npm run db:seed:local -- --remoto` (los usuarios de prueba nunca van a remoto).
+6. **Archivos:** `bash scripts/subir_archivos_r2.sh` (revisar) y `--subir`, por partes con `--solo`.
+7. **Primer admin:** `npm run crear:admin -- … --remoto`; entrar, cambiar la contraseña en `/cuenta` y activar la verificación en dos pasos.
+8. **Cuentas:** familias con `npm run importar:familias -- --csv … --remoto`; docentes desde «Nueva cuenta».
+9. **Probar en workers.dev:** acceso por materia (403 en otra), PDF con `#page=N`, video de la portada, páginas por semana y «Marcar la semana como hecha», `/admin` solo admin, «En línea», dispositivo de confianza, límite de intentos. **CPU:** `npx wrangler tail --format json` (campo `cpuTime`) en ingreso, índice y semana de 8.º matemática e historia, y panel: debajo de 10 ms y sin errores 1102.
+10. **Dominio:** en el panel, proyecto Pages `educacionhogar` → Custom domains → quitar `www.educacionhogar.com.ar` (y el dominio sin `www` si está). Después, `routes` con `custom_domain: true` en `wrangler.jsonc`, `npx wrangler deploy`, y `BETTER_AUTH_URL` = `https://www.educacionhogar.com.ar`. Las URL viejas (`*.html`, `/bibliografia/…`) las redirige el Worker. Activar «Always Use HTTPS» y HSTS.
+11. **Después del corte:** `gh workflow disable "Publicar el sitio"` (el archivo queda, por si hay que volver). Conservar 30 días el proyecto Pages y el bucket `educacionhogar-archivos` con `archivos.educacionhogar.com.ar`.
+12. **Despliegues por Actions:** token de Cloudflare con permisos mínimos (Workers Scripts Edit, D1 Edit, Workers R2 Storage Edit, Queues Edit, Account Settings Read), environment `produccion` en GitHub con aprobación manual y limitado a `master`, y `gh secret set CLOUDFLARE_API_TOKEN --env produccion`.
 
-**Seguridad del pase** (ver «Seguridad»):
+**Seguridad del pase:** `BETTER_AUTH_SECRET` aleatorio (con el de ejemplo o uno corto la app no arranca en producción); pocos admins, con contraseña propia y verificación en dos pasos, y los códigos de respaldo en papel; revisar `/admin/auditoria` cada tanto.
 
-- `BETTER_AUTH_SECRET` aleatorio (`openssl rand -base64 32`): con el de ejemplo o uno de menos de 32 caracteres, la app no arranca en producción.
-- Token `CLOUDFLARE_API_TOKEN` con permisos mínimos: Workers Scripts, D1 y R2 de esta cuenta; sin DNS ni otras cuentas.
-- GitHub → Settings → Environments → `produccion`: exigir aprobación manual (el workflow ya usa ese environment) y limitarlo a la rama `mig_nuevo_stack`.
-- Cloudflare → SSL/TLS: «Always Use HTTPS» y HSTS activados.
-- Pocos admins; cada uno con contraseña propia y larga y la verificación en dos pasos activada (obligatoria), con sus códigos de respaldo guardados en papel. Revisar `/admin/auditoria` cada tanto.
+**Vuelta atrás:** sacar `routes` de `wrangler.jsonc` y redesplegar (o quitar el custom domain en el panel), volver a asignar `www` al proyecto Pages y `gh workflow enable "Publicar el sitio"`. El sitio viejo queda intacto.
 
-**Vuelta atrás:** quitar el custom domain del Worker y volver a asignarlo al proyecto Pages `educacionhogar` (paso 10 al revés). El proyecto Pages, el bucket `educacionhogar-archivos` y su dominio no se borran hasta al menos 30 días después del corte, para poder volver en minutos. La D1 y el R2 nuevos no afectan al sitio viejo.
+### Actualizar contenido después del corte
+
+1. Editar el generador (`herramientas/generador_primaria/`) o las páginas de 8.º y regenerar `planificaciones/`, como siempre.
+2. Desde `app/`: `npm run importar:primaria` y/o `npm run importar:octavo` (y `importar:portada` si cambió la portada). Commitear `seed/`.
+3. `npm run db:seed:local -- --remoto`: recarga el contenido y conserva cuentas, materias marcadas y semanas hechas (`semana_hecha` no tiene clave foránea a `semana`, a propósito).
+4. PDF o fotos nuevas: `bash scripts/subir_archivos_r2.sh --subir --solo <carpeta>`.
+5. Cambios de código: commit en `master` y «Desplegar app» en Actions (o `npx wrangler deploy` desde la PC).
 
 ## Seguimiento de semanas hechas y una página por semana (todos los grados)
 
@@ -300,14 +299,14 @@ Revisión hecha a pedido, después del registro. Se probó atacando el ambiente 
 
 ## Pendientes y dudas
 
+- **CPU real en el plan gratuito.** Medido en la PC: ingreso ≈4 ms de hash, preparar una página de materia <1 ms. Falta confirmarlo en el Worker real (paso 9 del pase): si algo se pasa de 10 ms, Workers Paid.
+
 - **Datos personales de menores.** Hay cuentas de alumnos (menores) con nombre, apellido y, si se carga, celular. Rige la Ley 25.326 de protección de datos personales: conviene sumar a la página de ingreso o a «Mi cuenta» una nota breve sobre para qué se usan los datos y a quién escribir para pedir que se borren. Hoy no hay forma de exportar ni de borrar una cuenta desde el panel (solo darla de baja). La nota también debería mencionar que se guarda la hora y la página de la última visita de cada cuenta (para «En línea» del panel) y la IP y el navegador de las sesiones abiertas.
 
 - **Seguimiento por cuenta, no por alumno.** Una familia con dos hijos en el mismo grado comparte las mismas marcas. Si pasa, habría que guardar el alumno en `semana_hecha` y elegirlo en la página.
 
 - **Alumnos sin email.** Better Auth exige un email único. Para alumnos sin correo se genera `<nombre>.<4 caracteres>@alumnos.educacionhogar.invalid` (el dominio `.invalid` no existe, así que nunca se manda un mail ahí; la ficha no ofrece el reseteo por mail para esas cuentas). El alumno ingresa con ese «email», que es largo de tipear. Alternativa: el plugin `username` de Better Auth (ingreso con usuario) y una migración que lo agregue.
-- **CPU de la importación masiva.** Cada cuenta nueva calcula un hash PBKDF2 (≈19 ms). Una importación de 200 filas (unas 300 cuentas) son ≈6 s de CPU en un solo pedido: entra en el plan pago (30 s), no en el gratuito. Si hiciera falta, partir el CSV o pasar la importación a la cola.
 
-- **CPU del hash en el plan gratuito de Workers.** En Workers el tiempo de WebCrypto cuenta como CPU, y el plan gratuito da 10 ms por pedido (el pago, 30 s). Con ≈19 ms por verificación, cada ingreso puede pasarse del límite del plan gratuito. Opciones: plan pago, o bajar las iteraciones (el formato guarda las iteraciones de cada hash, así que conviven hashes viejos y nuevos sin migrar). Hay que medirlo en el Worker real después del primer despliegue.
 - **Verificación en dos pasos para docentes.** Hoy es obligatoria solo para admins (la sección de «Mi cuenta» se les muestra solo a ellos). Si las docentes llegan a editar planificaciones, conviene exigírsela también.
 - **Turnstile** (captcha de Cloudflare, sin costo) en `/registrarse` y `/olvide`, si el límite de intentos no alcanza contra el spam. Requiere crear el widget en el panel de Cloudflare (clave pública y secreta) y permitir `challenges.cloudflare.com` en la CSP.
 - **Auditoría de ingresos.** Hoy se anotan las acciones del panel, no los ingresos (fallidos o no) de las cuentas admin. Se puede sumar desde la acción de `/ingresar`.

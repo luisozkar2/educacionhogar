@@ -3,7 +3,7 @@ import { env } from 'cloudflare:workers';
 import { db } from '#lib/server/db/index.ts';
 import { ROLES, type Rol } from '#lib/server/db/schema.ts';
 import { campo } from '#lib/server/formularios.ts';
-import { crearMailer } from '#lib/server/mail/index.ts';
+import { crearMailer, mailsActivos } from '#lib/server/mail/index.ts';
 import {
 	aprobarSolicitud,
 	avisarAprobacion,
@@ -12,6 +12,8 @@ import {
 } from '#lib/server/registro.ts';
 import { soloAdmin } from '#lib/server/admin/guardia.ts';
 import type { Actions, PageServerLoad } from './$types';
+
+const SIN_MAILS = 'Los mails todavía no están activados: avisale vos (por WhatsApp, por ejemplo).';
 
 export const load: PageServerLoad = async () => ({ solicitudes: await listarSolicitudes(db()) });
 
@@ -23,12 +25,15 @@ export const actions: Actions = soloAdmin({
 		if (!(ROLES as readonly string[]).includes(rol)) return fail(400, { error: 'Elegí un rol.' });
 		const u = await aprobarSolicitud(db(), id, rol as Rol);
 		if (!u) return fail(400, { error: 'Esa solicitud ya no está pendiente.' });
-		let aviso = `Le mandamos un mail a ${u.email}.`;
-		try {
-			await avisarAprobacion(crearMailer(env), u, url.origin);
-		} catch (e) {
-			console.error('No se pudo avisar la aprobación:', e);
-			aviso = 'No se pudo mandar el mail de aviso: avisale vos.';
+		let aviso = SIN_MAILS;
+		if (mailsActivos(env)) {
+			aviso = `Le mandamos un mail a ${u.email}.`;
+			try {
+				await avisarAprobacion(crearMailer(env), u, url.origin);
+			} catch (e) {
+				console.error('No se pudo avisar la aprobación:', e);
+				aviso = 'No se pudo mandar el mail de aviso: avisale vos.';
+			}
 		}
 		const materias =
 			rol === 'admin'

@@ -1,6 +1,6 @@
 <!--
-	HTML del contenido. Recibe HTML ya sanitizado en el servidor (preparar() de #lib/html, que aplica
-	sanearMateria en +page.server.ts): acá no se vuelve a limpiar para no mandar el sanitizador al navegador.
+	HTML del contenido. Recibe HTML ya sanitizado: preparar() de #lib/html se aplica al generar los seed
+	(scripts/lib/sql.ts), así que ni el servidor ni el navegador lo vuelven a limpiar en cada pedido.
 -->
 <script lang="ts">
 	let { html }: { html: string | null | undefined } = $props();

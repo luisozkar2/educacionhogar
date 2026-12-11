@@ -1,12 +1,19 @@
-import { fail } from '@sveltejs/kit';
+import { error, fail } from '@sveltejs/kit';
+import { env } from 'cloudflare:workers';
 import { auth } from '#lib/server/auth/index.ts';
 import { campo } from '#lib/server/formularios.ts';
-import type { Actions } from './$types';
+import { mailsActivos } from '#lib/server/mail/index.ts';
+import type { Actions, PageServerLoad } from './$types';
 
 export const csr = false;
 
+// Sin mails (todavía no está configurado Resend) no hay enlace que mandar: la página explica a quién pedirle
+// una contraseña nueva (el admin la genera desde la ficha de la cuenta).
+export const load: PageServerLoad = () => ({ mails: mailsActivos(env) });
+
 export const actions: Actions = {
 	default: async ({ request }) => {
+		if (!mailsActivos(env)) error(404, 'Pedile una contraseña nueva a quien administra el sitio.');
 		const email = campo(await request.formData(), 'email')
 			.trim()
 			.toLowerCase();

@@ -1,5 +1,6 @@
 /**
- * Sanitización del HTML guardado en D1 (se aplica al renderizar, en el servidor).
+ * Sanitización del HTML del contenido. Se aplica al generar los seed (scripts/lib/sql.ts), así D1 guarda el HTML
+ * ya limpio y las páginas no lo vuelven a procesar en cada pedido.
  * Lista blanca pensada para el contenido de las planificaciones: texto con formato, listas, tablas,
  * figuras de Wikimedia Commons y enlaces. Todo lo demás (scripts, estilos, eventos on*) se descarta.
  */
@@ -30,6 +31,7 @@ const ETIQUETAS = [
 	'dt',
 	'dd',
 	'blockquote',
+	'h2', // títulos de las claves de 8.º (el menú lateral los usa) y del anexo de primaria
 	'h3',
 	'h4',
 	'h5',

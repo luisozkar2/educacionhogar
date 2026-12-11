@@ -9,7 +9,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseHTML } from 'linkedom';
-import { archivoSql, literal, type Fila } from './lib/sql';
+import { archivoSql, literal, sanearFila, type Fila } from './lib/sql';
 
 const APP = join(import.meta.dirname, '..');
 const SITIO = join(APP, '..', 'planificaciones');
@@ -85,7 +85,7 @@ export function leerPortada(html: string): { niveles: NivelPortada[]; grados: Gr
 }
 
 function update(tabla: string, id: string, fila: Fila): string {
-	const set = Object.entries(fila).map(([c, v]) => `${c} = ${literal(v)}`);
+	const set = Object.entries(sanearFila(tabla, fila)).map(([c, v]) => `${c} = ${literal(v)}`);
 	return `UPDATE ${tabla} SET ${set.join(', ')} WHERE id = ${literal(id)};`;
 }
 

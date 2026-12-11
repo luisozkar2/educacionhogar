@@ -1,20 +1,22 @@
-import { nombreCompleto } from '#lib/personas.ts';
 import { fail } from '@sveltejs/kit';
 import { anioActual, gradosYMaterias } from '#lib/server/admin/catalogo.ts';
-import { emailDeAlumno, generarClave } from '#lib/server/admin/claves.ts';
 import { analizarCsv, csvDeClaves, type Analisis } from '#lib/server/admin/csv.ts';
-import {
-	buscarPorEmails,
-	crearUsuarios,
-	type Alta,
-	type Vinculo
-} from '#lib/server/admin/usuarios.ts';
+import { planDeImportacion } from '#lib/server/admin/importacion.ts';
+import { buscarPorEmails, crearUsuarios } from '#lib/server/admin/usuarios.ts';
 import { db } from '#lib/server/db/index.ts';
 import { campo } from '#lib/server/formularios.ts';
 import { soloAdmin } from '#lib/server/admin/guardia.ts';
 import type { Actions } from './$types';
 
 const MAX_FILAS = 200;
+/**
+ * Cuentas nuevas por pedido. Cada contraseña cuesta ≈4 ms de CPU y el plan gratuito de Workers da 10 ms por
+ * pedido: desde el panel entran pocas. Para más, scripts/importar_familias.ts (ver MIGRACION.md).
+ */
+const MAX_CUENTAS_PANEL = 2;
+const demasiadas = (n: number) =>
+	`Este archivo crea ${n} cuentas y desde el panel entran hasta ${MAX_CUENTAS_PANEL} por vez (límite del plan gratuito de Cloudflare). ` +
+	'Partilo en archivos más chicos o importalo desde la PC con «npm run importar:familias» (ver MIGRACION.md).';
 
 async function leerTexto(f: FormData): Promise<string> {
 	const archivo = f.get('archivo');
@@ -47,6 +49,9 @@ export const actions: Actions = soloAdmin({
 			return fail(400, {
 				error: `Son ${a.filas.length} filas: importá de a ${MAX_FILAS} como máximo.`
 			});
+		const cuentas = a.familiasNuevas.size + a.filas.length;
+		if (cuentas > MAX_CUENTAS_PANEL)
+			return fail(400, { texto, analisis: vista(a), error: demasiadas(cuentas) });
 		return { texto, analisis: vista(a) };
 	},
 
@@ -59,51 +64,10 @@ export const actions: Actions = soloAdmin({
 				analisis: vista(a),
 				error: 'Hay errores: corregilos y volvé a probar.'
 			});
-
-		const altas: Alta[] = [];
-		const vinculos: Vinculo[] = [];
-		const familias = new Map<string, string>(); // email → id
-		for (const f of a.filas)
-			if (f.familiaExistente) familias.set(f.familiaEmail, f.familiaExistente);
-		for (const [email, d] of a.familiasNuevas) {
-			const id = crypto.randomUUID();
-			familias.set(email, id);
-			altas.push({
-				id,
-				nombre: d.nombre,
-				apellido: d.apellido || null,
-				celular: d.celular,
-				email,
-				rol: 'familia',
-				clave: generarClave()
-			});
-		}
-		for (const f of a.filas) {
-			const id = crypto.randomUUID();
-			altas.push({
-				id,
-				nombre: f.alumnoNombre,
-				apellido: f.alumnoApellido || null,
-				email:
-					f.alumnoEmail ||
-					emailDeAlumno(nombreCompleto({ name: f.alumnoNombre, apellido: f.alumnoApellido })),
-				rol: 'alumno',
-				clave: generarClave()
-			});
-			vinculos.push(
-				{ familia: { familiaId: familias.get(f.familiaEmail) ?? '', alumnoId: id } },
-				{ grado: { alumnoId: id, gradoId: f.gradoId, ciclo: f.ciclo } }
-			);
-		}
-		// toda cuenta nueva arranca con todas las materias; el admin después destilda en la ficha
-		for (const x of altas) if (x.id) vinculos.push({ todasLasMaterias: x.id });
-		await crearUsuarios(db(), altas, vinculos);
-		const claves = altas.map((x) => ({
-			nombre: nombreCompleto({ name: x.nombre, apellido: x.apellido }),
-			email: x.email,
-			rol: x.rol,
-			clave: x.clave
-		}));
-		return { grabado: claves, csv: csvDeClaves(claves) };
+		const plan = planDeImportacion(a);
+		if (plan.altas.length > MAX_CUENTAS_PANEL)
+			return fail(400, { texto, analisis: vista(a), error: demasiadas(plan.altas.length) });
+		await crearUsuarios(db(), plan.altas, plan.vinculos);
+		return { grabado: plan.claves, csv: csvDeClaves(plan.claves) };
 	}
 });

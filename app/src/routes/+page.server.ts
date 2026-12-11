@@ -1,6 +1,5 @@
 import { listarNiveles } from '#lib/server/consultas.ts';
 import { db } from '#lib/server/db/index.ts';
-import { limpiar } from '#lib/html.ts';
 import { puedeVerGrado } from '#lib/server/acceso.ts';
 import { alcanceDe } from '#lib/server/guardas.ts';
 import type { PageServerLoad } from './$types';
@@ -13,11 +12,8 @@ export const load: PageServerLoad = async ({ locals }) => {
 	const niveles = (await listarNiveles(db())).map((n) => ({
 		...n,
 		grados: n.grados
+			// portadaHtml ya viene sanitizado del seed (scripts/importar_portada.ts)
 			.filter((g) => puedeVerGrado(a, g.id))
-			.map((g) => ({
-				...g,
-				portadaHtml: g.portadaHtml ? limpiar(g.portadaHtml) : null
-			}))
 	}));
 	return {
 		admin: locals.usuario?.role === 'admin',

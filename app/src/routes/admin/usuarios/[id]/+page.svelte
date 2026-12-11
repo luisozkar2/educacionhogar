@@ -232,7 +232,7 @@
 		<button type="submit">Generar una contraseña nueva</button>
 		<span class="apagado">Se muestra una vez para entregarla; cierra las sesiones abiertas.</span>
 	</form>
-	{#if !data.sinEmail}
+	{#if !data.sinEmail && data.mails}
 		<form class="fila" method="POST" action="?/claveMail">
 			<button class="secundario" type="submit">Mandarle un enlace por mail</button>
 			<span class="apagado">Para que elija una contraseña nueva (vale una hora).</span>

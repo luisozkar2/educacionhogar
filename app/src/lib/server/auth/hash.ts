@@ -2,9 +2,17 @@
  * Hash de contraseñas con PBKDF2-SHA256 de WebCrypto (nativo en Workers: no gasta CPU de JS, a diferencia
  * del scrypt en JS que trae Better Auth, que pasa el límite de CPU del plan gratuito).
  *
- * Formato: pbkdf2$<iteraciones>$<sal base64>$<hash base64>. Workers admite hasta 100 000 iteraciones.
+ * Formato: pbkdf2$<iteraciones>$<sal base64>$<hash base64>. Cada hash guarda sus iteraciones, así que conviven
+ * hashes con distintas cantidades sin migrar nada.
+ *
+ * Plan gratuito de Workers: 10 ms de CPU por pedido, y el tiempo de WebCrypto cuenta. 100 000 iteraciones son
+ * ≈19 ms; con 20 000 (≈4 ms) el ingreso entra con margen. Lo compensan el límite de intentos (limites.ts) y la
+ * verificación en dos pasos obligatoria para los admins. Con el plan pago se puede volver a subir ITERACIONES:
+ * los hashes nuevos usan el valor nuevo y los viejos siguen verificando.
  */
-export const ITERACIONES = 100_000;
+export const ITERACIONES = 20_000;
+/** Máximo que acepta verificar(): Workers admite hasta 100 000 iteraciones en PBKDF2. */
+export const MAX_ITERACIONES = 100_000;
 const BYTES_SAL = 16;
 const BITS = 256;
 
@@ -51,7 +59,8 @@ export async function verificar({
 	const partes = hash.split('$');
 	if (partes.length !== 4 || partes[0] !== 'pbkdf2') return false;
 	const iteraciones = Number(partes[1]);
-	if (!Number.isInteger(iteraciones) || iteraciones < 1 || iteraciones > ITERACIONES) return false;
+	if (!Number.isInteger(iteraciones) || iteraciones < 1 || iteraciones > MAX_ITERACIONES)
+		return false;
 	try {
 		const esperado = deBase64(partes[3]);
 		return iguales(await derivar(password, deBase64(partes[2]), iteraciones), esperado);

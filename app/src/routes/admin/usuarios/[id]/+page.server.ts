@@ -19,7 +19,7 @@ import { auth } from '#lib/server/auth/index.ts';
 import { mensajeDeError } from '#lib/server/auth/errores.ts';
 import { db } from '#lib/server/db/index.ts';
 import { env } from 'cloudflare:workers';
-import { crearMailer } from '#lib/server/mail/index.ts';
+import { crearMailer, mailsActivos } from '#lib/server/mail/index.ts';
 import { aprobarSolicitud, avisarAprobacion, rechazarSolicitud } from '#lib/server/registro.ts';
 import { campo } from '#lib/server/formularios.ts';
 import { soloAdmin } from '#lib/server/admin/guardia.ts';
@@ -42,6 +42,7 @@ export const load: PageServerLoad = async ({ params, locals }) => {
 		padres: u.padres,
 		materias: u.materias,
 		sinEmail: sinEmailReal(u.usuario.email),
+		mails: mailsActivos(env),
 		catalogo: await gradosYMaterias(db()),
 		anio: anioActual(),
 		yo: locals.usuario?.id
@@ -121,6 +122,10 @@ export const actions: Actions = soloAdmin({
 		}),
 
 	claveMail: async ({ params }) => {
+		if (!mailsActivos(env))
+			return fail(400, {
+				error: 'Los mails todavía no están activados: generá una contraseña nueva.'
+			});
 		const u = await cargarUsuario(db(), params.id);
 		if (!u || sinEmailReal(u.usuario.email))
 			return fail(400, {
@@ -139,6 +144,10 @@ export const actions: Actions = soloAdmin({
 		if (!(ROLES as readonly string[]).includes(rol)) return fail(400, { error: 'Elegí un rol.' });
 		const u = await aprobarSolicitud(db(), params.id, rol as (typeof ROLES)[number]);
 		if (!u) return fail(400, { error: 'Esta cuenta ya no está pendiente.' });
+		if (!mailsActivos(env))
+			return {
+				ok: `Cuenta aprobada como ${rol}${conMaterias(rol)}. Los mails todavía no están activados: avisale vos (por WhatsApp, por ejemplo).`
+			};
 		try {
 			await avisarAprobacion(crearMailer(env), u, url.origin);
 			return {
