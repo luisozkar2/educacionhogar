@@ -2,6 +2,7 @@
 <script lang="ts">
 	import '#lib/estilos/ingreso.css';
 	import type { Snippet } from 'svelte';
+	import { enlaceWhatsapp } from '#lib/contacto.ts';
 	import IconoWhatsapp from './IconoWhatsapp.svelte';
 
 	let {
@@ -11,9 +12,9 @@
 		children
 	}: { titulo: string; sub: string; ayuda?: boolean; children: Snippet } = $props();
 
-	const WHATSAPP =
-		'https://wa.me/5491158641170?text=' +
-		encodeURIComponent('Hola, necesito el usuario para entrar a la plataforma Educación Libre.');
+	const WHATSAPP = enlaceWhatsapp(
+		'Hola, necesito el usuario para entrar a la plataforma Educación Libre.'
+	);
 </script>
 
 <svelte:head><script src="/js/ingreso.js" defer></script></svelte:head>

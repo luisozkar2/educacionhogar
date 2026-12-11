@@ -39,6 +39,10 @@ export const actions: Actions = {
 		});
 		if (!r.ok) return fail(400, { valores, mensaje: r.error });
 
+		// Con mails, a un email ya registrado se le avisa por mail y la página responde como a cualquier
+		// pedido (no revela quién tiene cuenta). Sin mails ese aviso no llegaría nunca: se dice acá.
+		if ('existente' in r && !mailsActivos(env)) return { existente: true };
+
 		// El aviso no puede frenar la solicitud: si el mail falla, queda en el panel igual.
 		try {
 			if ('existente' in r) await avisarCuentaExistente(crearMailer(env), r, url.origin);

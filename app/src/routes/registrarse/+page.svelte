@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { enlaceWhatsapp } from '#lib/contacto.ts';
+	import IconoWhatsapp from '#lib/componentes/IconoWhatsapp.svelte';
 	import Ingreso from '#lib/componentes/Ingreso.svelte';
 	import type { PageProps } from './$types';
 
@@ -17,7 +19,25 @@
 		: ''} cuando tu cuenta esté lista."
 	ayuda={false}
 >
-	{#if form && 'enviada' in form}
+	{#if form && 'existente' in form}
+		<p class="hecho">
+			Ya hay una cuenta (o un pedido) con ese email. Si es tuyo, probá ingresar; si no te acordás la
+			contraseña o tu pedido todavía no fue aprobado, escribinos por WhatsApp.
+		</p>
+		<p class="otra-accion"><a href="/ingresar">Ir a «Ingresar»</a></p>
+		<p class="otra-accion">
+			<a
+				class="wa"
+				target="_blank"
+				rel="noopener"
+				href={enlaceWhatsapp(
+					'Hola, quise pedir una cuenta en Educación Libre pero mi email ya está registrado.'
+				)}
+			>
+				<IconoWhatsapp />Escribir por WhatsApp
+			</a>
+		</p>
+	{:else if form && 'enviada' in form}
 		<p class="hecho">
 			¡Gracias! Recibimos tu pedido. Cuando lo aprobemos {data.mails
 				? 'te llega un mail y'

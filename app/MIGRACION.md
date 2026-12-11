@@ -245,7 +245,7 @@ Agregado a pedido: el admin ve quién está usando el sitio.
 
 Agregado a pedido, después de los datos personales.
 
-- **Pedir una cuenta** (`/registrarse`, enlace «¿No tenés cuenta? Pedila acá» en `/ingresar`): nombre, apellido, celular, email, contraseña (dos veces), un mensaje opcional para el admin (hasta 500 letras: quiénes son, qué grados) y la casilla de uso de datos. La cuenta se crea con rol `familia` y `estado = 'pendiente'` (migración `0005_registro`, que también agrega `mensaje_registro`). Un campo oculto (`sitio_web`) descarta envíos de robots sin avisarles. Si el email ya existe, se avisa (sea cuenta o solicitud).
+- **Pedir una cuenta** (`/registrarse`, enlace «¿No tenés cuenta? Pedila acá» en `/ingresar`): nombre, apellido, celular, email, contraseña (dos veces), un mensaje opcional para el admin (hasta 500 letras: quiénes son, qué grados) y la casilla de uso de datos. La cuenta se crea con rol `familia` y `estado = 'pendiente'` (migración `0005_registro`, que también agrega `mensaje_registro`). Un campo oculto (`sitio_web`) descarta envíos de robots sin avisarles. Si el email ya existe (sea cuenta o solicitud): con mails, la página responde como a cualquier pedido y el aviso va por mail a esa casilla (no revela quién tiene cuenta); sin mails (`MAILER` distinto de `resend`), la página lo dice y ofrece ingresar o escribir por WhatsApp.
 - **Mientras está pendiente no entra:** un `databaseHooks.session.create.before` de Better Auth corta el ingreso con el mensaje «Tu cuenta todavía no fue aprobada…» (código `CUENTA_PENDIENTE`). Es el mismo mecanismo que usa el plugin `admin` para las cuentas deshabilitadas, y `hooks.server.ts` además ignora cualquier sesión de una cuenta pendiente.
 - **Avisos por mail** (interfaz `Mailer`; en local van a la terminal): a cada admin habilitado cuando llega una solicitud, y a la persona cuando se aprueba, con el enlace a `/ingresar`. Si el mail falla, la solicitud o la aprobación igual se graban (el panel lo dice).
 - **Panel del admin** ([src/lib/server/registro.ts](src/lib/server/registro.ts)):
@@ -299,7 +299,13 @@ Revisión hecha a pedido, después del registro. Se probó atacando el ambiente 
 
 ## Pendientes y dudas
 
-- **CPU real en el plan gratuito.** Medido en la PC: ingreso ≈4 ms de hash, preparar una página de materia <1 ms. Falta confirmarlo en el Worker real (paso 9 del pase): si algo se pasa de 10 ms, Workers Paid.
+- **Después del corte (11 de diciembre de 2026).** Quedó sin hacer:
+  - **Despliegue por GitHub Actions (fase 7).** Crear en Cloudflare un token con permisos mínimos (Workers Scripts Edit, D1 Edit, Workers R2 Storage Edit, Queues Edit, Account Settings Read), el environment `produccion` en GitHub (aprobación manual, solo `master`) y `gh secret set CLOUDFLARE_API_TOKEN --env produccion`; probar «Desplegar app» y la opción «copia». Hasta entonces se despliega desde la PC con `npx wrangler deploy`.
+  - **Mails reales (Resend).** Verificar el dominio en Resend, `npx wrangler secret put RESEND_API_KEY` y `MAILER = "resend"` en `wrangler.jsonc`. Mientras tanto no sale ningún mail: registro, aprobación y `/olvide` lo dicen en pantalla.
+  - **Vigilar la CPU (plan gratuito, 10 ms).** Medido en producción con el caché caliente: semanas de 8.º 6–8 ms; portada, índice del grado e ingreso 10–12 ms (las primeras visitas, 20–37 ms). Sin errores 1102 hasta el corte. Si aparecen en Workers → educacionhogar → Observability: activar la caché de sesión de Better Auth en la cookie (`session.cookieCache`, unos 2 minutos: una baja o «cerrar sesiones» tardaría eso en hacer efecto) o pasar a Workers Paid (USD 5/mes).
+  - **Minimum TLS Version** en 1.2 (SSL/TLS → Edge Certificates; hoy 1.0).
+  - **Limpieza a los 30 días**, si no hizo falta volver atrás: el proyecto Pages `educacionhogar` (ya sin dominios), el bucket R2 `educacionhogar-archivos` con su dominio `archivos.educacionhogar.com.ar`, y el workflow `publicar-sitio.yml` (desactivado con `gh workflow disable`).
+  - **`pages-build-deployment`** sigue activo en Actions (es de GitHub Pages, no de Cloudflare): desactivarlo si no se usa GitHub Pages.
 
 - **Datos personales de menores.** Hay cuentas de alumnos (menores) con nombre, apellido y, si se carga, celular. Rige la Ley 25.326 de protección de datos personales: conviene sumar a la página de ingreso o a «Mi cuenta» una nota breve sobre para qué se usan los datos y a quién escribir para pedir que se borren. Hoy no hay forma de exportar ni de borrar una cuenta desde el panel (solo darla de baja). La nota también debería mencionar que se guarda la hora y la página de la última visita de cada cuenta (para «En línea» del panel) y la IP y el navegador de las sesiones abiertas.
 
@@ -313,7 +319,7 @@ Revisión hecha a pedido, después del registro. Se probó atacando el ambiente 
 - **`/salir` por GET.** Otro sitio puede cerrarle la sesión a alguien con un enlace o una imagen (molesto, no dañino). Para evitarlo, pasar los «Cerrar sesión» a un formulario POST.
 - **Registro sin verificación de email.** Quien pide una cuenta no confirma que el email sea suyo; lo revisa el admin al aprobar (puede escribirle por WhatsApp). Si llegan solicitudes falsas, sumar Cloudflare Turnstile al formulario de `/registrarse` y/o verificación por mail (Better Auth la trae: `emailVerification`).
 - **Rol de quien se registra.** Toda solicitud entra como `familia`; el admin elige otro rol al aprobar. Si conviene, el formulario podría preguntar «soy familia / docente».
-- **Número de WhatsApp de la página de ingreso** (`5491158641170`): quedó fijo en [Ingreso.svelte](src/lib/componentes/Ingreso.svelte), como en `login.html`. Si cambia seguido, pasarlo a la tabla `ajuste`.
+- **Número de WhatsApp de la página de ingreso** (`5491158641170`): quedó fijo en [contacto.ts](src/lib/contacto.ts), como en `login.html`. Si cambia seguido, pasarlo a la tabla `ajuste`.
 
 - **Mirada bíblica de Historia.** En 14 de las 16 semanas el recuadro no termina con «Para conversar» (en las demás materias, sí). Se muestra igual que hoy; solo queda vacío el campo `biblia_pregunta` de esas semanas.
 - **Contenido de 8.º como HTML.** Las subsecciones de 8.º se guardan como HTML (sanitizado al mostrar), no en campos tipados como primaria: las nueve plataformas usan títulos y estructuras distintas. Cuando se haga la edición desde formularios, habrá que decidir si se pasan a campos o se editan como texto enriquecido.
